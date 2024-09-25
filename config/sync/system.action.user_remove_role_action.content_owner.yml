@@ -1,0 +1,14 @@
+uuid: a67f835b-9e4d-47f8-9092-c1c48e83ff57
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.content_owner
+  module:
+    - user
+id: user_remove_role_action.content_owner
+label: 'Remove the Content owner role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: content_owner

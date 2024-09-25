@@ -1,0 +1,24 @@
+uuid: 325d50f7-4ce1-4c03-b08c-c876d89d4cfc
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: pagetitle
+theme: STARTERKIT
+region: content
+weight: -21
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/publications/our-publications\r\n/research"

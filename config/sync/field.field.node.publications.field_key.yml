@@ -1,0 +1,23 @@
+uuid: 7439ab74-11ab-461c-bde1-f368b5df02d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_key
+    - node.type.publications
+id: node.publications.field_key
+field_name: field_key
+entity_type: node
+bundle: publications
+label: 'Key Publications'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

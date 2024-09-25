@@ -1,0 +1,19 @@
+uuid: e36ff920-4f8f-45f0-a53a-f8bd034dffda
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_subtitle
+    - node.type.press_release
+id: node.press_release.field_subtitle
+field_name: field_subtitle
+entity_type: node
+bundle: press_release
+label: Subtitle
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

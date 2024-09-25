@@ -1,0 +1,8 @@
+uuid: 9f4f9781-1820-4bcb-bfcc-71b579e3c62f
+langcode: en
+status: true
+dependencies: {  }
+name: Country
+vid: country
+description: ''
+weight: 0

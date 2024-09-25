@@ -1,0 +1,19 @@
+uuid: e35e32a5-3f56-4f88-9c6f-c1fb7c0ea235
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_isbn_no
+    - node.type.publications
+id: node.publications.field_isbn_no
+field_name: field_isbn_no
+entity_type: node
+bundle: publications
+label: 'ISBN No'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

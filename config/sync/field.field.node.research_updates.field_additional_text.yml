@@ -1,0 +1,26 @@
+uuid: 2fed3c9f-26f7-4652-9628-cd0e49edb881
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_additional_text
+    - node.type.research_updates
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.research_updates.field_additional_text
+field_name: field_additional_text
+entity_type: node
+bundle: research_updates
+label: 'Additional Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

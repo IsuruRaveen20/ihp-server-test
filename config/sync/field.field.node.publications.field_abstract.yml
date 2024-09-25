@@ -1,0 +1,21 @@
+uuid: ddd001df-a95d-4ec8-99b7-e2f86a57786c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_abstract
+    - node.type.publications
+  module:
+    - text
+id: node.publications.field_abstract
+field_name: field_abstract
+entity_type: node
+bundle: publications
+label: Abstract
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

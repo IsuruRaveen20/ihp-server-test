@@ -1,0 +1,22 @@
+uuid: 656af27d-800d-414e-944a-40e9aa88bea5
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - uikit
+_core:
+  default_config_hash: c9MHdJfZE73cY5KUYM-G2UK2VE5OY55E9vNXEwh2AYc
+id: uikit_content
+theme: uikit
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

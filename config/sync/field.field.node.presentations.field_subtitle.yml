@@ -1,0 +1,19 @@
+uuid: 4ead61e1-3e48-4dee-83ad-11b54f0d3410
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_subtitle
+    - node.type.presentations
+id: node.presentations.field_subtitle
+field_name: field_subtitle
+entity_type: node
+bundle: presentations
+label: Subtitle
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

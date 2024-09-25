@@ -1,0 +1,23 @@
+uuid: 7551a9fc-eb2e-4cd7-8827-73b70435481b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_featured
+    - node.type.press_release
+id: node.press_release.field_featured
+field_name: field_featured
+entity_type: node
+bundle: press_release
+label: 'Featured Press Release'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

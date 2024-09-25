@@ -1,0 +1,15 @@
+uuid: 727a2371-1cae-435b-9748-2f0e7c3ece15
+langcode: en
+status: true
+dependencies: {  }
+name: media_library
+label: 'Media Library thumbnail'
+effects:
+  96a5ce85-dd88-47ac-9f99-166c27004a2c:
+    uuid: 96a5ce85-dd88-47ac-9f99-166c27004a2c
+    id: image_scale
+    weight: 1
+    data:
+      width: 220
+      height: 220
+      upscale: false

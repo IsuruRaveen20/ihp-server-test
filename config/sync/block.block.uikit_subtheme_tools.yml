@@ -1,0 +1,27 @@
+uuid: f05c9b01-75e7-4e25-8b66-ee6f68c914c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.tools
+  module:
+    - system
+  theme:
+    - uikit_subtheme
+_core:
+  default_config_hash: FROulQPKP5mEcQOQwvOJdpYpMhYZKrYc-gngMEkXyAM
+id: uikit_subtheme_tools
+theme: uikit_subtheme
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'system_menu_block:tools'
+settings:
+  id: 'system_menu_block:tools'
+  label: Tools
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

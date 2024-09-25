@@ -1,0 +1,16 @@
+uuid: b58f8bce-ceeb-4c4f-9131-a075fe20a106
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+    - toolbar
+    - tour
+id: research_content_editor
+label: 'Research Content editor'
+weight: 4
+is_admin: null
+permissions:
+  - 'access files overview'
+  - 'access toolbar'
+  - 'access tour'

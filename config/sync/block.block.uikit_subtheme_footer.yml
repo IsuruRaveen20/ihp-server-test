@@ -1,0 +1,27 @@
+uuid: 753c8845-82e0-4f26-b8e3-4bfd1b805ca3
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - uikit_subtheme
+_core:
+  default_config_hash: 4fVayExvgIhLBToDaBIqEWMdCjdQdKNWAlZ2-w8OoJ4
+id: uikit_subtheme_footer
+theme: uikit_subtheme
+region: footer
+weight: -6
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: 'Footer menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

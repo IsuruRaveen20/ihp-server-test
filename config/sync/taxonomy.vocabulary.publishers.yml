@@ -1,0 +1,8 @@
+uuid: 91ba85c6-3e46-4102-8ee7-79618d3d8524
+langcode: en
+status: true
+dependencies: {  }
+name: Publisher(s)
+vid: publishers
+description: ''
+weight: -1

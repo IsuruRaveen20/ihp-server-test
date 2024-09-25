@@ -1,0 +1,19 @@
+uuid: cf1380b6-a340-4bf2-965c-4966cc258489
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_content
+field_name: field_content
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

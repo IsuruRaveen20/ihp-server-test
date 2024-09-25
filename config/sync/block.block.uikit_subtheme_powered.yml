@@ -1,0 +1,22 @@
+uuid: 869a197d-ad95-4f85-9740-0320ca8847c4
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - uikit_subtheme
+_core:
+  default_config_hash: YlfqbYf2dNaDZpO5VYlelGj_GEZ2ZA99on8YJ_DZOp0
+id: uikit_subtheme_powered
+theme: uikit_subtheme
+region: footer
+weight: -5
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

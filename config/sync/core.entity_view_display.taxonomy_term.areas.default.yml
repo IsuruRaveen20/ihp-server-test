@@ -1,0 +1,129 @@
+uuid: 86a8195f-15dc-47db-a99c-119a2961b606
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.areas.field_image
+    - field.field.taxonomy_term.areas.field_thumbnail
+    - taxonomy.vocabulary.areas
+  module:
+    - layout_builder
+    - layout_discovery
+    - text
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 50-50
+          custom_id: ''
+          custom_classes: ''
+          custom_class_choose: null
+          custom_styles: null
+          custom_data_attributes: null
+          regions:
+            first:
+              region_id: ''
+              region_class_choose: null
+              region_classes: ''
+              region_styles: null
+              region_data: null
+            second:
+              region_id: ''
+              region_class_choose: null
+              region_classes: ''
+              region_styles: null
+              region_data: null
+        components:
+          d92a1ece-8fe0-4816-ad19-0c5d2c271575:
+            uuid: d92a1ece-8fe0-4816-ad19-0c5d2c271575
+            region: first
+            configuration:
+              id: 'field_block:taxonomy_term:areas:field_image'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_entity_view
+                label: above
+                settings:
+                  view_mode: default
+                  link: false
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          43922605-d2bb-4f5d-a460-669a5df95ab5:
+            uuid: 43922605-d2bb-4f5d-a460-669a5df95ab5
+            region: first
+            configuration:
+              id: 'field_block:taxonomy_term:areas:field_thumbnail'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_entity_view
+                label: above
+                settings:
+                  view_mode: default
+                  link: false
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          ea5a422b-c293-41b6-9390-6801906055b4:
+            uuid: ea5a422b-c293-41b6-9390-6801906055b4
+            region: content
+            configuration:
+              id: 'field_block:taxonomy_term:areas:description'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+        third_party_settings: {  }
+id: taxonomy_term.areas.default
+targetEntityType: taxonomy_term
+bundle: areas
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_thumbnail:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: first
+hidden: {  }

@@ -1,0 +1,19 @@
+uuid: b410e3e0-207b-4e6c-80d6-08a0f0cb0ac7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_legacy_id
+    - node.type.presentations
+id: node.presentations.field_legacy_id
+field_name: field_legacy_id
+entity_type: node
+bundle: presentations
+label: 'Legacy ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

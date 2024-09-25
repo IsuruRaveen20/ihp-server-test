@@ -1,0 +1,14 @@
+uuid: db6069e9-ccee-4a66-8955-5b47cf621b3f
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.research_content_manager
+  module:
+    - user
+id: user_remove_role_action.research_content_manager
+label: 'Remove the Research Content manager role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: research_content_manager

@@ -1,0 +1,21 @@
+uuid: f13866bb-7f80-48e7-9035-11c524f2e375
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_short_description
+    - node.type.press_release
+  module:
+    - text
+id: node.press_release.field_short_description
+field_name: field_short_description
+entity_type: node
+bundle: press_release
+label: 'Short Description'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

@@ -1,0 +1,21 @@
+uuid: 7f63dc3b-4d13-4684-82bd-8fbc17e3df82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_key_sort_order
+    - node.type.publications
+  module:
+    - options
+id: node.publications.field_key_sort_order
+field_name: field_key_sort_order
+entity_type: node
+bundle: publications
+label: 'Key Publications sort order'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

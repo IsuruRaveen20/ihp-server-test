@@ -1,0 +1,23 @@
+uuid: e9f17bec-251d-46e4-b6cb-dfa41b7da786
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_id
+    - node.type.publications
+  module:
+    - serial
+id: node.publications.field_id
+field_name: field_id
+entity_type: node
+bundle: publications
+label: ID
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings: {  }
+field_type: serial

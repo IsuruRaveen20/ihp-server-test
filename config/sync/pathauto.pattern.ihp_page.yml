@@ -1,0 +1,23 @@
+uuid: e300293a-486a-4fa4-8004-b5819cd35ca8
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: ihp_page
+label: 'IHP Page Titles Path'
+type: 'canonical_entities:node'
+pattern: '[node:title]'
+selection_criteria:
+  b4fc74a8-2b58-48a5-993f-801899abdb98:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: b4fc74a8-2b58-48a5-993f-801899abdb98
+    context_mapping:
+      node: node
+    bundles:
+      article: article
+      page: page
+selection_logic: and
+weight: -5
+relationships: {  }

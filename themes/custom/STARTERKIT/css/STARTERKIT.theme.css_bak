@@ -1,0 +1,1400 @@
+/* Purely visual styling (“look-and-feel”) for a component. */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap');
+
+/* Colour of header (navbar) */
+.uk-navbar-container:not(.uk-navbar-transparent){
+    background-color: #000 ;
+    z-index: 1;
+}
+
+/* Colors of navbar links (Home, About us, etc.) */
+.uk-navbar-nav>li>a {
+    color: white;
+    font-weight: 600;
+    font-family: "Roboto-Regular" !important;
+}
+
+/* Colours of navbar links (Home, About us, etc.) when active */
+.uk-navbar-nav>li .uk-active>a {
+    /*color: #2f933c; -- Previous color */
+    color: black; /*New color*/
+}
+
+/* Footer styling. Selection by role, since "Submitted Info" of content also contains a footer, which gets the following CSS applied if not for the "role=contentinfo" selector.  */
+footer[role=contentinfo]{
+    background-color: #000;  
+    color: white;
+}
+
+/* For some reason, UIkit applied a color: red to all <em> tags. The following is to offset that. */
+em {
+    color: inherit;
+}
+
+
+/* Make Images on slider larger */
+.uk-slider-items img {
+    width: 100%;
+    height: auto;
+}
+
+.uk-slideshow-items img {
+    width: 100%;
+    height: auto;
+}
+
+/* The default value is .uk-container{max-width: 1200px;} The following, along with #page{padding: 0px;} (below) allows us to use maximum viewport width on all devices. */
+/*.uk-container{
+    max-width: none !important;
+}*/
+
+/* The default value is 40px. The following CSS along with the .uk-container{max-width: none;} (above) allows us to use the maximum viewport width on all devices. */
+/*#page{
+    padding: 0px !important;
+}*/
+
+/* This is to set a margin for sections which we do not need to be full-width. Due to the above CSS, any content will be full width by default. If required, we can add "@s, @m etc." breakpoints specified in the UIkit docs to apply these to specific viewport widths only. */
+.custom-margin-1200{
+    max-width: 1200px;
+    /**padding-left: 20px;
+    padding-right: 20px;**/
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*This is used to remove the 20px padding set by .uk-margin{padding-top: 20px;} This was made specifically for the slider on the homepage. */
+.custom-negative-margin-top-20px{
+    margin-top: -20px !important;
+}
+
+/* Bringing in and applying Google Font: Space Grotesk. Example site: "https://theopenscholar.com/" */
+
+@font-face {
+font-family: "EncodeSans-Regular";
+src: url("/themes/custom/STARTERKIT/fonts/EncodeSans/static/EncodeSans/EncodeSans-Regular.ttf");
+}
+
+@font-face {
+font-family: "TitilliumWeb-Regular";
+src: url("/themes/custom/STARTERKIT/fonts/TitilliumWeb/TitilliumWeb-Regular.ttf");
+}
+
+@font-face {
+font-family: "Roboto-Regular";
+src: url("/themes/custom/STARTERKIT/fonts/Roboto/Roboto-Regular.ttf");
+}
+
+@font-face {
+font-family: "Domine-Regular";
+src: url("/themes/custom/STARTERKIT/fonts/Domine/static/Domine-Regular.ttf");
+}
+
+*{
+    /**font-family: "Roboto-Regular";
+    font-weight: 400;**/
+}
+
+p{
+    font-family: "Roboto-Regular";
+    font-weight: 400;
+}
+
+h1{
+    font-family: "Domine-Regular" !important;
+    font-weight: 800;
+}
+
+h2{
+   font-family: "Domine-Regular" !important;
+   font-weight: 600;
+}
+
+h3{
+   font-family: "Domine-Regular" !important;
+   font-weight: 600;
+}
+
+h4{
+   font-family: "Domine-Regular" !important;
+   font-weight: 600;
+}
+
+h5{
+   font-family: "Domine-Regular" !important;
+   font-weight: 600;
+}
+
+h6{
+   font-family: "Domine-Regular" !important;
+   font-weight: 600;
+}
+
+a{
+    color:#0079c1;
+}
+
+.banner-text {
+    background: #98d166d1;
+    padding: 3%;
+    font-size: 17px;
+    width: 50%;
+    margin: 5%;
+    line-height: 1.2;
+}
+
+.feature-text {
+    background: #0079c1;
+    padding: 2%;
+    width: 20%;
+    margin-left: 10%;
+}
+
+.feature-text h2, .feature-heading a {
+    margin: 0px;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+}
+
+
+
+/* The background of the site logo at the top on the frontpage. */
+.front p.logo-back {
+    background: #ffffff94;
+}
+
+
+
+/* CSS For styling views of content type "Publications" */
+
+.publication-view-row {
+    background-color: #e7f1f6;
+    padding: 2%;
+    margin-bottom: 2%;
+}
+
+#views-exposed-form-publications-view-page-1 .publications-body-text{
+    margin-right: 1em;
+}
+
+.publication-view-thumbnail{
+    border-radius: 0.9px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.publication-view-thumbnail{
+    overflow: hidden;
+    text-align: center;
+    width: 15%;
+    float: left;
+    margin-right: 2%;
+}
+
+.publication-view-authors::before {
+    content: "Author(s): ";
+    font-style: italic;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.publication-view-authored-on::before {
+    content: "Date: ";
+    font-style: italic;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.views-field-field-publication-authored-on {
+    margin-bottom:2%;
+}
+
+
+.publications-title{
+    text-align: left;
+}
+
+.publication-view-online-link:before{
+    content: url('/sites/default/files/inline-images/read-icon.PNG');
+    vertical-align: middle;
+    margin: 0 1% 0 0;
+}
+
+.publication-view-online-link-wrapper{
+    float: left;
+    padding: 0px 2% 0 1%;
+    background: #fff;
+    width: 15%;
+}
+
+.publication-view-file:before{
+    content: url('/sites/default/files/inline-images/down-pdf-icon.PNG');
+    vertical-align: middle;
+    margin: 0 1% 0 0;
+}
+
+
+.publication-view-file-wrapper{
+    float: left;
+    padding: 0px 2% 0 2%;
+    background: #fff;
+    width: 15%;
+}
+
+.publication-view-buy-book-url:before{
+    content: url('/sites/default/files/inline-images/buy-icon.PNG');
+    vertical-align: middle;
+    margin: 0 1% 0 0;
+}
+
+.publication-view-buy-book-url-wrapper{
+    float: left;
+    padding: 0px 2% 0 2%;
+    background: #fff;
+    width: 15%;
+}
+
+.publication-view-citation-details:before{
+    content: url('/sites/default/files/inline-images/citation-icon.PNG');
+    vertical-align: middle;
+    margin: 0 1% 0 0;
+}
+
+.publication-view-citation-details-wrapper{
+    float: left;
+    padding: 0px 1% 0 2%;
+    background: #fff;
+    width: 18%;
+}
+
+.views-field.views-field-field-publication-taxonomy {
+    clear: both;
+    padding-top: 3%;
+    padding-bottom: 3%;
+    border-bottom: 1px solid grey;
+}
+
+.publications-body-text p{
+    display: -webkit-box;
+}
+
+.publication-view-abstract::before {
+    content: "Abstract: ";
+    font-style: italic;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.publication-view-abstract .views-more-link {
+    font-size: 14px;
+}
+    
+
+.unslick .slick__slide, .slick-initialized .slick__slide{
+    padding: 20px 20px;
+}
+
+.uk-icon-button {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    margin-right: 20px;
+}
+
+/* CSS for news block */
+
+.news-view-col {
+    width: 32% !important;
+}
+
+.news-view-row .col-2{
+    margin: 0 1.5%; 
+}
+
+.news-view-title{
+    margin: 5% 0 0 0;
+}
+
+.news-view-authored-on {
+    font-size: 12px;
+}
+
+span.field-content {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.views-field-created .field-content{
+    margin: 0px;
+}
+
+.field-content p{
+    font-size: 14px;
+}
+
+.field-content a{
+    line-height: 1.2;
+    color: #0079c1;
+    font-size: 20px;
+}
+
+.field-content a:hover{
+    color: #0079c1;
+}
+
+.project-reports-title a{
+    font-size: 1.5rem;
+}
+
+.publications-title a{
+   font-size: 1.5rem; 
+}
+
+.publications-pdf-file {
+    padding-top: 2%;
+    padding-bottom: 3%;
+    border-bottom: 1px solid grey;
+
+}
+
+/* Had to add :not() to exclude header of events block because events block has special width calculation and if this is applied it's difficult to style the header to be consistent with the other headers. */
+.block-views h2:not(.events-block-header) {
+    margin: 0px;
+}
+
+.views-field-body .field-content {
+    margin-top: 20px;
+}
+
+.uk-heading-line, .block-views h2, header h2 {
+    color: #000;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    text-transform: uppercase;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.events-view-col{
+    width: 48% !important;
+    margin: 0 2% 0 0;
+}
+
+.events-view-posted-on {
+    font-size: 12px;
+}
+
+.events-view-posted-on:before {
+    content: "Posted on: ";
+}
+
+.events-view-image {
+    margin-bottom: 5%;
+    float: right;
+}
+
+#events-block{
+    /**width: calc(100vw - 20px);
+    margin-left: calc(-50vw + 50% + 10px);
+    background-color: #00394d; 
+    padding-top:2%;
+    padding-bottom:2%;**/
+}
+
+#events-block h2 {
+    /* border-top: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+    color: #fff;
+    text-transform: uppercase;
+    padding-left: 3em; */
+}
+
+#events-block .field-content {
+    /**color: #fff;**/
+}
+
+#events-block .field-content a{
+    /**color: #fff;**/
+}
+
+#events-block .uk-margin {
+    margin: 0px !important;
+}
+
+
+#events-block .views-field.views-field-field-image {
+    float: left;
+}
+
+.events-block-views-field-created{
+    font-size: 12px;
+    font-style: italic;
+}
+
+/**.drag-circle{
+    position: absolute;
+    width: 84px;
+    height: 84px;
+    margin: -35px 0 0 20px;
+    background-color: #3db1a3;
+    border-radius: 80%;
+    backface-visibility: hidden;
+    font-family: "Larsseit",Helvetica,Arial,sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    font-style: normal;
+    color: #ffffff;
+    text-align: center;
+    line-height: 84px;
+    text-transform: uppercase;
+    z-index: 2;
+}**/
+
+.events-col1-1{
+    display: flex;
+    box-sizing: border-box;
+}
+
+.events-block .views-view-grid .views-row .col-1{
+    border-right: 1px solid;
+}
+
+.events-view-title, .events-view-image {
+    width:50%;
+}
+
+
+#events-block .views-view-grid{
+   display: flow-root;
+    box-sizing: content-box;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.events-block .views-view-grid .views-row .events-col1-1 {
+    padding: 0 2%;
+}
+
+
+.views-exposed-form{
+    padding: 2% 0;
+}
+
+/* CSS for positioning main navigation and site branding */
+/* Positioning logo */
+.front #custombranding{
+    padding: 0px;
+    position: absolute;
+    left: 0;
+    top: 10%;
+    z-index: -1; /*This is used so that the hamburger menu will be accessible on mobile. Otherwise the div box of the site branding will cover the menu link on smaller screens, making it impossible to click.*/
+}
+/* Main menu links (About us, Our Publications, etc.) */
+.front #STARTERKIT-main-menu{
+    position: absolute;
+    right: 0;
+    top: 9%;
+}
+
+/* Previous block seems to be deleted or in different region. Placing new block gives the following as ID. This CSS is for "Login, Register, etc." links at the top. */
+.front #useraccountmenu{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /**height: 7%;**/
+    background-color: black;
+}
+
+/* For individual items of "Login, Register etc." links. To try and make them seem centered vertically within the black background. Default value set for min-height is 80px. */
+.front #useraccountmenu>ul>li>a{
+    min-height: 70px;
+}
+
+/* The background color for the navbar on inner pages */
+.inner {
+    background-color: #f3f6f7 !important;
+        padding: 75px 0px;
+}
+
+/* CSS for styling "Login, Register, etc." links on inner pages. */
+.inner #useraccountmenu{
+    display: none;
+}
+.inner .uk-navbar-nav>li>a {
+    color: #000;
+}
+
+.inner #custombranding {
+    position: absolute;
+    left: 0;
+    z-index: -1;
+    padding: 0;
+}
+
+.inner #STARTERKIT-main-menu {
+    position: absolute;
+    right: 0;
+}
+
+/* CSS for text in navbar */
+.navbar-text-large{
+    font-size: 30px !important;
+}
+.navbar-text-small{
+    font-size: 20px !important;
+    width: 40% !important;
+}
+/* Is visible on frontpage, but should not be on inner pages. */
+.navbar-text {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #c31432;
+    padding: 3%;
+    color: white;
+    width: 25%;
+    margin: 5%;
+    line-height: 1.2;
+}
+
+#STARTERKIT-account-menu .uk-navbar-nav{
+    float: right;
+}
+
+#STARTERKIT-account-menu .uk-navbar-nav>li>a{
+    min-height: 45px;
+}
+
+/* To set custom image as cursor over the "News" block region. The cursor for this area is set to "Grab" by "draggable" class of slick module. */
+.draggable{
+    cursor: url('/sites/default/files/inline-images/drag-icon.png'), auto !important;
+}
+
+/*pagination page number text*/
+
+.pager__item.is-active.uk-active {
+        padding-top: 6px;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+    
+.front {
+  height: 60vh !important;
+}
+
+.feature-text {
+    width: 30%;
+    margin-bottom: 50% !important;
+}
+
+.feature-img {
+    min-height: auto;
+}
+
+.navbar-text-small {
+    font-size: 20px !important;
+    width: 65% !important;
+}
+
+#blog-social-media-icons {
+    width: 25%;
+}
+
+.blog-view-ref-image {
+    width: 100%;
+}
+
+div#primary-tasks {
+    width: 100% !important;
+}
+
+form#user-login-form, form#user-register-form, form#user-pass {
+    width: 100% !important;
+}
+    
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+      
+.feature-text {
+    width: 25%;
+    margin-bottom: 35% !important;
+}
+
+.feature-img {
+    min-height: auto;
+}
+    
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+.feature-text {
+    width: 25%;
+    margin-bottom: 20% !important;
+}
+
+.feature-img {
+    min-height: 345px;
+}
+
+}
+
+@media only screen and (max-width: 1200px){
+    
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {...}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {...}
+
+/* CSS for styling search bar at the top of the front page. */
+/* Styling for the entire block */
+#STARTERKIT-search{
+    position: relative;
+    top: 18%;
+}
+
+/* "#edit-actions" is the ID of the parent element of the "SEARCH" button. */
+#edit-actions{
+    text-align: center;
+}
+
+/* #edit-actions>input is the "SEARCH" button. */
+#edit-actions>input{
+    transition: all 0.3s ease;
+    background-color: #000;
+    border: none;
+    color: #fff;
+}
+#edit-actions>input:hover{
+    background-color: white;
+    border: 1px solid #000;
+    color: black;
+}
+
+/* "edit-keys" is the ID of the textfield. */
+#edit-keys{
+    transition: all 0.5s ease;
+    /**display: none;**/
+}
+
+#edit-comment-body-0-format{
+    display: none;
+}
+
+/* Textfield becomes visible when hovering over the block */
+#STARTERKIT-search:hover #edit-keys{
+    display: block;
+}
+/* This is added to make it possible to trigger the search box on mobile too. */
+#STARTERKIT-search:active #edit-keys{
+    display: block;
+}
+
+
+/* Styles to be applied to block when hovering. Position needs to be adjusted or else textfield appears above the level of the navbar items. */
+#STARTERKIT-search:hover{
+    transition: all 0.5s ease-in-out;
+    position: relative;
+    top: 28%;
+}
+
+#useraccountmenu .uk-navbar-nav{
+    float: right;
+}
+
+tr.blog-table-row {
+    border-bottom: solid 2px;
+    border-top: solid 2px;
+}
+
+.uk-table th, .uk-table td {
+    padding: 10px !important;
+}
+
+h2.blog-sub-title {
+    color: #0079c1;
+}
+
+li {
+    padding: 5px;
+}
+
+/* BEGIN: CSS For Blog Header */
+/* Div containing entire secondary header of blog (div includes social media icons, title etc. */
+#blog-header-title-icons{
+    display: flex;
+    width: 100%;
+    height: auto;
+    background-color: #f3f6f7;
+    margin-top: 0px;
+}
+
+/* Div containing FB, Twitter etc. icons in header of blog */
+#blog-social-media-icons{
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: flex-start;
+}
+/* CSS for blog title for screen-size>640px*/
+.blog-title-large{
+    padding-left: 40px;
+    font-size: 50px;
+}
+/* CSS for blog title for screen-size<640px*/
+.blog-title-small{
+    padding-left: 40px;
+    font-size: 35px;
+}
+/* Navbar links in primary menu at top of blog */
+.blog-header-links .uk-navbar-nav>li>a {
+    color: #2d616e;
+}
+/* Individual social media icons */
+#blog-social-media-icons img{
+    height: 37px;
+    padding: 1px;
+}
+/* Div containing title of the blog */
+#blog-header-title{
+    color: #0079c1;
+    padding-top: 2%;
+    line-height: 1.2;
+}
+/* Paragraph tag containing "BLOG POST" text just above title */
+#blog-post-superscript{
+    font-size: 20px;
+    padding-left: 40px;
+    margin-bottom: 0;
+}
+/* So that preceding "BLOG POST" text and title appear closer */
+#blog-header-title p{
+    margin-top: 0;
+    color: #0079c1;
+    font-weight:600;
+}
+
+/* User account menu (login, register etc.) links. */
+.blog-header-links #useraccountmenu{
+    display: none;
+}
+/* CSS for site branding */
+.blog-header-links #custombranding{
+    float: left;
+}
+/* CSS for main menu links (about us, research, etc.) */
+.blog-header-links #STARTERKIT-main-menu{
+   float: right;
+}
+/*END: CSS for Blog Header */
+
+.block-field-blocknodeblogfield-author div div {
+    color: #0079c1;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.block-field-blocknodeblogfield-author div div:before{
+    content: "by ";
+    color: #0079c1;
+    font-weight: normal;
+}
+
+.block-field-blocknodeblogfield-topics div div{
+    color: #0079c1;
+    font-weight: 600;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.block-field-blocknodeblogfield-topics div div div a {
+    color: #000;
+    background-color: #ddd;
+    font-size: initial;
+    text-transform: capitalize;
+    padding: 0 3%;
+    float: left;
+    text-align: center;
+    margin: 2px;
+    border-radius: 5px;
+}
+
+.block-field-blocknodeblogcreated span{
+    font-weight: 600;
+}
+
+.block-field-blocknodeblogfield-ref-image {
+    margin-top: 15vh;
+    border-top: 5px solid #ffd84b;
+    width: fit-content;
+}
+
+.block-field-blocknodeblogfield-ref-image:before{
+    content: "Recommended";
+    color: #0079c1;
+    font-weight: 600;
+    font-size: 2rem;
+    line-height: 3;
+}
+
+.right-align {
+    text-align: right;
+}
+
+#page {
+    padding: 40px !important;
+}
+
+.layout--twocol-section {
+    margin-bottom: 5%;
+}
+
+div#services {
+    margin-top: 40px;
+}
+
+#page--navbar svg {    
+    width: 50px;
+    color: #000;
+    /**background: #ffffff85;**/
+    padding: 20%;
+}
+
+/*** Blog View ***/
+
+.blog-view-ref-image {
+    float: left;
+    padding-right: 2%;
+    width: 30%;
+}
+
+.blog-view-col .views-field-title {
+    margin-bottom: 2%;
+}
+
+.blog-view-title a {
+    color: #0079c1;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.blog-view-body p{
+    font-size: 18px;
+}
+
+.blog-view-body h2{
+    font-size: 18px;
+}
+
+.blog-view-authored-on, .blog-view-authors{
+    font-weight: 600;
+}
+
+.blog-view-authors::before{
+    content:"By ";
+    font-weight: 600;
+}
+
+.blog-view-col{
+    border-bottom: 2px solid;
+    padding: 2% 0px;
+}
+
+.blog-view-row{
+    margin-top: 0px !important;
+}
+
+div#blog-header-image {
+    padding-bottom: 40px;
+}
+
+div#blogsidebarmenu {
+    /**margin-top: 25%;**/
+}
+
+#blogsidebarmenu li {
+    border-bottom: 1px solid #ddd;
+}
+
+#blogsidebarmenu li a {
+    color: #666;
+    font-size: 20px;
+}
+
+.uk-link-toggle:focus .uk-link, .uk-link-toggle:hover .uk-link, .uk-link:hover, a:hover{
+    text-decoration: none !important;
+}
+
+/**Research Area View**/
+
+.research-area-view-created {
+    text-transform: uppercase;
+    margin-left: 2% !important;
+    font-size: 14px !important;
+}
+
+.research-area-view-tag {
+    float: left;
+}
+
+.research-area-view-tag:after{
+    content: "|";
+}
+
+.research-area-view-tag a{
+    color: #666;
+    text-transform: uppercase;
+    margin-right: 15%;
+    font-size: 14px !important;
+}
+
+.research-area-view-title span a{
+    color: #0079c1;
+    font-weight: 600;
+    font-size: 30px;
+    font-family:"Domine-Regular" !important;
+}
+
+.research-area-view-subtitle{
+    font-size: 24px;
+    font-family:"Domine-Regular" !important;
+    font-style: italic;
+}
+
+.research-area-view-authors:before{
+    content:"By ";
+    font-weight: 600
+}
+
+.research-area-view-authors {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.research-area-view-image {
+    float: left;
+    padding-right: 2%;
+    width: 30%;
+}
+
+.research-area-view-body h3{
+    font-size: 18px;
+}
+
+.research-area-view-body p {
+    font-size: 18px;
+}
+
+.research-area-view-report-materials ul li:before {
+    display: none;
+}
+
+.research-area-view-report-materials ul li {
+    display: inline-block;
+    width: 30%;
+    padding-left: 0px;
+}
+
+.research-area-view-report-materials ul li a {
+    vertical-align: middle;
+}
+
+.research-area-view-col {
+    border-bottom: 2px solid;
+    padding: 2% 0px;
+}
+
+.research-area-view-title {
+   margin-bottom: 2%;
+}
+
+/*** Research Single Post ***/
+
+.block-field-blocknoderesearchcreated {
+    padding-bottom: 20px;
+}
+
+
+.block-field-blocknoderesearchcreated  span{
+    text-transform: uppercase;
+    margin-left: 5%;
+}
+
+.block-field-blocknoderesearchtitle {
+   padding-bottom:20px; 
+}
+
+.block-field-blocknoderesearchtitle span{
+    font-size: 48px;
+    font-weight: 600;
+    color: #000;
+    line-height: 1.2;
+    font-family: "Domine-Regular" !important;
+}
+
+.block-field-blocknoderesearchfield-subtitle div{
+    font-size: 30px;
+    color: #000;
+    line-height: 1.2;
+    font-family: "Domine-Regular" !important;
+    font-style: italic;
+}
+
+.block-field-blocknoderesearchfield-author{
+    padding-bottom:20px; 
+}
+
+.block-field-blocknoderesearchfield-author div div {
+    display: inline-block;
+    margin: 0px !important;
+    font-weight: 600;
+}
+
+.block-field-blocknoderesearchfield-author div div div{
+   color: #0079c1;
+   font-weight:600;
+}
+
+.block-field-blocknoderesearchfield-author div div div:after{
+    content:",";
+    color: #0079c1;
+    font-weight:600;
+}
+
+.block-field-blocknoderesearchfield-author div div div:last-child:after{
+    content:"";
+}
+
+
+.views-field-title .field-content a, .feature-text h2, .feature-heading a {
+    font-family: "Domine-Regular" !important;
+}
+
+.layout--onecol .layout__region {
+    width: 100%;
+    margin-bottom: 5%;
+}
+
+.layout--twocol-section.layout--twocol-section--67-33 > .layout__region--second {
+    border-left: 2px solid;
+    flex: 0 1 30%;
+}
+
+.layout--twocol-section.layout--twocol-section--33-67 > .layout__region--first {
+    flex: 0 1 30%;
+}
+
+.layout--twocol-section.layout--twocol-section--33-67 > .layout__region--second, .layout--twocol-section.layout--twocol-section--67-33 > .layout__region--first{
+    flex: 0 1 66%;
+    margin-right: 2%;
+}
+
+.block-field-blocknoderesearchfield-report-materials h2, .block-field-blocknoderesearchfield-table-of-contents h2, .block-field-blocknoderesearchfield-ref-content h2, .block-field-blocknoderesearchfield-topics h2{
+    background: #000;
+    padding-left: 2%;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.block-field-blocknoderesearchfield-table-of-contents div, .block-field-blocknoderesearchfield-ref-content div, .block-field-blocknoderesearchfield-topics div{
+    padding-left: 5%;
+}
+
+.block-field-blocknoderesearchfield-report-materials .file--application-pdf:before, .research-area-view-report-materials .file--application-pdf:before{
+    content:url('/sites/default/files/inline-images/PDF_file_icon.png');
+    zoom: 25%;
+    padding: 0 3% 0 0;
+    vertical-align: middle;
+}
+
+.block-field-blocknoderesearchfield-report-materials div{
+    border-bottom: 2px solid #ddd;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 2%;
+}
+
+.block-field-blocknoderesearchfield-report-materials div:last-child{
+    border-bottom: 0px;
+}
+
+.block-field-blocknoderesearchfield-report-materials div div span a, .block-field-blocknoderesearchfield-table-of-contents div div span a, .block-field-blocknoderesearchfield-ref-content div div a, .block-field-blocknoderesearchfield-topics div div a{
+    color: #000;
+}
+
+.block-field-blocknoderesearchfield-research-tag {
+    float: left;
+}
+
+.block-field-blocknoderesearchfield-research-tag div div:after{
+    content: "|";
+}
+
+.block-field-blocknoderesearchfield-research-tag a{
+    color: #666;
+    text-transform: uppercase;
+    margin-right: 10%;
+}
+
+
+.uk-link-toggle:focus .uk-link, .uk-link-toggle:hover .uk-link, .uk-link:hover, a:hover{
+    color: #0079c1 !important;
+}
+
+/** Login Page **/
+
+div#primary-tasks {
+    width: 50%;
+    margin: 0 auto;
+}
+
+form#user-login-form, form#user-register-form, form#user-pass {
+    width: 50%;
+    margin: 0 auto;
+    background: #0079c1;
+    padding: 2%;
+}
+
+#user-login-form .uk-form-label, #user-login-form .uk-text-meta {
+    color: #fff;
+}
+
+#user-register-form .uk-form-label, #user-register-form .uk-text-meta, #user-register-form span, #user-register-form div ul li .uk-accordion-title {
+    color: #fff;
+}
+
+#user-register-form div ul li .uk-accordion-title:hover{
+    color: #fff !important;
+}
+
+#user-register-form input#edit-user-picture-0-upload {
+    color: #fff;
+}
+
+#user-pass .uk-form-label, #user-pass p {
+    color: #fff;
+}
+
+/** Staff Page**/
+
+h4.staff-subtitle {
+    color: #000;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    text-transform: uppercase;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 18px;
+}
+
+h3.staff-name, h3.staff-name a, h3.staff-name a:hover  {
+    color: #0079c1;
+    font-size: 22px;
+}
+
+.block-field-blocknodestafffield-staff-image {
+    float: left;
+    width: 250px;
+    margin: 0 2% 2% 0;
+}
+
+.block-field-blocknodestafftitle {
+    color: #0079c1;
+    font-weight: 600;
+    font-size: 30px;
+    font-family: "Domine-Regular" !important;
+}
+
+.block-field-blocknodestafffield-staff-phone h2, .block-field-blocknodestafffield-staff-websites h2{
+    color: #000;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    text-transform: uppercase;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 18px;
+    
+}
+
+.block-field-blocknodestafffield-staff-email a, .block-field-blocknodestafffield-staff-websites a{
+    color: #0079c1;
+    font-size: 18px;
+    
+}
+
+.block-field-blocknodestafffield-staff-email a:hover, .block-field-blocknodestafffield-staff-websites a:hover{
+    color: #0079c1;
+}
+
+.block-field-blocknodestafffield-staff-profile p, .block-field-blocknodestafffield-staff-phone div {
+    font-size: 18px;
+}
+
+.block-field-blocknodestafffield-staff-phone {
+    margin: 0 2% 0 0;
+}
+
+.block-field-blocknodestafffield-staff-websites {
+    margin: 0 0 0 2%;
+}
+
+.block-field-blocknodestafffield-staff-image .uk-margin{
+    margin-bottom:0px;
+}
+
+.our-staff-image{
+    height: 300px;
+}
+
+/** News Single Post Page **/
+
+.block-field-blocknodearticletitle span {
+    color: #000;
+    font-weight: 600;
+    font-size: 30px;
+    font-family: "Domine-Regular" !important;
+}
+
+.block-field-blocknodearticlecreated span{
+   border-top: 3px solid #000;
+   width: fit-content;
+}
+
+.recent-news-view-title span a{
+    font-size: 16px;
+}
+
+.recent-news-view-row {
+    padding: 5% 0;
+    border-bottom: 2px solid #666;
+}
+
+#views-block__recent-news-block-news h2{
+    font-size: 22px;
+}
+
+
+/** publication single post **/
+
+.block-field-blocknodepublicationsfield-publication-taxonomy {
+    float: left;
+    width: 15%;
+}
+
+.block-field-blocknodepublicationsfield-publication-taxonomy a {
+    color: #666;
+    text-transform: uppercase;
+    margin-right: 12%;
+}
+
+.block-field-blocknodepublicationsfield-publication-taxonomy div div::after {
+    content: "|";
+}
+
+.block-field-blocknodepublicationstitle span{
+    font-size: 48px;
+    font-weight: 600;
+    color: #000;
+    line-height: 1.2;
+    font-family: "Domine-Regular" !important;
+    display: block;
+    clear:both;
+}
+
+.block-field-blocknodepublicationsfield-publication-authors {
+    padding-bottom:20px;
+}
+
+.block-field-blocknodepublicationsfield-publication-authors div div{
+    margin: 0px !important;
+    font-weight: 600;
+}
+
+.block-field-blocknodepublicationsfield-publication-authors div div div{
+    color: #0079c1;
+    display: inline-block;
+}
+
+.block-field-blocknodepublicationsfield-publication-authors div div div:after{
+    content:",";
+    color: #0079c1;
+    font-weight:600;
+}
+
+.block-field-blocknodepublicationsfield-publication-authors div div div:last-child:after{
+    content:"";
+}
+
+.block-field-blocknodepublicationsfield-publication-thumbnail div{
+    float: left;
+}
+
+.block-field-blocknodepublicationsfield-publication-abstract div div{
+    margin: 0px !important;
+    font-weight: 600;
+}
+
+.block-field-blocknodepublicationsfield-publication-file{
+    width:33%;
+    float: left;
+}
+
+.block-field-blocknodepublicationsfield-buy-book-url{
+    width:33%;
+    float: left;
+}
+
+.block-field-blocknodepublicationsfield-publication-citations {
+    width:33%;
+    float: left;
+}
+
+.block-field-blocknodepublicationsfield-publication-file:before{
+    content: url('/sites/default/files/inline-images/down-pdf-icon.PNG');
+    vertical-align: middle;
+    margin: 0 1% 0 0;
+    float: left;
+}
+
+
+.block-field-blocknodepublicationsfield-buy-book-url:before{
+    content: url('/sites/default/files/inline-images/buy-icon.PNG');
+    vertical-align: middle;
+    margin: 0 1% 0 0;
+    float: left;
+}
+
+.block-field-blocknodepublicationsfield-publication-citations:before{
+    content: url('/sites/default/files/inline-images/citation-icon.PNG');
+    vertical-align: middle;
+    margin: 0 1% 0 0;
+    float: left;
+}
+
+.login-page-title{
+    width: 70%;
+    text-align: center;
+    margin: 0 auto;
+    color: #000;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    text-transform: uppercase;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/** Serach Page**/
+
+.form-search{
+    max-width:90%;
+}

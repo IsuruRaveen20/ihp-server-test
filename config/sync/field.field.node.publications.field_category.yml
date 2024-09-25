@@ -1,0 +1,29 @@
+uuid: 752c9471-831f-4460-b81a-2f95d9360e14
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_category
+    - node.type.publications
+    - taxonomy.vocabulary.publication_category
+id: node.publications.field_category
+field_name: field_category
+entity_type: node
+bundle: publications
+label: 'Publication Category'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      publication_category: publication_category
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

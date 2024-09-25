@@ -1,0 +1,8 @@
+uuid: 1d5522c1-1514-41e8-83a7-db7cc8f3cf05
+langcode: en
+status: true
+dependencies: {  }
+id: training
+label: Training
+description: ''
+locked: false

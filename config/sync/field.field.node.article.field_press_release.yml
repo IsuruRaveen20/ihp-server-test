@@ -1,0 +1,29 @@
+uuid: 7ba00ed4-3dc6-41a6-bad5-9ae99008d0db
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_press_release
+    - node.type.article
+    - node.type.press_release
+id: node.article.field_press_release
+field_name: field_press_release
+entity_type: node
+bundle: article
+label: 'Press Release'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      press_release: press_release
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

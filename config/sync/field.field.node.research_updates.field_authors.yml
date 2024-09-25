@@ -1,0 +1,29 @@
+uuid: 1f0ee411-2b01-421a-9121-4e8eff3fb3f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_authors
+    - node.type.research_updates
+    - taxonomy.vocabulary.authors
+id: node.research_updates.field_authors
+field_name: field_authors
+entity_type: node
+bundle: research_updates
+label: Author(s)
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      authors: authors
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

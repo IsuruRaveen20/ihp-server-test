@@ -1,0 +1,20 @@
+uuid: 44fcf247-0c47-4303-a1f9-65bbd8492aea
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_series_indicator
+field_name: field_series_indicator
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

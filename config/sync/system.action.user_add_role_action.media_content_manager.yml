@@ -1,0 +1,14 @@
+uuid: 43c450b0-ec14-46d4-a2a5-4848c993d7fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.media_content_manager
+  module:
+    - user
+id: user_add_role_action.media_content_manager
+label: 'Add the Media Content manager role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: media_content_manager

@@ -1,0 +1,27 @@
+uuid: 518f90a3-cbb4-4d31-ad34-835a96288e60
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - uikit
+_core:
+  default_config_hash: ZGKOpCR_TCFma4nBVVKgoOw3icDlzKtldXwy0kiorJQ
+id: uikit_main_menu
+theme: uikit
+region: navbar
+weight: -5
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main navigation'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

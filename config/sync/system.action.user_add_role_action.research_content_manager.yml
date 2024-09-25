@@ -1,0 +1,14 @@
+uuid: 983fe6e8-8c82-4aab-809c-48a26d51d3b5
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.research_content_manager
+  module:
+    - user
+id: user_add_role_action.research_content_manager
+label: 'Add the Research Content manager role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: research_content_manager

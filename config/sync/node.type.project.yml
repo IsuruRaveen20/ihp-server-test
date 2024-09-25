@@ -1,0 +1,18 @@
+uuid: 6281ca90-5752-4621-9a0f-37e7af22834f
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: project
+type: project
+description: 'This is a content type for ''Project'' single posts.'
+help: ''
+new_revision: false
+preview_mode: 1
+display_submitted: false

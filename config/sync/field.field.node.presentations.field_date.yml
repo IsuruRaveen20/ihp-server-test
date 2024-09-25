@@ -1,0 +1,24 @@
+uuid: b7675e35-7126-4b8b-b7a0-111d6f3cb7df
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - node.type.presentations
+  module:
+    - datetime
+id: node.presentations.field_date
+field_name: field_date
+entity_type: node
+bundle: presentations
+label: Date
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    default_date_type: now
+    default_date: now
+default_value_callback: ''
+settings: {  }
+field_type: datetime

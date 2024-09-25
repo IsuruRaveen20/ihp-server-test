@@ -1,0 +1,14 @@
+uuid: 9cd9ab23-6e04-46ea-b4bb-c8bfb5d19aa7
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.research_content_editor
+  module:
+    - user
+id: user_remove_role_action.research_content_editor
+label: 'Remove the Research Content editor role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: research_content_editor

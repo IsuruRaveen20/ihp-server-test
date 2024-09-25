@@ -1,0 +1,43 @@
+uuid: 69b5fbc9-6b44-4a14-9a70-23aa7bc60117
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+    - node.type.publications
+    - node.type.research_updates
+  module:
+    - node
+    - path
+id: research_content_manager
+label: 'Research Content manager'
+weight: 7
+is_admin: null
+permissions:
+  - 'access content overview'
+  - 'administer nodes'
+  - 'create article content'
+  - 'create publications content'
+  - 'create research_updates content'
+  - 'create url aliases'
+  - 'delete all revisions'
+  - 'delete any research_updates content'
+  - 'delete own article content'
+  - 'delete own publications content'
+  - 'delete own research_updates content'
+  - 'delete publications revisions'
+  - 'delete research_updates revisions'
+  - 'edit any publications content'
+  - 'edit any research_updates content'
+  - 'edit own article content'
+  - 'edit own publications content'
+  - 'edit own research_updates content'
+  - 'revert all revisions'
+  - 'revert article revisions'
+  - 'revert publications revisions'
+  - 'revert research_updates revisions'
+  - 'view all revisions'
+  - 'view article revisions'
+  - 'view own unpublished content'
+  - 'view publications revisions'
+  - 'view research_updates revisions'

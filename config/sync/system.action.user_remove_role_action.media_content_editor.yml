@@ -1,0 +1,14 @@
+uuid: 7abec9f5-dc11-4623-86b4-7b7b369a99bd
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.media_content_editor
+  module:
+    - user
+id: user_remove_role_action.media_content_editor
+label: 'Remove the Media Content editor role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: media_content_editor

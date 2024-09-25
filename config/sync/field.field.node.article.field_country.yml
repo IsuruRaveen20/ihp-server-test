@@ -1,0 +1,33 @@
+uuid: 5f3a41d1-90cf-48eb-af10-5c0a644d41cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_country
+    - node.type.article
+    - taxonomy.vocabulary.country
+  content:
+    - 'taxonomy_term:country:627ec8ff-9933-4ba2-8ea4-6479df17d28e'
+id: node.article.field_country
+field_name: field_country
+entity_type: node
+bundle: article
+label: Country
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    target_uuid: 627ec8ff-9933-4ba2-8ea4-6479df17d28e
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      country: country
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

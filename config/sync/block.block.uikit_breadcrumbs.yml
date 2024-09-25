@@ -1,0 +1,22 @@
+uuid: 5279f7d3-620b-44ee-a588-78a8e4bd993b
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - uikit
+_core:
+  default_config_hash: f6AkNI4r7jL76Kgh6bq5U7XsSztsacNaWg6chHqYIVw
+id: uikit_breadcrumbs
+theme: uikit
+region: content
+weight: -5
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

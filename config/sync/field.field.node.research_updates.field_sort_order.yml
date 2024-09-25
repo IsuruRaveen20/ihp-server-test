@@ -1,0 +1,21 @@
+uuid: 41d5aa47-e184-4cff-b559-b25c5fed4e63
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sort_order
+    - node.type.research_updates
+  module:
+    - options
+id: node.research_updates.field_sort_order
+field_name: field_sort_order
+entity_type: node
+bundle: research_updates
+label: 'Featured Research Update sort order'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

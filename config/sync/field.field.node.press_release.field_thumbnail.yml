@@ -1,0 +1,29 @@
+uuid: 6d403245-b241-425d-9e0d-bf27f6dc5fcf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_thumbnail
+    - media.type.image
+    - node.type.press_release
+id: node.press_release.field_thumbnail
+field_name: field_thumbnail
+entity_type: node
+bundle: press_release
+label: Thumbnail
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

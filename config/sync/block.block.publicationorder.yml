@@ -1,0 +1,33 @@
+uuid: 0dfed254-f432-4b74-b7f0-6215bb89763f
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:51f1ee95-968c-4985-ab2c-245a46118c09'
+  module:
+    - block_content
+    - node
+  theme:
+    - STARTERKIT
+id: publicationorder
+theme: STARTERKIT
+region: sidebar_second
+weight: -19
+provider: null
+plugin: 'block_content:51f1ee95-968c-4985-ab2c-245a46118c09'
+settings:
+  id: 'block_content:51f1ee95-968c-4985-ab2c-245a46118c09'
+  label: 'Publication Order'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      publications: publications

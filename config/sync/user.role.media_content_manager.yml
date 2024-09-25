@@ -1,0 +1,149 @@
+uuid: ca93f808-3cbf-42cc-910e-1f5ada9b0145
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.full_html
+    - media.type.audio
+    - media.type.document
+    - media.type.image
+    - media.type.remote_video
+    - media.type.video
+    - node.type.article
+    - node.type.press_release
+    - taxonomy.vocabulary.authors
+    - taxonomy.vocabulary.media
+    - taxonomy.vocabulary.news_category
+    - taxonomy.vocabulary.news_types
+    - taxonomy.vocabulary.tags
+  module:
+    - block_content
+    - comment
+    - contact
+    - contextual
+    - crop
+    - easy_breadcrumb
+    - field_ui
+    - file
+    - filter
+    - image
+    - image_slider
+    - media
+    - node
+    - path
+    - search
+    - shortcut
+    - system
+    - taxonomy
+    - toolbar
+    - tour
+id: media_content_manager
+label: 'Media Content manager'
+weight: 8
+is_admin: null
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access files overview'
+  - 'access media overview'
+  - 'access taxonomy overview'
+  - 'access toolbar'
+  - 'access tour'
+  - 'access user contact forms'
+  - 'access user profiles'
+  - 'administer block_content display'
+  - 'administer comment display'
+  - 'administer comment form display'
+  - 'administer comment types'
+  - 'administer comments'
+  - 'administer contact forms'
+  - 'administer contact_message display'
+  - 'administer contact_message form display'
+  - 'administer crop'
+  - 'administer crop types'
+  - 'administer easy breadcrumb'
+  - 'administer image styles'
+  - 'administer image_slider display'
+  - 'administer media'
+  - 'administer media display'
+  - 'administer media form display'
+  - 'administer media types'
+  - 'administer node display'
+  - 'administer nodes'
+  - 'administer shortcuts'
+  - 'administer taxonomy_term display'
+  - 'administer taxonomy_term form display'
+  - 'administer user display'
+  - 'change own username'
+  - 'create article content'
+  - 'create audio media'
+  - 'create document media'
+  - 'create image media'
+  - 'create media'
+  - 'create press_release content'
+  - 'create remote_video media'
+  - 'create terms in authors'
+  - 'create terms in media'
+  - 'create terms in news_category'
+  - 'create terms in news_types'
+  - 'create terms in tags'
+  - 'create url aliases'
+  - 'create video media'
+  - 'customize shortcut links'
+  - 'delete all revisions'
+  - 'delete any audio media'
+  - 'delete any document media'
+  - 'delete any image media'
+  - 'delete any media'
+  - 'delete any press_release content'
+  - 'delete any remote_video media'
+  - 'delete any video media'
+  - 'delete media'
+  - 'delete own article content'
+  - 'delete own audio media'
+  - 'delete own document media'
+  - 'delete own image media'
+  - 'delete own press_release content'
+  - 'delete own remote_video media'
+  - 'delete own video media'
+  - 'delete press_release revisions'
+  - 'delete terms in media'
+  - 'delete terms in news_category'
+  - 'delete terms in news_types'
+  - 'edit any audio media'
+  - 'edit any document media'
+  - 'edit any image media'
+  - 'edit any press_release content'
+  - 'edit any remote_video media'
+  - 'edit any video media'
+  - 'edit own article content'
+  - 'edit own audio media'
+  - 'edit own comments'
+  - 'edit own document media'
+  - 'edit own image media'
+  - 'edit own press_release content'
+  - 'edit own remote_video media'
+  - 'edit own video media'
+  - 'edit terms in authors'
+  - 'edit terms in media'
+  - 'edit terms in news_category'
+  - 'edit terms in news_types'
+  - 'edit terms in tags'
+  - 'link to any page'
+  - 'post comments'
+  - 'revert all revisions'
+  - 'revert article revisions'
+  - 'revert press_release revisions'
+  - 'switch shortcut sets'
+  - 'update any media'
+  - 'update media'
+  - 'use advanced search'
+  - 'use text format full_html'
+  - 'view all media revisions'
+  - 'view all revisions'
+  - 'view own unpublished content'
+  - 'view own unpublished media'
+  - 'view press_release revisions'
+  - 'view the administration theme'
+  - 'view user email addresses'

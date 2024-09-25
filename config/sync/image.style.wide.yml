@@ -1,0 +1,15 @@
+uuid: 63bb0892-302d-4be7-ad1a-de264d1f0df1
+langcode: en
+status: true
+dependencies: {  }
+name: wide
+label: 'Wide (1090)'
+effects:
+  98ff0430-f1d2-43d0-994c-f2bc5b7eeeff:
+    uuid: 98ff0430-f1d2-43d0-994c-f2bc5b7eeeff
+    id: image_scale
+    weight: 1
+    data:
+      width: 1090
+      height: null
+      upscale: false

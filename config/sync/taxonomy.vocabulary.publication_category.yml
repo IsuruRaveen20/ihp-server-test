@@ -1,0 +1,8 @@
+uuid: 430938e1-e5e2-4cb2-820b-99f3cfc81438
+langcode: en
+status: true
+dependencies: {  }
+name: 'Publication Category'
+vid: publication_category
+description: ''
+weight: -7

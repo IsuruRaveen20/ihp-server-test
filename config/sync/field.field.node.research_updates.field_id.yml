@@ -1,0 +1,23 @@
+uuid: c3999757-b575-4df4-935c-27c0791e7e9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_id
+    - node.type.research_updates
+  module:
+    - serial
+id: node.research_updates.field_id
+field_name: field_id
+entity_type: node
+bundle: research_updates
+label: ID
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings: {  }
+field_type: serial

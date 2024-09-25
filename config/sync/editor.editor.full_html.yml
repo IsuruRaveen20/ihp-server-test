@@ -1,0 +1,71 @@
+uuid: 7a2feb9f-1eee-4fa2-a5a6-305471797655
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.full_html
+  module:
+    - ckeditor
+format: full_html
+editor: ckeditor
+settings:
+  toolbar:
+    rows:
+      -
+        -
+          name: Formatting
+          items:
+            - Bold
+            - Italic
+            - Underline
+            - Strike
+            - Superscript
+            - Subscript
+            - RemoveFormat
+            - Outdent
+            - Indent
+            - HorizontalRule
+            - SpecialChar
+            - Styles
+        -
+          name: Links
+          items:
+            - DrupalLink
+            - DrupalUnlink
+            - Anchor
+        -
+          name: Lists
+          items:
+            - BulletedList
+            - NumberedList
+        -
+          name: Media
+          items:
+            - Blockquote
+            - DrupalImage
+            - DrupalMediaLibrary
+        -
+          name: Tools
+          items:
+            - Accordion
+            - Table
+            - Source
+            - Maximize
+        -
+          name: Align
+          items:
+            - JustifyCenter
+            - JustifyLeft
+            - JustifyRight
+            - JustifyBlock
+  plugins:
+    stylescombo:
+      styles: "p|Paragraph\r\np1|Paragraph 1\r\np2|Paragraph 2\r\nh1|Heading 1\r\nh2|Heading 2\r\nh3|Heading 3\r\nh4|Heading 4\r\nh5|Heading 5\r\nh6|Heading 6\r\na.additional-heading|Additional Heading"
+image_upload:
+  status: true
+  scheme: public
+  directory: inline-images
+  max_size: ''
+  max_dimensions:
+    width: null
+    height: null

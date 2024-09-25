@@ -1,0 +1,19 @@
+uuid: b0cf45b6-22fd-4e71-932c-f001b8e8d4e7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_size_mb
+    - node.type.research_updates
+id: node.research_updates.field_size_mb
+field_name: field_size_mb
+entity_type: node
+bundle: research_updates
+label: Size_MB
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

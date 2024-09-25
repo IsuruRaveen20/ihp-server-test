@@ -1,0 +1,25 @@
+uuid: d6f55dba-a7ab-4813-b992-970847d7d0d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_version
+    - node.type.publications
+id: node.publications.field_version
+field_name: field_version
+entity_type: node
+bundle: publications
+label: Version
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  min: 1
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

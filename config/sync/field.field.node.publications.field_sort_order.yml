@@ -1,0 +1,21 @@
+uuid: e30dd0ee-a969-406d-b781-545aeb411a5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sort_order
+    - node.type.publications
+  module:
+    - options
+id: node.publications.field_sort_order
+field_name: field_sort_order
+entity_type: node
+bundle: publications
+label: 'Featured Publication sort order'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

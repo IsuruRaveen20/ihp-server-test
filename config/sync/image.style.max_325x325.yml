@@ -1,0 +1,15 @@
+uuid: 53113a4d-c4b0-48a9-8bdf-23b729cdebe8
+langcode: en
+status: true
+dependencies: {  }
+name: max_325x325
+label: 'Max 325x325'
+effects:
+  fcee27f3-c6e4-41b2-acb3-bfafa3a8d726:
+    uuid: fcee27f3-c6e4-41b2-acb3-bfafa3a8d726
+    id: image_scale
+    weight: 1
+    data:
+      width: 325
+      height: 325
+      upscale: false

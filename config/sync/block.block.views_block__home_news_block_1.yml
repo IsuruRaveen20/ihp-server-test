@@ -1,0 +1,29 @@
+uuid: 3fc6b243-2f8c-4e45-86f2-c18897787113
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.home_news
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: views_block__home_news_block_1
+theme: STARTERKIT
+region: content
+weight: -15
+provider: null
+plugin: 'views_block:home_news-block_1'
+settings:
+  id: 'views_block:home_news-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

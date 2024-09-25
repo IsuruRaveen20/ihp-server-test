@@ -1,0 +1,25 @@
+uuid: 56e6b7a4-9f49-47b6-91b4-d26e4430af94
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:88f9b14f-61fa-4568-a043-08448e9d702f'
+  module:
+    - block_content
+  theme:
+    - STARTERKIT
+id: custombranding
+theme: STARTERKIT
+region: navbar
+weight: -22
+provider: null
+plugin: 'block_content:88f9b14f-61fa-4568-a043-08448e9d702f'
+settings:
+  id: 'block_content:88f9b14f-61fa-4568-a043-08448e9d702f'
+  label: 'Custom branding'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

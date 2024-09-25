@@ -1,0 +1,8 @@
+uuid: 89e3f2d8-08ca-4a10-b38f-85d27d1f962d
+langcode: en
+status: true
+dependencies: {  }
+name: Series
+vid: series
+description: ''
+weight: -6

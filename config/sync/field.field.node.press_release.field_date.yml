@@ -1,0 +1,21 @@
+uuid: 39784f27-1cc1-4500-bbfd-28bf20efb284
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - node.type.press_release
+  module:
+    - datetime
+id: node.press_release.field_date
+field_name: field_date
+entity_type: node
+bundle: press_release
+label: Date
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

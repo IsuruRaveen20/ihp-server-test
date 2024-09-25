@@ -1,0 +1,25 @@
+uuid: 23216863-ad42-4143-8694-482568b6e10c
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:55c2a1b8-30db-486e-b282-d5cc0ba8a075'
+  module:
+    - block_content
+  theme:
+    - STARTERKIT
+id: footerwidgets
+theme: STARTERKIT
+region: footer
+weight: -21
+provider: null
+plugin: 'block_content:55c2a1b8-30db-486e-b282-d5cc0ba8a075'
+settings:
+  id: 'block_content:55c2a1b8-30db-486e-b282-d5cc0ba8a075'
+  label: 'Footer Widgets'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

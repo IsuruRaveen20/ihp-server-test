@@ -1,0 +1,21 @@
+uuid: 4831f860-2910-4710-bd0f-ded1f8963314
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - STARTERKIT
+id: searchform
+theme: STARTERKIT
+region: navbar
+weight: -19
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form'
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

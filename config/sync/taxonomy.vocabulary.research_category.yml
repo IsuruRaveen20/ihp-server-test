@@ -1,0 +1,8 @@
+uuid: 19342537-5f74-49e7-8d43-b09229d010cb
+langcode: en
+status: true
+dependencies: {  }
+name: 'Research Category'
+vid: research_category
+description: ''
+weight: 0

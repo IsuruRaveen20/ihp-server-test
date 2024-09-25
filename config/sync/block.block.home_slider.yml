@@ -1,0 +1,25 @@
+uuid: c06ccdfe-a352-4ccb-b8bf-35920caa679d
+langcode: en
+status: true
+dependencies:
+  module:
+    - image_slider
+    - system
+  theme:
+    - STARTERKIT
+id: home_slider
+theme: STARTERKIT
+region: content
+weight: -18
+provider: null
+plugin: 'slider_block:1'
+settings:
+  id: 'slider_block:1'
+  label: Home_BannerSlider
+  label_display: '0'
+  provider: image_slider
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

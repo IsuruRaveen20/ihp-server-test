@@ -1,0 +1,24 @@
+uuid: 51afa82f-39d7-464b-8be5-145cb6b432cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_additional_text
+    - node.type.article
+  module:
+    - text
+id: node.article.field_additional_text
+field_name: field_additional_text
+entity_type: node
+bundle: article
+label: 'Additional Text'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: '<p><strong>For further information Contact:</strong> Dalreen Barthelot, Email: dalreen@ihp.lk<br><strong>To contact lead investigator:</strong> Dr. Ravi Rannan-Eliya, Email: ravi@ihp.lk</p><p>IHP is an independent, non-partisan research centre based in Colombo, Sri Lanka. The SLOTS lead investigator is Dr Ravi Rannan-Eliya of IHP, who has trained in public opinion polling at Harvard University and has conducted numerous surveys over three decades.</p>'
+    format: basic_html
+default_value_callback: ''
+settings: {  }
+field_type: text_long

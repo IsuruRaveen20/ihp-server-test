@@ -1,0 +1,10 @@
+uuid: 5ecb4858-59f4-49a7-927f-fbf10602312b
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user.token
+label: Token
+targetEntityType: user
+cache: true

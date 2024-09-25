@@ -1,0 +1,1 @@
+<?php function bartik_subtheme_dropdown_links__system_main_menu() {return null;}?>

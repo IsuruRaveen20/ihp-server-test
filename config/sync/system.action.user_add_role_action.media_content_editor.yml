@@ -1,0 +1,14 @@
+uuid: 480c658b-1ffb-4c3e-a50e-a11dd17b18a2
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.media_content_editor
+  module:
+    - user
+id: user_add_role_action.media_content_editor
+label: 'Add the Media Content editor role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: media_content_editor

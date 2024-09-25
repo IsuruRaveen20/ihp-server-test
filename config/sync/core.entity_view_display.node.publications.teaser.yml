@@ -1,0 +1,108 @@
+uuid: 14d13d56-806a-41d8-95d2-72c5aadb2b98
+langcode: en
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.publications.body
+    - field.field.node.publications.field_abstract
+    - field.field.node.publications.field_areas
+    - field.field.node.publications.field_authors
+    - field.field.node.publications.field_category
+    - field.field.node.publications.field_country
+    - field.field.node.publications.field_date
+    - field.field.node.publications.field_dimensions
+    - field.field.node.publications.field_featured
+    - field.field.node.publications.field_file
+    - field.field.node.publications.field_group_id
+    - field.field.node.publications.field_id
+    - field.field.node.publications.field_isbn_no
+    - field.field.node.publications.field_isbn_no_e_version
+    - field.field.node.publications.field_key
+    - field.field.node.publications.field_key_sort_order
+    - field.field.node.publications.field_keywords
+    - field.field.node.publications.field_language
+    - field.field.node.publications.field_latest
+    - field.field.node.publications.field_legacy_id
+    - field.field.node.publications.field_media
+    - field.field.node.publications.field_ownership
+    - field.field.node.publications.field_pages
+    - field.field.node.publications.field_projects
+    - field.field.node.publications.field_publication_buy_book_url
+    - field.field.node.publications.field_publication_price
+    - field.field.node.publications.field_publications
+    - field.field.node.publications.field_publisher
+    - field.field.node.publications.field_related_links
+    - field.field.node.publications.field_series
+    - field.field.node.publications.field_series_indicator
+    - field.field.node.publications.field_short_description
+    - field.field.node.publications.field_short_name
+    - field.field.node.publications.field_size_mb
+    - field.field.node.publications.field_sort_order
+    - field.field.node.publications.field_subtitle
+    - field.field.node.publications.field_tags
+    - field.field.node.publications.field_topics
+    - field.field.node.publications.field_types
+    - field.field.node.publications.field_version
+    - node.type.publications
+  module:
+    - text
+    - user
+id: node.publications.teaser
+targetEntityType: node
+bundle: publications
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_abstract: true
+  field_areas: true
+  field_authors: true
+  field_category: true
+  field_country: true
+  field_date: true
+  field_dimensions: true
+  field_featured: true
+  field_file: true
+  field_group_id: true
+  field_id: true
+  field_isbn_no: true
+  field_isbn_no_e_version: true
+  field_key: true
+  field_key_sort_order: true
+  field_keywords: true
+  field_language: true
+  field_latest: true
+  field_legacy_id: true
+  field_media: true
+  field_ownership: true
+  field_pages: true
+  field_projects: true
+  field_publication_buy_book_url: true
+  field_publication_price: true
+  field_publications: true
+  field_publisher: true
+  field_related_links: true
+  field_series: true
+  field_series_indicator: true
+  field_short_description: true
+  field_short_name: true
+  field_size_mb: true
+  field_sort_order: true
+  field_subtitle: true
+  field_tags: true
+  field_topics: true
+  field_types: true
+  field_version: true

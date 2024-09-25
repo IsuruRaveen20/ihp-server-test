@@ -1,0 +1,15 @@
+uuid: 366c35b4-782c-400e-bfd1-f192df042ea2
+langcode: en
+status: true
+dependencies: {  }
+name: large
+label: 'Large (480×480)'
+effects:
+  c19ab91e-8982-4ff7-b963-2cd04984c78c:
+    uuid: c19ab91e-8982-4ff7-b963-2cd04984c78c
+    id: image_scale
+    weight: 1
+    data:
+      width: 480
+      height: 480
+      upscale: false

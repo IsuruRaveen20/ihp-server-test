@@ -1,0 +1,23 @@
+uuid: b61f8f41-8217-4ce8-b100-986c801c4453
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_language
+    - node.type.research_updates
+  module:
+    - options
+id: node.research_updates.field_language
+field_name: field_language
+entity_type: node
+bundle: research_updates
+label: Language
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: English
+default_value_callback: ''
+settings: {  }
+field_type: list_string

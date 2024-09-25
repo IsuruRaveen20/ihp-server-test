@@ -1,0 +1,29 @@
+uuid: 223aa70f-bf9a-4994-b305-eae8c9fa776b
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.featured_publications
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: views_block__featured_publications_block_1
+theme: STARTERKIT
+region: content
+weight: -10
+provider: null
+plugin: 'views_block:featured_publications-block_1'
+settings:
+  id: 'views_block:featured_publications-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /publications/our-publications

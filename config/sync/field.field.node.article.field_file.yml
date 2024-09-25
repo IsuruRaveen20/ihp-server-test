@@ -1,0 +1,27 @@
+uuid: 5e997e6e-77e8-4c5f-ae9a-37920dcd1e74
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_file
+    - node.type.article
+  module:
+    - file
+id: node.article.field_file
+field_name: field_file
+entity_type: node
+bundle: article
+label: Translations
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: news
+  file_extensions: 'doc docx html htm odt pdf xls xlsx ods ppt pptx txt jpeg gif png'
+  max_filesize: 10MB
+  description_field: true
+field_type: file

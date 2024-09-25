@@ -1,0 +1,27 @@
+uuid: e5fd61d2-49a8-4450-acd6-90bca20e93cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related_materials
+    - node.type.article
+  module:
+    - file
+id: node.article.field_related_materials
+field_name: field_related_materials
+entity_type: node
+bundle: article
+label: 'Other Materials'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'doc docx html htm odt pdf xls xlsx ods ppt pptx txt jpeg gif png'
+  max_filesize: 10MB
+  description_field: true
+field_type: file

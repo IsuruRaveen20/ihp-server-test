@@ -1,0 +1,8 @@
+uuid: ac718a96-f48f-4133-933f-68c5cea794e2
+langcode: en
+status: true
+dependencies: {  }
+name: 'News Types'
+vid: news_types
+description: ''
+weight: -10

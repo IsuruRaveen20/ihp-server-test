@@ -1,0 +1,16 @@
+global-style:
+  version: VERSION
+  css:
+    base:
+      css/STARTERKIT.base.css: {}
+    layout:
+      css/STARTERKIT.layout.css: {}
+    component:
+      css/STARTERKIT.component.css: {}
+    theme:
+      css/STARTERKIT.theme.css: {}
+  js:
+    js/STARTERKIT.theme.js: {}
+    js/uikit.min.js: {}
+    js/uikit-icons.min.js: {}
+    js/custom.js: {}

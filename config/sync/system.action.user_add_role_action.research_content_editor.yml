@@ -1,0 +1,14 @@
+uuid: cc39037c-be5a-420d-85df-6412f81aa5d0
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.research_content_editor
+  module:
+    - user
+id: user_add_role_action.research_content_editor
+label: 'Add the Research Content editor role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: research_content_editor

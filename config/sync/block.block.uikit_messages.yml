@@ -1,0 +1,22 @@
+uuid: ddee9339-1c3c-4af8-b8a8-2dfcf19a1d40
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - uikit
+_core:
+  default_config_hash: N0MS7xVxe_e7Pr8KQyko0pAVY_10R-Xvy3y1Ev4raFM
+id: uikit_messages
+theme: uikit
+region: content
+weight: -2
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

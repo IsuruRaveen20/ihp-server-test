@@ -1,0 +1,28 @@
+uuid: adc03c24-9963-42a5-9ed1-cfb482f78c6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.audio
+    - media.type.document
+    - media.type.image
+    - media.type.remote_video
+    - media.type.video
+  module:
+    - media
+    - node
+    - path
+id: content_owner
+label: 'Content owner'
+weight: 9
+is_admin: null
+permissions:
+  - 'administer url aliases'
+  - 'create audio media'
+  - 'create document media'
+  - 'create image media'
+  - 'create remote_video media'
+  - 'create url aliases'
+  - 'create video media'
+  - 'view all revisions'
+  - 'view own unpublished content'

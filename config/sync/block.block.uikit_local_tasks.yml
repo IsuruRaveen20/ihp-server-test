@@ -1,0 +1,22 @@
+uuid: 05d4140a-41f3-478f-83db-9b2131c03389
+langcode: en
+status: true
+dependencies:
+  theme:
+    - uikit
+_core:
+  default_config_hash: Rz8ICB0cv_ZtPCkhiViMd77nY_KT4hvz9aPfLNkbLOk
+id: uikit_local_tasks
+theme: uikit
+region: content
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

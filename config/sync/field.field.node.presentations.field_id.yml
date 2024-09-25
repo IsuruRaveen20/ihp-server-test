@@ -1,0 +1,23 @@
+uuid: 1fcd9b06-42ec-47e5-8968-2171fbd7b3e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_id
+    - node.type.presentations
+  module:
+    - serial
+id: node.presentations.field_id
+field_name: field_id
+entity_type: node
+bundle: presentations
+label: ID
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings: {  }
+field_type: serial

@@ -1,0 +1,10 @@
+uuid: e41df20b-8224-46ed-bff2-45bf27d228f3
+langcode: en
+status: true
+dependencies:
+  module:
+    - image_slider
+id: image_slider.token
+label: Token
+targetEntityType: image_slider
+cache: true

@@ -1,0 +1,26 @@
+uuid: 43289a0e-0347-4102-aad2-35b174b6e1bf
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: ihp_path
+label: 'IHP Content Types Path'
+type: 'canonical_entities:node'
+pattern: '[node:content-type]/[node:title]'
+selection_criteria:
+  c0306648-42f2-474a-bd3e-378919c8b216:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: c0306648-42f2-474a-bd3e-378919c8b216
+    context_mapping:
+      node: node
+    bundles:
+      presentations: presentations
+      press_release: press_release
+      project: project
+      publications: publications
+      research_updates: research_updates
+selection_logic: and
+weight: 0
+relationships: {  }

@@ -1,0 +1,27 @@
+uuid: c3e752c4-676e-4ac0-abef-eed9db18452e
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - uikit
+_core:
+  default_config_hash: Udx6Ep3ZG-OAa6Fs8j9lYZcpF3jTZZPOSKYxgSp40Dc
+id: uikit_main_menu_offcanvas
+theme: uikit
+region: offcanvas
+weight: 0
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main navigation'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

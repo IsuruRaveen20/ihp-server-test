@@ -1,0 +1,25 @@
+uuid: 2e9340fb-cca5-4b59-8817-8cdd8527cd14
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: mainnavigation
+theme: STARTERKIT
+region: content
+weight: -22
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main navigation'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

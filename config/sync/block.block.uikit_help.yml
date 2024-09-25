@@ -1,0 +1,22 @@
+uuid: aba657b6-017e-47cd-b310-02d00bc8d278
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - uikit
+_core:
+  default_config_hash: cvy9DU9bYGqyjbt7NGUl11SYO_uykgva2-234h5DQsU
+id: uikit_help
+theme: uikit
+region: content
+weight: -1
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

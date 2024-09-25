@@ -1,0 +1,8 @@
+uuid: e24ec823-3968-4644-96a3-aaf5bb539316
+langcode: en
+status: true
+dependencies: {  }
+name: Author(s)
+vid: authors
+description: ''
+weight: -2

@@ -1,0 +1,30 @@
+uuid: f1bfec8c-97f5-422c-b43e-6c1f78760108
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.press_release
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+_core:
+  default_config_hash: IjZnOLWk1Pjq3WRg2pLSA1ERh7Po7izCq_p6UztZr2c
+id: node.press_release.body
+field_name: body
+entity_type: node
+bundle: press_release
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

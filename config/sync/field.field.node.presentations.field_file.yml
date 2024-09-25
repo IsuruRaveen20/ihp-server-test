@@ -1,0 +1,46 @@
+uuid: 241af2e8-cd9d-44ea-b0ec-ff77a291643a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_file
+    - node.type.presentations
+  module:
+    - file
+    - filefield_paths
+third_party_settings:
+  filefield_paths:
+    enabled: true
+    file_path:
+      value: '[node:content-type]/[node:field_types:entity]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    file_name:
+      value: '[file:ffp-name-only-original].[file:ffp-extension-original]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    redirect: false
+    retroactive_update: false
+    active_updating: false
+id: node.presentations.field_file
+field_name: field_file
+entity_type: node
+bundle: presentations
+label: Downloads
+description: 'Add "Download English PDF" in Description Field'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'ppt pptx xls xlsx pdf'
+  max_filesize: 10MB
+  description_field: true
+field_type: file

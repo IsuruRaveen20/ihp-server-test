@@ -1,0 +1,18 @@
+uuid: b276d5d0-4809-45f7-b74f-327ea99cf2b1
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: presentation
+type: presentations
+description: 'This is a content type for ''Presentation'' single posts.'
+help: ''
+new_revision: false
+preview_mode: 1
+display_submitted: false

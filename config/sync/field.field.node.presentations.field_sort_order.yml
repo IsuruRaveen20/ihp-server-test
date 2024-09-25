@@ -1,0 +1,21 @@
+uuid: d2faabd1-f300-4241-805d-71a069b3e849
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sort_order
+    - node.type.presentations
+  module:
+    - options
+id: node.presentations.field_sort_order
+field_name: field_sort_order
+entity_type: node
+bundle: presentations
+label: 'Featured Presentation sort order'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

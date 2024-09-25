@@ -1,0 +1,23 @@
+uuid: 384f1a16-3ec3-4c50-995d-00c6a3c3866b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.presentations
+  module:
+    - text
+id: node.presentations.body
+field_name: body
+entity_type: node
+bundle: presentations
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

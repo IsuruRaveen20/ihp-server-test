@@ -1,0 +1,24 @@
+uuid: 9951eb56-4ff7-40d1-b4f6-a0e990627b02
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: mainpagecontent
+theme: STARTERKIT
+region: content
+weight: -19
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '<front>'

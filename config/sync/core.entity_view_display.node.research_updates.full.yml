@@ -1,0 +1,571 @@
+uuid: 9e86467f-a4ac-407e-a2e8-2268ef72dfdc
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.basic
+    - core.entity_view_mode.node.full
+    - field.field.node.research_updates.body
+    - field.field.node.research_updates.field_additional_text
+    - field.field.node.research_updates.field_areas
+    - field.field.node.research_updates.field_authors
+    - field.field.node.research_updates.field_content
+    - field.field.node.research_updates.field_country
+    - field.field.node.research_updates.field_date
+    - field.field.node.research_updates.field_featured
+    - field.field.node.research_updates.field_file
+    - field.field.node.research_updates.field_group_id
+    - field.field.node.research_updates.field_id
+    - field.field.node.research_updates.field_key
+    - field.field.node.research_updates.field_key_sort_order
+    - field.field.node.research_updates.field_language
+    - field.field.node.research_updates.field_latest
+    - field.field.node.research_updates.field_media
+    - field.field.node.research_updates.field_ownership
+    - field.field.node.research_updates.field_region
+    - field.field.node.research_updates.field_related_links
+    - field.field.node.research_updates.field_short_description
+    - field.field.node.research_updates.field_short_name
+    - field.field.node.research_updates.field_size_mb
+    - field.field.node.research_updates.field_sort_order
+    - field.field.node.research_updates.field_subtitle
+    - field.field.node.research_updates.field_tags
+    - field.field.node.research_updates.field_technical_notes
+    - field.field.node.research_updates.field_thumbnail
+    - field.field.node.research_updates.field_topics
+    - field.field.node.research_updates.field_types
+    - node.type.research_updates
+  module:
+    - datetime
+    - layout_builder
+    - layout_discovery
+    - link
+    - options
+    - serial
+    - social_media
+    - text
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: research-update-section
+          context_mapping: {  }
+          column_widths: 67-33
+          custom_id: research-update-section
+          custom_classes: ''
+          custom_class_choose: null
+          custom_styles: null
+          custom_data_attributes: null
+          regions:
+            first:
+              region_id: ''
+              region_class_choose: null
+              region_classes: ''
+              region_styles: null
+              region_data: null
+            second:
+              region_id: ''
+              region_class_choose: null
+              region_classes: ''
+              region_styles: null
+              region_data: null
+        components:
+          998f492c-bfc6-4c76-8f5e-30488ed186e2:
+            uuid: 998f492c-bfc6-4c76-8f5e-30488ed186e2
+            region: second
+            configuration:
+              id: 'field_block:node:research_updates:field_tags'
+              label: Tags
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          f950b004-7797-4819-a4b1-8105222e5650:
+            uuid: f950b004-7797-4819-a4b1-8105222e5650
+            region: first
+            configuration:
+              id: 'field_block:node:research_updates:field_technical_notes'
+              label: 'Technical Notes'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 6
+            additional: {  }
+          e02c68cd-add8-400e-a75e-8106e4c9e3c3:
+            uuid: e02c68cd-add8-400e-a75e-8106e4c9e3c3
+            region: first
+            configuration:
+              id: 'field_block:node:research_updates:body'
+              label: Body
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 5
+            additional: {  }
+          d5f718d9-3e47-4f33-8f47-d19d7f2bcd1d:
+            uuid: d5f718d9-3e47-4f33-8f47-d19d7f2bcd1d
+            region: first
+            configuration:
+              id: 'field_block:node:research_updates:field_subtitle'
+              label: Subtitle
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          019a9355-c2a3-4c0d-a65e-7fd89392d177:
+            uuid: 019a9355-c2a3-4c0d-a65e-7fd89392d177
+            region: first
+            configuration:
+              id: 'field_block:node:research_updates:title'
+              label: Title
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          456ab533-dc7d-49f0-aa63-361108d8f62a:
+            uuid: 456ab533-dc7d-49f0-aa63-361108d8f62a
+            region: first
+            configuration:
+              id: 'field_block:node:research_updates:field_date'
+              label: Date
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_default
+                label: hidden
+                settings:
+                  timezone_override: ''
+                  format_type: olivero_medium
+                third_party_settings: {  }
+            weight: -1
+            additional: {  }
+          babeb6f1-7220-4a72-aeb9-f3eff10ef76a:
+            uuid: babeb6f1-7220-4a72-aeb9-f3eff10ef76a
+            region: second
+            configuration:
+              id: 'field_block:node:research_updates:field_related_links'
+              label: 'Related Material(s)'
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: hidden
+                settings:
+                  trim_length: 80
+                  url_only: false
+                  url_plain: false
+                  rel: '0'
+                  target: '0'
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          1b6a1a72-b307-4a29-a514-64ad5a3e3b2c:
+            uuid: 1b6a1a72-b307-4a29-a514-64ad5a3e3b2c
+            region: second
+            configuration:
+              id: 'field_block:node:research_updates:field_content'
+              label: Content
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: hidden
+                settings:
+                  trim_length: 80
+                  url_only: false
+                  url_plain: false
+                  rel: '0'
+                  target: '0'
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          e494be57-f35f-4812-a926-f9e64b467ce0:
+            uuid: e494be57-f35f-4812-a926-f9e64b467ce0
+            region: second
+            configuration:
+              id: 'field_block:node:research_updates:field_file'
+              label: Report
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: file_default
+                label: hidden
+                settings:
+                  use_description_as_link_text: true
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          c37b968e-4b5b-47f8-aa61-2c50360181fc:
+            uuid: c37b968e-4b5b-47f8-aa61-2c50360181fc
+            region: first
+            configuration:
+              id: 'field_block:node:research_updates:field_authors'
+              label: Author(s)
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          d7757ecd-a78b-40f3-be38-cf2d1f44901a:
+            uuid: d7757ecd-a78b-40f3-be38-cf2d1f44901a
+            region: first
+            configuration:
+              id: 'field_block:node:research_updates:field_additional_text'
+              label: 'Additional Text'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 7
+            additional: {  }
+          2dd7e6ea-93aa-409d-bb51-51b29eb7013f:
+            uuid: 2dd7e6ea-93aa-409d-bb51-51b29eb7013f
+            region: first
+            configuration:
+              id: 'inline_block:basic'
+              label: 'Content Type'
+              label_display: '0'
+              provider: layout_builder
+              view_mode: full
+              context_mapping: {  }
+              block_revision_id: 16
+              block_serialized: null
+            weight: -2
+            additional: {  }
+          ba8bae66-1fdc-4350-8ebc-f8fe12e84e8b:
+            uuid: ba8bae66-1fdc-4350-8ebc-f8fe12e84e8b
+            region: first
+            configuration:
+              id: social_sharing_block
+              label: 'Social Sharing block'
+              label_display: '0'
+              provider: social_media
+              context_mapping: {  }
+            weight: 1
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          custom_id: content-footer
+          custom_classes: ''
+          custom_class_choose: null
+          custom_styles: null
+          custom_data_attributes: null
+          regions:
+            content:
+              region_id: ''
+              region_class_choose: null
+              region_classes: ''
+              region_styles: null
+              region_data: null
+        components:
+          782840d8-1cd1-489d-bbea-21353c1fd7c0:
+            uuid: 782840d8-1cd1-489d-bbea-21353c1fd7c0
+            region: content
+            configuration:
+              id: social_sharing_block
+              label: 'Social Sharing block'
+              label_display: '0'
+              provider: social_media
+              context_mapping: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+id: node.research_updates.full
+targetEntityType: node
+bundle: research_updates
+mode: full
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_areas:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_authors:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 139
+    region: content
+  field_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 115
+    region: content
+  field_group_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 140
+    region: content
+  field_id:
+    type: serial_default_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 141
+    region: content
+  field_language:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 142
+    region: content
+  field_media:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 131
+    region: content
+  field_ownership:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 144
+    region: content
+  field_press_release:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 145
+    region: content
+  field_projects:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 132
+    region: content
+  field_publications:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 150
+    region: content
+  field_region:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 119
+    region: content
+  field_related_content:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 146
+    region: content
+  field_related_links:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 133
+    region: content
+  field_related_materials:
+    type: file_default
+    label: above
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 117
+    region: content
+  field_short_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 135
+    region: content
+  field_short_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 134
+    region: content
+  field_size_mb:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 147
+    region: content
+  field_subtitle:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 136
+    region: content
+  field_tags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_technical_notes:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 148
+    region: content
+  field_thumbnail:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 128
+    region: content
+  field_topics:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 149
+    region: content
+  field_types:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 138
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_additional_text: true
+  field_content: true
+  field_country: true
+  field_featured: true
+  field_file: true
+  field_key: true
+  field_key_sort_order: true
+  field_latest: true
+  field_sort_order: true

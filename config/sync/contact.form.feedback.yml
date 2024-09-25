@@ -1,0 +1,14 @@
+uuid: 56a40c8c-a246-4fe2-bfc5-6fdb75f7a13d
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: vymHlgJy26BuI5GGj9-IXjwR3dRC5C0tij4BpWJnoqw
+id: feedback
+label: 'Website feedback'
+recipients:
+  - admin@ihp.lk
+reply: ''
+weight: 0
+message: 'Your message has been sent.'
+redirect: ''

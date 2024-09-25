@@ -1,0 +1,29 @@
+uuid: bd4273c3-297a-4508-bc87-c7c3909479a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.training
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: training
+theme: STARTERKIT
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'system_menu_block:training'
+settings:
+  id: 'system_menu_block:training'
+  label: Training
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/training/internship\r\n/training/NHA-training"

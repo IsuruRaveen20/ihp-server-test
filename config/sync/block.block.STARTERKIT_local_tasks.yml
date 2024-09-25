@@ -1,0 +1,22 @@
+uuid: 1dac795b-d057-4058-bd60-bcb6fff81e5c
+langcode: en
+status: false
+dependencies:
+  theme:
+    - STARTERKIT
+_core:
+  default_config_hash: laYiRYTTAQMKxwh-yCxZeaYOjO9OTIXrdiStVGSP-4I
+id: STARTERKIT_local_tasks
+theme: STARTERKIT
+region: content
+weight: -5
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

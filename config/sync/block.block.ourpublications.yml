@@ -1,0 +1,29 @@
+uuid: 07260ec9-f76b-4c1f-b2af-067b3b9a999c
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.our-publications
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: ourpublications
+theme: STARTERKIT
+region: sidebar_first
+weight: -21
+provider: null
+plugin: 'system_menu_block:our-publications'
+settings:
+  id: 'system_menu_block:our-publications'
+  label: 'Our Publications'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /publications/our-publications

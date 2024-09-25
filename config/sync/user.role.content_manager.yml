@@ -1,0 +1,9 @@
+uuid: b5a72092-d624-4c2d-9536-94275e2020b5
+langcode: en
+status: true
+dependencies: {  }
+id: content_manager
+label: 'Content manager'
+weight: 6
+is_admin: null
+permissions: {  }

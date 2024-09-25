@@ -1,0 +1,20 @@
+uuid: 05518085-26a6-4e94-bd88-2e682c775ce2
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+_core:
+  default_config_hash: AeW1SEDgb1OTQACAWGhzvMknMYAJlcZu0jljfeU3oso
+name: press-release
+type: press_release
+description: "This is a content type for 'Press Release' single posts.\t\r\n"
+help: ''
+new_revision: false
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,23 @@
+uuid: 93e8dd50-4ad4-491a-9362-c05fac545036
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - uikit
+_core:
+  default_config_hash: '-IPI9Njm2hzkv9TYr1aNrF4qWP4kqBIK3MJxfRB3g7Y'
+id: uikit_search
+theme: uikit
+region: sidebar_first
+weight: -1
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: Search
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

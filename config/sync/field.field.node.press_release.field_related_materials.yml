@@ -1,0 +1,46 @@
+uuid: bc0a3204-2982-416a-827d-244c5b5b2183
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related_materials
+    - node.type.press_release
+  module:
+    - file
+    - filefield_paths
+third_party_settings:
+  filefield_paths:
+    enabled: true
+    file_path:
+      value: '[node:content-type]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    file_name:
+      value: '[file:ffp-name-only-original].[file:ffp-extension-original]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    redirect: false
+    retroactive_update: false
+    active_updating: false
+id: node.press_release.field_related_materials
+field_name: field_related_materials
+entity_type: node
+bundle: press_release
+label: 'Other Materials'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'doc docx html htm odt pdf xls xlsx ods ppt pptx txt jpeg gif png'
+  max_filesize: 10MB
+  description_field: true
+field_type: file

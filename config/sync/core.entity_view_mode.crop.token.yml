@@ -1,0 +1,10 @@
+uuid: 75e8aac5-bed8-4556-9811-ff829a1974eb
+langcode: en
+status: true
+dependencies:
+  module:
+    - crop
+id: crop.token
+label: Token
+targetEntityType: crop
+cache: true

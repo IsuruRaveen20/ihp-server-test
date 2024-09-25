@@ -1,0 +1,23 @@
+uuid: 161019a0-6bb9-4d5f-bc73-cedfc4dba2c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ownership
+    - node.type.research_updates
+id: node.research_updates.field_ownership
+field_name: field_ownership
+entity_type: node
+bundle: research_updates
+label: Ownership
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: IHP
+  off_label: External
+field_type: boolean

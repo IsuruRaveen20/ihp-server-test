@@ -1,0 +1,86 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a taxonomy term.
+ *
+ * Available variables:
+ * - url: URL of the current term.
+ * - name: (optional) Name of the current term.
+ * - content: Items for the content of the term (fields and description).
+ *   Use 'content' to print them all, or print a subset such as
+ *   'content.description'. Use the following code to exclude the
+ *   printing of a given child element:
+ *   @code
+ *   {{ content|without('description') }}
+ *   @endcode
+ * - attributes: HTML attributes for the wrapper.
+ * - page: Flag for the full page state.
+ * - term: The taxonomy term entity, including:
+ *   - id: The ID of the taxonomy term.
+ *   - bundle: Machine name of the current vocabulary.
+ * - view_mode: View mode, e.g. 'full', 'teaser', etc.
+ *
+ * @see template_preprocess_taxonomy_term()
+ *
+ * @ingroup themeable
+ */
+#}
+<div id="page-wrapper"{% if page.offcanvas %} class="uk-offcanvas-content"{% endif %}>
+  <header{{ header_attributes }} >
+    {% if page.navbar %}
+        {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
+        {% if is_front %}
+            <nav{{ navbar_attributes.addClass('front') }}> 
+        {% else %}
+            <nav{{ navbar_attributes.addClass('inner') }}>
+        {% endif %}
+        
+        {% if page.offcanvas %}
+          <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle uk-navbar-toggle-icon></a>
+        {% endif %}
+
+        <div class="main-menu research-areas">{{ page.navbar }}</div>
+        
+      </nav>
+    {% endif %}
+    <div id="press-release-header">
+      <p id="press-release-title">Demography</p>
+    </div>
+    <div class="header-breadcrumb">{{ drupal_block('system_breadcrumb_block') }}</div>
+  </header>
+
+  <div{{ page_attributes }}>
+    <div id="page--wrapper" class="uk-grid" uk-grid>
+      <main{{ content_attributes }}>
+        <a id="main-content" tabindex="-1"></a>
+        {{ page.content }}
+      </main>
+
+      {% if page.sidebar_first %}
+        <aside{{ sidebar_first_attributes }}>
+          {{ page.sidebar_first }}
+        </aside>
+      {% endif %}
+
+      {% if page.sidebar_second %}
+        <aside{{ sidebar_second_attributes }}>
+          {{ page.sidebar_second }}
+        </aside>
+      {% endif %}
+    </div>
+  </div>
+  
+  {% if page.footer %}
+    <footer role="contentinfo">
+      <div class="uk-container uk-margin-top">
+        {{ page.footer }}
+      </div>
+    </footer>
+  {% endif %}
+
+  {% if page.offcanvas %}
+    <div id="offcanvas" uk-offcanvas>
+      {{ page.offcanvas }}
+    </div>
+  {% endif %}
+</div>

@@ -1,0 +1,8 @@
+uuid: d90aff3e-7636-41fd-9e03-13c0b460748e
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: U5VlGjd_SfV0Qm_EfnaynOfc549cNscFAx48JfYoMRI
+id: default
+label: Default

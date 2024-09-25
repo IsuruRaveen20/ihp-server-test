@@ -1,0 +1,33 @@
+uuid: ce53ca3b-eda4-4940-9209-8ae69b0a85f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_types
+    - node.type.research_updates
+    - taxonomy.vocabulary.research_types
+  content:
+    - 'taxonomy_term:research_types:a12d56a8-0282-42ca-9875-925c5326eba2'
+id: node.research_updates.field_types
+field_name: field_types
+entity_type: node
+bundle: research_updates
+label: Types
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    target_uuid: a12d56a8-0282-42ca-9875-925c5326eba2
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      research_types: research_types
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: news_types
+field_type: entity_reference

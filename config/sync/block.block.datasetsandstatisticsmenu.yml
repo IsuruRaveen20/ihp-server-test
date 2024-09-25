@@ -1,0 +1,29 @@
+uuid: e8631dda-e6de-4118-a8d5-323ac562af64
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.datasets-and-statistics-menu
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: datasetsandstatisticsmenu
+theme: STARTERKIT
+region: sidebar_first
+weight: -17
+provider: null
+plugin: 'system_menu_block:datasets-and-statistics-menu'
+settings:
+  id: 'system_menu_block:datasets-and-statistics-menu'
+  label: 'Datasets and Statistics Menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: true
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /resources/datasets-and-statistics

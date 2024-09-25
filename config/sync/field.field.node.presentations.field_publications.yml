@@ -1,0 +1,29 @@
+uuid: d65bbb80-b95e-4078-a11d-2add51aad109
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_publications
+    - node.type.presentations
+    - node.type.publications
+id: node.presentations.field_publications
+field_name: field_publications
+entity_type: node
+bundle: presentations
+label: 'Related Publications'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      publications: publications
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

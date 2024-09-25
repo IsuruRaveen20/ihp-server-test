@@ -1,0 +1,30 @@
+uuid: 0b72c640-5435-45b3-bed0-91399e98fae6
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:a881f14d-15cb-4ca0-8128-bde5dd217dc2'
+  module:
+    - block_content
+    - system
+  theme:
+    - STARTERKIT
+id: home_services
+theme: STARTERKIT
+region: content
+weight: -12
+provider: null
+plugin: 'block_content:a881f14d-15cb-4ca0-8128-bde5dd217dc2'
+settings:
+  id: 'block_content:a881f14d-15cb-4ca0-8128-bde5dd217dc2'
+  label: Home_Services
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

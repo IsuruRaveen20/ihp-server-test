@@ -1,0 +1,25 @@
+uuid: fbe85df4-75a3-4ec6-9be9-5c8a73a0628f
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:aca13144-b654-4d5a-b23c-f8d20c33b1a5'
+  module:
+    - block_content
+  theme:
+    - STARTERKIT
+id: jscript
+theme: STARTERKIT
+region: footer
+weight: -19
+provider: null
+plugin: 'block_content:aca13144-b654-4d5a-b23c-f8d20c33b1a5'
+settings:
+  id: 'block_content:aca13144-b654-4d5a-b23c-f8d20c33b1a5'
+  label: JScript
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

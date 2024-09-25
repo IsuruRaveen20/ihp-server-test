@@ -1,0 +1,15 @@
+uuid: c8707362-446c-47f5-aa76-ccbdfa07861f
+langcode: en
+status: true
+dependencies: {  }
+name: max_2600x2600
+label: 'Max 2600x2600'
+effects:
+  fc47af9e-09d8-4201-beae-fd2f0e9c7a2d:
+    uuid: fc47af9e-09d8-4201-beae-fd2f0e9c7a2d
+    id: image_scale
+    weight: 1
+    data:
+      width: 2600
+      height: 2600
+      upscale: false

@@ -1,0 +1,8 @@
+uuid: 282cfca2-dc47-40d5-93ad-f883a7b7fcdf
+langcode: en
+status: true
+dependencies: {  }
+name: 'Research Types'
+vid: research_types
+description: ''
+weight: 0

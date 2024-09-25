@@ -1,0 +1,15 @@
+uuid: 38936fdf-1a01-4be6-abd2-635a3215ce9a
+langcode: en
+status: true
+dependencies: {  }
+name: max_1300x1300
+label: 'Max 1300x1300'
+effects:
+  976b6887-2b67-43ca-ba7c-ca299da51e69:
+    uuid: 976b6887-2b67-43ca-ba7c-ca299da51e69
+    id: image_scale
+    weight: 1
+    data:
+      width: 1300
+      height: 1300
+      upscale: false

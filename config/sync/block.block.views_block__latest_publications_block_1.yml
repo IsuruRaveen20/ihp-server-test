@@ -1,0 +1,29 @@
+uuid: b04e7d69-745b-44b0-8fbd-734eb70af69c
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.latest_publications
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: views_block__latest_publications_block_1
+theme: STARTERKIT
+region: content
+weight: -8
+provider: null
+plugin: 'views_block:latest_publications-block_1'
+settings:
+  id: 'views_block:latest_publications-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /publications/our-publications

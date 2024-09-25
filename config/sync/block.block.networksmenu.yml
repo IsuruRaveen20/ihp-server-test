@@ -1,0 +1,29 @@
+uuid: a0697c85-bf3e-4c52-a237-d18d3a55f2d8
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.networks-menu
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: networksmenu
+theme: STARTERKIT
+region: sidebar_first
+weight: -18
+provider: null
+plugin: 'system_menu_block:networks-menu'
+settings:
+  id: 'system_menu_block:networks-menu'
+  label: 'Networks Menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: true
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /resources/networks

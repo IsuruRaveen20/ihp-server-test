@@ -1,0 +1,20 @@
+uuid: 93231094-2e1f-4273-9b0c-2837e5aba671
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+_core:
+  default_config_hash: AeW1SEDgb1OTQACAWGhzvMknMYAJlcZu0jljfeU3oso
+name: research-updates
+type: research_updates
+description: "This is a content type for 'Research Update' single posts.\t\r\n"
+help: ''
+new_revision: false
+preview_mode: 1
+display_submitted: false

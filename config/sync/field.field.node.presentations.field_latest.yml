@@ -1,0 +1,23 @@
+uuid: 9b096291-50da-4524-93d7-615a120f036d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_latest
+    - node.type.presentations
+id: node.presentations.field_latest
+field_name: field_latest
+entity_type: node
+bundle: presentations
+label: 'Latest Presentation'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

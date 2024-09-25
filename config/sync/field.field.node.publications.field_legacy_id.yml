@@ -1,0 +1,19 @@
+uuid: f2a0c8e3-4f24-4466-a280-6cc4b163f706
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_legacy_id
+    - node.type.publications
+id: node.publications.field_legacy_id
+field_name: field_legacy_id
+entity_type: node
+bundle: publications
+label: 'Legacy ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

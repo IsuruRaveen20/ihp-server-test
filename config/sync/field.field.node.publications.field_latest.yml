@@ -1,0 +1,23 @@
+uuid: fc2e86a0-6e3b-4aae-ae10-370135e9732a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_latest
+    - node.type.publications
+id: node.publications.field_latest
+field_name: field_latest
+entity_type: node
+bundle: publications
+label: 'Latest Publications'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

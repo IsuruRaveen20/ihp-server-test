@@ -1,0 +1,26 @@
+uuid: b7fc2140-edd7-4f3a-8ac9-d75a1aa81aae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_technical_notes
+    - node.type.research_updates
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.research_updates.field_technical_notes
+field_name: field_technical_notes
+entity_type: node
+bundle: research_updates
+label: 'Technical Notes'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

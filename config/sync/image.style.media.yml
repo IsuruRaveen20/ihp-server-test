@@ -1,0 +1,12 @@
+uuid: de7081a5-bfa9-4ba4-b302-976c50f63691
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - media_library
+_core:
+  default_config_hash: 7qJqToD1OQLAyeswpmg7M0LRxQlw1URQkJDWUJCnmR8
+name: media
+label: Media
+effects: {  }

@@ -1,0 +1,29 @@
+uuid: e8b83f19-4093-42b5-b1d2-43146522125a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_additional_text
+    - node.type.press_release
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.press_release.field_additional_text
+field_name: field_additional_text
+entity_type: node
+bundle: press_release
+label: 'Additional Text'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: "<h3>EMBARGOED UNTIL</h3>\r\n\r\n<p>Date:<br />\r\nTime:</p>\r\n\r\n<h3>FOR FURTHER INFORMATION CONTACT</h3>\r\n\r\n<p>Dalreen Barthelot<br />\r\nEmail: dalreen ‘at’ ihp.lk</p>\r\n\r\n<h3>TO CONTACT LEAD INVESTIGATOR</h3>\r\n\r\n<p>Dr. Ravi Rannan-Eliya<br />\r\nEmail: ravi ‘at’ ihp.lk&nbsp; Twitter: @ravirannaneliya</p>\r\n"
+    format: full_html
+default_value_callback: ''
+settings: {  }
+field_type: text_long

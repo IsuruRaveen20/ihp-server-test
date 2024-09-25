@@ -1,0 +1,28 @@
+uuid: 3f916538-a764-412e-9b29-0b382fbd3781
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_publication_buy_book_url
+    - node.type.publications
+  module:
+    - link
+id: node.publications.field_publication_buy_book_url
+field_name: field_publication_buy_book_url
+entity_type: node
+bundle: publications
+label: 'Buy Publications URL'
+description: 'add "Publication Order" in description'
+required: false
+translatable: false
+default_value:
+  -
+    attributes: {  }
+    uri: 'internal:/publications/order'
+    title: 'Publication Order'
+    options: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

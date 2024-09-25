@@ -1,0 +1,19 @@
+uuid: 68cfefac-8bfd-42ad-90e1-45d2fcb86b08
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_size_mb
+    - node.type.publications
+id: node.publications.field_size_mb
+field_name: field_size_mb
+entity_type: node
+bundle: publications
+label: Size_MB
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

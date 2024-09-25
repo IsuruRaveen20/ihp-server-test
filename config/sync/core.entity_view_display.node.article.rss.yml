@@ -1,0 +1,58 @@
+uuid: 50541df8-b12f-41b3-bcc5-8389a9621c12
+langcode: en
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.rss
+    - field.field.node.article.body
+    - field.field.node.article.field_additional_text
+    - field.field.node.article.field_areas
+    - field.field.node.article.field_category
+    - field.field.node.article.field_country
+    - field.field.node.article.field_date
+    - field.field.node.article.field_file
+    - field.field.node.article.field_media
+    - field.field.node.article.field_press_release
+    - field.field.node.article.field_projects
+    - field.field.node.article.field_region
+    - field.field.node.article.field_related_links
+    - field.field.node.article.field_related_materials
+    - field.field.node.article.field_short_description
+    - field.field.node.article.field_short_name
+    - field.field.node.article.field_subtitle
+    - field.field.node.article.field_tags
+    - field.field.node.article.field_thumbnail
+    - field.field.node.article.field_types
+    - node.type.article
+  module:
+    - user
+_core:
+  default_config_hash: 2rIr6K5Q0UQ9khg0zE_CK-PtJH76UL-BDDZcZnZzwCc
+id: node.article.rss
+targetEntityType: node
+bundle: article
+mode: rss
+content:
+  links:
+    weight: 100
+    region: content
+hidden:
+  body: true
+  field_additional_text: true
+  field_areas: true
+  field_category: true
+  field_country: true
+  field_date: true
+  field_file: true
+  field_media: true
+  field_press_release: true
+  field_projects: true
+  field_region: true
+  field_related_links: true
+  field_related_materials: true
+  field_short_description: true
+  field_short_name: true
+  field_subtitle: true
+  field_tags: true
+  field_thumbnail: true
+  field_types: true

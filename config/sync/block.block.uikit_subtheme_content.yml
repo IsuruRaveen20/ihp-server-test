@@ -1,0 +1,22 @@
+uuid: a4ebc27d-93af-41d0-8dbc-87aa3fb7325f
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - uikit_subtheme
+_core:
+  default_config_hash: QnHtllGa15V3wSNIQ2BSemx4vLj0p9-0txe5eDf9jJc
+id: uikit_subtheme_content
+theme: uikit_subtheme
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

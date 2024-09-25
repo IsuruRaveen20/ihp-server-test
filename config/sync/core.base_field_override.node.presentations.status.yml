@@ -1,0 +1,22 @@
+uuid: b1329e4e-1ad3-46a0-a218-48e3b9e84988
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.presentations
+id: node.presentations.status
+field_name: status
+entity_type: node
+bundle: presentations
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

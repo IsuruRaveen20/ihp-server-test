@@ -1,0 +1,14 @@
+uuid: df04afe9-73dd-4af5-b995-d9395c816d1f
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.media_content_manager
+  module:
+    - user
+id: user_remove_role_action.media_content_manager
+label: 'Remove the Media Content manager role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: media_content_manager

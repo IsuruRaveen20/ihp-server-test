@@ -1,0 +1,21 @@
+uuid: 5cf78252-c60f-4aa1-af7f-7b32882ed9dc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_publication_price
+    - node.type.publications
+id: node.publications.field_publication_price
+field_name: field_publication_price
+entity_type: node
+bundle: publications
+label: 'Publication Price'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: Rs.
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: 959fa7af-b625-47d5-9a74-8300f0f2e342
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_isbn_no_e_version
+    - node.type.publications
+id: node.publications.field_isbn_no_e_version
+field_name: field_isbn_no_e_version
+entity_type: node
+bundle: publications
+label: 'ISBN No e-version'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

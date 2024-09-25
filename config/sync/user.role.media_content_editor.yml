@@ -1,0 +1,48 @@
+uuid: 3ebb82f4-25dc-4a4f-a11f-e71bcfb5a38e
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.full_html
+    - node.type.article
+    - node.type.press_release
+  module:
+    - comment
+    - contextual
+    - file
+    - filter
+    - node
+    - path
+    - system
+    - toolbar
+    - tour
+id: media_content_editor
+label: 'Media Content editor'
+weight: 5
+is_admin: null
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access files overview'
+  - 'access toolbar'
+  - 'access tour'
+  - 'administer url aliases'
+  - 'create article content'
+  - 'create press_release content'
+  - 'create url aliases'
+  - 'delete own article content'
+  - 'delete own press_release content'
+  - 'delete press_release revisions'
+  - 'edit own article content'
+  - 'edit own comments'
+  - 'edit own press_release content'
+  - 'revert all revisions'
+  - 'revert article revisions'
+  - 'revert press_release revisions'
+  - 'use text format full_html'
+  - 'view all revisions'
+  - 'view article revisions'
+  - 'view own unpublished content'
+  - 'view press_release revisions'
+  - 'view the administration theme'

@@ -1,0 +1,20 @@
+uuid: 2f793505-af0f-48cf-919b-a58b742af29b
+langcode: en
+status: true
+dependencies:
+  theme:
+    - uikit_subtheme
+_core:
+  default_config_hash: EatIoBoQJUKfB3eBryKY5tlvjvLx_UkSNFTD2JAZtt0
+id: uikit_subtheme_local_actions
+theme: uikit_subtheme
+region: content
+weight: -3
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

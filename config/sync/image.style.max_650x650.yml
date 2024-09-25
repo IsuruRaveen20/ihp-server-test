@@ -1,0 +1,15 @@
+uuid: d5114cef-5ac0-4236-acf6-0b3fded50d02
+langcode: en
+status: true
+dependencies: {  }
+name: max_650x650
+label: 'Max 650x650'
+effects:
+  747d076e-4102-40d9-b046-1bf703427bbc:
+    uuid: 747d076e-4102-40d9-b046-1bf703427bbc
+    id: image_scale
+    weight: 1
+    data:
+      width: 650
+      height: 650
+      upscale: false

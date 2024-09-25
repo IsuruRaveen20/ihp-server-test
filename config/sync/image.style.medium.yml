@@ -1,0 +1,7 @@
+uuid: 25ad9b00-5091-4289-a785-5d59303eec1e
+langcode: en
+status: true
+dependencies: {  }
+name: medium
+label: 'Medium (220×220)'
+effects: {  }

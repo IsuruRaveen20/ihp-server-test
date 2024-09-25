@@ -1,0 +1,29 @@
+uuid: ab6a183a-2f2d-4ebe-9d26-72ff97ef663e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_areas
+    - node.type.presentations
+    - taxonomy.vocabulary.areas
+id: node.presentations.field_areas
+field_name: field_areas
+entity_type: node
+bundle: presentations
+label: Areas
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      areas: areas
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
