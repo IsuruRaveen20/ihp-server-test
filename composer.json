@@ -54,6 +54,7 @@
         "drupal/libraries": "^4.0",
         "drupal/media_duplicates": "^2.0",
         "drupal/menu_breadcrumb": "^2.0@alpha",
+        "drupal/metatag": "^2.0",
         "drupal/migrate_source_csv": "^3.6",
         "drupal/migrate_tools": "^6.0",
         "drupal/path_redirect_import": "^2.0",
@@ -66,6 +67,7 @@
         "drupal/table_of_contents": "^2.0",
         "drupal/token": "^1.15",
         "drupal/twig_tweak": "^3.3",
+        "drupal/uikit": "3.15",
         "drupal/views_year_filter": "^2.1",
         "drush/drush": "^11.6"
     },
