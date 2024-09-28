@@ -1,0 +1,127 @@
+@import "../../colors";
+/** Press Release Single Content Page**/
+
+.block-field-blocknodepress-releasefield-file h2,
+.block-field-blocknodepress-releasefield-related-materials h2,
+.block-field-blocknodepress-releasefield-related-links h2, .block-field-blocknodepress-releasefield-tags h2 {
+  background: $light-black;
+  padding-left: 5%;
+  color: $white;
+  font-size: 1rem;
+  font-weight: normal;
+  padding-top: 1%;
+  padding-bottom: 1%;
+}
+
+.block-field-blocknodepress-releasefield-related-links div div {
+  padding-left: 5%;
+}
+
+.block-field-blocknodepress-releasefield-related-links div div a {
+  font-size: 1rem;
+  width: 95%;
+  overflow-wrap: break-word;
+  display: block;
+}
+
+.block-field-blocknodepress-releasefield-category {
+  float: left;
+}
+
+.block-field-blocknodepress-releasefield-category div a {
+  color: $ash;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+}
+
+.block-field-blocknodepress-releasefield-category div a:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.block-field-blocknodepress-releasefield-date {
+  float: left;
+}
+
+.block-field-blocknodepress-releasefield-date div time {
+  color: $ash;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.block-field-blocknodepress-releasetitle {
+  padding-bottom: 20px;
+  clear: both;
+}
+
+.block-field-blocknodepress-releasetitle span {
+  font-size: 2rem;
+  color:$blue-50;
+  line-height: 1.2;
+  font-family: "Montserrat-Bold" !important;
+  display: block;
+  clear: both;
+}
+
+.block-field-blocknodepress-releasefield-subtitle div {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: $blue-50;
+  line-height: 1.2;
+  font-family: "Montserrat" !important;
+  display: block;
+  clear: both;
+}
+
+.block-field-blocknodepress-releasefield-tags ul {
+  clear: both;
+  display: block;
+  margin-left: 0%;
+}
+
+.block-field-blocknodepress-releasefield-tags ul li:first-child {
+  display: none;
+}
+
+.block-field-blocknodepress-releasefield-tags ul li a {
+  color: #231F20 !important;
+  font-family: "GTAmerica" !important;
+  font-size: 1rem !important;
+  text-transform: none !important;
+  display: inline-block !important;
+}
+
+.block-field-blocknodepress-releasefield-tags ul li:not(:last-child):after {
+  /** content: ", "; **/
+}
+
+.block-field-blocknodepress-releasefield-tags ul li {
+  display: inline-block;
+}
+
+.block-field-blocknodepress-releasetype,
+#press-release-section .block-inline-blockbasic {
+  float: left;
+  margin: 0 !important;
+}
+
+.block-field-blocknodepress-releasetype div a,
+#press-release-section .block-inline-blockbasic p {
+  color: #666;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.block-field-blocknodepress-releasetype div a:after,
+#press-release-section .block-inline-blockbasic p:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.block-field-blocknodepress-releasebody img{
+  max-width: 80% !important;
+}
+
+.block-field-blocknodepress-releasefield-additional-text {
+  margin-top: 80px;
+}

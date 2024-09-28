@@ -1,0 +1,67 @@
+@import "../../colors";
+/* CSS for highlight block */
+
+div#views-block__home-highlights-block-1 {
+  background-color: $off-white-50;
+  padding-top: 4%;
+  padding-bottom: 2%;
+}
+
+#views-block__home-highlights-block-1 h1 {
+  margin: auto;
+  width: 97.5%;
+}
+
+#views-block__home-highlights-block-1 .uk-margin {
+  margin: auto;
+  width: 85%;
+}
+
+.highlights-view-main-title,
+.block-views-blockhome-highlights-block-1 h1 {
+  text-transform: uppercase;
+  color: $blue-50;
+  font-weight: bold;
+  font-size: 2.0625rem;
+  border: 0px;
+}
+
+.highlights-view-title .field-content a {
+  font-size: 1.4rem;
+  color: $light-black;
+  font-family: "GTAmerica" !important;
+  font-weight: 900;
+}
+
+.highlights-view-body .field-content p {
+  font-size: 1rem;
+  color: $light-black;
+  font-family: "GTAmerica" !important;
+}
+
+
+.highlights-view-authored-on time {
+  font-size: 1rem;
+  color: $light-black;
+  font-family: "GTAmerica" !important;
+}
+
+.highlights-view-image {
+  width: 45%;
+  float: right;
+  margin-left: 5%;
+}
+
+.highlights-view-body .views-more-link {
+  display: block;
+  margin-top: 2%;
+  font-size: 1rem;
+  color: $ash-100;
+  font-family: "GTAmerica" !important;
+}
+
+.highlights-view-body .views-more-link::before {
+  content: url('/sites/default/files/inline-images/arrow-right-gray-circle.png');
+  vertical-align: middle;
+  display: inline-block;
+}

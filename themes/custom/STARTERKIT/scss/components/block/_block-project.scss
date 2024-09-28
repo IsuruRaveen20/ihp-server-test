@@ -1,0 +1,47 @@
+@import "../../colors";
+/** Project Single Post**/
+
+.block-field-blocknodeprojectfield-category {
+  float: left;
+}
+
+.block-field-blocknodeprojectfield-category div div a {
+  color: #666;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.block-field-blocknodeprojectfield-category div div a:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.block-field-blocknodeprojectfield-project-id div {
+  color: #666;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.block-field-blocknodeprojectfield-project-id div:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.block-field-blocknodeprojecttitle {
+  color: $blue-50;
+  font-family: "Montserrat" !important;
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+.block-field-blocknodeprojectfield-areas div div a {
+  color: $black;
+  background-color: $off-white-100;
+  font-size: initial;
+  text-transform: capitalize;
+  padding: 0 3%;
+  float: left;
+  text-align: center;
+  margin: 2px;
+  border-radius: 5px;
+}

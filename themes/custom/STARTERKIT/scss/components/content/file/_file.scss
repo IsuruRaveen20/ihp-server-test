@@ -1,0 +1,15 @@
+.file--application-pdf:before {
+  content: url('/sites/default/files/inline-images/PDF_icon.png');
+  vertical-align: middle;
+  margin: 0 1% 0 0;
+  float: left;
+  padding-left: 5%;
+}
+
+.file--x-office-spreadsheet:before {
+  content: url('/sites/default/files/inline-images/XLS_icon.png');
+  vertical-align: middle;
+  margin: 0 1% 0 0;
+  float: left;
+  padding-left: 5%;
+}

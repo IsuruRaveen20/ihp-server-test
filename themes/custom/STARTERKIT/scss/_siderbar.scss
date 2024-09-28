@@ -1,0 +1,10 @@
+//Variables for colors
+$sidebar-color: #231f20;
+
+#page--sidebar-first{
+  border-right: 1px solid $sidebar-color !important;
+}
+
+#page--sidebar-second{
+  border-left: 1px solid $sidebar-color !important;
+}

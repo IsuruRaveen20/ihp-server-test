@@ -1,0 +1,40 @@
+/** Login Page **/
+
+div#primary-tasks {
+  width: 50%;
+  margin: 0 auto;
+}
+
+form#user-login-form,
+form#user-register-form,
+form#user-pass {
+  width: 50%;
+  margin: 0 auto;
+  background: $blue-50;
+  padding: 2%;
+}
+
+#user-login-form .uk-form-label,
+#user-login-form .uk-text-meta {
+  color: $white;
+}
+
+#user-register-form .uk-form-label,
+#user-register-form .uk-text-meta,
+#user-register-form span,
+#user-register-form div ul li .uk-accordion-title {
+  color: $white;
+}
+
+#user-register-form div ul li .uk-accordion-title:hover {
+  color: $white !important;
+}
+
+#user-register-form input#edit-user-picture-0-upload {
+  color: $white;
+}
+
+#user-pass .uk-form-label,
+#user-pass p {
+  color: #fff;
+}

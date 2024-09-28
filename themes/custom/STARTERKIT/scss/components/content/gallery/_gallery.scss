@@ -1,0 +1,11 @@
+/* CHANGED 2nd AUG - background color */
+div#gallery {
+  margin-top: 40px;
+  /**width: calc(100vw - 20px);
+    margin-left: calc(-50vw + 50% + 10px);**/
+  width: calc(100vw - 10px);
+  margin-left: calc(-50vw + 50% + 0px);
+  background-color: #002f5e;
+  padding-top: 2%;
+  padding-bottom: 2%;
+}

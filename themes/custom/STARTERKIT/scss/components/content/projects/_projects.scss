@@ -1,0 +1,51 @@
+/**Projects View**/
+
+.projects-view-category {
+  float: left;
+}
+
+.projects-view-category:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.projects-view-category a {
+  color: #666;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.views-label-field-status {
+  float: left;
+  margin-right: 5px;
+}
+
+.projects-view-status {
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+  margin-top: 2px;
+}
+
+.projects-view-media {
+  float: left;
+  margin: 0 20px 20px 0;
+}
+
+.projects-view-title {
+  color: $blue-50;
+  font-weight: 600;
+  font-size: 1.875rem;
+  font-family: "Domine-Regular" !important;
+  display: block;
+}
+
+.projects-view-lead:before {
+  content: "Lead By ";
+  font-weight: 600
+}
+
+.projects-view-lead {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+

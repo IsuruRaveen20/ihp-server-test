@@ -1,0 +1,64 @@
+/* CSS Search Publication Page */
+
+.publication-search-view-col {
+  border-bottom: 1px solid #231f20 !important;
+  padding: 1% 0px;
+}
+
+.publication-search-view-date {
+  float: left;
+  text-transform: uppercase;
+  font-size: 0.8331rem !important;
+}
+
+.publication-search-view-date::after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.publication-search-view-ownership {
+  float: left;
+  text-transform: uppercase;
+  font-size: 0.8331rem !important;
+}
+
+.publication-search-view-title-wrap {
+  clear: both;
+}
+
+.publication-search-view-title {
+  font-size: 1.1669rem;
+  display: inline-block;
+  font-weight: 600;
+}
+
+span.results-count {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+/* CSS Search Publication Page */
+
+.search-publication-view-date {
+  float: left;
+  color: $blue-50;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.search-publication-view-date:after {
+  content: "|";
+  color: $blue-50;
+  margin: 0 10px;
+}
+
+.search-publication-view-ownership {
+  color: $blue-50;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.search-publication-view-short-desc {
+  border-bottom: 1px solid $light-black;
+  margin-bottom: 20px;
+}

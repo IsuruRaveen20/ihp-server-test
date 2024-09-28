@@ -1,0 +1,68 @@
+//Variables for colors
+$footer-background-color: #231f20;
+$footer-white-color: white;
+$footer-text-color: #fff;
+
+footer[role=contentinfo] {
+  background-color: $footer-background-color;
+  color: $footer-white-color;
+}
+
+.footer-logo {
+  padding-top: 70px !important;
+}
+
+.footer-text {
+  font-family: "Roboto-Regular" !important;
+  font-size: 0.75rem;
+  color: $footer-text-color;
+}
+
+#content-footer{
+  padding-top: 5em;
+}
+
+#content-footer .block-social-sharing-block {
+  float: left;
+  display: block;
+}
+
+.copyright-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin: 0 auto !important;
+  text-align: center;
+}
+
+.copyright-text .footer-text {
+  font-family: "Roboto-Regular" !important;
+  font-size: 0.5831rem;
+  color: #fff;
+}
+
+.social-icons {
+  text-align: center;
+}
+
+.social-icons svg {
+  margin-left: -0.25em;
+}
+
+.quick-links.uk-card {
+  margin-top: 125px;
+  text-align: right;
+}
+
+.quick-links div a {
+  font-family: "Roboto-Regular" !important;
+  font-size: 0.75rem;
+  color: #fff;
+  text-align: right;
+}
+
+.archive-link a {
+  float: right;
+  font-family: 'Roboto-Regular' !important;
+  font-size: 10pt;
+}

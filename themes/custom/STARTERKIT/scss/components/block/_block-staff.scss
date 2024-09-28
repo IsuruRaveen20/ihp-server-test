@@ -1,0 +1,55 @@
+.block-field-blocknodestafffield-media {
+  float: left;
+  width: 250px;
+  margin: 0 2% 2% 0;
+}
+
+.block-field-blocknodestafftitle {
+  color: $blue-50;
+  font-weight: 600;
+  font-size: 1.875rem;
+  font-family: "Domine-Regular" !important;
+}
+
+.block-inline-blockbasic h2,
+.block-field-blocknodestafffield-staff-websites h2 {
+  color: $black;
+  border-top: 1px solid $black;
+  border-bottom: 1px solid $black;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  font-size: 1.125rem;
+
+}
+
+.block-field-blocknodestafffield-staff-email a,
+.block-field-blocknodestafffield-staff-websites a {
+  color: $blue-50;
+  font-size: 1.125rem;
+}
+
+.block-field-blocknodestafffield-staff-email a:hover,
+.block-field-blocknodestafffield-staff-websites a:hover {
+  color:$blue-50;
+}
+
+.block-field-blocknodestafffield-staff-profile p {
+  font-size: 1.125rem;
+}
+
+.block-inline-blockbasic {
+  margin: 0 2% 0 0;
+}
+
+.block-field-blocknodestafffield-staff-websites {
+  margin: 0 0 0 2%;
+}
+
+.block-field-blocknodestafffield-media .uk-margin {
+  margin-bottom: 0px;
+}
+
+.our-staff-image {
+  height: 300px;
+}

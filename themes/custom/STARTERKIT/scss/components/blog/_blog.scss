@@ -1,0 +1,193 @@
+/* BEGIN: CSS For Blog Header */
+/* Div containing entire secondary header of blog (div includes social media icons, title etc. */
+#blog-header-title-icons {
+  display: flex;
+  width: 100%;
+  height: auto;
+  background-color: $off-white-200;
+  margin-top: 0px;
+}
+
+/* Div containing FB, Twitter etc. icons in header of blog */
+#blog-social-media-icons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 5%;
+}
+
+/* CSS for blog title for screen-size>640px*/
+.blog-title-large {
+  padding-left: 40px;
+  font-size: 3.125rem;
+}
+
+/* CSS for blog title for screen-size<640px*/
+.blog-title-small {
+  padding-left: 40px;
+  font-size: 2.1875rem;
+}
+
+/* Navbar links in primary menu at top of blog */
+.blog-header-links .uk-navbar-nav>li>a {
+  color: $green-350;
+}
+
+/* Individual social media icons */
+#blog-social-media-icons img {
+  height: 37px;
+  padding: 1px;
+}
+
+/* Div containing title of the blog */
+#blog-header-title {
+  color: $blue-50;
+  padding: 2% 0;
+  line-height: 1.2;
+  width: 90%;
+}
+
+/* Paragraph tag containing "BLOG POST" text just above title */
+#blog-post-superscript {
+  font-size: 1.25rem;
+  padding-left: 40px;
+  margin-bottom: 0;
+}
+
+/* So that preceding "BLOG POST" text and title appear closer */
+#blog-header-title p {
+  margin-top: 0;
+  color: $blue-50;
+  font-weight: 600;
+}
+
+/* User account menu (login, register etc.) links. */
+.blog-header-links #useraccountmenu {
+  display: none;
+}
+
+/* CSS for site branding */
+.blog-header-links #custombranding {
+  float: left;
+}
+
+/* CSS for main menu links (about us, research, etc.) */
+.blog-header-links #STARTERKIT-main-menu {
+  float: right;
+}
+
+/*END: CSS for Blog Header */
+
+.block-field-blocknodeblogfield-author div div,
+.block-field-blocknodeblogfield-authors div div {
+  color: $blue-50;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.block-field-blocknodeblogfield-author div div:before,
+.block-field-blocknodeblogfield-authors div div a:before {
+  content: "by ";
+  color: $blue-50;
+  font-weight: normal;
+}
+
+.block-field-blocknodeblogfield-topics div div {
+  color: $blue-50;
+  font-weight: 600;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+.block-field-blocknodeblogfield-topics div div div a {
+  color: $black;
+  background-color: $off-white-100;
+  font-size: initial;
+  text-transform: capitalize;
+  padding: 0 3%;
+  float: left;
+  text-align: center;
+  margin: 2px;
+  border-radius: 5px;
+}
+
+.block-field-blocknodeblogcreated span {
+  font-weight: 600;
+}
+
+.block-field-blocknodeblogfield-blog-media {
+  margin-top: 15vh;
+  border-top: 5px solid $bright-yellow;
+  width: fit-content;
+}
+
+.block-field-blocknodeblogfield-blog-media:before {
+  content: "Recommended";
+  color: $blue-50;
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 3;
+}
+
+/*** Blog View ***/
+
+.blog-view-image {
+  float: left;
+  padding-right: 2%;
+  width: 30%;
+}
+
+.blog-view-col .views-field-title {
+  margin-bottom: 2%;
+}
+
+.blog-view-title a {
+  color: $blue-50;
+  font-weight: 600;
+  font-size: 1.875rem;
+}
+
+.blog-view-body p {
+  font-size: 1.125rem;
+}
+
+.blog-view-body h2 {
+  font-size: 1.125rem;
+}
+
+.blog-view-authored-on,
+.blog-view-authors {
+  font-weight: 600;
+}
+
+.blog-view-authors::before {
+  content: "By ";
+  font-weight: 600;
+}
+
+.blog-view-col {
+  border-bottom: 2px solid;
+  padding: 2% 0px;
+}
+
+.blog-view-row {
+  margin-top: 0px !important;
+}
+
+div#blog-header-image {
+  padding-bottom: 40px;
+}
+
+div#blogsidebarmenu {
+  /**margin-top: 25%;**/
+}
+
+#blogsidebarmenu li {
+  border-bottom: 1px solid #ddd;
+}
+
+#blogsidebarmenu li a {
+  color: $ash;
+  font-size: 1.25rem;
+}

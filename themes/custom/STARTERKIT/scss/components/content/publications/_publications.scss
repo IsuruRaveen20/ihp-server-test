@@ -1,0 +1,238 @@
+/* SCSS For styling views of content type "Publications" */
+
+.publication-view-row {
+  margin-bottom: 2%;
+}
+
+.publication-view-col {
+  width: 30% !important;
+}
+
+.publication-view-col.views-col.col-2{
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+#views-exposed-form-publications-view-page-1 .publications-body-text {
+  margin-right: 1em;
+}
+
+.publication-view-media {
+  border-radius: 0.9px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.publication-view-media {
+  overflow: hidden;
+  width: 65%;
+}
+
+.publication-view-media img {
+  width: 100%;
+}
+
+.publication-view-title {
+  font-size: 1.1669rem;
+  display: inline-block;
+  font-weight: 600;
+  margin-top: 0px !important;
+}
+
+.publication-view-short-desc p {
+  font-size: 1.0831rem !important;
+}
+
+.publication-view-authors::before {
+  content: "Author(s): ";
+  font-style: italic;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.publication-view-authors a {
+  font-size: 0.875rem;
+}
+
+.publication-view-date {
+  float: left;
+  color: $ash !important;
+  text-transform: uppercase;
+  font-size: 0.8331rem !important;
+  margin-top: 24px !important;
+}
+
+.publication-view-category {
+  float: left;
+  margin-top: 20px !important;
+  margin-bottom: 0px !important;
+}
+
+.publication-view-category a {
+  color: $ash !important;
+  text-transform: uppercase;
+  font-size: 0.8331rem !important;
+}
+
+.publication-view-category:after {
+  content: "|";
+  color: $ash;
+  margin: 0 10px;
+}
+
+.publications-title {
+  text-align: left;
+}
+
+.publication-view-online-link:before {
+  content: url('/sites/default/files/inline-images/read-icon.PNG');
+  vertical-align: middle;
+  margin: 0 1% 0 0;
+}
+
+.publication-view-online-link-wrapper {
+  float: left;
+  padding: 0px 2% 0 1%;
+  background: $white;
+  width: 15%;
+}
+
+.publication-view-file:before {
+  content: url('/sites/default/files/inline-images/down-pdf-icon.PNG');
+  vertical-align: middle;
+  margin: 0 1% 0 0;
+}
+
+
+.publication-view-file-wrapper {
+  float: left;
+  padding: 0px 2% 0 2%;
+  background: $white;
+  width: 15%;
+}
+
+.publication-view-buy-book-url:before {
+  content: url('/sites/default/files/inline-images/buy-icon.PNG');
+  vertical-align: middle;
+  margin: 0 1% 0 0;
+}
+
+.publication-view-buy-book-url-wrapper {
+  float: left;
+  padding: 0px 2% 0 2%;
+  background: $white;
+  width: 15%;
+}
+
+.publication-view-citation-details:before {
+  content: url('/sites/default/files/inline-images/citation-icon.PNG');
+  vertical-align: middle;
+  margin: 0 1% 0 0;
+}
+
+.publication-view-citation-details-wrapper {
+  float: left;
+  padding: 0px 1% 0 2%;
+  background: $white;
+  width: 18%;
+}
+
+
+.views-field.views-field-field-publication-taxonomy {
+  clear: both;
+  padding-top: 3%;
+  padding-bottom: 3%;
+  border-bottom: 1px solid grey;
+}
+
+.publications-body-text p {
+  display: -webkit-box;
+}
+
+.publication-view-abstract::before {
+  content: "Abstract: ";
+  font-style: italic;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.publication-view-abstract .views-more-link {
+  font-size: 0.875rem;
+}
+
+#ourpublications h2 {
+  font-family: "Montserrat" !important;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: $blue-50;
+}
+
+#ourpublications .uk-list {
+  margin-left: 15px;
+}
+
+#ourpublications .uk-list li a {
+  color: $light-black;
+}
+
+.publications-title a {
+  font-size: 1.5rem;
+}
+
+.publications-pdf-file {
+  padding-top: 2%;
+  padding-bottom: 3%;
+  border-bottom: 1px solid grey;
+}
+.publication-content-header {
+  background-color: $off-white;
+  padding: 2% 2% 2% 2% !important;
+  margin-right: 2%;
+  flex: 0 1 63% !important;
+}
+
+#publication-content-rhs .block-block-content{
+  background-color: $light-ash;
+  width: 100%;
+  display: inline-block;
+}
+
+.publication-content .layout__region--second,
+.publication-content .layout__region--first {
+  border: 0px !important;
+}
+
+.publication-content .block-inline-blockbasic{
+  border-bottom: 3px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+}
+
+.publication-content .block-inline-blockbasic .uk-margin{
+  margin: 0 5% 0 0;
+}
+
+.publication-content .ckeditor-accordion-container>dl {
+  border: 0px !important;
+}
+
+.publication-content .block-inline-blockbasic h3 {
+  color: $blue-50;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 0px;
+  border: 0px !important;
+}
+
+.publication-content .ckeditor-accordion-container>dl dt>a>.ckeditor-accordion-toggle:before,
+.publication-content .ckeditor-accordion-container>dl dt>a>.ckeditor-accordion-toggle:after {
+  background: $blue-50 !important;
+}
+
+.publication-content .ckeditor-accordion-container>dl dt>a,
+.publication-content .ckeditor-accordion-container>dl dt>a:not(.button) {
+  color: $blue-50 !important;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+  background-color: transparent !important;
+  border: 0px !important;
+}

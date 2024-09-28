@@ -1,0 +1,37 @@
+.slider_main {
+  width: 100vw !important;
+  /**background-color: #231f20;**/
+}
+div#home-slider {
+  /**padding: 21vh 0 0 0;**/
+}
+
+//Slider image adjustments
+/* Make Images on slider larger */
+.uk-slider-items img {
+  width: 100%;
+  height: auto;
+}
+
+.uk-slideshow-items img {
+  width: 100%;
+  height: auto;
+}
+
+.uk-container {
+  max-width: 85%;
+}
+
+/* This is to set a margin for sections which we do not need to be full-width. Due to the above CSS, any content will be full width by default. If required, we can add "@s, @m etc." breakpoints specified in the UIkit docs to apply these to specific viewport widths only. */
+.custom-margin-1200 {
+  max-width: 1200px;
+  /**padding-left: 20px;
+    padding-right: 20px;**/
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*This is used to remove the 20px padding set by .uk-margin{padding-top: 20px;} This was made specifically for the slider on the homepage. */
+.custom-negative-margin-top-20px {
+  margin-top: -20px !important;
+}

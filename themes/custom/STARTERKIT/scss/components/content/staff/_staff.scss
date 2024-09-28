@@ -1,0 +1,32 @@
+/** Staff View **/
+
+.staff-view-media {
+  margin: 0 0 30px 0;
+}
+
+.staff-view-title a {
+  font-size: 1.125rem;
+}
+
+.staff-view-designation p {
+  font-size: 1rem;
+}
+
+/** Staff Page**/
+
+h4.staff-subtitle {
+  color: $black;
+  border-top: 1px solid $black;
+  border-bottom: 1px solid $black;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  font-size: 1.125rem;
+}
+
+h3.staff-name,
+h3.staff-name a,
+h3.staff-name a:hover {
+  color: $blue-50;
+  font-size: 1.375rem;
+}

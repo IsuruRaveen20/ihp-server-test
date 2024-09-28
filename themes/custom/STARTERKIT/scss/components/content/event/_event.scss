@@ -1,0 +1,42 @@
+/** Events Landing Page**/
+
+#events-header {
+  display: flex;
+  width: 100%;
+  //background: url(/sites/default/files/slider_list/mainimgslider_2.jpg);
+  margin-top: 0px;
+  background-size: cover;
+  height: 350px !important;
+  background-position: center;
+}
+
+#events-title {
+  background: $yellow-50;
+  position: absolute;
+  padding: 0 2%;
+  margin-top: 18%;
+  font-size: 2.5rem;
+  color: $white;
+  font-family: 'Montserrat' !important;
+}
+
+.events-view-col {
+  border-bottom: 2px solid;
+  padding: 1% 0px;
+}
+
+.events-view-title a {
+  color: $light-black;
+  font-size: 1.5rem ;
+  font-weight: bold;
+}
+
+.events-view-date {
+  margin-bottom: 20px;
+}
+
+.events-view-date time {
+  color: $ash;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}

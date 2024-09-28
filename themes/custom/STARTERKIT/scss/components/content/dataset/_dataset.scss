@@ -1,0 +1,40 @@
+/**Datasets Page**/
+
+#datasets-header {
+  display: flex;
+  width: 100%;
+  background: url(/sites/default/files/inline-images/research-area_header.jpg);
+  margin-top: 0px;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+}
+
+#datasets-title {
+  background: #043f21;
+  position: absolute;
+  padding: 0 2%;
+  margin-top: 15%;
+  font-size: 3.75rem;
+  color: #fff;
+  font-family: 'Montserrat' !important;
+  font-weight: 600;
+}
+
+#datasetsandstatisticsmenu .uk-active a{
+  color: #231F20;
+  font-family: "Montserrat-Bold" !important;
+}
+
+#datasetsandstatisticsmenu a{
+  color: #231F20;
+  font-family: "Montserrat" !important;
+}
+
+#datasetsandstatisticsmenu .uk-list>*>ul, #datasetsandstatisticsmenu .uk-list>:nth-child(n+2) {
+  margin-top: 5px;
+}
+
+.block-field-blocknodepagebody h2 a{
+  color: #231F20;
+}

@@ -1,0 +1,145 @@
+@import "../colors";
+html {
+  font-family: "GTAmerica" !important;
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  color: #231F20;
+  font-size: 1rem;
+}
+
+/* Removes horizontal scroll-bar */
+body {
+  overflow-x: hidden;
+}
+
+/*---------------REMOVES WHITE SPACE FORCEFULLY HIDING OVERFLOW CONTENT------use carefully----------------*/
+
+:root {
+  overflow-x: hidden;
+}
+
+div#home-ihp {
+  /*width: calc(100vw - 10px);*/
+  /*margin-left: calc(-50vw + 50% + 0px);*/
+  background-color: #231f20;
+  padding-top: 2%;
+  padding-bottom: 2%;
+}
+
+div#home-ihp,
+div#views-block__home-highlights-block-1,
+#home-discoverourresearch,
+#views-block__home-discoverourresearch-block-1,
+div#home-ihp {
+  width: calc(100vw);
+  margin-left: calc(-50vw + 50% + 25px);
+  padding-right: 0;
+}
+
+div#home-ihp h1 {
+  color: $white;
+  font-weight: bold;
+  padding: 20px 0px;
+}
+
+div#home-ihp p {
+  color: $white;
+  font-weight: normal;
+}
+
+a.more-text {
+  color: $off-white-250;
+  font-weight: 900;
+}
+
+h2 a div {
+  font-size: 1rem;
+}
+
+a{
+  color:$blue-50;
+}
+
+div#home-services {
+  padding-top: 5%;
+}
+
+/* The background of the site logo at the top on the frontpage. */
+.front p.logo-back {
+  background: $ash-50;
+}
+
+.unslick .slick__slide,
+.slick-initialized .slick__slide {
+  padding: 20px 20px;
+  display: inline-block;
+}
+
+.slick__arrow {
+  top: 30% !important;
+  bottom: auto;
+  height: 2px !important;
+  left: 0;
+  margin-top: -1px;
+  pointer-events: none;
+  position: absolute;
+  transform: translateY(-50%) !important;
+  width: 100% !important;
+  z-index: 2;
+}
+
+.slick-prev::before {
+  content: url('/sites/default/files/inline-images/arrow_left-02.png');
+}
+
+.slick-next::before {
+  content: url('/sites/default/files/inline-images/arrow_right-01.png');
+}
+
+li {
+  padding: 5px;
+}
+
+#page {
+  padding: 40px 40px;
+}
+
+.front-page {
+  margin-top: 0px !important;
+  padding-top: 0px !important;
+}
+
+.inner-page {
+  /**margin-top: 80px !important;**/
+}
+
+.login-page-title {
+  width: 70%;
+  text-align: center;
+  margin: 0 auto;
+  color: $black;
+  border-top: 1px solid $black;
+  border-bottom: 1px solid $black;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  margin-bottom: 40px;
+}
+
+.jssorb132 .i .b {
+  fill: #ebebec;
+  stroke: #ebebec;
+  stroke-width: 2400;
+  fill-opacity: 0.8;
+  stroke-opacity: 1;
+}
+
+div#edit-actions--3 {
+  display: block;
+  clear: both;
+}
+
+.right-align {
+  text-align: right;
+}
