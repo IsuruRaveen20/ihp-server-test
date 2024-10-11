@@ -1,0 +1,29 @@
+uuid: 89d32766-a397-4c5d-9a7c-904e41700c18
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.refine_by_tags
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: refinebytags
+theme: STARTERKIT
+region: sidebar_second
+weight: -19
+provider: null
+plugin: 'facet_block:refine_by_tags'
+settings:
+  id: 'facet_block:refine_by_tags'
+  label: 'Refine by Tags'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: refinebytags
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search

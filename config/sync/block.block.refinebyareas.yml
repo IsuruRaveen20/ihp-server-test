@@ -1,0 +1,29 @@
+uuid: ad1d09bc-f427-4a5b-bb0b-1a296174dbae
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.refine_by_areas
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: refinebyareas
+theme: STARTERKIT
+region: sidebar_second
+weight: -20
+provider: null
+plugin: 'facet_block:refine_by_areas'
+settings:
+  id: 'facet_block:refine_by_areas'
+  label: 'Refine by Areas'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: refinebyareas
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search

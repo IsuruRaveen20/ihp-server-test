@@ -11,7 +11,7 @@ dependencies:
 id: mainnavigation
 theme: STARTERKIT
 region: content
-weight: -22
+weight: -11
 provider: null
 plugin: 'system_menu_block:main'
 settings:
