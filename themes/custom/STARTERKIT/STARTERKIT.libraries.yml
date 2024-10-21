@@ -14,4 +14,3 @@ global-style:
     js/uikit.min.js: {}
     js/uikit-icons.min.js: {}
     js/custom.js: {}
-    js/year-picker.js: {}
