@@ -1,0 +1,90 @@
+.presentation-view-category {
+  float: left;
+}
+
+.presentation-view-category:after {
+  content: "|";
+  margin: 0 10px !important;
+}
+
+.presentation-view-category a {
+  color: #666 !important;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.presentation-view-date time {
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.presentation-view-title {
+  color: $blue-50;
+  font-weight: 600;
+  font-size: 1.875rem;
+  font-family: "Domine-Regular" !important;
+  display: block;
+}
+
+.presentation-view-meeting {
+  font-size: 1.125rem;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.presentation-view-authors:before {
+  content: "Presented By: ";
+  font-weight: 600;
+}
+
+.presentation-view-authors a {
+  font-weight: 600;
+}
+
+.presentation-view-pdf {
+  margin: 20px 0;
+}
+
+.presentation-view-pdf:before {
+  content: url('/sites/default/files/inline-images/down-pdf-icon.PNG');
+  vertical-align: middle;
+  margin: 0 1% 0 0;
+}
+
+.views-field-field-presentation-file {
+  margin-top: 20px;
+}
+
+.presentation-view-city:before {
+  content: "Location: ";
+  font-weight: 600;
+}
+
+.presentation-view-city {
+  float: left;
+}
+
+.presentation-view-country:before {
+  content: ", ";
+}
+
+.presentation-view-projects:before {
+  content: "Related Project(s): ";
+  font-weight: 600;
+}
+
+.presentation-view-topics {
+  margin: 20px 0;
+}
+
+.presentation-view-topics a {
+  color: $black !important;
+  background-color: $off-white-100;
+  font-size: initial;
+  text-transform: capitalize;
+  padding: 0 3%;
+  float: left;
+  text-align: center;
+  margin: 2px;
+  border-radius: 5px;
+}

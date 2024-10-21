@@ -1,0 +1,10 @@
+.services-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.services-card.uk-card-body>:last-child {
+  bottom: 3%;
+  position: absolute;
+}

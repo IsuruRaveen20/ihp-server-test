@@ -1,0 +1,126 @@
+/** Article Single Content Page**/
+
+.block-field-blocknodearticlefield-file h2,
+.block-field-blocknodearticlefield-related-materials h2,
+.block-field-blocknodearticlefield-related-links h2,
+.block-field-blocknodearticlefield-press-release h2,
+.block-field-blocknodearticlefield-tags h2 {
+  background: $light-black;
+  padding-left: 5%;
+  color: $white;
+  font-size: 1rem;
+  font-weight: normal;
+  padding-top: 1%;
+  padding-bottom: 1%;
+}
+
+.block-field-blocknodearticlefield-related-links div div,
+.block-field-blocknodearticlefield-press-release div div {
+  padding-left: 5%;
+}
+
+.block-field-blocknodearticlefield-related-links div div a,
+.block-field-blocknodearticlefield-press-release div div a {
+  font-size: 1.25rem;
+}
+
+.block-field-blocknodearticlefield-category {
+  float: left;
+}
+
+.block-field-blocknodearticlefield-category div a {
+  color: $ash;
+  font-size: 1.25rem !important;
+}
+
+.block-field-blocknodearticlefield-category div a:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.block-field-blocknodearticlefield-date {
+  float: left;
+}
+
+.block-field-blocknodearticlefield-date div time {
+  color: $ash;
+  font-size: 1.25rem !important;
+}
+
+.block-field-blocknodearticletitle {
+  padding-bottom: 20px;
+  clear: both;
+}
+
+.block-field-blocknodearticletitle span {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: $blue-50;
+  line-height: 1.2;
+  font-family: "Montserrat" !important;
+  display: block;
+  clear: both;
+}
+
+.block-field-blocknodearticlefield-subtitle div {
+  font-size: 1.6669rem;
+  font-weight: 400;
+  color: $red;
+  line-height: 1.2;
+  font-family: "Montserrat" !important;
+  display: block;
+  clear: both;
+}
+
+.block-field-blocknodearticlefield-tags {
+  clear: both;
+  display: block;
+}
+
+.block-field-blocknodearticlefield-tags ul {
+  clear: both;
+  display: block;
+  margin-left: 0%;
+}
+
+.block-field-blocknodearticlefield-tags ul li {
+  display: inline-block;
+}
+
+.block-field-blocknodearticlefield-tags ul li:first-child {
+  display: none;
+}
+
+.block-field-blocknodearticlefield-tags ul li a {
+  color: $light-black !important;
+  font-family: "GTAmerica" !important;
+  font-size: 1rem !important;
+  text-transform: none !important;
+  display: inline-block !important;
+}
+
+.block-field-blocknodearticlecreated span {
+  border-top: 3px solid $black;
+  width: fit-content;
+}
+/** news page**/
+
+.block-field-blocknodearticlefield-taxonomy-term {
+  float: left;
+}
+
+.block-field-blocknodearticlefield-taxonomy-term div a {
+  color: $ash;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.block-field-blocknodearticlefield-taxonomy-term div a:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.block-field-blocknodearticlefield-date div time {
+  color: $ash;
+  font-size: 1.25rem !important;
+}

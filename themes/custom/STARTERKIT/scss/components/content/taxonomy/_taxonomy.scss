@@ -1,0 +1,41 @@
+/** Taxonomy Landing Page**/
+
+.taxonomy-view-col {
+  border-bottom: 2px solid;
+  padding: 1% 0px;
+}
+
+.taxonomy-view-title {
+  display: block;
+}
+
+.taxonomy-view-title a {
+  color: $light-black;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.taxonomy-view-date {
+  margin-bottom: 20px;
+}
+
+.taxonomy-view-date time {
+  color: $ash;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.taxonomy-view-category a {
+  color: $ash;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.taxonomy-view-category a:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.taxonomy-view-category {
+  float: left;
+}

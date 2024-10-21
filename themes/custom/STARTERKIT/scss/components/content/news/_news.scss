@@ -1,0 +1,83 @@
+/** News Landing Page**/
+
+
+
+.recent-news-view-row {
+  padding: 5% 0;
+  border-bottom: 2px solid #666;
+}
+
+#news-header {
+  display: flex;
+  width: 100%;
+  background: url(/sites/default/files/slider_list/mainimgslider_2.jpg);
+  margin-top: 0px;
+  background-size: cover;
+  height: 350px !important;
+  background-position: center;
+}
+
+#news-title {
+  background: $blue-50;
+  position: absolute;
+  padding: 0 2%;
+  margin-top: 20%;
+  font-size: 2.5rem;
+  color: $white;
+  font-family: 'Montserrat' !important;
+  font-weight: 600;
+}
+
+.latest-news-view-row .views-field-title {
+  margin-bottom: 15px;
+}
+
+.latest-news-view-col {
+  border-bottom: 2px solid;
+  padding: 1% 0;
+}
+
+.latest-news-view-title a {
+  color: #231F20 !important;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.latest-news-view-date {
+  margin-bottom: 20px;
+}
+
+.latest-news-view-date time {
+  color: #666;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.latest-news-view-category {
+  float: left;
+}
+
+.latest-news-view-category:after {
+  content: "|";
+  margin: 0 10px !important;
+}
+
+.latest-news-view-category a {
+  color: #666 !important;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.recent-news-view-title span a {
+  font-size: 1rem;
+}
+
+.recent-news-view-row {
+  padding: 5% 0;
+  border-bottom: 2px solid #666;
+}
+
+#views-block__recent-news-block-news h2 {
+  font-size: 1.375rem;
+}
+

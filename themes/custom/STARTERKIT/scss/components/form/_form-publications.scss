@@ -1,0 +1,36 @@
+.views-exposed-form-publications-search-sidebar-block-1 div {
+  display: none;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible li a,
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible li a,
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible li a {
+  background: #fff;
+  color: #999;
+  font-size: 0.875rem;
+  font-weight: 400;
+  padding: 2%;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible,
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible,
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible {
+  width: 100%;
+  float: left;
+  background: #fff;
+  margin-bottom: 20px;
+  border: 1px solid #666;
+  margin-right: 0%;
+  margin-left: 0%;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible .uk-select,
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible .uk-select,
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible .uk-select {
+  border: 1px solid #e5e5e5 !important;
+  border-top: 1px solid #666 !important;
+}
+
+.block-views-exposed-filter-blockpublications-search-rhs-page-1 .fieldset-wrapper{
+  max-height: 50px;
+}

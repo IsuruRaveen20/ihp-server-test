@@ -1,0 +1,152 @@
+/* CSS for positioning main navigation and site branding */
+.front #custombranding {
+  display: none;
+  /**padding: 0px;
+    position: absolute;
+    left: 0;
+    top: 20%;
+    z-index: -1;**/
+  /*This is used so that the hamburger menu will be accessible on mobile. Otherwise the div box of the site branding will cover the menu link on smaller screens, making it impossible to click.*/
+}
+
+/* Main menu links (About us, Our Publications, etc.)
+CHANGED 2nd AUG */
+.front #STARTERKIT-main-menu {
+  /**position: absolute;**/
+  width: 100%;
+  /**background: #58595B;**/
+  background: $blue-100;
+  padding-top: 0px;
+  /* To try and leave no gap b/w this and useraccountmenu */
+}
+
+/* CHANGED 2nd AUG */
+.front #STARTERKIT-main-menu>ul {
+  float: right;
+  position: relative;
+  /**right: 100px;**/
+}
+
+/* Previous block seems to be deleted or in different region. Placing new block gives the following as ID. This CSS is for "Login, Register, etc." links at the top. */
+.front #useraccountmenu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  /**height: 7%;**/
+  background-color: $light-black;
+  padding: 20px 0;
+  z-index: 9999;
+  /*padding-bottom: 30px; To try and leave no gap b/w this and STARTERKIT-main-menu */
+}
+
+/* For individual items of "Login, Register etc." links. To try and make them seem centered vertically within the black background. Default value set for min-height is 80px. */
+.front #useraccountmenu>ul>li>a {
+  min-height: 70px;
+  font-weight: 600;
+}
+
+/* The background color for the navbar on inner pages */
+.inner {
+  background-color: $light-black  !important;
+  /* CHANGED 1st AUG */
+  padding: 60px;
+  margin-bottom: 35px;
+  /**padding: 10% 0% 10% 75%;**/
+}
+
+/* CSS for styling "Login, Register, etc." links on inner pages. */
+.inner #useraccountmenu {
+  position: absolute;
+  /* CHANGED 1st AUG */
+  right: 0;
+}
+
+/* ADDED 1st AUG */
+.inner #useraccountmenu>ul>li>a {
+  color: $white;
+}
+
+.inner .uk-navbar-nav>li>a,
+.inner .uk-navbar-nav>li>span {
+  color: white;
+  /* CHANGED 1st AUG */
+}
+
+.inner #custombranding {
+  position: absolute;
+  left: 0;
+  z-index: -1;
+  padding: 0;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+
+/* CHANGED 1st AUG */
+.inner #STARTERKIT-main-menu {
+  /**background: #58595B;**/
+  background: $blue-100;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  width: 100%;
+}
+
+/* ADDED 1st AUG */
+.inner #STARTERKIT-main-menu>ul {
+  float: right;
+  /**right: 8%;**/
+  position: relative;
+}
+
+/* CSS for text in navbar */
+.navbar-text-large {}
+
+.navbar-text-small {
+  width: 40%;
+}
+
+/* Is visible on frontpage, but should not be on inner pages. */
+.navbar-text {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: $light-red-100;
+  padding: 2%;
+  color: $white !important;
+  width: 22%;
+  margin: 5%;
+  line-height: 1.2;
+  z-index: 99999;
+}
+
+.navbar-text p {
+  font-size: 1.0rem !important;
+}
+
+/* ADDED 1st AUG */
+.uk-navbar-dropdown-nav {
+  font-family: "Montserrat", sans-serif;
+}
+
+#STARTERKIT-account-menu .uk-navbar-nav {
+  float: right;
+}
+
+#STARTERKIT-account-menu .uk-navbar-nav>li>a {
+  min-height: 45px;
+}
+
+.uk-navbar-item,
+.uk-navbar-nav>li>span,
+.uk-navbar-nav>li>a,
+.uk-navbar-toggle {
+  min-height: 30px !important;
+}
+
+#page--navbar svg {
+  width: 44px;
+  color: #fff;
+  padding: 6px;
+  /**background: #ffffff85;**/
+}

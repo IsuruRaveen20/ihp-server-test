@@ -1,0 +1,37 @@
+/** Serach Page**/
+
+.form-search {
+  max-width: 90%;
+  background: #ffffff7d;
+  border: 5px solid #ffffffb5;
+  border-radius: 3px;
+}
+
+#searchform .js-form-item-keys .uk-form-controls, #views-exposed-form-publications-search-page-1 .js-form-item-keys .uk-form-controls,
+#views-exposed-form-publications-search-bar-page-1 .js-form-item-keys .uk-form-controls,
+#views-exposed-form-publications-search-sidebar-page-1 .js-form-item-keys .uk-form-controls,
+#views-exposed-form-publications-search-rhs-page-1 .js-form-item-keys .uk-form-controls,
+#views-exposed-form-publications-individual-page-search-sidebar-page-1 .js-form-item-keys .uk-form-controls{
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+#searchform .js-form-item-keys .uk-form-controls input, #views-exposed-form-publications-search-page-1 .js-form-item-keys .uk-form-controls input,
+#views-exposed-form-publications-search-bar-page-1 .js-form-item-keys .uk-form-controls input,
+#views-exposed-form-publications-search-sidebar-page-1 .js-form-item-keys .uk-form-controls input,
+#views-exposed-form-publications-search-rhs-page-1 .js-form-item-keys .uk-form-controls input,
+#views-exposed-form-publications-individual-page-search-sidebar-page-1 .js-form-item-keys .uk-form-controls input {
+  width: 100%;
+  padding-right: 30px; /* Adjust as needed */
+}
+
+.search-icon{
+  position: absolute;
+  right: 10px; /* Adjust as needed */
+  top: 50%;
+  transform: translateY(-50%);
+  /* pointer-events: none;  Prevent the icon from blocking clicks on the input */
+  color: #333; /* Adjust color as needed */
+  cursor: pointer;
+}

@@ -1,0 +1,135 @@
+@import "../../colors";
+/* CSS for discover research block */
+
+#views-block__home-discoverourresearch-block-1 h1,
+div#home-discoverourresearch h1 {
+  text-transform: uppercase;
+  color: $white;
+  font-weight: bold;
+  font-size: 2.0625rem;
+  padding: 20px 0px
+}
+
+.slide--0 .discover-research-view-title .field-content a {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  color: $light-red;
+  font-weight: bold;
+}
+
+.slide--1 .discover-research-view-title .field-content a {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  color: $light-blue;
+  font-weight: bold;
+}
+
+.slide--2 .discover-research-view-title .field-content a {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  color: $green-250;
+  font-weight: bold;
+}
+
+.slide--3 .discover-research-view-title .field-content a {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  color: $yellow;
+  font-weight: bold;
+}
+
+.slide--0 .discover-research-view-body .views-more-link {
+  color: $light-red-50;
+  font-size: 1rem;
+}
+
+.slide--1 .discover-research-view-body .views-more-link {
+  color: $light-blue-50;
+  font-size: 1rem;
+}
+
+.slide--2 .discover-research-view-body .views-more-link {
+  color: $green-250;
+  font-size: 1rem;
+}
+
+.slide--3 .discover-research-view-body .views-more-link {
+  color: $yellow;
+  font-size: 1rem;
+}
+
+.discover-research-text {
+  color: $white;
+  font-family: 'Montserrat' !important;
+  width: 82%;
+  margin: auto;
+}
+
+.discover-research-view-body .field-content p {
+  font-size: 1rem;
+  color: $white;
+}
+
+.discover-research-view-image {
+  border: 2px solid $white;
+}
+
+.discover-research-view-body .views-more-link {
+  display: block;
+  margin-top: 2%;
+}
+
+.slide--0 .discover-research-view-body .views-more-link::before {
+  content: url('/sites/default/files/inline-images/arrow_round-red-01.png');
+  vertical-align: middle;
+  display: inline-block;
+}
+
+.slide--1 .discover-research-view-body .views-more-link::before {
+  content: url('/sites/default/files/inline-images/arrow_round-blue-01.png');
+  vertical-align: middle;
+  display: inline-block;
+}
+
+.slide--2 .discover-research-view-body .views-more-link::before {
+  content: url('/sites/default/files/inline-images/arrow_round-green-01.png');
+  vertical-align: middle;
+  display: inline-block;
+}
+
+.slide--3 .discover-research-view-body .views-more-link::before {
+  content: url('/sites/default/files/inline-images/arrow_round-orange-01.png');
+  vertical-align: middle;
+  display: inline-block;
+}
+
+
+#home-discoverourresearch {
+  background-color: $blue-300;
+  padding-top: 4%;
+  padding-bottom: 0.5%;
+}
+
+#views-block__home-discoverourresearch-block-1 {
+
+  background-color: $blue-300;
+  padding-bottom: 2%;
+  margin-top: -2%;
+}
+
+.block-views-blockdiscover-our-research-block-1 h1,
+#home-discoverourresearch h1 {
+  margin: auto;
+  width: 82%;
+}
+
+#views-block__home-discoverourresearch-block-1 .uk-margin {
+  margin: auto;
+  width: 85%;
+}
+
+.discover-research-view-title {
+  margin: 0 !important;
+  width: 85%;
+  min-height: 120px;
+}

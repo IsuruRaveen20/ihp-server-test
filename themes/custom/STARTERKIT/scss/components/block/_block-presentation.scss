@@ -1,0 +1,432 @@
+@import "../../colors";
+/** Presentations single post **/
+
+.block-field-blocknodepresentationstitle span{
+  font-size: 2rem;
+  color: #0079c1;
+  line-height: 1.2;
+  font-family: "Montserrat-Bold" !important;
+  display: block;
+  clear: both;
+}
+
+.block-field-blocknodepresentationsfield-subtitle div {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #231F20;
+  line-height: 1.2;
+  font-family: "Montserrat" !important;
+  display: block;
+  clear: both;
+}
+
+#presentation-layout-section-1 .block-inline-blockbasic {
+  float: left;
+  margin: 0 !important;
+}
+
+#presentation-layout-section-1 .block-inline-blockbasic p {
+  color: $ash;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+#presentation-layout-section-1 .block-inline-blockbasic p:after {
+  content: "|";
+  margin: 0 10px;
+}
+
+.block-field-blocknodepresentationsfield-date div {
+  color: #666;
+  font-size: 1.0rem !important;
+  text-transform: uppercase;
+}
+
+#presentation-layout-section-1 .block-social-sharing-block{
+  clear: both;
+  float: left;
+}
+
+.presentation-content .block-social-sharing-block{
+  clear: both;
+  float: left;
+  margin-top: 5%;
+}
+
+.presentation-content .layout__region--second, .presentation-content .layout__region--first {
+  border: 0px !important;
+}
+
+#presentation-content-rhs .block-block-content{
+  background-color: $light-ash ;
+  width: 100%;
+  display: inline-block;
+}
+
+.block-field-blocknodepresentationsfield-file .file--application-pdf:before, .block-field-blocknodepresentationsfield-file .file--x-office-spreadsheet:before{
+  padding-left: 0%;
+}
+
+.presentation-content-header {
+  background-color: $off-white;
+  padding: 2% 2% 2% 2% !important;
+  margin-right: 2%;
+  flex: 0 1 63% !important;
+  border: 0px !important;
+}
+
+.block-field-blocknodepresentationsfield-publications {
+  border: 1px solid $off-white-150;
+  border-top: 3px solid $light-black;
+}
+
+.block-field-blocknodepresentationsfield-publications h2 {
+  padding-left: 5%;
+  color: $light-black;
+  font-size: 1rem;
+  font-weight: normal;
+  padding-top: 0%;
+  padding-bottom: 4%;
+  border-bottom: 1px solid $off-white-150;
+  margin-top: 1em;
+}
+
+.block-field-blocknodepresentationsfield-publications .uk-margin {
+  padding-left: 5%;
+}
+
+.block-field-blocknodepresentationsfield-publications a{
+  font-size: 0.875rem;
+}
+
+
+.block-field-blocknodepresentationsfield-tags {
+  border: 1px solid $off-white-150;
+  border-top: 3px solid $light-black;
+}
+
+.block-field-blocknodepresentationsfield-tags h3 {
+  padding-left: 5%;
+  color: $light-black;
+  font-size: 1rem;
+  font-weight: normal;
+  padding-top: 0%;
+  padding-bottom: 4%;
+  border-bottom: 1px solid $off-white-150;
+  margin-top: 1em;
+}
+
+.block-field-blocknodepresentationsfield-tags ul {
+  padding-left: 5%;
+}
+
+.block-field-blocknodepresentationsfield-tags ul li:first-child {
+  display: none;
+}
+
+.block-field-blocknodepresentationsfield-tags ul li {
+  display: inline-block;
+}
+
+.block-field-blocknodepresentationsfield-tags ul li a{
+  color: #231F20 !important;
+  font-family: "GTAmerica" !important;
+  font-size: 1rem !important;
+  text-transform: none !important;
+  display: inline-block !important;
+}
+
+.block-field-blocknodepresentationsfield-tags ul li:not(:last-child):after {
+  /**content: ", ";**/
+}
+
+.presentation-content .block-inline-blockbasic {
+  border-bottom: 3px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+}
+
+.presentation-content .block-inline-blockbasic h3 {
+  color: $blue-50;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 0px;
+  border: 0px !important;
+}
+
+.block-field-blocknodepresentationsfield-authors {
+  border-bottom: 1px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+}
+
+.block-field-blocknodepresentationsfield-authors div div:first-child {
+  float: left;
+  display: inline-block;
+  width: 30%;
+}
+
+.block-field-blocknodepresentationsfield-authors div div {
+  display: table;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.block-field-blocknodepresentationsfield-authors .uk-margin:first-child {
+  float: left;
+  display: inline-block;
+  width: auto !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-authors .uk-margin {
+  margin-top: 0px !important;
+  margin-bottom: 5px !important;
+  display: inline-flex !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-topics {
+  border-bottom: 1px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+  display: table;
+}
+
+.block-field-blocknodepresentationsfield-topics div div:first-child {
+  float: left;
+  display: inline-block;
+  width: 30%;
+}
+
+.block-field-blocknodepresentationsfield-topics div div {
+  display: table;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.block-field-blocknodepresentationsfield-topics .uk-margin:first-child {
+  float: left;
+  display: inline-block;
+  width: auto !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-topics .uk-margin {
+  margin-top: 0px !important;
+  margin-bottom: 5px !important;
+  display: inline-flex !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-topics div .uk-margin:after {
+  /**content: ",";
+  color: #0079c1;
+  margin-right: 5px;**/
+}
+
+.block-field-blocknodepresentationsfield-topics div .uk-margin:last-child:after {
+  content: "";
+}
+
+.block-field-blocknodepresentationsfield-areas {
+  border-bottom: 1px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+}
+
+.block-field-blocknodepresentationsfield-areas div div:first-child {
+  float: left;
+  display: inline-block;
+  width: 30%;
+}
+
+.block-field-blocknodepresentationsfield-areas div div {
+  display: table;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.block-field-blocknodepresentationsfield-areas .uk-margin:first-child {
+  float: left;
+  display: inline-block;
+  width: auto !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-areas .uk-margin {
+  margin-top: 0px !important;
+  margin-bottom: 5px !important;
+  display: inline-flex !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-areas div .uk-margin:after {
+  /**content: ",";
+  color: #0079c1;
+  margin-right: 5px;**/
+}
+
+.block-field-blocknodepresentationsfield-areas div .uk-margin:last-child:after {
+  content: "";
+}
+
+.block-field-blocknodepresentationsfield-series {
+  border-bottom: 1px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+  display: table;
+}
+
+.block-field-blocknodepresentationsfield-series div div:first-child {
+  float: left;
+  display: inline-block;
+  width: 30%;
+}
+
+.block-field-blocknodepresentationsfield-series div div {
+  display: table;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.block-field-blocknodepresentationsfield-series .uk-margin:first-child {
+  float: left;
+  display: inline-block;
+  width: auto !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-series .uk-margin {
+  margin-top: 0px !important;
+  margin-bottom: 5px !important;
+  display: inline-flex !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-series div .uk-margin:after {
+  /**content: ",";
+  color: #0079c1;
+  margin-right: 5px;**/
+}
+
+.block-field-blocknodepresentationsfield-series div .uk-margin:last-child:after {
+  content: "";
+}
+
+.block-field-blocknodepresentationsfield-types {
+  border-bottom: 1px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+  display: table;
+}
+
+.block-field-blocknodepresentationsfield-types div div:first-child {
+  float: left;
+  display: inline-block;
+  width: 30%;
+}
+
+.block-field-blocknodepresentationsfield-types div div {
+  display: table;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.block-field-blocknodepresentationsfield-types .uk-margin:first-child {
+  float: left;
+  display: inline-block;
+  width: auto !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-types .uk-margin {
+  margin-top: 0px !important;
+  margin-bottom: 5px !important;
+  display: inline-flex !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-types div .uk-margin:after {
+  /**content: ",";
+  color: #0079c1;
+  margin-right: 5px;**/
+}
+
+.block-field-blocknodepresentationsfield-types div .uk-margin:last-child:after {
+  content: "";
+}
+
+.block-field-blocknodepresentationfield-category {
+  float: left;
+}
+
+.block-field-blocknodepresentationfield-category div div a {
+  color: #666 !important;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.block-field-blocknodepresentationfield-category div div a:after {
+  content: "|";
+  margin: 0 10px !important;
+}
+
+.block-field-blocknodepresentationsfield-category {
+  border-bottom: 1px solid $off-white-150;
+  margin-bottom: 10px !important;
+  width: 95%;
+  display: table;
+}
+
+.block-field-blocknodepresentationsfield-category div div:first-child {
+  float: left;
+  display: inline-block;
+  width: 30%;
+}
+
+.block-field-blocknodepresentationsfield-category div div {
+  display: table;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.block-field-blocknodepresentationsfield-category .uk-margin:first-child {
+  float: left;
+  display: inline-block;
+  width: auto !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-category .uk-margin {
+  margin-top: 0px !important;
+  margin-bottom: 5px !important;
+  display: inline-flex !important;
+  margin-right: 15px;
+}
+
+.block-field-blocknodepresentationsfield-category div .uk-margin:after {
+  /**content: ",";
+  color: #0079c1;
+  margin-right: 5px;**/
+}
+
+.block-field-blocknodepresentationsfield-category div .uk-margin:last-child:after {
+  content: "";
+}
+
+.block-field-blocknodepresentationtitle span {
+  font-size: 3rem;
+  font-weight: 600;
+  color: $black;
+  line-height: 1.2;
+  font-family: "Domine-Regular" !important;
+  display: block;
+  clear: both;
+}
+
+.block-field-blocknodepresentationfield-authors:before {
+  content: "Presented By ";
+  font-weight: 600;
+}
+

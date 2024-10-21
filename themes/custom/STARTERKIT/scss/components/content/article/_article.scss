@@ -1,0 +1,29 @@
+/** News Single Post Page **/
+
+#article-header {
+  display: flex;
+  width: 100%;
+  background: url(/sites/default/files/slider_list/mainimgslider_2.jpg);
+  margin-top: 0px;
+  background-size: cover;
+  height: 350px !important;
+  background-position: center;
+}
+
+#article-title {
+  background: $yellow-50;
+  position: absolute;
+  padding: 0 2%;
+  margin-top: 18%;
+  font-size: 2.5rem;
+  color: $white;
+  font-family: 'Montserrat' !important;
+}
+
+.uk-article-title span {
+  font-family: "Montserrat-Bold" !important;
+}
+
+article.align-center div:nth-child(2) {
+  display: none;
+}

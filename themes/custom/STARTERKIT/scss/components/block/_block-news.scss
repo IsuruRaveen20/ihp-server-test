@@ -1,0 +1,71 @@
+@import "../../colors";
+/* CSS for news block */
+
+.news-view-main-title,
+.block-views-blockhome-news-block-1 h1 {
+  text-transform: uppercase;
+  color: $blue-50;
+  font-weight: bold;
+  font-size: 2.0625rem;
+  border: 0px;
+  margin-left: 50% !important;
+}
+
+div#views-block__home-news-block-1 {
+  padding-top: 4%;
+  padding-bottom: 2%;
+}
+
+.block-views-blockhome-news-block-1 h1 {
+  /*width: 82%;*/
+}
+
+#views-block__news-block-1 .uk-margin {
+  margin: auto;
+  width: 85%;
+}
+
+.news-view-title .field-content a {
+  font-size: 1.4rem;
+  color: #231f20;
+  font-family: "GTAmerica" !important;
+  font-weight: 900;
+}
+
+.news-view-body .field-content p {
+  font-size: 1rem;
+  color: $light-black;
+  font-family: "GTAmerica" !important;
+}
+
+.news-view-authored-on time {
+  font-size: 1rem;
+  color: $light-black;
+  font-family: "GTAmerica" !important;
+}
+
+.news-view-image {
+  width: 45%;
+  float: left;
+  margin-right: 5%;
+}
+
+.news-view-image img {
+  margin: 0 auto;
+  width: 100%;
+}
+
+.news-view-body .views-more-link {
+  display: block;
+  margin-top: 2%;
+  font-size: 1rem;
+  color: $ash-100;
+  font-family: "GTAmerica" !important;
+}
+
+.news-view-body .views-more-link::before {
+  content: url('/sites/default/files/inline-images/arrow-right-gray-circle.png');
+  vertical-align: middle;
+  display: inline-block;
+}
+

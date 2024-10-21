@@ -1,0 +1,157 @@
+// Variables for colors
+$navbar-background-color: #231f20;
+$navbar-link-color: #fff;
+$navbar-hover-color: #0079c1;
+$input-border-color: #666;
+$logo-background-color: #ffffffa3;
+$user-account-hover-color: #58595B;
+$navbar-active-color: black;
+
+.uk-heading-line,
+header h1 {
+  color: $blue-50;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+.uk-heading-line-white {
+  color: $white;
+  border-top: 1px solid $white;
+  border-bottom: 1px solid $white;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  text-align: center;
+}
+
+.uk-heading-line-blue,
+.uk-article-title {
+  color: $blue-50;
+  font-weight: 600;
+  text-transform: uppercase;
+  clear: both;
+}
+
+.uk-navbar-container:not(.uk-navbar-transparent) {
+  background-color: #231f20 !important;
+  z-index: 1;
+  display: block;
+  padding-top: 60px;
+}
+
+/* Colors of navbar links (Home, About us, etc.) */
+.uk-navbar-nav>li>a,
+.uk-navbar-nav>li>span {
+  color: #fff;
+  font-size: 0.8331rem;
+  font-family: "Montserrat", sans-serif;
+  text-transform: uppercase;
+  transition: .1s ease-in-out;
+  transition-property: color, background-color;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 80px;
+  padding: 0 15px;
+  text-decoration: none;
+}
+
+.uk-navbar-nav>li:hover>a,
+.uk-navbar-nav>li>a.uk-open,
+.uk-navbar-nav>li>a:focus,
+.uk-navbar-nav>li:hover>span,
+.uk-navbar-nav>li>span.uk-open,
+.uk-navbar-nav>li>span:focus {
+  color: #fff !important;
+}
+
+.uk-navbar-dropdown-nav>li>a:focus,
+.uk-navbar-dropdown-nav>li>a:hover {
+  color: #0079c1;
+}
+
+.uk-navbar-dropdown {
+  width: 300px !important;
+}
+
+.uk-nav>li>a {
+  padding: 0px 0px !important;
+}
+
+.uk-input, .uk-select, .uk-textarea{
+  border: 1px solid #666 !important;
+}
+.front-logo {
+  z-index: 100000;
+  position: absolute;
+  background: #ffffffa3;
+  margin-top: 2%;
+  padding: 1% 2%;
+  width: 300px;
+}
+
+.logo-right-mobile {
+  width: 50%;
+  margin: -3em 0 0em 0em !important;
+}
+
+#STARTERKIT-main-menu .uk-navbar-nav>li>a:hover,
+#STARTERKIT-main-menu .uk-navbar-nav>li>span:hover {
+  color: #0079c1 !important;
+  font-weight: bold;
+}
+
+#useraccountmenu .uk-navbar-nav {
+  float: right;
+}
+
+#useraccountmenu .uk-navbar-nav>li>a:hover,
+#useraccountmenu .uk-navbar-nav>li>span:hover {
+  color: #58595B !important;
+}
+
+/* Colours of navbar links (Home, About us, etc.) when active */
+.uk-navbar-nav>li .uk-active>a {
+  /*color: #2f933c; -- Previous color */
+  color: black;
+  /*New color*/
+}
+
+.header-breadcrumb {
+  background-color: #000;
+  padding: 0.01em 5.5em;
+}
+
+.header-breadcrumb .uk-breadcrumb {
+  padding: 0 2%;
+  list-style: none;
+  margin: 10px 0px;
+}
+
+.header-breadcrumb .uk-breadcrumb>li>a,
+.header-breadcrumb .uk-breadcrumb>li>span {
+  color: #fff;
+  font-size: 0.8331rem;
+  font-family: "Montserrat", sans-serif;
+  min-height: 30px !important;
+  text-transform: uppercase;
+}
+
+.uk-breadcrumb>li>a,
+.uk-breadcrumb>li>span {
+  font-size: 0.8331rem;
+  font-family: "Montserrat", sans-serif;
+  min-height: 30px !important;
+  text-transform: uppercase;
+}
+
+.uk-link-toggle:focus .uk-link,
+.uk-link-toggle:hover .uk-link,
+.uk-link:hover,
+a:hover {
+  text-decoration: none !important;
+}
+

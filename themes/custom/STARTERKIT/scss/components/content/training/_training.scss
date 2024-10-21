@@ -1,0 +1,68 @@
+/**Training Page**/
+
+#training-header {
+  display: flex;
+  width: 100%;
+  background: url(/sites/default/files/inline-images/research-area_header.jpg);
+  margin-top: 0px;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+}
+
+#training-title {
+  background: #043f21;
+  position: absolute;
+  padding: 0 2%;
+  margin-top: 15%;
+  font-size: 3.75rem;
+  color: #fff;
+  font-family: 'Montserrat' !important;
+  font-weight: 600;
+}
+
+#trainingmenu .uk-active a{
+  color: #231F20;
+  font-family: "Montserrat-Bold" !important;
+}
+
+#trainingmenu a{
+  color: #231F20;
+  font-family: "Montserrat" !important;
+}
+
+#trainingmenu .uk-list>*>ul, #trainingmenu .uk-list>:nth-child(n+2) {
+  margin-top: 5px;
+}
+
+.trainings-card{
+  padding-top: 24vh !important;
+}
+
+.trainings-button{
+  background-color: #ddd;
+  padding-top: 15px;
+  padding-left: 15px;
+}
+
+.trainings-button span{
+  margin-right: 15px;
+}
+
+.trainings-title {
+  padding: 0% 0% 0% 5%;
+}
+
+.trainings-title a {
+  margin: 0px;
+  color: #231F20;
+  font-size: 1.5rem;
+}
+
+.pgim-card, .completed-training-card {
+  padding-right: 0px;
+}
+
+.pgim-card, .internship-card, .nha-training-card, .completed-training-card {
+  margin-bottom: 40px;
+}

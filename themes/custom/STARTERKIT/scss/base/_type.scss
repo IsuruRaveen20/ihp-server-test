@@ -1,0 +1,156 @@
+//
+// Headings
+//
+
+/*
+ Todo @ Remove the font family from here
+*/
+h1 {
+  font-family: "Montserrat-ExtraBold" !important;
+  font-size: 2.3125rem;
+}
+
+h2 {
+  font-family: "Montserrat-Bold" !important;
+  font-size: 1.6875rem;
+}
+
+h3 {
+  font-family: "Montserrat-Bold" !important;
+  font-size: 1.25rem;
+}
+
+h4 {
+  font-family: "Montserrat-Bold" !important;
+  font-size: 1rem;
+}
+
+h5 {
+  font-family: "Montserrat-Bold" !important;
+  font-size: 0.875rem;
+}
+
+h6 {
+  font-family: "Montserrat-Bold" !important;
+  font-size: 0.625rem;
+}
+
+p {
+  font-family: "GTAmerica" !important;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+p1 {
+  font-family: "GTAmerica" !important;
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+p2 {
+  font-family: "GTAmerica" !important;
+  font-weight: 400;
+  font-size: 0.7rem;
+}
+
+.field-content p {
+  font-size: 1rem;
+  color: #231f20;
+  font-family: "GTAmerica" !important;
+}
+
+.additional-heading {
+  font-family: "Montserrat-Bold" !important;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.additional-heading:hover, .additional-heading:focus {
+  color: #333 !important;
+}
+
+.layout__region--first h1, .layout__region--first h2, .layout__region--first h3{
+  margin-top: 1.5em;
+}
+
+.banner-text {
+  background: $green-50;
+  padding: 3%;
+  font-size: 1.0625rem;
+  width: 50%;
+  margin: 5%;
+  line-height: 1.2;
+}
+
+.feature-text {
+  left: inherit;
+  right: inherit;
+  position: relative !important;
+}
+
+.gallery-text {
+  padding: 2%;
+  width: 20%;
+  margin-left: 10%;
+}
+.card-1-4-text {
+  background: $orange-50;
+}
+
+.card-2-4-text {
+  background: $green-150;
+}
+
+.card-3-4-text {
+  background: $blue-250;
+}
+
+.card-4-4-text {
+  background: $red-250;
+}
+
+.gallery-text h2,
+.gallery-heading a {
+  margin: 0px;
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.gallery-heading a:hover,
+.gallery-heading a:focus {
+  color: $black;
+}
+
+.feature-text-head h2,
+.feature-heading a {
+  margin: 0px;
+  color: $white;
+  font-size: 2.8vw;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.feature-heading a:hover,
+.feature-heading a:focus {
+  color: $white;
+}
+
+.feature-heading {
+  margin-bottom: 0px !important;
+}
+
+.feature-description {
+  font-size: 1rem;
+  color: #fff;
+  padding-bottom: 60px;
+  margin-bottom: 10px !important;
+}
+
+.project-reports-title a {
+  font-size: 1.5rem;
+}
+
+h2.blog-sub-title {
+  color: $blue-50;
+}

@@ -1,0 +1,87 @@
+
+/* For some reason, UIkit applied a color: red to all <em> tags. The following is to offset that. */
+em {
+  color: inherit;
+}
+
+//Adjust container width
+.uk-container {
+  max-width: 85%;
+}
+
+.layout--twocol-section {
+  margin-bottom: 1.5em;
+}
+
+/*** Layout Styles ***/
+
+.uk-first-column {
+  padding-right: 40px;
+}
+
+.layout--onecol .layout__region {
+  width: 100%;
+  margin-bottom: 2%;
+  clear: both;
+  display: inline-block;
+}
+
+.layout--twocol-section.layout--twocol-section--67-33>.layout__region--second {
+  flex: 0 1 30%;
+}
+
+.layout--twocol-section.layout--twocol-section--33-67>.layout__region--first {
+  flex: 0 1 30%;
+}
+
+.layout--twocol-section.layout--twocol-section--33-67>.layout__region--second,
+.layout--twocol-section.layout--twocol-section--67-33>.layout__region--first {
+  flex: 0 1 67%;
+  padding: 0 2% 0 0%;
+  border-right: 1px solid #231f20;
+}
+
+.field--name-field-featured, .field--name-field-key{
+  float: left !important;
+  margin-right: 20px !important;
+}
+
+.pager__item.is-active.uk-active {
+  padding-top: 10px;
+}
+
+
+span.fieldset-legend {
+  color: #231F20;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.js-form-type-checkbox {
+  margin: 0 !important;
+}
+
+.js-form-type-checkbox span{
+  color: #666;
+  font-size: 1rem;
+}
+
+.js-form-type-checkbox label{
+  padding-left: 0px;
+}
+
+fieldset.form-wrapper {
+  border: 1px solid #231f20 !important;
+  max-height: 200px !important;
+  overflow: auto !important;
+}
+
+.uk-button-default{
+  width:160px;
+}
+
+a.feed-icon {
+  display: none;
+}
+
