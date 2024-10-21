@@ -1,27 +1,27 @@
-uuid: c39e0654-f08b-4ba2-977e-79d18f318c70
+uuid: 0655a19e-e133-4d58-990e-c30d4bf45e7a
 langcode: en
-status: true
+status: false
 dependencies:
   config:
-    - facets.facet.publication_date
+    - facets.facet.areas
   module:
     - facets
     - system
   theme:
     - STARTERKIT
-id: publicationdate
+id: areas
 theme: STARTERKIT
 region: sidebar_second
-weight: 0
+weight: -24
 provider: null
-plugin: 'facet_block:publication_date'
+plugin: 'facet_block:areas'
 settings:
-  id: 'facet_block:publication_date'
-  label: 'Publication Date'
+  id: 'facet_block:areas'
+  label: 'Refine by Areas'
   label_display: visible
   provider: facets
   context_mapping: {  }
-  block_id: publicationdate
+  block_id: areas
 visibility:
   request_path:
     id: request_path

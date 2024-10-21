@@ -1,0 +1,29 @@
+uuid: d7afed4c-0497-4fe1-9a20-ea9f9c161715
+langcode: en
+status: false
+dependencies:
+  config:
+    - facets.facet.series
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: series
+theme: STARTERKIT
+region: sidebar_second
+weight: -22
+provider: null
+plugin: 'facet_block:series'
+settings:
+  id: 'facet_block:series'
+  label: 'Refine by Series'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: series
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search

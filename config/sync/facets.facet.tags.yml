@@ -1,4 +1,4 @@
-uuid: 90f6529a-50c0-4899-a41d-79305ac3ae62
+uuid: 17aa1def-18da-44db-85ce-b8fc1a2cb836
 langcode: en
 status: true
 dependencies:
@@ -7,15 +7,15 @@ dependencies:
     - views.view.our_publications_search
   module:
     - search_api
-id: publication_date
-name: 'Publication Date'
+id: tags
+name: Tags
 weight: 0
 min_count: 1
 missing: false
 missing_label: others
-url_alias: publication_date
+url_alias: tags
 facet_source_id: 'search_api:views_page__our_publications_search__page_1'
-field_identifier: field_date_1
+field_identifier: name_2
 query_operator: or
 hard_limit: 0
 exclude: false
@@ -27,22 +27,20 @@ hierarchy:
 expand_hierarchy: false
 enable_parent_when_child_gets_disabled: true
 widget:
-  type: range_dropdowns
+  type: checkbox
   config:
     show_numbers: true
-    prefix: ''
-    suffix: ''
-    label_lower: From
-    label_upper: To
-    min_type: search_result
-    min_value: !!float 0
-    max_type: search_result
-    max_value: !!float 10
-    step: !!float 1
+    soft_limit: 5
+    show_reset_link: false
+    reset_text: 'Show all'
+    hide_reset_when_no_selection: false
+    soft_limit_settings:
+      show_less_label: 'Show less'
+      show_more_label: 'Show more'
 empty_behavior:
   behavior: none
 only_visible_when_facet_source_is_visible: true
-show_only_one_result: true
+show_only_one_result: false
 show_title: false
 processor_configs:
   active_widget_order:
@@ -50,7 +48,13 @@ processor_configs:
     weights:
       sort: 20
     settings:
-      sort: ASC
+      sort: DESC
+  count_widget_order:
+    processor_id: count_widget_order
+    weights:
+      sort: 30
+    settings:
+      sort: DESC
   display_value_widget_order:
     processor_id: display_value_widget_order
     weights:
@@ -61,18 +65,6 @@ processor_configs:
     processor_id: hierarchy_processor
     weights:
       build: 100
-    settings: {  }
-  list_item:
-    processor_id: list_item
-    weights:
-      build: 5
-    settings: {  }
-  range:
-    processor_id: range
-    weights:
-      pre_query: 60
-      post_query: 60
-      build: 20
     settings: {  }
   url_processor_handler:
     processor_id: url_processor_handler

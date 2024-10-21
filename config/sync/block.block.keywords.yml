@@ -1,0 +1,29 @@
+uuid: 1d24fa11-a2de-4d67-a4a3-2e3bbad1f2be
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.keywords
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: keywords
+theme: STARTERKIT
+region: sidebar_second
+weight: -27
+provider: null
+plugin: 'facet_block:keywords'
+settings:
+  id: 'facet_block:keywords'
+  label: 'Refine by Keywords'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: keywords
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search

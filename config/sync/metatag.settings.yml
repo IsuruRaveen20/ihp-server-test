@@ -15,7 +15,6 @@ entity_type_groups:
     research_updates:
       open_graph: open_graph
       twitter_cards: twitter_cards
-separator: ','
 tag_trim_method: beforeValue
 use_maxlength: true
 tag_trim_maxlength:
@@ -28,3 +27,4 @@ tag_trim_maxlength:
   metatag_maxlength_twitter_cards_description: null
   metatag_maxlength_twitter_cards_title: null
 tag_scroll_max_height: ''
+separator: ','

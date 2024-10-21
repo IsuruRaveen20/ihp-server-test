@@ -105,14 +105,6 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_date
-  field_date_1:
-    label: 'Publication Date'
-    datasource_id: 'entity:node'
-    property_path: field_date
-    type: integer
-    dependencies:
-      config:
-        - field.storage.node.field_date
   field_featured:
     label: 'Featured Publications'
     datasource_id: 'entity:node'

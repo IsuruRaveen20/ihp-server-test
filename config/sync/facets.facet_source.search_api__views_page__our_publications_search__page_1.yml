@@ -1,0 +1,9 @@
+uuid: d818a5cf-91a6-42b4-a976-00c7eb601515
+langcode: en
+status: true
+dependencies: {  }
+id: search_api__views_page__our_publications_search__page_1
+name: 'search_api:views_page__our_publications_search__page_1'
+filter_key: null
+url_processor: query_string
+breadcrumb: {  }

@@ -1,0 +1,29 @@
+uuid: 26dbfc2d-8e02-4e4f-8616-4242bf47bc55
+langcode: en
+status: false
+dependencies:
+  config:
+    - facets.facet.publication_category_
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: publicationcategory
+theme: STARTERKIT
+region: sidebar_second
+weight: -28
+provider: null
+plugin: 'facet_block:publication_category_'
+settings:
+  id: 'facet_block:publication_category_'
+  label: 'Refine by Publication Category'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: publicationcategory
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search
