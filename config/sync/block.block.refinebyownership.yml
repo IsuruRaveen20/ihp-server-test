@@ -1,6 +1,6 @@
 uuid: d875002d-98f1-406f-b942-b7541f8f498e
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.refine_by_ownership
@@ -12,7 +12,7 @@ dependencies:
 id: refinebyownership
 theme: STARTERKIT
 region: sidebar_second
-weight: -22
+weight: -25
 provider: null
 plugin: 'facet_block:refine_by_ownership'
 settings:

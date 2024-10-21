@@ -1,6 +1,6 @@
 uuid: 16819a76-f51a-4aa6-a07d-7ae487f7b2be
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.refine_by_latest_publications

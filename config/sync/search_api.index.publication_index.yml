@@ -48,6 +48,16 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_abstract
+  area:
+    label: 'Areas » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_areas:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_areas
+      module:
+        - taxonomy
   area_name:
     label: 'Areas » Taxonomy term » Name'
     datasource_id: 'entity:node'
@@ -92,6 +102,14 @@ field_settings:
     datasource_id: 'entity:node'
     property_path: field_date
     type: date
+    dependencies:
+      config:
+        - field.storage.node.field_date
+  field_date_1:
+    label: 'Publication Date'
+    datasource_id: 'entity:node'
+    property_path: field_date
+    type: integer
     dependencies:
       config:
         - field.storage.node.field_date
@@ -193,6 +211,16 @@ field_settings:
         - field.storage.node.field_keywords
       module:
         - taxonomy
+  keyword_facets:
+    label: 'Keywords » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_keywords:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_keywords
+      module:
+        - taxonomy
   name:
     label: 'Publisher » Taxonomy term » Name'
     datasource_id: 'entity:node'
@@ -201,6 +229,16 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_publisher
+      module:
+        - taxonomy
+  name_2:
+    label: 'Tags » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_tags:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_tags
       module:
         - taxonomy
   projects_content:
@@ -234,6 +272,36 @@ field_settings:
         - field.storage.node.field_types
       module:
         - taxonomy
+  publisher:
+    label: 'Publisher » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_publisher:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_publisher
+      module:
+        - taxonomy
+  publisher_category:
+    label: 'Publication Category » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_category:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_category
+      module:
+        - taxonomy
+  series:
+    label: 'Series » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_series:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_series
+      module:
+        - taxonomy
   series_name:
     label: 'Series » Taxonomy term » Name'
     datasource_id: 'entity:node'
@@ -262,6 +330,16 @@ field_settings:
         - field.storage.node.field_tags
       module:
         - taxonomy
+  test:
+    label: 'Authors » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_authors:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_authors
+      module:
+        - taxonomy
   title:
     label: Title
     datasource_id: 'entity:node'
@@ -271,6 +349,16 @@ field_settings:
     dependencies:
       module:
         - node
+  topic:
+    label: 'Topics » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_topics:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_topics
+      module:
+        - taxonomy
   topic_name:
     label: 'Topics » Taxonomy term » Name'
     datasource_id: 'entity:node'

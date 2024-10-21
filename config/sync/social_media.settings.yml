@@ -21,7 +21,7 @@ social_media:
     default_img: 1
     weight: 2
     attributes: "target|_blank\r\nclass|facebook-msg\r\nrel|noopener noreferrer"
-    drupalSettings: 'application_id|Your Application ID'
+    drupalSettings: application_id|416325148165997
     library: social_media/facebook
     img: ''
   linkedin:

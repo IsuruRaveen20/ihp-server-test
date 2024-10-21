@@ -1,6 +1,6 @@
 uuid: ccc60ed2-4940-4a1f-89b4-c16b1749fd6b
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.refine_by_key_publications
@@ -12,7 +12,7 @@ dependencies:
 id: refinebykeypublications
 theme: STARTERKIT
 region: sidebar_second
-weight: -25
+weight: -22
 provider: null
 plugin: 'facet_block:refine_by_key_publications'
 settings:

@@ -34,6 +34,7 @@
         "drupal/entity_browser": "^2.10",
         "drupal/entity_browser_enhanced": "^2.0",
         "drupal/facets": "^3.0@beta",
+        "drupal/facets_range_dropdowns": "^2.0",
         "drupal/fakeobjects": "^1.2",
         "drupal/field_tools": "^1.0@alpha",
         "drupal/file_delete": "^2.0",

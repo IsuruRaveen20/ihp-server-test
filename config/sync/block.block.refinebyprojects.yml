@@ -1,6 +1,6 @@
 uuid: 63a220a4-4701-43fc-a825-204bfa96ca1f
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.refine_by_projects
@@ -12,7 +12,7 @@ dependencies:
 id: refinebyprojects
 theme: STARTERKIT
 region: sidebar_second
-weight: -16
+weight: -19
 provider: null
 plugin: 'facet_block:refine_by_projects'
 settings:

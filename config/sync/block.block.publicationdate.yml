@@ -1,27 +1,27 @@
-uuid: 89d32766-a397-4c5d-9a7c-904e41700c18
+uuid: c39e0654-f08b-4ba2-977e-79d18f318c70
 langcode: en
 status: true
 dependencies:
   config:
-    - facets.facet.refine_by_tags
+    - facets.facet.publication_date
   module:
     - facets
     - system
   theme:
     - STARTERKIT
-id: refinebytags
+id: publicationdate
 theme: STARTERKIT
 region: sidebar_second
-weight: -19
+weight: 0
 provider: null
-plugin: 'facet_block:refine_by_tags'
+plugin: 'facet_block:publication_date'
 settings:
-  id: 'facet_block:refine_by_tags'
-  label: 'Refine by Tags'
+  id: 'facet_block:publication_date'
+  label: 'Publication Date'
   label_display: visible
   provider: facets
   context_mapping: {  }
-  block_id: refinebytags
+  block_id: publicationdate
 visibility:
   request_path:
     id: request_path
