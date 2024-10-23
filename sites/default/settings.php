@@ -830,21 +830,7 @@ $settings['migrate_node_migrate_type_classic'] = FALSE;
  *
  * Keep this code block at the end of this file to take full effect.
  */
-#
-# if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
-#   include $app_root . '/' . $site_path . '/settings.local.php';
-# }
-$databases['default']['default'] = array (
-  'database' => 'hpraihp_ihp5',
-  'username' => 'hpraihp_14',
-  'password' => '8KUPe2RXYm5rTkup',
-  'prefix' => 'drupal_',
-  'host' => 'db73a.pair.com',
-  'port' => '3306',
-  'namespace' => 'Drupal\\mysql\\Driver\\Database\\mysql',
-  'driver' => 'mysql',
-  'autoload' => 'core/modules/mysql/src/Driver/Database/mysql/',
-);
+
 //$settings['config_sync_directory'] = 'sites/default/files/config__HWFC909EenjWZsraOTiQyZ-syVrr-bs8F9iQEjqonwPyVryAs_0zs6ImvODxGdqwfN3jvrrnQ/sync';
 $settings['config_sync_directory'] = './config/sync';
 
@@ -854,3 +840,19 @@ $ddev_settings = dirname(__FILE__) . '/settings.ddev.php';
 if (getenv('IS_DDEV_PROJECT') == 'true' && is_readable($ddev_settings)) {
   require $ddev_settings;
 }
+
+/**
+ * Load local development override configuration, if available
+ */
+if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
+  include $app_root . '/' . $site_path . '/settings.local.php';
+}
+
+
+// Load separate database configuration from settings.db.php for security reasons.
+// This file contains sensitive database credentials and is git-ignored.
+if (file_exists(__DIR__ . '/settings.db.php')) {
+  include __DIR__ . '/settings.db.php';
+}
+
+
