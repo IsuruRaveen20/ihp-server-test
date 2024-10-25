@@ -1,0 +1,29 @@
+uuid: 557ea63c-857b-4428-9efc-1dfa12651b07
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.publication_year
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: publicationyear
+theme: STARTERKIT
+region: sidebar_second
+weight: 0
+provider: null
+plugin: 'facet_block:publication_year'
+settings:
+  id: 'facet_block:publication_year'
+  label: 'Publication Year'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: publicationyear
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-publicatio-test-year-between
