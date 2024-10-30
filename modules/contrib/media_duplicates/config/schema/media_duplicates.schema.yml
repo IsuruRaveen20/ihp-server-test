@@ -1,0 +1,13 @@
+media_duplicates.settings:
+  type: config_object
+  label: 'Media duplicates config'
+  mapping:
+    restrict_duplicates:
+      type: bool
+      label: 'Restrict duplicates'
+    restrict_new_media_only:
+      type: bool
+      label: 'Restrict new media only'
+    compare_within_bundle_only:
+      type: bool
+      label: 'Compare within same bundle only'

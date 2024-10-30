@@ -1,0 +1,6 @@
+services:
+  Drupal\table_of_contents\TocTextFieldHelper:
+    arguments: ['@messenger']
+  logger.channel.table_of_contents:
+    parent: logger.channel_base
+    arguments: ['table_of_contents']

@@ -1,0 +1,14 @@
+name: 'Facets Range Dropdowns'
+description: 'Provides processors and a widget to handle ranges with dropdowns in facets.'
+package: Search
+
+core_version_requirement: ^9.5 || ^10
+type: module
+
+dependencies:
+  - facets:facets
+
+# Information added by Drupal.org packaging script on 2023-11-08
+version: '2.0.0'
+project: 'facets_range_dropdowns'
+datestamp: 1699443527

@@ -1,0 +1,13 @@
+media_duplicates.refresh_checksums:
+  route_name: media_duplicates.refresh_checksums
+  title: 'Rebuild checksums'
+  appears_on:
+    - media_duplicates.settings
+    - media_duplicates.report
+
+media_duplicates.settings:
+  route_name: media_duplicates.settings
+  title: Settings
+  appears_on:
+    - media_duplicates.report
+

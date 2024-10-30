@@ -1,0 +1,41 @@
+<?php
+
+/**
+ * @file
+ * Module implementation file.
+ */
+
+use Drupal\Component\Utility\NestedArray;
+use Drupal\Core\Entity\EntityInterface;
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\field\FieldConfigInterface;
+use Drupal\table_of_contents\TocTextFieldHelper;
+
+/**
+ * Implements hook_form_FORM_ID_alter().
+ */
+function table_of_contents_form_field_config_edit_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+  $field = $form_state->getFormObject()->getEntity();
+  assert($field instanceof FieldConfigInterface);
+  $helper = \Drupal::service(TocTextFieldHelper::class);
+  assert($helper instanceof TocTextFieldHelper);
+  if (!$helper->fieldIsSupported($field)) {
+    return $form;
+  }
+  NestedArray::setValue(
+    $form,
+    ['third_party_settings', 'table_of_contents'],
+    $helper->getTocSettingsForm($field, $form_state)
+  );
+  return $form;
+}
+
+/**
+ * Implements hook_ENTITY_TYPE_presave().
+ */
+function table_of_contents_field_config_presave(EntityInterface $entity) {
+  assert($entity instanceof FieldConfigInterface);
+  $helper = \Drupal::service(TocTextFieldHelper::class);
+  assert($helper instanceof TocTextFieldHelper);
+  $helper->onFieldConfigPreSave($entity);
+}
