@@ -9,7 +9,7 @@ _core:
 id: STARTERKIT_local_actions
 theme: STARTERKIT
 region: content
-weight: 0
+weight: -9
 provider: null
 plugin: local_actions_block
 settings:

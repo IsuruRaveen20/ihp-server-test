@@ -1,0 +1,29 @@
+uuid: 10e74b5e-798e-41a5-9709-9c162541214c
+langcode: en
+status: false
+dependencies:
+  config:
+    - facets.facet.tags
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: tags
+theme: STARTERKIT
+region: sidebar_second
+weight: -18
+provider: null
+plugin: 'facet_block:tags'
+settings:
+  id: 'facet_block:tags'
+  label: 'Refine by Tags'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: tags
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search

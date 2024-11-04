@@ -420,3 +420,4 @@ hidden:
   field_country: true
   field_file: true
   field_related_materials: true
+  search_api_excerpt: true

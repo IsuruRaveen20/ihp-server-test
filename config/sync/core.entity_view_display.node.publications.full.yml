@@ -873,3 +873,4 @@ hidden:
   field_legacy_id: true
   field_media: true
   field_tags: true
+  search_api_excerpt: true

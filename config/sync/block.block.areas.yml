@@ -1,29 +1,29 @@
-uuid: 557ea63c-857b-4428-9efc-1dfa12651b07
+uuid: 9b5c9e6f-5221-4516-a004-cb32508be800
 langcode: en
-status: true
+status: false
 dependencies:
   config:
-    - facets.facet.publication_year
+    - facets.facet.areas
   module:
     - facets
     - system
   theme:
     - STARTERKIT
-id: publicationyear
+id: areas
 theme: STARTERKIT
 region: sidebar_second
-weight: 0
+weight: -19
 provider: null
-plugin: 'facet_block:publication_year'
+plugin: 'facet_block:areas'
 settings:
-  id: 'facet_block:publication_year'
-  label: 'Publication Year'
+  id: 'facet_block:areas'
+  label: 'Refine by Areas'
   label_display: visible
   provider: facets
   context_mapping: {  }
-  block_id: publicationyear
+  block_id: areas
 visibility:
   request_path:
     id: request_path
     negate: false
-    pages: /our-publicatio-test-year-between
+    pages: /search/our-publications-search

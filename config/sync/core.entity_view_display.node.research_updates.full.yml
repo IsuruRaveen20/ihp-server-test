@@ -559,3 +559,4 @@ hidden:
   field_content: true
   field_country: true
   field_file: true
+  search_api_excerpt: true

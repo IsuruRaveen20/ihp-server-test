@@ -404,3 +404,4 @@ hidden:
   field_short_name: true
   field_subtitle: true
   field_types: true
+  search_api_excerpt: true

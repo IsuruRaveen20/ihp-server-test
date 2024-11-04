@@ -477,3 +477,4 @@ content:
 hidden:
   field_id: true
   field_legacy_id: true
+  search_api_excerpt: true
