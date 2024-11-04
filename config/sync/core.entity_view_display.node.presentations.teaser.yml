@@ -1,4 +1,4 @@
-uuid: 501a05da-3826-4317-927e-a29cd8a92b8a
+uuid: 11a80b8f-c6bc-414c-b634-c39a5146e4f2
 langcode: en
 status: false
 dependencies:
@@ -7,25 +7,15 @@ dependencies:
     - field.field.node.presentations.body
     - field.field.node.presentations.field_areas
     - field.field.node.presentations.field_authors
-    - field.field.node.presentations.field_category
     - field.field.node.presentations.field_date
-    - field.field.node.presentations.field_featured
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
-    - field.field.node.presentations.field_key
-    - field.field.node.presentations.field_key_sort_order
-    - field.field.node.presentations.field_latest
     - field.field.node.presentations.field_legacy_id
-    - field.field.node.presentations.field_media
     - field.field.node.presentations.field_publications
-    - field.field.node.presentations.field_series
-    - field.field.node.presentations.field_series_indicator
     - field.field.node.presentations.field_short_description
-    - field.field.node.presentations.field_sort_order
     - field.field.node.presentations.field_subtitle
     - field.field.node.presentations.field_tags
     - field.field.node.presentations.field_topics
-    - field.field.node.presentations.field_types
     - node.type.presentations
   module:
     - text
@@ -51,22 +41,12 @@ content:
 hidden:
   field_areas: true
   field_authors: true
-  field_category: true
   field_date: true
-  field_featured: true
   field_file: true
   field_id: true
-  field_key: true
-  field_key_sort_order: true
-  field_latest: true
   field_legacy_id: true
-  field_media: true
   field_publications: true
-  field_series: true
-  field_series_indicator: true
   field_short_description: true
-  field_sort_order: true
   field_subtitle: true
   field_tags: true
   field_topics: true
-  field_types: true

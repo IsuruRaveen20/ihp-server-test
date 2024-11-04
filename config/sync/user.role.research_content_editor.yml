@@ -2,8 +2,11 @@ uuid: b58f8bce-ceeb-4c4f-9131-a075fe20a106
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.presentations
   module:
     - file
+    - node
     - toolbar
     - tour
 id: research_content_editor
@@ -14,3 +17,7 @@ permissions:
   - 'access files overview'
   - 'access toolbar'
   - 'access tour'
+  - 'create presentations content'
+  - 'edit any presentations content'
+  - 'edit own presentations content'
+  - 'view presentations revisions'

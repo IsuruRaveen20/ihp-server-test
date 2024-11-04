@@ -8,11 +8,7 @@ dependencies:
     - field.field.node.press_release.field_areas
     - field.field.node.press_release.field_country
     - field.field.node.press_release.field_date
-    - field.field.node.press_release.field_featured
     - field.field.node.press_release.field_file
-    - field.field.node.press_release.field_key
-    - field.field.node.press_release.field_key_sort_order
-    - field.field.node.press_release.field_latest
     - field.field.node.press_release.field_media
     - field.field.node.press_release.field_projects
     - field.field.node.press_release.field_region
@@ -20,7 +16,6 @@ dependencies:
     - field.field.node.press_release.field_related_materials
     - field.field.node.press_release.field_short_description
     - field.field.node.press_release.field_short_name
-    - field.field.node.press_release.field_sort_order
     - field.field.node.press_release.field_subtitle
     - field.field.node.press_release.field_tags
     - field.field.node.press_release.field_thumbnail
@@ -32,7 +27,6 @@ dependencies:
     - layout_builder
     - layout_discovery
     - link
-    - options
     - text
     - user
 third_party_settings:
@@ -330,90 +324,6 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 21
             additional: {  }
-          f27131e7-5426-4586-8670-2f5770df2637:
-            uuid: f27131e7-5426-4586-8670-2f5770df2637
-            region: content
-            configuration:
-              id: 'field_block:node:press_release:field_featured'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: boolean
-                label: above
-                settings:
-                  format: default
-                  format_custom_false: ''
-                  format_custom_true: ''
-                third_party_settings: {  }
-            weight: 22
-            additional: {  }
-          74fbec97-6aba-4a48-bc04-46023b3a87c0:
-            uuid: 74fbec97-6aba-4a48-bc04-46023b3a87c0
-            region: content
-            configuration:
-              id: 'field_block:node:press_release:field_sort_order'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 23
-            additional: {  }
-          b60c52fd-362e-4b64-8d52-2d2e548df3ea:
-            uuid: b60c52fd-362e-4b64-8d52-2d2e548df3ea
-            region: content
-            configuration:
-              id: 'field_block:node:press_release:field_key'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: boolean
-                label: above
-                settings:
-                  format: default
-                  format_custom_false: ''
-                  format_custom_true: ''
-                third_party_settings: {  }
-            weight: 24
-            additional: {  }
-          2084cb15-3322-407c-85da-ea58d6afdf2c:
-            uuid: 2084cb15-3322-407c-85da-ea58d6afdf2c
-            region: content
-            configuration:
-              id: 'field_block:node:press_release:field_key_sort_order'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: list_default
-                label: above
-                settings: {  }
-                third_party_settings: {  }
-            weight: 25
-            additional: {  }
-          3a91b479-f312-40d3-b2c9-026ac738bd67:
-            uuid: 3a91b479-f312-40d3-b2c9-026ac738bd67
-            region: content
-            configuration:
-              id: 'field_block:node:press_release:field_latest'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-              formatter:
-                type: boolean
-                label: above
-                settings:
-                  format: default
-                  format_custom_false: ''
-                  format_custom_true: ''
-                third_party_settings: {  }
-            weight: 26
-            additional: {  }
         third_party_settings: {  }
 id: node.press_release.default
 targetEntityType: node
@@ -459,16 +369,6 @@ content:
     third_party_settings: {  }
     weight: 115
     region: content
-  field_featured:
-    type: boolean
-    label: above
-    settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
-    third_party_settings: {  }
-    weight: 142
-    region: content
   field_file:
     type: file_default
     label: above
@@ -476,33 +376,6 @@ content:
       use_description_as_link_text: true
     third_party_settings: {  }
     weight: 139
-    region: content
-  field_key:
-    type: boolean
-    label: above
-    settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
-    third_party_settings: {  }
-    weight: 144
-    region: content
-  field_key_sort_order:
-    type: list_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 145
-    region: content
-  field_latest:
-    type: boolean
-    label: above
-    settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
-    third_party_settings: {  }
-    weight: 146
     region: content
   field_media:
     type: entity_reference_label
@@ -562,13 +435,6 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 134
-    region: content
-  field_sort_order:
-    type: list_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 143
     region: content
   field_subtitle:
     type: string

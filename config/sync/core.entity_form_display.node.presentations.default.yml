@@ -1,4 +1,4 @@
-uuid: 34ce1040-e9fd-4a3b-9f41-9fef2c621b5c
+uuid: 257dd25f-e2ae-43db-b91f-0a5e9160b42b
 langcode: en
 status: true
 dependencies:
@@ -6,30 +6,19 @@ dependencies:
     - field.field.node.presentations.body
     - field.field.node.presentations.field_areas
     - field.field.node.presentations.field_authors
-    - field.field.node.presentations.field_category
     - field.field.node.presentations.field_date
-    - field.field.node.presentations.field_featured
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
-    - field.field.node.presentations.field_key
-    - field.field.node.presentations.field_key_sort_order
-    - field.field.node.presentations.field_latest
     - field.field.node.presentations.field_legacy_id
-    - field.field.node.presentations.field_media
     - field.field.node.presentations.field_publications
-    - field.field.node.presentations.field_series
-    - field.field.node.presentations.field_series_indicator
     - field.field.node.presentations.field_short_description
-    - field.field.node.presentations.field_sort_order
     - field.field.node.presentations.field_subtitle
     - field.field.node.presentations.field_tags
     - field.field.node.presentations.field_topics
-    - field.field.node.presentations.field_types
     - node.type.presentations
   module:
     - datetime
     - file
-    - media_library
     - path
     - serial
     - text
@@ -50,19 +39,19 @@ content:
     third_party_settings: {  }
   created:
     type: datetime_timestamp
-    weight: 24
+    weight: 14
     region: content
     settings: {  }
     third_party_settings: {  }
   field_areas:
     type: options_select
-    weight: 15
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
   field_authors:
     type: entity_reference_autocomplete
-    weight: 14
+    weight: 8
     region: content
     settings:
       match_operator: CONTAINS
@@ -70,24 +59,11 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_category:
-    type: options_select
-    weight: 17
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_date:
     type: datetime_default
     weight: 6
     region: content
     settings: {  }
-    third_party_settings: {  }
-  field_featured:
-    type: boolean_checkbox
-    weight: 9
-    region: content
-    settings:
-      display_label: true
     third_party_settings: {  }
   field_file:
     type: file_generic
@@ -102,26 +78,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_key:
-    type: boolean_checkbox
-    weight: 11
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
-  field_key_sort_order:
-    type: options_select
-    weight: 12
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_latest:
-    type: boolean_checkbox
-    weight: 13
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   field_legacy_id:
     type: string_textfield
     weight: 1
@@ -130,34 +86,14 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_media:
-    type: media_library_widget
-    weight: 8
-    region: content
-    settings:
-      media_types: {  }
-    third_party_settings: {  }
   field_publications:
     type: entity_reference_autocomplete
-    weight: 22
+    weight: 12
     region: content
     settings:
       match_operator: CONTAINS
       match_limit: 10
       size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_series:
-    type: options_select
-    weight: 19
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_series_indicator:
-    type: number
-    weight: 20
-    region: content
-    settings:
       placeholder: ''
     third_party_settings: {  }
   field_short_description:
@@ -167,12 +103,6 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
-  field_sort_order:
-    type: options_select
-    weight: 10
-    region: content
-    settings: {  }
     third_party_settings: {  }
   field_subtitle:
     type: string_textfield
@@ -184,7 +114,7 @@ content:
     third_party_settings: {  }
   field_tags:
     type: entity_reference_autocomplete
-    weight: 21
+    weight: 11
     region: content
     settings:
       match_operator: CONTAINS
@@ -194,39 +124,33 @@ content:
     third_party_settings: {  }
   field_topics:
     type: options_select
-    weight: 16
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_types:
-    type: options_select
-    weight: 18
+    weight: 9
     region: content
     settings: {  }
     third_party_settings: {  }
   path:
     type: path
-    weight: 27
+    weight: 17
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 25
+    weight: 15
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 29
+    weight: 19
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 26
+    weight: 16
     region: content
     settings:
       display_label: true
@@ -241,7 +165,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 23
+    weight: 13
     region: content
     settings:
       match_operator: CONTAINS
@@ -250,7 +174,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 28
+    weight: 18
     region: content
     settings: {  }
     third_party_settings: {  }

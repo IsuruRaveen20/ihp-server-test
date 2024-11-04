@@ -6,7 +6,12 @@ dependencies:
     - field.storage.node.field_additional_text
     - node.type.article
   module:
+    - table_of_contents
     - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
 id: node.article.field_additional_text
 field_name: field_additional_text
 entity_type: node
@@ -17,8 +22,8 @@ required: false
 translatable: false
 default_value:
   -
-    value: '<p><strong>For further information Contact:</strong> Dalreen Barthelot, Email: dalreen@ihp.lk<br><strong>To contact lead investigator:</strong> Dr. Ravi Rannan-Eliya, Email: ravi@ihp.lk</p><p>IHP is an independent, non-partisan research centre based in Colombo, Sri Lanka. The SLOTS lead investigator is Dr Ravi Rannan-Eliya of IHP, who has trained in public opinion polling at Harvard University and has conducted numerous surveys over three decades.</p>'
-    format: basic_html
+    value: "<p>IHP is an independent, non-partisan research centre based in Colombo, Sri Lanka.</p>\r\n\r\n<drupal-media data-align=\"center\" data-entity-type=\"media\" data-entity-uuid=\"223ec348-0537-4688-9204-837354770a25\"></drupal-media>\r\n"
+    format: full_html
 default_value_callback: ''
 settings: {  }
 field_type: text_long

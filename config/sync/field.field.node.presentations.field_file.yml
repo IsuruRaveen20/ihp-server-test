@@ -1,4 +1,4 @@
-uuid: 241af2e8-cd9d-44ea-b0ec-ff77a291643a
+uuid: 74c910e2-82e3-4a34-9359-aa52d4ddfbdc
 langcode: en
 status: true
 dependencies:
@@ -12,7 +12,7 @@ third_party_settings:
   filefield_paths:
     enabled: true
     file_path:
-      value: '[node:content-type]/[node:field_types:entity]'
+      value: presentations
       options:
         slashes: false
         pathauto: false
