@@ -1,0 +1,29 @@
+uuid: 63a220a4-4701-43fc-a825-204bfa96ca1f
+langcode: en
+status: false
+dependencies:
+  config:
+    - facets.facet.refine_by_projects
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: refinebyprojects
+theme: STARTERKIT
+region: sidebar_second
+weight: -15
+provider: null
+plugin: 'facet_block:refine_by_projects'
+settings:
+  id: 'facet_block:refine_by_projects'
+  label: 'Refine by Projects'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: refinebyprojects
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search

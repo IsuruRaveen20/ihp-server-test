@@ -1,0 +1,29 @@
+uuid: b5bca1bc-aca9-4d40-beb3-2a87843c7394
+langcode: en
+status: false
+dependencies:
+  config:
+    - facets.facet.publisher
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: publisher
+theme: STARTERKIT
+region: sidebar_second
+weight: -26
+provider: null
+plugin: 'facet_block:publisher'
+settings:
+  id: 'facet_block:publisher'
+  label: 'Refine by Publisher'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: publisher
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/our-publications-search
