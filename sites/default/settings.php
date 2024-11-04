@@ -499,7 +499,7 @@ $settings['update_free_access'] = FALSE;
  */
 # $settings['file_public_base_url'] = 'http://downloads.example.com/files';
 
-$settings['file_public_base_url'] = 'https://ihp.lk/sites/default/files';
+$settings['file_public_base_url'] = 'https://ihp.ddev.site/sites/default/files';
 
 /**
  * Public file path:
