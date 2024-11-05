@@ -19,7 +19,7 @@ $databases['default']['default']['port'] = $port;
 $databases['default']['default']['driver'] = $driver;
 $databases['default']['default']['prefix'] = 'drupal_';
 
-$settings['hash_salt'] = '6fbee507762dc919a4e0d026e208fa0494e255d9481818f3ac95cba3abaff33a';
+$settings['hash_salt'] = '7316926b3919fae32465ab3863e3732a267ff0c2278787c78f29b30fbdbd4f13';
 
 // This will prevent Drupal from setting read-only permissions on sites/default.
 $settings['skip_permissions_hardening'] = TRUE;
