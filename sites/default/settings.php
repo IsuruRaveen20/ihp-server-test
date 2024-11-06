@@ -499,7 +499,7 @@ $settings['update_free_access'] = FALSE;
  */
 # $settings['file_public_base_url'] = 'http://downloads.example.com/files';
 
-$settings['file_public_base_url'] = 'https://ihp.lk/sites/default/files';
+//$settings['file_public_base_url'] = 'sites/default/files';
 
 /**
  * Public file path:
@@ -855,4 +855,4 @@ if (file_exists(__DIR__ . '/settings.db.php')) {
   include __DIR__ . '/settings.db.php';
 }
 
-
+$databases['default']['default']['prefix'] = 'drupal_';
