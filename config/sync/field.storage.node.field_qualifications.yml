@@ -1,0 +1,21 @@
+uuid: 1c1fc775-04a2-467b-9a3d-aaa539ccfebc
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_qualifications
+field_name: field_qualifications
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

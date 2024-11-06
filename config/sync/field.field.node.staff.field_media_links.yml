@@ -1,0 +1,19 @@
+uuid: 47211d79-5622-45f5-9193-0d21b96f50e7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_media_links
+    - node.type.staff
+id: node.staff.field_media_links
+field_name: field_media_links
+entity_type: node
+bundle: staff
+label: 'Media Links'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

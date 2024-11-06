@@ -1,0 +1,29 @@
+uuid: 0387b377-5208-445b-89e1-5e39116c6d53
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_projects
+    - node.type.project
+    - node.type.staff
+id: node.staff.field_projects
+field_name: field_projects
+entity_type: node
+bundle: staff
+label: Projects
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      project: project
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
