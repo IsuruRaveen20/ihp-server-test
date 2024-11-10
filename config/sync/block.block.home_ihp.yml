@@ -12,7 +12,7 @@ dependencies:
 id: home_ihp
 theme: STARTERKIT
 region: content
-weight: -22
+weight: -23
 provider: null
 plugin: 'block_content:ef508dda-0d36-4a3f-8d52-703cb2b3ab3a'
 settings:
