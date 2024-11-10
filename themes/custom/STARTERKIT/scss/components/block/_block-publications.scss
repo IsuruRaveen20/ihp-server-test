@@ -516,3 +516,82 @@ h2.sub-heading {
 .block-field-blocknodepublicationsfield-tags ul li:not(:last-child):after {
   /** content: ", ";**/
 }
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible li .uk-accordion-title::before,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible li .uk-accordion-title::before,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible li .uk-accordion-title::before {
+  content: url("/sites/default/files/inline-images/dropdownarrow.png") !important;
+  margin: 0px;
+  float: right;
+  background-image: none;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible .uk-accordion-content,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible .uk-accordion-content,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible .uk-accordion-content {
+  margin-top: 0px;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible li,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible li,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible li {
+  padding: 0;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible li a,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible li a,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible li a {
+  background: #0079c1;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 400;
+  padding: 2% 5%;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible {
+  width: 30%;
+  float: left;
+  background: #fff;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible {
+  border: 1px solid #0079c1;
+  margin-left: 4.75%;
+  margin-right: 4.75%;
+}
+
+div#edit-actions--2 {
+  display: block;
+  clear: both;
+}
+
+#edit-field-topics-target-id-collapsible--2 li a,#edit-field-types-target-id-collapsible--2 li a,#edit-field-authors-target-id-collapsible--2 li a {
+  padding: 0 10px;
+  background: #fff;
+  color: #999;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+#edit-field-topics-target-id-collapsible--2,#edit-field-types-target-id-collapsible--2,#edit-field-authors-target-id-collapsible--2 {
+  width: 23%;
+  float: left;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+}
+
+#edit-field-topics-target-id-collapsible--2,#edit-field-types-target-id-collapsible--2 {
+  border: 1px solid #ddd;
+  margin-right: 15.2%;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible li a,#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible li a,#views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible li a {
+  padding: 0 10px;
+  background: #fff;
+  color: #999;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible,#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible,#views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible {
+  width: 100%;
+  float: left;
+  background: #fff;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible,#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible {
+  border: 1px solid #ddd;
+  margin-right: 15.2%;
+}
