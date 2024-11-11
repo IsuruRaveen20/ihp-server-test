@@ -499,8 +499,8 @@ $settings['update_free_access'] = FALSE;
  */
 # $settings['file_public_base_url'] = 'http://downloads.example.com/files';
 
-$settings['file_public_base_url'] = 'https://ihpb.ddev.site/sites/default/files';
 //$settings['file_public_base_url'] = 'sites/default/files';
+
 /**
  * Public file path:
  *
@@ -508,7 +508,7 @@ $settings['file_public_base_url'] = 'https://ihpb.ddev.site/sites/default/files'
  * must exist and be writable by Drupal. This directory must be relative to
  * the Drupal installation directory and be accessible over the web.
  */
-$settings['file_public_path'] = 'sites/default/files';
+# $settings['file_public_path'] = 'sites/default/files';
 
 /**
  * Additional public file schemes:
@@ -831,11 +831,6 @@ $settings['migrate_node_migrate_type_classic'] = FALSE;
  * Keep this code block at the end of this file to take full effect.
  */
 
-$settings['file_private_path'] = '../private/files';
-$settings['file_temp_path'] = '../private/temp';
-$settings['encrypted_file_path'] = '../private/encrypted';
-
-
 //$settings['config_sync_directory'] = 'sites/default/files/config__HWFC909EenjWZsraOTiQyZ-syVrr-bs8F9iQEjqonwPyVryAs_0zs6ImvODxGdqwfN3jvrrnQ/sync';
 $settings['config_sync_directory'] = './config/sync';
 
@@ -860,4 +855,4 @@ if (file_exists(__DIR__ . '/settings.db.php')) {
   include __DIR__ . '/settings.db.php';
 }
 
-
+$databases['default']['default']['prefix'] = 'drupal_';
