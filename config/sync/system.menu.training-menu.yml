@@ -1,8 +1,0 @@
-uuid: f0ad6d10-895a-4060-849f-49bef31fdce6
-langcode: en
-status: true
-dependencies: {  }
-id: training-menu
-label: 'Training Menu'
-description: ''
-locked: false

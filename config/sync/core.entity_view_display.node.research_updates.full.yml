@@ -12,14 +12,10 @@ dependencies:
     - field.field.node.research_updates.field_content
     - field.field.node.research_updates.field_country
     - field.field.node.research_updates.field_date
-    - field.field.node.research_updates.field_featured
     - field.field.node.research_updates.field_file
     - field.field.node.research_updates.field_group_id
     - field.field.node.research_updates.field_id
-    - field.field.node.research_updates.field_key
-    - field.field.node.research_updates.field_key_sort_order
     - field.field.node.research_updates.field_language
-    - field.field.node.research_updates.field_latest
     - field.field.node.research_updates.field_media
     - field.field.node.research_updates.field_ownership
     - field.field.node.research_updates.field_region
@@ -27,7 +23,6 @@ dependencies:
     - field.field.node.research_updates.field_short_description
     - field.field.node.research_updates.field_short_name
     - field.field.node.research_updates.field_size_mb
-    - field.field.node.research_updates.field_sort_order
     - field.field.node.research_updates.field_subtitle
     - field.field.node.research_updates.field_tags
     - field.field.node.research_updates.field_technical_notes
@@ -563,9 +558,5 @@ hidden:
   field_additional_text: true
   field_content: true
   field_country: true
-  field_featured: true
   field_file: true
-  field_key: true
-  field_key_sort_order: true
-  field_latest: true
-  field_sort_order: true
+  search_api_excerpt: true

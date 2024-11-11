@@ -8,11 +8,7 @@ dependencies:
     - field.field.node.press_release.field_areas
     - field.field.node.press_release.field_country
     - field.field.node.press_release.field_date
-    - field.field.node.press_release.field_featured
     - field.field.node.press_release.field_file
-    - field.field.node.press_release.field_key
-    - field.field.node.press_release.field_key_sort_order
-    - field.field.node.press_release.field_latest
     - field.field.node.press_release.field_media
     - field.field.node.press_release.field_projects
     - field.field.node.press_release.field_region
@@ -20,7 +16,6 @@ dependencies:
     - field.field.node.press_release.field_related_materials
     - field.field.node.press_release.field_short_description
     - field.field.node.press_release.field_short_name
-    - field.field.node.press_release.field_sort_order
     - field.field.node.press_release.field_subtitle
     - field.field.node.press_release.field_tags
     - field.field.node.press_release.field_thumbnail
@@ -50,13 +45,13 @@ content:
     third_party_settings: {  }
   created:
     type: datetime_timestamp
-    weight: 24
+    weight: 19
     region: content
     settings: {  }
     third_party_settings: {  }
   field_additional_text:
     type: text_textarea
-    weight: 13
+    weight: 8
     region: content
     settings:
       rows: 5
@@ -76,7 +71,7 @@ content:
     third_party_settings: {  }
   field_country:
     type: entity_reference_autocomplete
-    weight: 16
+    weight: 11
     region: content
     settings:
       match_operator: CONTAINS
@@ -90,16 +85,9 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_featured:
-    type: boolean_checkbox
-    weight: 8
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   field_file:
     type: file_generic
-    weight: 20
+    weight: 15
     region: content
     settings:
       progress_indicator: throbber
@@ -111,36 +99,16 @@ content:
     settings:
       progress_indicator: throbber
     third_party_settings: {  }
-  field_key:
-    type: boolean_checkbox
-    weight: 10
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
-  field_key_sort_order:
-    type: options_select
-    weight: 11
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_latest:
-    type: boolean_checkbox
-    weight: 12
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   field_media:
     type: media_library_widget
-    weight: 15
+    weight: 10
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_projects:
     type: entity_reference_autocomplete
-    weight: 18
+    weight: 13
     region: content
     settings:
       match_operator: CONTAINS
@@ -150,7 +118,7 @@ content:
     third_party_settings: {  }
   field_region:
     type: string_textfield
-    weight: 17
+    weight: 12
     region: content
     settings:
       size: 60
@@ -158,7 +126,7 @@ content:
     third_party_settings: {  }
   field_related_links:
     type: link_default
-    weight: 19
+    weight: 14
     region: content
     settings:
       placeholder_url: ''
@@ -166,7 +134,7 @@ content:
     third_party_settings: {  }
   field_related_materials:
     type: file_generic
-    weight: 21
+    weight: 16
     region: content
     settings:
       progress_indicator: throbber
@@ -187,12 +155,6 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_sort_order:
-    type: options_select
-    weight: 9
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_subtitle:
     type: string_textfield
     weight: 1
@@ -203,7 +165,7 @@ content:
     third_party_settings: {  }
   field_tags:
     type: entity_reference_autocomplete
-    weight: 22
+    weight: 17
     region: content
     settings:
       match_operator: CONTAINS
@@ -213,7 +175,7 @@ content:
     third_party_settings: {  }
   field_thumbnail:
     type: media_library_widget
-    weight: 14
+    weight: 9
     region: content
     settings:
       media_types: {  }
@@ -226,27 +188,27 @@ content:
     third_party_settings: {  }
   path:
     type: path
-    weight: 27
+    weight: 22
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 25
+    weight: 20
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 28
+    weight: 23
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 26
+    weight: 21
     region: content
     settings:
       display_label: true
@@ -261,7 +223,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 23
+    weight: 18
     region: content
     settings:
       match_operator: CONTAINS
@@ -270,7 +232,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 29
+    weight: 24
     region: content
     settings: {  }
     third_party_settings: {  }

@@ -10,14 +10,10 @@ dependencies:
     - field.field.node.research_updates.field_content
     - field.field.node.research_updates.field_country
     - field.field.node.research_updates.field_date
-    - field.field.node.research_updates.field_featured
     - field.field.node.research_updates.field_file
     - field.field.node.research_updates.field_group_id
     - field.field.node.research_updates.field_id
-    - field.field.node.research_updates.field_key
-    - field.field.node.research_updates.field_key_sort_order
     - field.field.node.research_updates.field_language
-    - field.field.node.research_updates.field_latest
     - field.field.node.research_updates.field_media
     - field.field.node.research_updates.field_ownership
     - field.field.node.research_updates.field_region
@@ -25,7 +21,6 @@ dependencies:
     - field.field.node.research_updates.field_short_description
     - field.field.node.research_updates.field_short_name
     - field.field.node.research_updates.field_size_mb
-    - field.field.node.research_updates.field_sort_order
     - field.field.node.research_updates.field_subtitle
     - field.field.node.research_updates.field_tags
     - field.field.node.research_updates.field_technical_notes
@@ -110,16 +105,6 @@ content:
     third_party_settings: {  }
     weight: 115
     region: content
-  field_featured:
-    type: boolean
-    label: above
-    settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
-    third_party_settings: {  }
-    weight: 156
-    region: content
   field_file:
     type: file_default
     label: above
@@ -143,39 +128,12 @@ content:
     third_party_settings: {  }
     weight: 141
     region: content
-  field_key:
-    type: boolean
-    label: above
-    settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
-    third_party_settings: {  }
-    weight: 158
-    region: content
-  field_key_sort_order:
-    type: list_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 159
-    region: content
   field_language:
     type: list_default
     label: above
     settings: {  }
     third_party_settings: {  }
     weight: 142
-    region: content
-  field_latest:
-    type: boolean
-    label: above
-    settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
-    third_party_settings: {  }
-    weight: 160
     region: content
   field_media:
     type: entity_reference_label
@@ -238,13 +196,6 @@ content:
     third_party_settings: {  }
     weight: 147
     region: content
-  field_sort_order:
-    type: list_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 157
-    region: content
   field_subtitle:
     type: string
     label: above
@@ -298,4 +249,5 @@ content:
     third_party_settings: {  }
     weight: 100
     region: content
-hidden: {  }
+hidden:
+  search_api_excerpt: true

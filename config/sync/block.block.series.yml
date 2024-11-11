@@ -12,7 +12,7 @@ dependencies:
 id: series
 theme: STARTERKIT
 region: sidebar_second
-weight: -22
+weight: -17
 provider: null
 plugin: 'facet_block:series'
 settings:

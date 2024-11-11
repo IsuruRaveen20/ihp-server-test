@@ -1,0 +1,8 @@
+uuid: 082f54de-aee6-42c5-a7fb-68f65da61ed2
+langcode: en
+status: true
+dependencies: {  }
+id: resources
+label: Networks
+description: ''
+locked: false
