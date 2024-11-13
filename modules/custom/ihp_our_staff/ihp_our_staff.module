@@ -1,0 +1,17 @@
+<?php
+
+/**
+ * Implements hook_theme().
+ */
+function ihp_our_staff_theme() {
+  return [
+    'our_staff_page' => [
+      'variables' => [
+        'senior_staff_view' => NULL,
+        'research_staff_view' => NULL,
+        'finance_staff_view' => NULL,
+      ],
+      'template' => 'our-staff-page',
+    ],
+  ];
+}
