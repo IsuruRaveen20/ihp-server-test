@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
     - field.field.node.staff.field_social_media_blogs
+    - field.field.node.staff.field_staff_category
     - node.type.staff
   module:
     - text
@@ -52,4 +53,5 @@ hidden:
   field_publications: true
   field_qualifications: true
   field_social_media_blogs: true
+  field_staff_category: true
   search_api_excerpt: true

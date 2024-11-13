@@ -16,9 +16,9 @@ dependencies:
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
     - field.field.node.staff.field_social_media_blogs
+    - field.field.node.staff.field_staff_category
     - node.type.staff
   module:
-    - blazy
     - link
     - text
     - user
@@ -39,7 +39,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 6
+    weight: 9
     region: content
   field_department:
     type: entity_reference_label
@@ -47,57 +47,22 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 5
+    weight: 8
     region: content
   field_email:
     type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 9
+    weight: 11
     region: content
   field_media:
-    type: blazy_media
-    label: hidden
+    type: entity_reference_label
+    label: above
     settings:
-      caption: {  }
-      class: ''
-      image: ''
-      link: '1'
-      overlay: ''
-      title: ''
-      vanilla: false
-      by_delta: -1
-      layout: ''
-      view_mode: default
-      cache: 0
-      admin_uri: ''
-      use_lb: false
-      background: false
-      box_caption: ''
-      box_caption_custom: ''
-      box_media_style: ''
-      loading: lazy
-      preload: false
-      responsive_image_style: ''
-      use_theme_field: false
-      box_style: ''
-      image_style: ''
-      media_switch: ''
-      ratio: ''
-      thumbnail_style: ''
-      grid: ''
-      grid_medium: ''
-      grid_small: ''
-      style: ''
-      svg_inline: false
-      svg_fill: false
-      svg_sanitize: true
-      svg_sanitize_remote: false
-      svg_hide_caption: false
-      svg_attributes: ''
+      link: true
     third_party_settings: {  }
-    weight: 7
+    weight: 6
     region: content
   field_media_links:
     type: string
@@ -105,7 +70,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 13
+    weight: 15
     region: content
   field_name:
     type: string
@@ -121,7 +86,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 8
+    weight: 10
     region: content
   field_position:
     type: string
@@ -137,7 +102,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 12
+    weight: 14
     region: content
   field_publications:
     type: entity_reference_label
@@ -145,7 +110,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 11
+    weight: 13
     region: content
   field_qualifications:
     type: string
@@ -165,7 +130,15 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 10
+    weight: 12
+    region: content
+  field_staff_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
     region: content
   links:
     settings: {  }
