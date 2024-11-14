@@ -30,6 +30,8 @@
  * @see template_preprocess_views_view()
  */
 #}
+{# Attach the library #}
+{{ attach_library('ihp_search/ihp_search_results_facet_tag') }}
 {%
   set classes = [
     dom_id ? 'js-view-dom-id-' ~ dom_id,
@@ -44,12 +46,13 @@
     <header>
       {{ header }}
     </header>
+    {# Container for displaying selected facet tags above the search results #}
     <div class="publication-search-view-col views-col col-1">
-    <div class="results-filters">
-        <span class="filter-tag">IHP Publications <span class="close-btn">x</span></span>
-      <span class="filter-tag"
-        >Publications <span class="close-btn">x</span></span>
-    </div>
+      <div class="results-filters">
+        <div class="filters">
+          <!-- JavaScript will populate this container with selected facet tags -->
+        </div>
+      </div>
 </div>
   {% endif %}
 

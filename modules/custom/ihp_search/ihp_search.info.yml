@@ -1,0 +1,9 @@
+name: 'IHP Search'
+type: module
+description: 'Custom module for dynamic facet label display.'
+core_version_requirement: ^8 || ^9
+package: Custom
+dependencies:
+  - drupal:facets
+
+
