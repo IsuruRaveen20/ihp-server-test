@@ -1,0 +1,7 @@
+table_of_contents.anchors:
+  version: "1.0.0"
+  js:
+    table_of_contents.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal

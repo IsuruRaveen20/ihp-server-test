@@ -1,0 +1,33 @@
+{
+  "name": "drupal/table_of_contents",
+  "description": "Auto generate a TOC block based on a text field.",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later+",
+  "authors": [
+    {
+      "name": "Mateu Aguiló Bosch (e0ipso)",
+      "homepage": "http://mateuaguilo.com",
+      "role" : "Author/Maintainer"
+    },
+    {
+      "name": "Matthew Grasmick (grasmash)",
+      "homepage": "https://www.drupal.org/u/grasmash",
+      "role": "Maintainer"
+    },
+    {
+      "name": "Neil Drumm (drumm)",
+      "homepage": "https://www.drupal.org/u/drumm",
+      "role": "Maintainer"
+    }
+  ],
+  "repositories": {
+    "drupal": {
+      "type": "composer",
+      "url": "https://packages.drupal.org/8"
+    }
+  },
+  "require": {
+    "ext-dom": "*",
+    "symfony/css-selector": "^3.4.0 || ^4"
+  }
+}

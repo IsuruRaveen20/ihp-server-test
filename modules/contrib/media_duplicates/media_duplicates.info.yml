@@ -1,0 +1,13 @@
+name: Media Duplicates
+type: module
+description: 'This module provides a framework to identify duplicate media entries.'
+package: Media
+core_version_requirement: ^9.2 || ^10 || ^11
+dependencies:
+  - drupal:media
+configure: media_duplicates.settings
+
+# Information added by Drupal.org packaging script on 2024-08-14
+version: '2.0.3'
+project: 'media_duplicates'
+datestamp: 1723644577
