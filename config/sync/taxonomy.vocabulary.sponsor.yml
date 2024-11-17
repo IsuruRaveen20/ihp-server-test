@@ -1,0 +1,8 @@
+uuid: e243a9cf-7471-4e3d-a583-5a71c6676f7f
+langcode: en
+status: true
+dependencies: {  }
+name: Sponsor
+vid: sponsor
+description: ''
+weight: 0

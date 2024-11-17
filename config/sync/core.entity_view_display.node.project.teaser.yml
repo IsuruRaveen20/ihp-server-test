@@ -5,6 +5,14 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.project.body
+    - field.field.node.project.field_description
+    - field.field.node.project.field_partners
+    - field.field.node.project.field_presentations
+    - field.field.node.project.field_publications
+    - field.field.node.project.field_research_areas
+    - field.field.node.project.field_status
+    - field.field.node.project.field_tags
+    - field.field.node.project.field_topics
     - node.type.project
   module:
     - text
@@ -27,4 +35,13 @@ content:
     third_party_settings: {  }
     weight: 100
     region: content
-hidden: {  }
+hidden:
+  field_description: true
+  field_partners: true
+  field_presentations: true
+  field_publications: true
+  field_research_areas: true
+  field_status: true
+  field_tags: true
+  field_topics: true
+  search_api_excerpt: true
