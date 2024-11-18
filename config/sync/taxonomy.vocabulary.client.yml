@@ -1,0 +1,8 @@
+uuid: 36762e34-6231-4b49-a9d2-3b009c7f9be2
+langcode: en
+status: true
+dependencies: {  }
+name: Client
+vid: client
+description: ''
+weight: 0

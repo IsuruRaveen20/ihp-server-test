@@ -4,17 +4,25 @@ status: true
 dependencies:
   config:
     - field.field.node.project.body
+    - field.field.node.project.field_client
+    - field.field.node.project.field_country
     - field.field.node.project.field_description
-    - field.field.node.project.field_partners
+    - field.field.node.project.field_featured_project
+    - field.field.node.project.field_funding_agency
+    - field.field.node.project.field_ihp_team
+    - field.field.node.project.field_patners
     - field.field.node.project.field_presentations
+    - field.field.node.project.field_project_documents
     - field.field.node.project.field_publications
+    - field.field.node.project.field_region
     - field.field.node.project.field_research_areas
+    - field.field.node.project.field_role
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
-    - options
+    - entity_reference_revisions
     - text
     - user
 id: node.project.default
@@ -29,25 +37,77 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
+  field_client:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_country:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 117
+    region: content
   field_description:
-    type: text_default
+    type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 106
+    weight: 107
     region: content
-  field_partners:
-    type: list_default
+  field_featured_project:
+    type: boolean
     label: above
-    settings: {  }
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_funding_agency:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 109
+    region: content
+  field_ihp_team:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_patners:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 111
     region: content
   field_presentations:
     type: entity_reference_label
     label: above
     settings:
       link: true
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_project_documents:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
     third_party_settings: {  }
     weight: 108
     region: content
@@ -57,7 +117,15 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 107
+    weight: 113
+    region: content
+  field_region:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 116
     region: content
   field_research_areas:
     type: entity_reference_label
@@ -65,7 +133,15 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 103
+    weight: 104
+    region: content
+  field_role:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 115
     region: content
   field_status:
     type: entity_reference_label
@@ -73,7 +149,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 102
+    weight: 103
     region: content
   field_tags:
     type: entity_reference_label
@@ -81,7 +157,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 105
+    weight: 106
     region: content
   field_topics:
     type: entity_reference_label
@@ -89,7 +165,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 104
+    weight: 105
     region: content
   links:
     settings: {  }

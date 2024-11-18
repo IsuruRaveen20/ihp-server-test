@@ -1,4 +1,4 @@
-uuid: ec42f7a7-bc97-4bb2-8137-ebda0520fc1d
+uuid: 1ac3972a-81fa-467a-995c-789ece614b77
 langcode: en
 status: true
 dependencies:
@@ -13,7 +13,7 @@ settings:
   target_type: taxonomy_term
 module: core
 locked: false
-cardinality: 1
+cardinality: -1
 translatable: true
 indexes: {  }
 persist_with_no_fields: false
