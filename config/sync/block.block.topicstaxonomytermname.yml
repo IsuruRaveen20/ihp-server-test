@@ -1,0 +1,29 @@
+uuid: b9c3fe9d-ac6c-4467-b310-39b5d02955cb
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.topics
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: topicstaxonomytermname
+theme: STARTERKIT
+region: sidebar_second
+weight: -24
+provider: null
+plugin: 'facet_block:topics'
+settings:
+  id: 'facet_block:topics'
+  label: Topics
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: topicstaxonomytermname
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects
