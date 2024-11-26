@@ -45,6 +45,7 @@ module:
   focal_point: 0
   help: 0
   history: 0
+  ihp_search: 0
   image: 0
   image_slider: 0
   inline_entity_form: 0
