@@ -4,7 +4,7 @@
  * @file
  * Conditional logic and data processing for STARTERKIT.
  */
- 
+
  /**
  * Implements hook_theme_suggestions_page_alter().
  */
@@ -19,6 +19,14 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
   if ($node instanceof \Drupal\node\NodeInterface) {
     $suggestions[] = 'page__' . $node->bundle();
   }
+}
+
+/**
+ * Implements hook_theme_suggestions_breadcrumb_alter().
+ */
+function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, array $variables) {
+  // Add a global breadcrumb template suggestion for every page.
+  $suggestions[] = 'breadcrumb__global';
 }
 
 /***function STARTERKIT_form_search_block_form_alter(&$form, &$form_state, $form_id) {
@@ -37,7 +45,7 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
 
     // Alternative (HTML5) placeholder attribute instead of using the javascript
     $form['search_block_form']['#attributes']['placeholder'] = t('Search');
-}**/ 
+}**/
 
 
 /**
