@@ -1,4 +1,4 @@
-uuid: 1ee06d10-2cd5-4a97-bf25-aa532947e0b9
+uuid: 95503f86-3349-432f-b762-fe739ba0b57f
 langcode: en
 status: true
 dependencies:
@@ -9,10 +9,10 @@ dependencies:
     - views
   theme:
     - STARTERKIT
-id: exposedformpublications_search_bar
+id: exposedformpublications_search_barpage_1
 theme: STARTERKIT
 region: content
-weight: -24
+weight: -26
 provider: null
 plugin: 'views_exposed_filter_block:publications_search_bar-page_1'
 settings:
@@ -25,4 +25,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: /search/publications
+    pages: /search/our-publications-search

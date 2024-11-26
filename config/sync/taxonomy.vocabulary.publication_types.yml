@@ -2,7 +2,7 @@ uuid: 7b9aa851-3435-4555-ba89-51db83919453
 langcode: en
 status: true
 dependencies: {  }
-name: 'Publication Types'
+name: 'Publication Type'
 vid: publication_types
 description: ''
 weight: -8

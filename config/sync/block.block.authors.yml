@@ -1,4 +1,4 @@
-uuid: 7235c30e-9dea-4cb5-8e78-beba78b2887c
+uuid: 3976d424-4ece-4db7-8f72-3875b95366b0
 langcode: en
 status: true
 dependencies:
@@ -12,7 +12,7 @@ dependencies:
 id: authors
 theme: STARTERKIT
 region: sidebar_second
-weight: -30
+weight: -27
 provider: null
 plugin: 'facet_block:authors'
 settings:

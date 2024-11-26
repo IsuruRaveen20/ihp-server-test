@@ -11,7 +11,7 @@ dependencies:
 id: footerwidgets
 theme: STARTERKIT
 region: footer
-weight: -21
+weight: 0
 provider: null
 plugin: 'block_content:55c2a1b8-30db-486e-b282-d5cc0ba8a075'
 settings:
