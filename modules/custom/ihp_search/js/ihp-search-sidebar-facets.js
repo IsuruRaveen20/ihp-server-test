@@ -2,6 +2,13 @@
 (function (Drupal, $) {
   Drupal.behaviors.ihpSearchFacetToggle = {
     attach: function (context, settings) {
+      // Preloader functionality
+      function showPreloader() {
+        if (!$('.preloader-mask').length) {
+          $('body').append('<div class="preloader-mask"><div class="spinner"></div></div>');
+        }
+        $('.preloader-mask').addClass('active');
+      }
 
       // Function to display all active facet tags from localStorage
       function displayFacetTagsFromStorage() {
@@ -42,7 +49,7 @@
                 if (facetItem.textContent.trim() === facet.name) {
                   const resetLink = facetItem.closest('li').querySelector('a');
                   if (resetLink) {
-                    // console.log("Triggering reset link for facet:", facet.name);
+                    showPreloader(); // Show preloader
                     resetLink.click();
                   }
                 }
@@ -75,8 +82,9 @@
               // console.log(`Facet ${facetName} (ID: ${facetId}) is already stored.`);
             }
 
-            // Display updated tags after adding the new one
-            // console.log("Initial call to display tags from storage");
+            // Show preloader before triggering facet change
+            showPreloader();
+
             displayFacetTagsFromStorage();
           });
         });
