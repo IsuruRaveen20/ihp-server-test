@@ -1,4 +1,4 @@
-uuid: bbf1f5df-2fa5-45ba-b6c2-9b17509a467f
+uuid: be4792fd-270b-41a7-aeaf-1f434534a5fe
 langcode: en
 status: true
 dependencies:
@@ -12,7 +12,7 @@ dependencies:
 id: exposedformour_publications_searchpage_1
 theme: STARTERKIT
 region: content
-weight: -25
+weight: -26
 provider: null
 plugin: 'views_exposed_filter_block:our_publications_search-page_1'
 settings:
@@ -20,7 +20,7 @@ settings:
   label: ''
   label_display: visible
   provider: views
-  views_label: Search
+  views_label: ''
 visibility:
   request_path:
     id: request_path

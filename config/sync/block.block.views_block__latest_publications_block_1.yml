@@ -12,7 +12,7 @@ dependencies:
 id: views_block__latest_publications_block_1
 theme: STARTERKIT
 region: content
-weight: -12
+weight: -13
 provider: null
 plugin: 'views_block:latest_publications-block_1'
 settings:

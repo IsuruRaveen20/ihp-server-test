@@ -10,11 +10,7 @@ dependencies:
     - field.field.node.press_release.field_areas
     - field.field.node.press_release.field_country
     - field.field.node.press_release.field_date
-    - field.field.node.press_release.field_featured
     - field.field.node.press_release.field_file
-    - field.field.node.press_release.field_key
-    - field.field.node.press_release.field_key_sort_order
-    - field.field.node.press_release.field_latest
     - field.field.node.press_release.field_media
     - field.field.node.press_release.field_projects
     - field.field.node.press_release.field_region
@@ -22,7 +18,6 @@ dependencies:
     - field.field.node.press_release.field_related_materials
     - field.field.node.press_release.field_short_description
     - field.field.node.press_release.field_short_name
-    - field.field.node.press_release.field_sort_order
     - field.field.node.press_release.field_subtitle
     - field.field.node.press_release.field_tags
     - field.field.node.press_release.field_thumbnail
@@ -423,10 +418,6 @@ content:
     region: content
 hidden:
   field_country: true
-  field_featured: true
   field_file: true
-  field_key: true
-  field_key_sort_order: true
-  field_latest: true
   field_related_materials: true
-  field_sort_order: true
+  search_api_excerpt: true
