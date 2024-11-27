@@ -1,16 +1,16 @@
-uuid: 96f9fa77-af52-46ef-b66f-63401e9fe41d
+uuid: db14f49d-edb6-49d0-a9ef-1f80fc9971e0
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_client
+    - field.storage.node.field_language_list
     - node.type.project
-    - taxonomy.vocabulary.client
-id: node.project.field_client
-field_name: field_client
+    - taxonomy.vocabulary.languages
+id: node.project.field_language_list
+field_name: field_language_list
 entity_type: node
 bundle: project
-label: Client
+label: Language
 description: ''
 required: false
 translatable: false
@@ -20,7 +20,7 @@ settings:
   handler: 'default:taxonomy_term'
   handler_settings:
     target_bundles:
-      client: client
+      languages: languages
     sort:
       field: name
       direction: asc

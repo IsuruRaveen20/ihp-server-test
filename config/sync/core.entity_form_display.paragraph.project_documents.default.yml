@@ -5,13 +5,10 @@ dependencies:
   config:
     - field.field.paragraph.project_documents.field_date
     - field.field.paragraph.project_documents.field_description
-    - field.field.paragraph.project_documents.field_file
     - field.field.paragraph.project_documents.field_project_document_type
-    - field.field.paragraph.project_documents.field_title
     - paragraphs.paragraphs_type.project_documents
   module:
     - datetime
-    - file
     - text
 id: paragraph.project_documents.default
 targetEntityType: paragraph
@@ -34,13 +31,6 @@ content:
       placeholder: ''
       show_summary: false
     third_party_settings: {  }
-  field_file:
-    type: file_generic
-    weight: 4
-    region: content
-    settings:
-      progress_indicator: throbber
-    third_party_settings: {  }
   field_project_document_type:
     type: entity_reference_autocomplete
     weight: 1
@@ -48,14 +38,6 @@ content:
     settings:
       match_operator: CONTAINS
       match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_title:
-    type: string_textfield
-    weight: 2
-    region: content
-    settings:
       size: 60
       placeholder: ''
     third_party_settings: {  }

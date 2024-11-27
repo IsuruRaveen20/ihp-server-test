@@ -20,6 +20,7 @@ module:
   contact: 0
   content_type_clone: 0
   contextual: 0
+  country: 0
   crop: 0
   datetime: 0
   dblog: 0

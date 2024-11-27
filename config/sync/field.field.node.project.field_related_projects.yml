@@ -1,29 +1,28 @@
-uuid: a9950a21-6843-4055-9d3e-2f510e7d6f5b
+uuid: 1b31db0d-ea5f-4b51-b416-aa346fe23c42
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_country
+    - field.storage.node.field_related_projects
     - node.type.project
-    - taxonomy.vocabulary.country
-id: node.project.field_country
-field_name: field_country
+id: node.project.field_related_projects
+field_name: field_related_projects
 entity_type: node
 bundle: project
-label: Country
+label: 'Related Projects'
 description: ''
 required: false
-translatable: true
+translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:taxonomy_term'
+  handler: 'default:node'
   handler_settings:
     target_bundles:
-      country: country
+      project: project
     sort:
-      field: name
-      direction: asc
+      field: _none
+      direction: ASC
     auto_create: false
     auto_create_bundle: ''
 field_type: entity_reference

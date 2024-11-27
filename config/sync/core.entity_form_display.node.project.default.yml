@@ -4,27 +4,27 @@ status: true
 dependencies:
   config:
     - field.field.node.project.body
-    - field.field.node.project.field_client
-    - field.field.node.project.field_country
+    - field.field.node.project.field_country_list
     - field.field.node.project.field_description
     - field.field.node.project.field_featured_project
-    - field.field.node.project.field_funding_agency
     - field.field.node.project.field_ihp_team
-    - field.field.node.project.field_patners
+    - field.field.node.project.field_language_list
     - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
     - field.field.node.project.field_publications
-    - field.field.node.project.field_region
+    - field.field.node.project.field_region_project
+    - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
+    - field.field.node.project.field_sponsors
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
+    - country
     - paragraphs
     - path
-    - select2
 id: node.project.default
 targetEntityType: node
 bundle: project
@@ -36,25 +36,14 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_client:
-    type: entity_reference_autocomplete
-    weight: 9
+  field_country_list:
+    type: country_autocomplete
+    weight: 13
     region: content
     settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_country:
-    type: select2_entity_reference
-    weight: 16
-    region: content
-    settings:
-      width: 100%
-      autocomplete: false
-      match_operator: CONTAINS
-      match_limit: 10
+      size: '60'
+      autocomplete_route_name: country.autocomplete
+      placeholder: 'Start typing a country name ...'
     third_party_settings: {  }
   field_description:
     type: string_textarea
@@ -71,7 +60,7 @@ content:
     settings:
       display_label: true
     third_party_settings: {  }
-  field_funding_agency:
+  field_ihp_team:
     type: entity_reference_autocomplete
     weight: 8
     region: content
@@ -81,19 +70,9 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_ihp_team:
+  field_language_list:
     type: entity_reference_autocomplete
-    weight: 11
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_patners:
-    type: entity_reference_autocomplete
-    weight: 10
+    weight: 15
     region: content
     settings:
       match_operator: CONTAINS
@@ -103,7 +82,7 @@ content:
     third_party_settings: {  }
   field_presentations:
     type: entity_reference_autocomplete
-    weight: 13
+    weight: 10
     region: content
     settings:
       match_operator: CONTAINS
@@ -131,6 +110,16 @@ content:
     third_party_settings: {  }
   field_publications:
     type: entity_reference_autocomplete
+    weight: 9
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_region_project:
+    type: entity_reference_autocomplete
     weight: 12
     region: content
     settings:
@@ -139,11 +128,13 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_region:
-    type: string_textfield
-    weight: 15
+  field_related_projects:
+    type: entity_reference_autocomplete
+    weight: 14
     region: content
     settings:
+      match_operator: CONTAINS
+      match_limit: 10
       size: 60
       placeholder: ''
     third_party_settings: {  }
@@ -159,7 +150,17 @@ content:
     third_party_settings: {  }
   field_role:
     type: entity_reference_autocomplete
-    weight: 14
+    weight: 11
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_sponsors:
+    type: entity_reference_autocomplete
+    weight: 16
     region: content
     settings:
       match_operator: CONTAINS
