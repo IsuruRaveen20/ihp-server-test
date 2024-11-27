@@ -48,7 +48,7 @@
 #}
 
 {#
-NOTE: 
+NOTE:
 Title of the blog-post can be accessed with " {{ node.title }} "
 But it seems like field items of the content (field_author, field_topics etc.) cannot be accessed...
 #}
@@ -58,23 +58,24 @@ But it seems like field items of the content (field_author, field_topics etc.) c
     {% if page.navbar %}
         {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
         {% if is_front %}
-            <nav{{ navbar_attributes.addClass('front') }}> 
+            <nav{{ navbar_attributes.addClass('front') }}>
         {% else %}
             <nav{{ navbar_attributes.addClass('inner') }}>
         {% endif %}
-        
+
         {% if page.offcanvas %}
           <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle uk-navbar-toggle-icon></a>
         {% endif %}
 
         <div class="main-menu">{{ page.navbar }}</div>
-        
+
       </nav>
     {% endif %}
     <div id="research-update-header">
       <p id="research-update-title">Research Updates</p>
     </div>
-    <div class="header-breadcrumb">{{ drupal_block('system_breadcrumb_block') }}</div>
+{# Default breadcrumb removed and used custom bredcrumb #}
+{#    <div class="header-breadcrumb">{{ drupal_block('system_breadcrumb_block') }}</div>#}
   </header>
 
   <div{{ page_attributes }}>
@@ -97,7 +98,7 @@ But it seems like field items of the content (field_author, field_topics etc.) c
       {% endif %}
     </div>
   </div>
-  
+
   {% if page.footer %}
     <footer role="contentinfo">
       <div class="uk-container uk-margin-top">

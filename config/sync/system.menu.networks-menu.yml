@@ -1,8 +1,0 @@
-uuid: 49631c89-f7b7-4f02-867b-9722a841ca07
-langcode: en
-status: true
-dependencies: {  }
-id: networks-menu
-label: 'Networks Menu'
-description: ''
-locked: false

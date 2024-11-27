@@ -1,0 +1,26 @@
+ihp_search_sidebar_facets:
+  version: 1.x
+  js:
+    js/ihp-search-sidebar-facets.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings
+
+ihp_search_results_facet_tag:
+  version: 1.x
+  js:
+    js/ihp-search-results-facet-tag.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings
+
+ihp_search_search_icon_submit:
+  version: 1.x
+  js:
+    js/ihp-search-search-icon-submit.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery
+

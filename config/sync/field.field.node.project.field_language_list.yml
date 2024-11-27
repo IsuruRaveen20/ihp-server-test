@@ -1,0 +1,29 @@
+uuid: db14f49d-edb6-49d0-a9ef-1f80fc9971e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_language_list
+    - node.type.project
+    - taxonomy.vocabulary.languages
+id: node.project.field_language_list
+field_name: field_language_list
+entity_type: node
+bundle: project
+label: Language
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      languages: languages
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

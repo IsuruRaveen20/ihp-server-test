@@ -4,24 +4,25 @@ status: true
 dependencies:
   config:
     - field.field.node.project.body
-    - field.field.node.project.field_client
-    - field.field.node.project.field_country
+    - field.field.node.project.field_country_list
     - field.field.node.project.field_description
     - field.field.node.project.field_featured_project
-    - field.field.node.project.field_funding_agency
     - field.field.node.project.field_ihp_team
-    - field.field.node.project.field_patners
+    - field.field.node.project.field_language_list
     - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
     - field.field.node.project.field_publications
-    - field.field.node.project.field_region
+    - field.field.node.project.field_region_project
+    - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
+    - field.field.node.project.field_sponsors
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
+    - country
     - entity_reference_revisions
     - text
     - user
@@ -37,19 +38,10 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
-  field_client:
-    type: entity_reference_label
+  field_country_list:
+    type: country_default
     label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 110
-    region: content
-  field_country:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
+    settings: {  }
     third_party_settings: {  }
     weight: 117
     region: content
@@ -70,14 +62,6 @@ content:
     third_party_settings: {  }
     weight: 102
     region: content
-  field_funding_agency:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 109
-    region: content
   field_ihp_team:
     type: entity_reference_label
     label: above
@@ -86,13 +70,13 @@ content:
     third_party_settings: {  }
     weight: 112
     region: content
-  field_patners:
+  field_language_list:
     type: entity_reference_label
     label: above
     settings:
       link: true
     third_party_settings: {  }
-    weight: 111
+    weight: 120
     region: content
   field_presentations:
     type: entity_reference_label
@@ -119,13 +103,21 @@ content:
     third_party_settings: {  }
     weight: 113
     region: content
-  field_region:
-    type: string
+  field_region_project:
+    type: entity_reference_label
     label: above
     settings:
-      link_to_entity: false
+      link: true
     third_party_settings: {  }
-    weight: 116
+    weight: 119
+    region: content
+  field_related_projects:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 118
     region: content
   field_research_areas:
     type: entity_reference_label
@@ -142,6 +134,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 115
+    region: content
+  field_sponsors:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 121
     region: content
   field_status:
     type: entity_reference_label

@@ -1,4 +1,4 @@
-uuid: b9c3fe9d-ac6c-4467-b310-39b5d02955cb
+uuid: 809841db-bc33-484e-b894-59ebd01bff40
 langcode: en
 status: true
 dependencies:
@@ -12,12 +12,12 @@ dependencies:
 id: topicstaxonomytermname
 theme: STARTERKIT
 region: sidebar_second
-weight: -24
+weight: -26
 provider: null
 plugin: 'facet_block:topics'
 settings:
   id: 'facet_block:topics'
-  label: Topics
+  label: 'Refine by Topics'
   label_display: visible
   provider: facets
   context_mapping: {  }
@@ -26,4 +26,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: /our-projects
+    pages: /search/our-publications-search

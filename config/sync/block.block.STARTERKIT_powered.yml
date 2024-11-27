@@ -11,7 +11,7 @@ _core:
 id: STARTERKIT_powered
 theme: STARTERKIT
 region: footer
-weight: -20
+weight: -5
 provider: null
 plugin: system_powered_by_block
 settings:

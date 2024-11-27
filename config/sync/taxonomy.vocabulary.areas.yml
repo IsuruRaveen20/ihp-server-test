@@ -2,7 +2,7 @@ uuid: 2c8933ac-0d70-4b90-ae9f-f0a67bfb467f
 langcode: en
 status: true
 dependencies: {  }
-name: Areas
+name: Area
 vid: areas
 description: ''
 weight: -3
