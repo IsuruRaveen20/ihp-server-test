@@ -1,0 +1,29 @@
+uuid: 45a559d4-a16d-4a67-9330-49050655f3e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_image
+    - media.type.image
+    - taxonomy.vocabulary.clients
+id: taxonomy_term.clients.field_image
+field_name: field_image
+entity_type: taxonomy_term
+bundle: clients
+label: Image
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
