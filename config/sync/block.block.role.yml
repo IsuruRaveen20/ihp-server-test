@@ -1,0 +1,29 @@
+uuid: cdd1fcab-c6de-4745-9a9b-a1499fa4c78b
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.role
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: role
+theme: STARTERKIT
+region: sidebar_second
+weight: -27
+provider: null
+plugin: 'facet_block:role'
+settings:
+  id: 'facet_block:role'
+  label: Role
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: role
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects
