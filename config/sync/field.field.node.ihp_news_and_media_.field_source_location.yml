@@ -1,0 +1,19 @@
+uuid: fa1fd9c1-98ab-4eaf-a2bc-0e69a8a00b27
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_location
+    - node.type.ihp_news_and_media_
+id: node.ihp_news_and_media_.field_source_location
+field_name: field_source_location
+entity_type: node
+bundle: ihp_news_and_media_
+label: 'Source / Location'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
