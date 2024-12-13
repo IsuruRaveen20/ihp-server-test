@@ -5,6 +5,22 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.project.body
+    - field.field.node.project.field_country_list
+    - field.field.node.project.field_description
+    - field.field.node.project.field_featured_project
+    - field.field.node.project.field_ihp_team
+    - field.field.node.project.field_language_list
+    - field.field.node.project.field_presentations
+    - field.field.node.project.field_project_documents
+    - field.field.node.project.field_publications
+    - field.field.node.project.field_region_project
+    - field.field.node.project.field_related_projects
+    - field.field.node.project.field_research_areas
+    - field.field.node.project.field_role
+    - field.field.node.project.field_sponsors
+    - field.field.node.project.field_status
+    - field.field.node.project.field_tags
+    - field.field.node.project.field_topics
     - node.type.project
   module:
     - text
@@ -27,4 +43,21 @@ content:
     third_party_settings: {  }
     weight: 100
     region: content
-hidden: {  }
+hidden:
+  field_country_list: true
+  field_description: true
+  field_featured_project: true
+  field_ihp_team: true
+  field_language_list: true
+  field_presentations: true
+  field_project_documents: true
+  field_publications: true
+  field_region_project: true
+  field_related_projects: true
+  field_research_areas: true
+  field_role: true
+  field_sponsors: true
+  field_status: true
+  field_tags: true
+  field_topics: true
+  search_api_excerpt: true
