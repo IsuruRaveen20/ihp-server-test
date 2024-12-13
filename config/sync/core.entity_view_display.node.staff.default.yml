@@ -39,7 +39,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 7
+    weight: 9
     region: content
   field_department:
     type: entity_reference_entity_view
@@ -48,23 +48,20 @@ content:
       view_mode: default
       link: true
     third_party_settings: {  }
-    weight: 4
+    weight: 8
     region: content
   field_email:
     type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 9
+    weight: 11
     region: content
   field_media:
-    type: media_thumbnail
-    label: hidden
+    type: entity_reference_label
+    label: above
     settings:
-      image_link: ''
-      image_style: ''
-      image_loading:
-        attribute: lazy
+      link: true
     third_party_settings: {  }
     weight: 6
     region: content
@@ -74,7 +71,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 13
+    weight: 15
     region: content
   field_name:
     type: string
@@ -90,7 +87,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 8
+    weight: 10
     region: content
   field_position:
     type: string
@@ -106,7 +103,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 12
+    weight: 14
     region: content
   field_publications:
     type: entity_reference_label
@@ -114,7 +111,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 11
+    weight: 13
     region: content
   field_qualifications:
     type: string
@@ -134,7 +131,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 10
+    weight: 12
     region: content
   links:
     settings: {  }
