@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
-    - field.field.node.staff.body
     - field.field.node.staff.field_bio
     - field.field.node.staff.field_department
     - field.field.node.staff.field_email
@@ -13,7 +12,6 @@ dependencies:
     - field.field.node.staff.field_name
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
-    - field.field.node.staff.field_projects
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
     - field.field.node.staff.field_social_media_blogs
@@ -22,21 +20,12 @@ dependencies:
     - blazy
     - link
     - taxonomy
-    - text
     - user
 id: node.staff.teaser
 targetEntityType: node
 bundle: staff
 mode: teaser
 content:
-  body:
-    type: text_summary_or_trimmed
-    label: hidden
-    settings:
-      trim_length: 600
-    third_party_settings: {  }
-    weight: 1
-    region: content
   field_department:
     type: entity_reference_rss_category
     label: above
@@ -164,5 +153,4 @@ hidden:
   field_bio: true
   field_email: true
   field_media_links: true
-  field_projects: true
   search_api_excerpt: true
