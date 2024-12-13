@@ -3,7 +3,7 @@
 /drush/Commands/contrib/
 #/vendor/
 #/core/
-/modules/contrib/
+#/modules/contrib/
 #/themes/contrib/
 /themes/bfd
 /themes/uikit
