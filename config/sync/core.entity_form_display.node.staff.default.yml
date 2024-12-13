@@ -112,7 +112,6 @@ content:
     third_party_settings: {  }
   field_publications:
     type: entity_reference_autocomplete
-    weight: 9
     weight: 12
     region: content
     settings:
