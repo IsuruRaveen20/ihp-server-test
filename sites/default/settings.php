@@ -855,4 +855,4 @@ if (file_exists(__DIR__ . '/settings.db.php')) {
   include __DIR__ . '/settings.db.php';
 }
 
-
+$databases['default']['default']['prefix'] = 'drupal_';
