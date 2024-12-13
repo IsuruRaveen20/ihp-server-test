@@ -7,9 +7,9 @@ dependencies:
     - field.storage.node.field_name
     - field.storage.node.field_position
     - node.type.staff
-    - taxonomy.vocabulary.staff_category
+    - taxonomy.vocabulary.department
   content:
-    - 'taxonomy_term:staff_category:0c038863-a451-4c59-a0fd-1183a082a7c7'
+    - 'taxonomy_term:department:5131be92-0c7f-4ce5-8b12-f16787e4cc42'
   module:
     - media
     - node
@@ -353,10 +353,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_staff_category_target_id:
-          id: field_staff_category_target_id
-          table: node__field_staff_category
-          field: field_staff_category_target_id
+        field_department_target_id:
+          id: field_department_target_id
+          table: node__field_department
+          field: field_department_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -394,7 +394,7 @@ display:
             default_group_multiple: {  }
             group_items: {  }
           reduce_duplicates: false
-          vid: staff_category
+          vid: department
           type: textfield
           hierarchy: false
           limit: true

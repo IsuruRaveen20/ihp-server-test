@@ -1,8 +1,0 @@
-uuid: 7bdef1d2-4dfd-4a43-b6e7-6f5c6883e40a
-langcode: en
-status: true
-dependencies: {  }
-name: 'Staff Category'
-vid: staff_category
-description: ''
-weight: 0

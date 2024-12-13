@@ -16,7 +16,6 @@ dependencies:
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
     - field.field.node.staff.field_social_media_blogs
-    - field.field.node.staff.field_staff_category
     - node.type.staff
   module:
     - link
@@ -136,16 +135,6 @@ content:
     settings:
       placeholder_url: ''
       placeholder_title: ''
-    third_party_settings: {  }
-  field_staff_category:
-    type: entity_reference_autocomplete
-    weight: 5
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
     third_party_settings: {  }
   path:
     type: path

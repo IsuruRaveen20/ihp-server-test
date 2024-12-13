@@ -16,7 +16,6 @@ dependencies:
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
     - field.field.node.staff.field_social_media_blogs
-    - field.field.node.staff.field_staff_category
     - node.type.staff
   module:
     - link
@@ -131,14 +130,6 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 12
-    region: content
-  field_staff_category:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 5
     region: content
   links:
     settings: {  }
