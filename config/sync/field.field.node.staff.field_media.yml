@@ -10,7 +10,7 @@ id: node.staff.field_media
 field_name: field_media
 entity_type: node
 bundle: staff
-label: Media
+label: 'Profile Picture'
 description: ''
 required: false
 translatable: true

@@ -19,6 +19,9 @@ dependencies:
     - field.field.node.staff.field_social_media_blogs
     - node.type.staff
   module:
+    - blazy
+    - link
+    - taxonomy
     - text
     - user
 id: node.staff.teaser
@@ -32,24 +35,134 @@ content:
     settings:
       trim_length: 600
     third_party_settings: {  }
-    weight: 101
+    weight: 1
+    region: content
+  field_department:
+    type: entity_reference_rss_category
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_media:
+    type: blazy_media
+    label: above
+    settings:
+      caption: {  }
+      class: ''
+      image: ''
+      link: ''
+      overlay: ''
+      title: ''
+      vanilla: false
+      by_delta: -1
+      layout: ''
+      view_mode: ''
+      cache: 0
+      admin_uri: ''
+      use_lb: false
+      background: false
+      box_caption: ''
+      box_caption_custom: ''
+      box_media_style: ''
+      loading: lazy
+      preload: false
+      responsive_image_style: ''
+      use_theme_field: false
+      box_style: ''
+      image_style: ''
+      media_switch: ''
+      ratio: ''
+      thumbnail_style: ''
+      grid: ''
+      grid_medium: ''
+      grid_small: ''
+      style: ''
+      svg_inline: false
+      svg_fill: false
+      svg_sanitize: true
+      svg_sanitize_remote: false
+      svg_hide_caption: false
+      svg_attributes: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_name:
+    type: blazy_title
+    label: above
+    settings:
+      delimiter: '|'
+      tag: small
+      break: false
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_phone:
+    type: blazy_title
+    label: above
+    settings:
+      delimiter: '|'
+      tag: small
+      break: false
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_position:
+    type: blazy_title
+    label: above
+    settings:
+      delimiter: '|'
+      tag: small
+      break: false
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_publications:
+    type: blazy_entity
+    label: above
+    settings:
+      view_mode: ''
+      grid: ''
+      grid_medium: ''
+      grid_small: ''
+      style: ''
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_qualifications:
+    type: blazy_title
+    label: above
+    settings:
+      delimiter: '|'
+      tag: small
+      break: false
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_social_media_blogs:
+    type: link_separate
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 11
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 0
     region: content
 hidden:
   field_bio: true
-  field_department: true
   field_email: true
-  field_media: true
   field_media_links: true
-  field_name: true
-  field_phone: true
-  field_position: true
   field_projects: true
-  field_publications: true
-  field_qualifications: true
-  field_social_media_blogs: true
   search_api_excerpt: true

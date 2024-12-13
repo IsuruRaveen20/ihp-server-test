@@ -18,8 +18,8 @@ dependencies:
     - field.field.node.staff.field_social_media_blogs
     - node.type.staff
   module:
-    - blazy
     - link
+    - media
     - text
     - user
 id: node.staff.default
@@ -32,22 +32,23 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 1
+    weight: 5
     region: content
   field_bio:
     type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 6
+    weight: 7
     region: content
   field_department:
-    type: entity_reference_label
+    type: entity_reference_entity_view
     label: above
     settings:
+      view_mode: default
       link: true
     third_party_settings: {  }
-    weight: 5
+    weight: 4
     region: content
   field_email:
     type: basic_string
@@ -57,47 +58,15 @@ content:
     weight: 9
     region: content
   field_media:
-    type: blazy_media
+    type: media_thumbnail
     label: hidden
     settings:
-      caption: {  }
-      class: ''
-      image: ''
-      link: '1'
-      overlay: ''
-      title: ''
-      vanilla: false
-      by_delta: -1
-      layout: ''
-      view_mode: default
-      cache: 0
-      admin_uri: ''
-      use_lb: false
-      background: false
-      box_caption: ''
-      box_caption_custom: ''
-      box_media_style: ''
-      loading: lazy
-      preload: false
-      responsive_image_style: ''
-      use_theme_field: false
-      box_style: ''
+      image_link: ''
       image_style: ''
-      media_switch: ''
-      ratio: ''
-      thumbnail_style: ''
-      grid: ''
-      grid_medium: ''
-      grid_small: ''
-      style: ''
-      svg_inline: false
-      svg_fill: false
-      svg_sanitize: true
-      svg_sanitize_remote: false
-      svg_hide_caption: false
-      svg_attributes: ''
+      image_loading:
+        attribute: lazy
     third_party_settings: {  }
-    weight: 7
+    weight: 6
     region: content
   field_media_links:
     type: string
@@ -113,7 +82,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 2
+    weight: 1
     region: content
   field_phone:
     type: string
@@ -129,7 +98,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 4
+    weight: 3
     region: content
   field_projects:
     type: entity_reference_label
@@ -149,11 +118,11 @@ content:
     region: content
   field_qualifications:
     type: string
-    label: hidden
+    label: above
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 3
+    weight: 2
     region: content
   field_social_media_blogs:
     type: link
