@@ -4,7 +4,7 @@
  * @file
  * Conditional logic and data processing for STARTERKIT.
  */
- 
+
  /**
  * Implements hook_theme_suggestions_page_alter().
  */
@@ -18,6 +18,43 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
   $node = \Drupal::routeMatch()->getParameter('node');
   if ($node instanceof \Drupal\node\NodeInterface) {
     $suggestions[] = 'page__' . $node->bundle();
+  }
+}
+
+/**
+ * Implements hook_theme_suggestions_breadcrumb_alter().
+ */
+function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, array $variables) {
+  // Add a global breadcrumb template suggestion for every page.
+  $suggestions[] = 'breadcrumb__global';
+}
+
+/**
+ * Implements hook_theme_suggestions_form_element().
+ */
+function STARTERKIT_theme_suggestions_form_element(array &$suggestions, array $variables) {
+  // Add a input field only for the  publication search
+  $suggestions[] = 'form_element_search_publications';
+}
+
+/**
+ * Implements hook_theme_suggestions_input_alter().
+ */
+function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $variables) {
+  // Check if the input element has the specific ID `edit-submit`.
+  if (isset($variables['element']['#id']) && $variables['element']['#id'] === 'edit-submit') {
+    // Add a custom suggestion for the login form submit button.
+    $suggestions[] = 'input__submit__login';
+  }
+
+  // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
+  if (isset($variables['element']['#id']) && $variables['element']['#id'] === 'edit-search-api-fulltext--2') {
+    $suggestions[] = 'input__submit__publication__search';
+  }
+
+  // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
+  if (isset($variables['element']['#id']) && $variables['element']['#id'] === 'edit-submit-our-publications-search--2') {
+    $suggestions[] = 'input__submit__publication__search_button';
   }
 }
 
@@ -37,7 +74,7 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
 
     // Alternative (HTML5) placeholder attribute instead of using the javascript
     $form['search_block_form']['#attributes']['placeholder'] = t('Search');
-}**/ 
+}**/
 
 
 /**
