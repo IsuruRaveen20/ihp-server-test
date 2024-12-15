@@ -1,19 +1,19 @@
-uuid: d8ca3baf-8065-478c-98ec-6f681cb4fbd8
+uuid: 2db189b3-1f79-4d4b-a868-a72539ef8e3b
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.taxonomy_term.field_image
+    - field.storage.node.field_logo
     - media.type.image
-    - taxonomy.vocabulary.partners
-id: taxonomy_term.partners.field_image
-field_name: field_image
-entity_type: taxonomy_term
-bundle: partners
-label: Image
+    - node.type.organization
+id: node.organization.field_logo
+field_name: field_logo
+entity_type: node
+bundle: organization
+label: Logo
 description: ''
 required: false
-translatable: true
+translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:

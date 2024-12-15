@@ -1,26 +1,26 @@
-uuid: 80d69364-5baf-4c2a-b560-a1e33193d61b
+uuid: 0eb0016c-fb2c-431f-b7d0-d4e43dfab44a
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_funding_agencies
+    - field.storage.node.field_role
     - node.type.organization
-    - taxonomy.vocabulary.funding_agencies
-id: node.organization.field_funding_agencies
-field_name: field_funding_agencies
+    - taxonomy.vocabulary.role
+id: node.organization.field_role
+field_name: field_role
 entity_type: node
 bundle: organization
-label: 'Funding Agencies'
+label: Role
 description: ''
 required: false
-translatable: false
+translatable: true
 default_value: {  }
 default_value_callback: ''
 settings:
   handler: 'default:taxonomy_term'
   handler_settings:
     target_bundles:
-      funding_agencies: funding_agencies
+      role: role
     sort:
       field: name
       direction: asc

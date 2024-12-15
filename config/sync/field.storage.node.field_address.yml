@@ -1,17 +1,16 @@
-uuid: 902211fb-e1fd-4f6c-985e-5cf9453d7e7e
+uuid: b8046532-aa39-479a-b3a4-3cd89de2ab73
 langcode: en
 status: true
 dependencies:
   module:
     - node
-    - taxonomy
-id: node.field_sponsors
-field_name: field_sponsors
+    - text
+id: node.field_address
+field_name: field_address
 entity_type: node
-type: entity_reference
-settings:
-  target_type: taxonomy_term
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true
