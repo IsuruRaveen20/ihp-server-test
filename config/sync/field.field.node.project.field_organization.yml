@@ -1,4 +1,4 @@
-uuid: 6d147f0c-1dbb-4883-98d8-ed830a72d8f6
+uuid: 339dff4f-5935-412b-b243-d919385821db
 langcode: en
 status: true
 dependencies:
@@ -22,7 +22,7 @@ settings:
     target_bundles:
       organization: organization
     sort:
-      field: _none
+      field: title
       direction: ASC
     auto_create: false
     auto_create_bundle: ''

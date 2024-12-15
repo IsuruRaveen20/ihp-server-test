@@ -75,7 +75,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 14
+    weight: 17
     region: content
   field_presentations:
     type: entity_reference_label
