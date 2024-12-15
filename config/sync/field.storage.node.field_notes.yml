@@ -1,17 +1,16 @@
-uuid: 783e2531-30d4-4849-bfce-46d70e88a3cc
+uuid: 1bbce923-7942-4554-b615-8562a39c8f6a
 langcode: en
 status: true
 dependencies:
   module:
     - node
-    - taxonomy
-id: node.field_partners
-field_name: field_partners
+    - text
+id: node.field_notes
+field_name: field_notes
 entity_type: node
-type: entity_reference
-settings:
-  target_type: taxonomy_term
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

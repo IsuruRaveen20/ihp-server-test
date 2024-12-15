@@ -1,16 +1,16 @@
-uuid: b4db5c4e-eb5a-4609-bcb8-ea36b9776700
+uuid: 2d75af1a-9746-418c-bff0-398a5b583f1a
 langcode: en
 status: true
 dependencies:
   module:
+    - media
     - node
-    - taxonomy
-id: node.field_funding_agencies
-field_name: field_funding_agencies
+id: node.field_logo
+field_name: field_logo
 entity_type: node
 type: entity_reference
 settings:
-  target_type: taxonomy_term
+  target_type: media
 module: core
 locked: false
 cardinality: 1

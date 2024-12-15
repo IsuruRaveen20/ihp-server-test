@@ -3,12 +3,12 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.project.body
     - field.field.node.project.field_country_list
     - field.field.node.project.field_description
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
+    - field.field.node.project.field_organization
     - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
     - field.field.node.project.field_publications
@@ -16,7 +16,6 @@ dependencies:
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
-    - field.field.node.project.field_sponsors
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
@@ -24,33 +23,25 @@ dependencies:
   module:
     - country
     - entity_reference_revisions
-    - text
     - user
 id: node.project.default
 targetEntityType: node
 bundle: project
 mode: default
 content:
-  body:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 101
-    region: content
   field_country_list:
     type: country_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 117
+    weight: 12
     region: content
   field_description:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 107
+    weight: 6
     region: content
   field_featured_project:
     type: boolean
@@ -60,7 +51,7 @@ content:
       format_custom_false: ''
       format_custom_true: ''
     third_party_settings: {  }
-    weight: 102
+    weight: 1
     region: content
   field_ihp_team:
     type: entity_reference_label
@@ -68,7 +59,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 112
+    weight: 8
     region: content
   field_language_list:
     type: entity_reference_label
@@ -76,7 +67,15 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 120
+    weight: 16
+    region: content
+  field_organization:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 14
     region: content
   field_presentations:
     type: entity_reference_label
@@ -84,7 +83,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 114
+    weight: 10
     region: content
   field_project_documents:
     type: entity_reference_revisions_entity_view
@@ -93,7 +92,7 @@ content:
       view_mode: default
       link: ''
     third_party_settings: {  }
-    weight: 108
+    weight: 7
     region: content
   field_publications:
     type: entity_reference_label
@@ -101,7 +100,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 113
+    weight: 9
     region: content
   field_region_project:
     type: entity_reference_label
@@ -109,7 +108,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 119
+    weight: 15
     region: content
   field_related_projects:
     type: entity_reference_label
@@ -117,7 +116,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 118
+    weight: 13
     region: content
   field_research_areas:
     type: entity_reference_label
@@ -125,7 +124,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 104
+    weight: 3
     region: content
   field_role:
     type: entity_reference_label
@@ -133,15 +132,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 115
-    region: content
-  field_sponsors:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 121
+    weight: 11
     region: content
   field_status:
     type: entity_reference_label
@@ -149,7 +140,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 103
+    weight: 2
     region: content
   field_tags:
     type: entity_reference_label
@@ -157,7 +148,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 106
+    weight: 5
     region: content
   field_topics:
     type: entity_reference_label
@@ -165,12 +156,12 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 105
+    weight: 4
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 0
     region: content
 hidden:
   search_api_excerpt: true

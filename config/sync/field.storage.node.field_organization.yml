@@ -1,16 +1,15 @@
-uuid: 04c6e143-7c4f-4bd6-9a4e-4a5c96cc1bd4
+uuid: 52eea40c-3dd6-4d03-ae3c-4aa3476f926d
 langcode: en
 status: true
 dependencies:
   module:
-    - media
-    - taxonomy
-id: taxonomy_term.field_image
-field_name: field_image
-entity_type: taxonomy_term
+    - node
+id: node.field_organization
+field_name: field_organization
+entity_type: node
 type: entity_reference
 settings:
-  target_type: media
+  target_type: node
 module: core
 locked: false
 cardinality: 1

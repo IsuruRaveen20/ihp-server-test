@@ -1,16 +1,14 @@
-uuid: 59cd490a-6cb4-432d-8ea8-7b702da673e3
+uuid: d324869f-4c5c-4bd2-aebf-4c5b861650af
 langcode: en
 status: true
 dependencies:
   module:
     - node
-    - taxonomy
-id: node.field_clients
-field_name: field_clients
+id: node.field_email
+field_name: field_email
 entity_type: node
-type: entity_reference
-settings:
-  target_type: taxonomy_term
+type: email
+settings: {  }
 module: core
 locked: false
 cardinality: 1

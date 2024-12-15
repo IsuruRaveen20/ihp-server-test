@@ -1,8 +1,0 @@
-uuid: 0e1c2efa-658a-40b0-886d-8a8c5ff1f13b
-langcode: en
-status: true
-dependencies: {  }
-name: Clients
-vid: clients
-description: ''
-weight: 0
