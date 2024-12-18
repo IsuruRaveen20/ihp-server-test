@@ -9,15 +9,14 @@ dependencies:
     - field.field.node.staff.field_media
     - field.field.node.staff.field_media_links
     - field.field.node.staff.field_name
+    - field.field.node.staff.field_orcid
+    - field.field.node.staff.field_organization
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
-    - field.field.node.staff.field_social_media_blogs
     - node.type.staff
   module:
-    - link
-    - media
     - text
     - user
 id: node.staff.default
@@ -72,6 +71,22 @@ content:
     third_party_settings: {  }
     weight: 1
     region: content
+  field_orcid:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 16
+    region: content
+  field_organization:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 17
+    region: content
   field_phone:
     type: string
     label: hidden
@@ -103,18 +118,6 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 2
-    region: content
-  field_social_media_blogs:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 12
     region: content
   links:
     settings: {  }

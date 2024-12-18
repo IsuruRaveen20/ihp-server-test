@@ -9,14 +9,14 @@ dependencies:
     - field.field.node.staff.field_media
     - field.field.node.staff.field_media_links
     - field.field.node.staff.field_name
+    - field.field.node.staff.field_orcid
+    - field.field.node.staff.field_organization
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
-    - field.field.node.staff.field_social_media_blogs
     - node.type.staff
   module:
-    - link
     - media_library
     - path
     - text
@@ -82,6 +82,24 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_orcid:
+    type: string_textfield
+    weight: 26
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_organization:
+    type: entity_reference_autocomplete
+    weight: 27
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_phone:
     type: string_textfield
     weight: 7
@@ -115,14 +133,6 @@ content:
     settings:
       size: 60
       placeholder: ''
-    third_party_settings: {  }
-  field_social_media_blogs:
-    type: link_default
-    weight: 9
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
     third_party_settings: {  }
   path:
     type: path

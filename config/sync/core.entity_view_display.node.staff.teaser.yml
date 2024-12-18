@@ -10,15 +10,15 @@ dependencies:
     - field.field.node.staff.field_media
     - field.field.node.staff.field_media_links
     - field.field.node.staff.field_name
+    - field.field.node.staff.field_orcid
+    - field.field.node.staff.field_organization
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
-    - field.field.node.staff.field_social_media_blogs
     - node.type.staff
   module:
     - blazy
-    - link
     - taxonomy
     - user
 id: node.staff.teaser
@@ -132,18 +132,6 @@ content:
     third_party_settings: {  }
     weight: 3
     region: content
-  field_social_media_blogs:
-    type: link_separate
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 11
-    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -153,4 +141,6 @@ hidden:
   field_bio: true
   field_email: true
   field_media_links: true
+  field_orcid: true
+  field_organization: true
   search_api_excerpt: true

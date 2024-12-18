@@ -1,0 +1,5 @@
+name: IHP Events
+type: module
+description: Custom module to display event page using Views.
+package: Custom
+core_version_requirement: ^9 || ^10
