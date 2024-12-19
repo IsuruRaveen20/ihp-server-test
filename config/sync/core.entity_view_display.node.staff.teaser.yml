@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.staff.field__social_media_blogs
     - field.field.node.staff.field_bio
     - field.field.node.staff.field_department
     - field.field.node.staff.field_email
@@ -12,6 +13,7 @@ dependencies:
     - field.field.node.staff.field_name
     - field.field.node.staff.field_orcid
     - field.field.node.staff.field_organization
+    - field.field.node.staff.field_people_category
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
     - field.field.node.staff.field_publications
@@ -138,9 +140,11 @@ content:
     weight: 0
     region: content
 hidden:
+  field__social_media_blogs: true
   field_bio: true
   field_email: true
   field_media_links: true
   field_orcid: true
   field_organization: true
+  field_people_category: true
   search_api_excerpt: true
