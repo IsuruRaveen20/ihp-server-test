@@ -499,7 +499,6 @@ $settings['update_free_access'] = FALSE;
  */
 # $settings['file_public_base_url'] = 'http://downloads.example.com/files';
 
-$settings['file_public_base_url'] = 'https://ihpb.ddev.site/sites/default/files';
 //$settings['file_public_base_url'] = 'sites/default/files';
 /**
  * Public file path:
@@ -509,7 +508,6 @@ $settings['file_public_base_url'] = 'https://ihpb.ddev.site/sites/default/files'
  * the Drupal installation directory and be accessible over the web.
  */
 $settings['file_public_path'] = 'sites/default/files';
-
 /**
  * Additional public file schemes:
  *
