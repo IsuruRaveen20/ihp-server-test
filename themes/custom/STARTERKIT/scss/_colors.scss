@@ -1,5 +1,5 @@
 //Blue
-$light-blue:#5DCAE9;
+//$light-blue:#5DCAE9;
 $light-blue-50: #5CCAEA;
 $blue-50: #0079c1;
 $blue-100: #1e87f0;
@@ -9,11 +9,11 @@ $blue-300: #0D244A;
 //Green
 $green-50: #98d166d1;
 $green-150: #007e1d;
-$green-250: #B4D336;
+//$green-250: #B4D336;
 $green-350: #2d616e;
 $green-400: #043f21;
 //Yellow
-$yellow: #FDB71E;
+//$yellow: #FDB71E;
 $yellow-50: #bd992a;
 $bright-yellow : #ffd84b;
 
@@ -22,7 +22,7 @@ $orange-50: #ee5e31;
 $orange-100: #fb8b14;
 //Red
 $red-250: #ea0306;
-$light-red: #EF4357;
+//$light-red: #EF4357;
 $light-red-50: #EF4458;
 $light-red-100: #c02037;
 $red: #ff1100;
@@ -45,4 +45,21 @@ $ash-50: #ffffff94;
 $ash-100: #939598;
 $ash: #666;
 $ash-100:#797979;
-$dark-ash:#58595B;
+
+//main colors
+
+$primary-color:#231f20; 
+$secondary-color:#0079c1;
+$menubar_color:#58595B;
+$alert-color-bg:#c02037;
+$inverse-color:#fff;
+
+
+//other colors
+$discover-blue:#5CCAEA;
+$highlights-bg-color:#ddd; //$secondary-gray
+$highlights_links:#797979;
+$discover-bg-color:#0d244a;
+$discover-yellow: #FDB71E;
+$discover-light-red: #EF4357;
+$discover-green: #B4D336;
