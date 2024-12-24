@@ -1,7 +1,0 @@
-block.block.*.third_party.lb_anchor_nav:
-  type: mapping
-  label: Lb anchor nav third party settings
-  mapping:
-    displayAnchor:
-      type: boolean
-      label: Display block in anchor navigation menu
