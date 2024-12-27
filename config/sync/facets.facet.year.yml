@@ -1,4 +1,4 @@
-uuid: d038734f-c99e-43dd-bf5e-61db41014ed8
+uuid: 480edbbb-432b-4bb4-85e0-bbb40414e46d
 langcode: en
 status: true
 dependencies:
@@ -7,13 +7,13 @@ dependencies:
     - views.view.our_publications_search
   module:
     - search_api
-id: refine_by_year
-name: 'Refine by Year'
+id: year
+name: Year
 weight: 0
 min_count: 1
 missing: false
 missing_label: others
-url_alias: refine_by_year
+url_alias: year
 facet_source_id: 'search_api:views_page__our_publications_search__page_1'
 field_identifier: field_date
 query_operator: or
