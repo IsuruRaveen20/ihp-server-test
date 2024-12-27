@@ -40,6 +40,7 @@ module:
   field_ui: 0
   file: 0
   file_delete: 0
+  file_field_replace: 0
   filefield_paths: 0
   filter: 0
   focal_point: 0
