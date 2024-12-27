@@ -124,8 +124,12 @@
         const activeFacets = [];
 
         urlParams.forEach((value, key) => {
-          activeFacets.push({ id: key, name: value });
+          // Exclude the 'keyword' parameter (or any other parameter you don't want as a tag)
+          if (key !== 'keyword') {
+            activeFacets.push({ id: key, name: value });
+          }
         });
+
         showPreloader();
         saveFacets(activeFacets);
         displayTags();
