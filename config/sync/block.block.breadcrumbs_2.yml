@@ -9,7 +9,7 @@ dependencies:
 id: breadcrumbs_2
 theme: STARTERKIT
 region: content
-weight: -31
+weight: -28
 provider: null
 plugin: system_breadcrumb_block
 settings:

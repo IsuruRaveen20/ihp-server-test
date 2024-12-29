@@ -12,7 +12,7 @@ dependencies:
 id: topicstaxonomytermname
 theme: STARTERKIT
 region: sidebar_second
-weight: -26
+weight: -28
 provider: null
 plugin: 'facet_block:topics'
 settings:
