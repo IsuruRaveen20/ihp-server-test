@@ -448,4 +448,4 @@ options:
   cron_limit: 50
   index_directly: true
   track_changes_in_references: true
-server: publications_server
+server: ihp_server
