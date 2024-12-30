@@ -1,6 +1,0 @@
-services:
-  lb_anchor_nav.event_subscriber:
-    class: Drupal\lb_anchor_nav\EventSubscriber\AnchorNavigationSubscriber
-    arguments: ['@plugin.manager.layout_builder.section_storage']
-    tags:
-      - {name: event_subscriber}
