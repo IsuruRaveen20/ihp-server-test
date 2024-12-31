@@ -1,6 +1,6 @@
 uuid: 4572243d-75ed-4825-b8ce-99bb1b7ed9c6
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - views.view.publications_search

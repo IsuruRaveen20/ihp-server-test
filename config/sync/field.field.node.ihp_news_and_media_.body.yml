@@ -1,0 +1,23 @@
+uuid: fd160c46-cb2a-4fcf-8736-d70966bc1ecc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.ihp_news_and_media_
+  module:
+    - text
+id: node.ihp_news_and_media_.body
+field_name: body
+entity_type: node
+bundle: ihp_news_and_media_
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

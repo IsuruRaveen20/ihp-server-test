@@ -1,0 +1,46 @@
+uuid: dee5b65f-fcc9-4b94-8324-b9bfb27c4890
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.project_documents.field_date
+    - field.field.paragraph.project_documents.field_description
+    - field.field.paragraph.project_documents.field_project_document_type
+    - paragraphs.paragraphs_type.project_documents
+  module:
+    - datetime
+    - text
+id: paragraph.project_documents.default
+targetEntityType: paragraph
+bundle: project_documents
+mode: default
+content:
+  field_date:
+    type: datetime_default
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_description:
+    type: text_textarea_with_summary
+    weight: 3
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_project_document_type:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true
