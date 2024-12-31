@@ -1,3 +1,4 @@
+//Click event for the search button
 document.addEventListener("DOMContentLoaded", function () {
   var searchButton = document.getElementById("custom-search-button");
   if (searchButton) {

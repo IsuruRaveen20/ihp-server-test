@@ -2,7 +2,8 @@ global-style:
   version: VERSION
   css:
     theme:
-      css/STARTERKIT.theme.css: { }
+      css/STARTERKIT.theme.css: {}
+      css/preloder.css: {}
   js:
     js/STARTERKIT.theme.js: {}
     js/uikit.min.js: {}

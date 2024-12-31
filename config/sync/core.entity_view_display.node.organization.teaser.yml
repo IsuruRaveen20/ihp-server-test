@@ -1,0 +1,35 @@
+uuid: 14ab76af-e850-42a8-b53f-aae4d37e3e4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.organization.field_address
+    - field.field.node.organization.field_details
+    - field.field.node.organization.field_email
+    - field.field.node.organization.field_logo
+    - field.field.node.organization.field_notes
+    - field.field.node.organization.field_role
+    - field.field.node.organization.field_short_name
+    - node.type.organization
+  module:
+    - user
+id: node.organization.teaser
+targetEntityType: node
+bundle: organization
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_address: true
+  field_details: true
+  field_email: true
+  field_logo: true
+  field_notes: true
+  field_role: true
+  field_short_name: true
+  search_api_excerpt: true
