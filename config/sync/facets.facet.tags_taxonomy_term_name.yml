@@ -13,7 +13,7 @@ weight: 0
 min_count: 1
 missing: false
 missing_label: others
-url_alias: tags_taxonomy_term_name
+url_alias: tags
 facet_source_id: 'search_api:views_page__press_release_search__page_1'
 field_identifier: name
 query_operator: or
@@ -29,8 +29,8 @@ enable_parent_when_child_gets_disabled: true
 widget:
   type: links
   config:
-    show_numbers: false
-    soft_limit: 0
+    show_numbers: true
+    soft_limit: 3
     show_reset_link: false
     reset_text: 'Show all'
     hide_reset_when_no_selection: false

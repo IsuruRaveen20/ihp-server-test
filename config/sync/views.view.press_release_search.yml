@@ -133,7 +133,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: h1
+          element_type: h2
           element_class: press-release-view-title
           element_label_type: ''
           element_label_class: ''
@@ -306,7 +306,7 @@ display:
               media_content_manager: '0'
               content_owner: '0'
             expose_fields: false
-            placeholder: ''
+            placeholder: 'Search by Keyword'
             searched_fields_id: search_api_fulltext_searched_fields
           is_grouped: false
           group_info:
