@@ -1,0 +1,9 @@
+name: IHP Our Staff
+type: module
+description: Creates a custom page with staff sections
+package: Custom
+core_version_requirement: ^9 || ^10
+dependencies:
+  - block:block
+libraries:
+  - ihp_our_staff/styles
