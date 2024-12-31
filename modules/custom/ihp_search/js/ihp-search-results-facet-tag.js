@@ -129,6 +129,7 @@
             activeFacets.push({ id: key, name: value });
           }
         });
+
         showPreloader();
         saveFacets(activeFacets);
         displayTags();

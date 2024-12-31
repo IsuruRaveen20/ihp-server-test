@@ -7,10 +7,13 @@ dependencies:
     - node.type.publications
   module:
     - file
+    - file_field_replace
     - filefield_paths
 third_party_settings:
+  file_field_replace:
+    replace: '1'
   filefield_paths:
-    enabled: true
+    enabled: false
     file_path:
       value: '[node:content-type]/[node:field_types:entity]'
       options:

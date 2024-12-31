@@ -1,0 +1,8 @@
+uuid: a9b400a3-6185-459a-9870-cca11f8da6de
+langcode: en
+status: true
+dependencies: {  }
+name: 'Staff Category'
+vid: staff_category
+description: 'Staff category'
+weight: 0
