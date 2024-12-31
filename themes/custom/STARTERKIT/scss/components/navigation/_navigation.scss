@@ -15,7 +15,7 @@ CHANGED 2nd AUG */
   /**position: absolute;**/
   width: 100%;
   /**background: #58595B;**/
-  background: $dark-ash;
+  background: $menubar_color;
   padding-top: 0px;
   /* To try and leave no gap b/w this and useraccountmenu */
 }
@@ -69,7 +69,7 @@ CHANGED 2nd AUG */
 
 .inner .uk-navbar-nav>li>a,
 .inner .uk-navbar-nav>li>span {
-  color: white;
+  color: $inverse-color;
   /* CHANGED 1st AUG */
 }
 
@@ -85,7 +85,7 @@ CHANGED 2nd AUG */
 /* CHANGED 1st AUG */
 .inner #STARTERKIT-main-menu {
   /**background: #58595B;**/
-  background: $dark-ash;
+  background: $blue-100;
   position: absolute;
   right: 0;
   top: 100%;
@@ -111,9 +111,9 @@ CHANGED 2nd AUG */
   position: absolute;
   bottom: 0;
   right: 0;
-  background: $light-red-100;
+  background: $alert-color-bg;
   padding: 2%;
-  color: $white !important;
+  color: $inverse-color !important;
   width: 22%;
   margin: 5%;
   line-height: 1.2;
@@ -146,7 +146,7 @@ CHANGED 2nd AUG */
 
 #page--navbar svg {
   width: 44px;
-  color: #fff;
+  color: $inverse-color;
   padding: 6px;
   /**background: #ffffff85;**/
 }

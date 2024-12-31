@@ -1,10 +1,11 @@
 body {
-
+    
     font-size: 16px;
   }
   .h1-color {
 
-    color: #3f88e9;
+    color: $secondary-color;
+    font-weight: $font-weight-bold;
   }
   .remove-padding{
 
@@ -15,57 +16,55 @@ body {
   }
   // Container styles for the box
   .refine-box {
-    border: 1px solid #ddd;
+    border: 1px solid $highlights-bg-color;
     min-width: 400px;
     max-height: 400px;
     overflow: hidden;
     margin-left: 0px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    background-color: #fff;
+    background-color: $inverse-color;
     transition: max-height 0.3s ease;
-
+  
     &.expanded {
       max-height: none; // Remove the height limit
-
+  
       .see-more {
-        color: #0056b3; // Change color to indicate toggle state
+        color: $secondary-color; // Change color to indicate toggle state
       }
     }
-
+  
     .filters {
       display: inline;
-      gap: 10px;
-      flex-wrap: nowrap;
-
+    
     }
-
+  
     .filter-tag {
-      background-color: #f0f0f0;
+      background-color:$highlights-bg-color;
       padding: 5px 10px;
       border-radius: 5px;
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 5px;
       margin-right: 5px;
 
+  
       .close-btn {
         cursor: pointer;
         margin-left: 5px;
       }
     }
-
+  
     .item-list {
       max-height: 500px;
       overflow-y: auto;
       margin-right: 10px;
       padding: 0 10px;
-
+  
       ul {
         list-style: none;
         padding: 0;
         margin-top: 0px;
         margin-bottom: 0px;
-
+  
         li {
           padding: 5px 0;
 
@@ -74,45 +73,45 @@ body {
             .text_deco{
 
                 text-decoration: none;
-                color: #231f20;
+                color:$primary-color;
 
                 &:hover{
 
-                    color: #0056b3;
+                    color: $secondary-color;
                 }
             }
 
-
+            
           }
-
+  
           &:last-child {
             border-bottom: none; // Remove border for the last item
           }
-
+  
           a {
             text-decoration: none;
-            color: #666;
+            color: $highlights_links;
             font-weight: 500;
             display: block;
-
+  
             &:hover {
               text-decoration: underline;
-              color: #0056b3;
+              color: $secondary-color;
             }
           }
         }
       }
     }
-
+  
     .see-more {
       padding: 10px 0;
       cursor: pointer;
       color: #666;
       font-weight: bold;
-      border-top: 1px solid #eee;
+      border-top: 1px solid $highlights_links;
       margin: 10px 15px;
       display: block;
-
+  
       a {
         text-decoration: none;
       }
@@ -120,17 +119,17 @@ body {
   }
 
   .facets-soft-limit-link{
-
+    
     color: #231f20;
     font-weight: 800;
     margin: 10px 0px;
     display: block;
 
   }
-
+  
   // Title
   .refine-title {
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid $highlights-bg-color;
     padding: 0 15px;
   }
 
@@ -139,9 +138,10 @@ body {
     h4{
         margin-top: 1em;
         margin-bottom: 0.75em;
+        font-weight: $font-weight-bold;
     }
   }
-
+  
   // Responsive design
   @media (max-width: 680px) {
     .refine-box {
@@ -158,13 +158,14 @@ body {
     padding: 0px;
 
     .breadcrumb {
+        font-family:$main-titles;
         display: flex;
         flex-wrap: wrap;
         list-style: none;
         padding: 0;
         margin: 0;
-        font-size: 16px;
-        color: #6c757d;
+        font-size: 0.8331rem;
+        color:$menubar_color;
 
         li {
             display: flex;
@@ -174,12 +175,12 @@ body {
 
             a {
                 text-decoration: none;
-                color: #007bff;
+                color: $secondary-color;
                 padding: 0 5px;
                 transition: color 0.3s;
 
                 &:hover {
-                    color: #0056b3;
+                    color: $secondary-color;
                 }
             }
 
@@ -187,7 +188,7 @@ body {
             & + li:before {
                 content: ">";
                 margin: 0 6px;
-                color: #6c757d;
+                color:$menubar_color;
             }
         }
     }
@@ -205,18 +206,18 @@ body {
     display: flex;
     align-items: center;
     width: 100%;
-
+  
     .search-input {
       width: 100%;
       padding-right: 40px; // Adds space for the search icon on the right side
       padding-left: 10px;
       height: 40px;
-      border: 1px solid #ccc;
+      border: 1px solid $highlights_links;
       border-radius: 4px;
       font-size: 16px;
       outline: none;
     }
-
+  
     .search-button {
       position: absolute;
       right: 10px; // Aligns the icon to the right inside the input field
@@ -227,7 +228,7 @@ body {
       display: flex;
       align-items: center;
       justify-content: center;
-
+  
       img {
         width: 20px;
         height: 20px;
@@ -235,27 +236,28 @@ body {
     }
   }
 .field-content{
-    color: #666;
+    color: $highlights_links;
 }
  .results-filters{
 
     .filters {
         display: inline;
-        flex-wrap: nowrap;
-
+        
+       
       }
       .filter-tag {
-        background-color: #f0f0f0;
+        background-color: $highlights-bg-color;
         padding: 5px 10px;
         border-radius: 5px;
         display: inline-block;
         margin-top: 10px;
         margin-bottom: 5px;
         margin-right: 5px;
-
+    
         .close-btn {
           cursor: pointer;
           margin-left: 5px;
         }
     }
+   
  }
