@@ -1,8 +1,0 @@
-name: 'IHP Organization'
-type: module
-description: 'Provides custom functionality for the Organization page.'
-core_version_requirement: ^9 || ^10
-package: Custom
-dependencies:
-  - taxonomy
-

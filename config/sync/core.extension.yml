@@ -20,7 +20,6 @@ module:
   contact: 0
   content_type_clone: 0
   contextual: 0
-  country: 0
   crop: 0
   datetime: 0
   dblog: 0
@@ -32,7 +31,6 @@ module:
   entity_browser: 0
   entity_browser_enhanced: 0
   entity_browser_entity_form: 0
-  entity_reference_revisions: 0
   facets: 0
   facets_range_dropdowns: 0
   facets_searchbox_widget: 0
@@ -47,9 +45,6 @@ module:
   focal_point: 0
   help: 0
   history: 0
-  ihp_our_staff: 0
-  ihp_organization: 0
-  ihp_our_project: 0
   ihp_search: 0
   image: 0
   image_slider: 0
@@ -93,7 +88,6 @@ module:
   search: 0
   search_api: 0
   search_api_db: 0
-  select2: 0
   serial: 0
   shortcut: 0
   slick: 0
@@ -114,7 +108,6 @@ module:
   views_year_filter: 0
   pathauto: 1
   views: 10
-  paragraphs: 11
   standard: 1000
 theme:
   olivero: 0

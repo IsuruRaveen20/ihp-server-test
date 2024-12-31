@@ -1,8 +1,0 @@
-uuid: 67954119-21fe-4221-b42f-e39a2944d9d3
-langcode: en
-status: true
-dependencies: {  }
-name: 'Project documentation types'
-vid: project_documentation_types
-description: ''
-weight: 0

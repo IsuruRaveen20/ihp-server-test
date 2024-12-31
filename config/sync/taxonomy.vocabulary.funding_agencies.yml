@@ -1,8 +1,0 @@
-uuid: 378d3402-02ef-4a5f-b055-1f0e823c7e05
-langcode: en
-status: true
-dependencies: {  }
-name: 'Funding Agencies'
-vid: funding_agencies
-description: ''
-weight: 0

@@ -1,8 +1,0 @@
-uuid: 6a6d6a0b-15b5-4e16-85f2-3f8c3256050b
-langcode: en
-status: true
-dependencies: {  }
-name: Role
-vid: role
-description: ''
-weight: 0

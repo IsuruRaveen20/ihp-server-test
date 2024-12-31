@@ -1,8 +1,0 @@
-uuid: 96ab87e0-f1b1-45df-b3f4-e068416aa99c
-langcode: en
-status: true
-dependencies: {  }
-name: Region
-vid: region
-description: ''
-weight: 0
