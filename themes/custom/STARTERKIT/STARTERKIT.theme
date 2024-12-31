@@ -29,6 +29,35 @@ function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, arra
   $suggestions[] = 'breadcrumb__global';
 }
 
+/**
+ * Implements hook_theme_suggestions_form_element().
+ */
+function STARTERKIT_theme_suggestions_form_element(array &$suggestions, array $variables) {
+  // Add a input field only for the  publication search
+  $suggestions[] = 'form_element_search_publications';
+}
+
+/**
+ * Implements hook_theme_suggestions_input_alter().
+ */
+function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $variables) {
+  // Check if the input element has the specific ID `edit-submit`.
+  if (isset($variables['element']['#id']) && $variables['element']['#id'] === 'edit-submit') {
+    // Add a custom suggestion for the login form submit button.
+    $suggestions[] = 'input__submit__login';
+  }
+
+  // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
+  if (isset($variables['element']['#id']) && $variables['element']['#id'] === 'edit-search-api-fulltext--2') {
+    $suggestions[] = 'input__submit__publication__search';
+  }
+
+  // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
+  if (isset($variables['element']['#id']) && $variables['element']['#id'] === 'edit-submit-our-publications-search--2') {
+    $suggestions[] = 'input__submit__publication__search_button';
+  }
+}
+
 /***function STARTERKIT_form_search_block_form_alter(&$form, &$form_state, $form_id) {
     $form['search_block_form']['#title'] = t('Search'); // Change the text on the label element
     $form['search_block_form']['#title_display'] = 'invisible'; // Toggle label visibilty
