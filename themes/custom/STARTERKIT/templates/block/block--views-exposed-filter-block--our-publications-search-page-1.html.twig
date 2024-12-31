@@ -40,13 +40,14 @@
     {{ title_prefix }}
     {% if label %}
     <div class="breadcrumb-container">
-{#        <ul class="breadcrumb">#}
-{#          <li><a href="#">Home</a></li>#}
-{#          <li><a href="#">Publications</a></li>#}
-{#          <li>Our Publications</li>#}
-{#        </ul>#}
       </div>
-    <h1{{ title_attributes }} class="h1-color margin-20">{{ label }}</h1>
+
+      {# Conditional rendering of the title based on the current path #}
+      {% if is_our_publications %}
+        <h1{{ title_attributes }} class="h1-color margin-20" style="display:none">{{ label }}</h1>
+      {% else %}
+        <h1{{ title_attributes }} class="h1-color margin-20">{{ label }}</h1>
+      {% endif %}
     {% endif %}
     {{ title_suffix }}
 
