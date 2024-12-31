@@ -5,50 +5,58 @@
 /*
  Todo @ Remove the font family from here
 */
+
+// font base
+$font-family-base: "GTAmerica";
+$main-titles: "Montserrat";
+$font-weight-normal: 400;
+$font-weight-bold: 800;
+$font-family-sub-base: "Montserrat-bold";
+
 h1 {
-  font-family: "Montserrat-ExtraBold" !important;
+  font-family: $main-titles;
   font-size: 2.3125rem;
+  
 }
 
 h2 {
-  font-family: "Montserrat-Bold" !important;
+  font-family: $main-titles ;
   font-size: 1.6875rem;
 }
 
 h3 {
-  font-family: "Montserrat-Bold" !important;
-  font-size: 1.25rem;
+  font-family: $main-titles ;
 }
 
 h4 {
-  font-family: "Montserrat-Bold" !important;
+  font-family: $main-titles ;
   font-size: 1rem;
 }
 
 h5 {
-  font-family: "Montserrat-Bold" !important;
+  font-family: $main-titles !important;
   font-size: 0.875rem;
 }
 
 h6 {
-  font-family: "Montserrat-Bold" !important;
+  font-family: $main-titles !important;
   font-size: 0.625rem;
 }
 
 p {
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base ;
   font-weight: 400;
-  font-size: 1rem;
+  font-size: 1.1rem;
 }
 
 p1 {
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base !important;
   font-weight: 400;
   font-size: 0.8rem;
 }
 
 p2 {
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base !important;
   font-weight: 400;
   font-size: 0.7rem;
 }
@@ -56,11 +64,11 @@ p2 {
 .field-content p {
   font-size: 1rem;
   color: #231f20;
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base !important;
 }
 
 .additional-heading {
-  font-family: "Montserrat-Bold" !important;
+  font-family: $main-titles !important;
   font-size: 1.25rem;
   color: #333;
 }

@@ -1,10 +1,10 @@
 //Variables for colors
-$footer-background-color: #231f20;
-$footer-white-color: white;
-$footer-text-color: #fff;
+//$footer-background-color: #231f20;
+$footer-white-color: $inverse-color;
+$footer-text-color: $inverse-color;
 
 footer[role=contentinfo] {
-  background-color: $footer-background-color;
+  background-color: $primary-color;
   color: $footer-white-color;
 }
 
@@ -13,7 +13,7 @@ footer[role=contentinfo] {
 }
 
 .footer-text {
-  font-family: "Roboto-Regular" !important;
+  font-family: $main-titles;
   font-size: 0.75rem;
   color: $footer-text-color;
 }
@@ -36,9 +36,9 @@ footer[role=contentinfo] {
 }
 
 .copyright-text .footer-text {
-  font-family: "Roboto-Regular" !important;
+  font-family:$main-titles;
   font-size: 0.5831rem;
-  color: #fff;
+  color: $inverse-color;
 }
 
 .social-icons {
@@ -55,14 +55,14 @@ footer[role=contentinfo] {
 }
 
 .quick-links div a {
-  font-family: "Roboto-Regular" !important;
+  font-family: $main-titles;
   font-size: 0.75rem;
-  color: #fff;
+  color: $inverse-color;
   text-align: right;
 }
 
 .archive-link a {
   float: right;
-  font-family: 'Roboto-Regular' !important;
+  font-family: $main-titles;
   font-size: 10pt;
 }

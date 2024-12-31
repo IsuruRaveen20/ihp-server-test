@@ -1,8 +1,0 @@
-ihp_projects.our_projects:
-  path: '/our-projects'
-  defaults:
-    _controller: '\Drupal\ihp_our_project\Controller\OurProjectController::view'
-    _title: 'Our Projects'
-  requirements:
-    _permission: 'access content'
-

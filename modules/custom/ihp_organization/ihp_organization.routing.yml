@@ -1,8 +1,0 @@
-ihp_organization.organization_page:
-  path: '/organization'
-  defaults:
-    _controller: '\Drupal\ihp_organization\Controller\IhpOrganizationController::organizationPage'
-    _title: 'Organization'
-  requirements:
-    _permission: 'access content'
-

@@ -17,7 +17,7 @@
     "require": {
         "composer/installers": "^1.9",
         "cweagans/composer-patches": "^1.7",
-        "drupal/admin_toolbar": "^3.5",
+        "drupal/admin_toolbar": "^3.4",
         "drupal/anchor_link": "^2.7",
         "drupal/backup_migrate": "^5.0",
         "drupal/better_exposed_filters": "^6.0",
@@ -34,6 +34,7 @@
         "drupal/easy_breadcrumb": "^2.0",
         "drupal/entity_browser": "^2.10",
         "drupal/entity_browser_enhanced": "^2.0",
+        "drupal/entity_reference_revisions": "^1.12",
         "drupal/facets": "^3.0@beta",
         "drupal/facets_range_dropdowns": "^2.0",
         "drupal/fakeobjects": "^1.2",
