@@ -1,4 +1,4 @@
-uuid: 0655a19e-e133-4d58-990e-c30d4bf45e7a
+uuid: 9b5c9e6f-5221-4516-a004-cb32508be800
 langcode: en
 status: false
 dependencies:
@@ -12,7 +12,7 @@ dependencies:
 id: areas
 theme: STARTERKIT
 region: sidebar_second
-weight: -24
+weight: -19
 provider: null
 plugin: 'facet_block:areas'
 settings:

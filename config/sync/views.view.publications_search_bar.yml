@@ -1,4 +1,4 @@
-uuid: bdadfdda-68b5-43ac-9e18-2e8503292b23
+uuid: d1a92e64-1d5b-4f2f-9fd8-9af4b81029b6
 langcode: en
 status: true
 dependencies:
@@ -290,7 +290,7 @@ display:
         type: full
         options:
           offset: 0
-          items_per_page: 10
+          items_per_page: 30
           total_pages: null
           id: 0
           tags:
@@ -334,34 +334,10 @@ display:
               keys:
                 plugin_id: default
                 advanced:
-                  placeholder_text: 'Search by Keywords'
+                  placeholder_text: 'Search by Keyword'
                   rewrite:
                     filter_rewrite_values: ''
                   collapsible: false
-                  is_secondary: false
-              field_topics_target_id:
-                plugin_id: default
-                advanced:
-                  sort_options: false
-                  rewrite:
-                    filter_rewrite_values: ''
-                  collapsible: true
-                  is_secondary: false
-              field_types_target_id:
-                plugin_id: default
-                advanced:
-                  sort_options: false
-                  rewrite:
-                    filter_rewrite_values: ''
-                  collapsible: true
-                  is_secondary: false
-              field_authors_target_id:
-                plugin_id: default
-                advanced:
-                  sort_options: false
-                  rewrite:
-                    filter_rewrite_values: ''
-                  collapsible: true
                   is_secondary: false
       access:
         type: perm

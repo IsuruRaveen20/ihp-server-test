@@ -2,7 +2,7 @@ uuid: 853b6e8f-8792-4c6c-a01c-056540684cf9
 langcode: en
 status: true
 dependencies: {  }
-name: Topics
+name: Topic
 vid: topics
 description: ''
 weight: -4

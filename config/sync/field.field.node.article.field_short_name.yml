@@ -10,7 +10,7 @@ field_name: field_short_name
 entity_type: node
 bundle: article
 label: 'Short Name'
-description: ''
+description: 'short name is required if article is to appear in "Discover Our Research"'
 required: false
 translatable: true
 default_value: {  }

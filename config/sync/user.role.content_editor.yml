@@ -6,6 +6,7 @@ dependencies:
     - media.type.image
     - node.type.article
     - node.type.page
+    - node.type.presentations
     - node.type.publications
     - node.type.research_updates
     - taxonomy.vocabulary.tags
@@ -37,6 +38,7 @@ permissions:
   - 'create article content'
   - 'create image media'
   - 'create page content'
+  - 'create presentations content'
   - 'create publications content'
   - 'create research_updates content'
   - 'create terms in tags'
@@ -45,10 +47,12 @@ permissions:
   - 'delete own article content'
   - 'delete own page content'
   - 'delete page revisions'
+  - 'edit any presentations content'
   - 'edit any publications content'
   - 'edit own article content'
   - 'edit own comments'
   - 'edit own page content'
+  - 'edit own presentations content'
   - 'edit own publications content'
   - 'edit own research_updates content'
   - 'edit terms in tags'
@@ -57,5 +61,6 @@ permissions:
   - 'revert research_updates revisions'
   - 'view all revisions'
   - 'view own unpublished content'
+  - 'view presentations revisions'
   - 'view publications revisions'
   - 'view the administration theme'

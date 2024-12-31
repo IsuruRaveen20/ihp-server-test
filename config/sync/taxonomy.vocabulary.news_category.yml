@@ -2,7 +2,7 @@ uuid: bb0b1374-75d5-41ec-b830-b951b6e28246
 langcode: en
 status: true
 dependencies: {  }
-name: 'News Category'
+name: 'News category'
 vid: news_category
 description: ''
 weight: -9

@@ -11,7 +11,7 @@ dependencies:
 id: custombranding
 theme: STARTERKIT
 region: navbar
-weight: -22
+weight: -15
 provider: null
 plugin: 'block_content:88f9b14f-61fa-4568-a043-08448e9d702f'
 settings:

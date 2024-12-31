@@ -1,8 +1,0 @@
-uuid: a5c8fd23-8370-42da-b350-ae3fa4a46dd7
-langcode: en
-status: true
-dependencies: {  }
-id: nha-training-menu
-label: 'NHA Training Menu'
-description: ''
-locked: false

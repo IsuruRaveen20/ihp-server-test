@@ -7,13 +7,14 @@ dependencies:
     - field.storage.node.field_ownership
     - field.storage.node.field_short_description
     - node.type.publications
+    - taxonomy.vocabulary.areas
     - taxonomy.vocabulary.authors
     - taxonomy.vocabulary.publication_types
-    - taxonomy.vocabulary.topics
   module:
     - better_exposed_filters
     - datetime
     - node
+    - search
     - taxonomy
     - text
     - user
@@ -297,8 +298,8 @@ display:
           total_pages: null
           id: 0
           tags:
-            next: ››
-            previous: ‹‹
+            next: 'Next ›'
+            previous: '‹ Previous'
             first: '« First'
             last: 'Last »'
           expose:
@@ -328,35 +329,43 @@ display:
               autosubmit_exclude_textfield: true
               autosubmit_textfield_delay: 500
               autosubmit_hide: false
-              input_required: true
+              input_required: false
               allow_secondary: false
               secondary_label: 'Advanced options'
               secondary_open: false
               reset_button_always_show: true
             filter:
-              field_authors_target_id:
+              keys:
                 plugin_id: default
                 advanced:
-                  sort_options: true
+                  placeholder_text: 'Search by Keywords'
                   rewrite:
                     filter_rewrite_values: ''
                   collapsible: false
                   is_secondary: false
-              field_topics_target_id:
+              field_areas_target_id:
                 plugin_id: default
                 advanced:
-                  sort_options: true
+                  sort_options: false
                   rewrite:
                     filter_rewrite_values: ''
-                  collapsible: false
+                  collapsible: true
                   is_secondary: false
               field_types_target_id:
                 plugin_id: default
                 advanced:
-                  sort_options: true
+                  sort_options: false
                   rewrite:
                     filter_rewrite_values: ''
-                  collapsible: false
+                  collapsible: true
+                  is_secondary: false
+              field_authors_target_id:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: true
                   is_secondary: false
       access:
         type: perm
@@ -438,27 +447,68 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-        field_authors_target_id:
-          id: field_authors_target_id
-          table: node__field_authors
-          field: field_authors_target_id
+        keys:
+          id: keys
+          table: node_search_index
+          field: keys
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_keywords
+          operator: optional
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: keys_op
+            label: 'Search Keywords'
+            description: ''
+            use_operator: false
+            operator: keys_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keys
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              content_editor: '0'
+              administrator: '0'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+        field_areas_target_id:
+          id: field_areas_target_id
+          table: node__field_areas
+          field: field_areas_target_id
           relationship: none
           group_type: group
           admin_label: ''
           plugin_id: taxonomy_index_tid
-          operator: and
+          operator: or
           value: {  }
           group: 1
           exposed: true
           expose:
-            operator_id: field_authors_target_id_op
-            label: 'Browse by Author'
+            operator_id: field_areas_target_id_op
+            label: 'Browse by Research Areas'
             description: ''
             use_operator: false
-            operator: field_authors_target_id_op
+            operator: field_areas_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: field_authors_target_id
+            identifier: field_areas_target_id
             required: false
             remember: false
             multiple: true
@@ -487,61 +537,7 @@ display:
             default_group_multiple: {  }
             group_items: {  }
           reduce_duplicates: false
-          vid: authors
-          type: select
-          hierarchy: false
-          limit: true
-          error_message: true
-        field_topics_target_id:
-          id: field_topics_target_id
-          table: node__field_topics
-          field: field_topics_target_id
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: taxonomy_index_tid
-          operator: and
-          value: {  }
-          group: 1
-          exposed: true
-          expose:
-            operator_id: field_topics_target_id_op
-            label: 'Browse by Topic'
-            description: ''
-            use_operator: false
-            operator: field_topics_target_id_op
-            operator_limit_selection: false
-            operator_list: {  }
-            identifier: field_topics_target_id
-            required: false
-            remember: false
-            multiple: true
-            remember_roles:
-              authenticated: authenticated
-              anonymous: '0'
-              content_editor: '0'
-              administrator: '0'
-              research_content_editor: '0'
-              media_content_editor: '0'
-              content_manager: '0'
-              research_content_manager: '0'
-              media_content_manager: '0'
-              content_owner: '0'
-            reduce: false
-          is_grouped: false
-          group_info:
-            label: ''
-            description: ''
-            identifier: ''
-            optional: true
-            widget: select
-            multiple: false
-            remember: false
-            default_group: All
-            default_group_multiple: {  }
-            group_items: {  }
-          reduce_duplicates: false
-          vid: topics
+          vid: areas
           type: select
           hierarchy: false
           limit: true
@@ -554,7 +550,7 @@ display:
           group_type: group
           admin_label: ''
           plugin_id: taxonomy_index_tid
-          operator: and
+          operator: or
           value: {  }
           group: 1
           exposed: true
@@ -596,6 +592,60 @@ display:
             group_items: {  }
           reduce_duplicates: false
           vid: publication_types
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
+        field_authors_target_id:
+          id: field_authors_target_id
+          table: node__field_authors
+          field: field_authors_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_authors_target_id_op
+            label: 'Browse by Author(s)'
+            description: ''
+            use_operator: false
+            operator: field_authors_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_authors_target_id
+            required: false
+            remember: false
+            multiple: true
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              content_editor: '0'
+              administrator: '0'
+              research_content_editor: '0'
+              media_content_editor: '0'
+              content_manager: '0'
+              research_content_manager: '0'
+              media_content_manager: '0'
+              content_owner: '0'
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: authors
           type: select
           hierarchy: false
           limit: true
@@ -651,12 +701,8 @@ display:
     display_plugin: block
     position: 1
     display_options:
-      defaults:
-        pager: true
       display_extenders: {  }
       block_description: publications_search_sidebar
-      allow:
-        items_per_page: true
     cache_metadata:
       max-age: -1
       contexts:
