@@ -1,6 +1,6 @@
 uuid: cd6372f7-9bc3-47b5-834c-c6fff3863885
 langcode: en
-status: false
+status: true
 dependencies:
   config:
     - field.storage.node.body
@@ -10,6 +10,7 @@ dependencies:
     - field.storage.node.field_short_description
     - field.storage.node.field_tags
     - field.storage.node.field_topics
+    - search_api.server.ihp_server
   module:
     - taxonomy
     - node
@@ -113,4 +114,4 @@ options:
   cron_limit: 50
   index_directly: true
   track_changes_in_references: true
-server: ''
+server: ihp_server
