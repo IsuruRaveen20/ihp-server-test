@@ -34,12 +34,12 @@ h4 {
 }
 
 h5 {
-  font-family: $main-titles !important;
+  font-family: $main-titles;
   font-size: 0.875rem;
 }
 
 h6 {
-  font-family: $main-titles !important;
+  font-family: $main-titles;
   font-size: 0.625rem;
 }
 
@@ -50,31 +50,31 @@ p {
 }
 
 p1 {
-  font-family: $font-family-base !important;
+  font-family: $font-family-base;
   font-weight: 400;
   font-size: 0.8rem;
 }
 
 p2 {
-  font-family: $font-family-base !important;
+  font-family: $font-family-base;
   font-weight: 400;
   font-size: 0.7rem;
 }
 
 .field-content p {
   font-size: 1rem;
-  color: #231f20;
-  font-family: $font-family-base !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 .additional-heading {
-  font-family: $main-titles !important;
+  font-family: $main-titles;
   font-size: 1.25rem;
-  color: #333;
+  color: $block-fied-research-text;
 }
 
 .additional-heading:hover, .additional-heading:focus {
-  color: #333 !important;
+  color: $block-fied-research-text;
 }
 
 .layout__region--first h1, .layout__region--first h2, .layout__region--first h3{
@@ -82,7 +82,7 @@ p2 {
 }
 
 .banner-text {
-  background: $green-50;
+  background: $baner-text-color;
   padding: 3%;
   font-size: 1.0625rem;
   width: 50%;
@@ -102,32 +102,32 @@ p2 {
   margin-left: 10%;
 }
 .card-1-4-text {
-  background: $orange-50;
+  background: $card1-text-color;
 }
 
 .card-2-4-text {
-  background: $green-150;
+  background: $card2-text-color;
 }
 
 .card-3-4-text {
-  background: $blue-250;
+  background: $card3-text-color;
 }
 
 .card-4-4-text {
-  background: $red-250;
+  background: $card-4-text-color;
 }
 
 .gallery-text h2,
 .gallery-heading a {
   margin: 0px;
-  color: #fff;
+  color: $inverse-color;
   font-size: 1rem;
   text-align: center;
 }
 
 .gallery-heading a:hover,
 .gallery-heading a:focus {
-  color: $black;
+  color: $block-field-main-color;
 }
 
 .feature-text-head h2,
@@ -150,7 +150,7 @@ p2 {
 
 .feature-description {
   font-size: 1rem;
-  color: #fff;
+  color: $inverse-color;
   padding-bottom: 60px;
   margin-bottom: 10px !important;
 }
@@ -160,5 +160,5 @@ p2 {
 }
 
 h2.blog-sub-title {
-  color: $blue-50;
+  color: $secondary-color;
 }

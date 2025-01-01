@@ -18,7 +18,7 @@
 
 .latest-reports-view-date {
   float: left;
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.8331rem !important;
   margin-top: 24px !important;
@@ -31,14 +31,14 @@
 }
 
 .latest-reports-view-category a {
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.8331rem !important;
 }
 
 .latest-reports-view-category:after {
   content: "|";
-  color: #666;
+  color: $taxonomy-text-color;
   margin: 0 10px;
 }
 
@@ -76,7 +76,7 @@
 
 .key-reports-view-date {
   float: left;
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.8331rem !important;
   margin-top: 24px !important;
@@ -89,14 +89,14 @@
 }
 
 .key-reports-view-category a {
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.8331rem !important;
 }
 
 .key-reports-view-category:after {
   content: "|";
-  color: #666;
+  color: $taxonomy-text-color;
   margin: 0 10px;
 }
 
@@ -127,7 +127,7 @@
 
 .featured-reports-view-date {
   float: left;
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.8331rem !important;
   margin-top: 24px !important;
@@ -140,13 +140,13 @@
 }
 
 .featured-reports-view-category a {
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.8331rem !important;
 }
 
 .featured-reports-view-category:after {
   content: "|";
-  color: #666;
+  color: $taxonomy-text-color;
   margin: 0 10px;
 }

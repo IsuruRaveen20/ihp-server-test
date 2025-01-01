@@ -1,0 +1,30 @@
+.box-refine-results {
+    background-color: $block-field-main-color;
+    padding: 5px 0px;
+    margin-left: -10px;
+    margin-bottom: 15px;
+  }
+  
+  .box-refine-results h3 {
+      color: white;
+      font-weight: 800;
+      margin-left: 20px;
+      margin-top: 15px;
+      margin-bottom: 15px;
+  }
+  
+  .research-updates-padding-adjustments{
+    padding-left: 10px;
+  }
+  
+  
+  
+  @media only screen and (max-width: 680px) and (orientation: portrait) {
+    #page--sidebar-second {
+      border-left: 0px !important;
+    }
+  
+    .box-refine-results {
+      margin-left: 0px;
+    }
+  }

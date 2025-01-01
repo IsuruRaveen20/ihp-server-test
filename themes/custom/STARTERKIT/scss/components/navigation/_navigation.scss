@@ -14,7 +14,7 @@ CHANGED 2nd AUG */
 .front #STARTERKIT-main-menu {
   /**position: absolute;**/
   width: 100%;
-  /**background: #58595B;**/
+  /**background: $menubar_color;**/
   background: $menubar_color;
   padding-top: 0px;
   /* To try and leave no gap b/w this and useraccountmenu */
@@ -34,7 +34,7 @@ CHANGED 2nd AUG */
   left: 0;
   width: 100%;
   /**height: 7%;**/
-  background-color: $light-black;
+  background-color: $primary-color;
   padding: 20px 0;
   z-index: 9999;
   /*padding-bottom: 30px; To try and leave no gap b/w this and STARTERKIT-main-menu */
@@ -48,7 +48,7 @@ CHANGED 2nd AUG */
 
 /* The background color for the navbar on inner pages */
 .inner {
-  background-color: $light-black  !important;
+  background-color: $primary-color  !important;
   /* CHANGED 1st AUG */
   padding: 60px;
   margin-bottom: 35px;
@@ -84,8 +84,8 @@ CHANGED 2nd AUG */
 
 /* CHANGED 1st AUG */
 .inner #STARTERKIT-main-menu {
-  /**background: #58595B;**/
-  background: $blue-100;
+  /**background: $menubar_color;**/
+  background: $inner-menu-color;
   position: absolute;
   right: 0;
   top: 100%;
@@ -111,7 +111,7 @@ CHANGED 2nd AUG */
   position: absolute;
   bottom: 0;
   right: 0;
-  background: $alert-color-bg;
+  background: $card-4-text-color;
   padding: 2%;
   color: $inverse-color !important;
   width: 22%;

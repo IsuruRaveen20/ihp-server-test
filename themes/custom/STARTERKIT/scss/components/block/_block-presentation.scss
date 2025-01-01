@@ -3,7 +3,7 @@
 
 .block-field-blocknodepresentationstitle span{
   font-size: 2rem;
-  color: #0079c1;
+  color: $secondary-color;
   line-height: 1.2;
   font-family: "Montserrat-Bold" !important;
   display: block;
@@ -26,7 +26,7 @@
 }
 
 #presentation-layout-section-1 .block-inline-blockbasic p {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1rem;
   text-transform: uppercase;
 }
@@ -37,7 +37,7 @@
 }
 
 .block-field-blocknodepresentationsfield-date div {
-  color: #666;
+  color: $taxonomy-text-color;
   font-size: 1.0rem !important;
   text-transform: uppercase;
 }
@@ -58,7 +58,7 @@
 }
 
 #presentation-content-rhs .block-block-content{
-  background-color: $light-ash ;
+  background-color: $presentation-bg-color ;
   width: 100%;
   display: inline-block;
 }
@@ -76,18 +76,18 @@
 }
 
 .block-field-blocknodepresentationsfield-publications {
-  border: 1px solid $off-white-150;
-  border-top: 3px solid $light-black;
+  border: 1px solid $border-color-main;
+  border-top: 3px solid $primary-color;
 }
 
 .block-field-blocknodepresentationsfield-publications h2 {
   padding-left: 5%;
-  color: $light-black;
+  color: $primary-color;
   font-size: 1rem;
   font-weight: normal;
   padding-top: 0%;
   padding-bottom: 4%;
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-top: 1em;
 }
 
@@ -101,18 +101,18 @@
 
 
 .block-field-blocknodepresentationsfield-tags {
-  border: 1px solid $off-white-150;
-  border-top: 3px solid $light-black;
+  border: 1px solid $border-color-main;
+  border-top: 3px solid $primary-color;
 }
 
 .block-field-blocknodepresentationsfield-tags h3 {
   padding-left: 5%;
-  color: $light-black;
+  color: $primary-color;
   font-size: 1rem;
   font-weight: normal;
   padding-top: 0%;
   padding-bottom: 4%;
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-top: 1em;
 }
 
@@ -141,13 +141,13 @@
 }
 
 .presentation-content .block-inline-blockbasic {
-  border-bottom: 3px solid $off-white-150;
+  border-bottom: 3px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
 
 .presentation-content .block-inline-blockbasic h3 {
-  color: $blue-50;
+  color: $secondary-color;
   text-transform: uppercase;
   padding-top: 5px;
   padding-bottom: 0px;
@@ -155,7 +155,7 @@
 }
 
 .block-field-blocknodepresentationsfield-authors {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -187,7 +187,7 @@
 }
 
 .block-field-blocknodepresentationsfield-topics {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
   display: table;
@@ -221,7 +221,7 @@
 
 .block-field-blocknodepresentationsfield-topics div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -230,7 +230,7 @@
 }
 
 .block-field-blocknodepresentationsfield-areas {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -263,7 +263,7 @@
 
 .block-field-blocknodepresentationsfield-areas div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -272,7 +272,7 @@
 }
 
 .block-field-blocknodepresentationsfield-series {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
   display: table;
@@ -306,7 +306,7 @@
 
 .block-field-blocknodepresentationsfield-series div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -315,7 +315,7 @@
 }
 
 .block-field-blocknodepresentationsfield-types {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
   display: table;
@@ -349,7 +349,7 @@
 
 .block-field-blocknodepresentationsfield-types div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -362,7 +362,7 @@
 }
 
 .block-field-blocknodepresentationfield-category div div a {
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.875rem !important;
 }
@@ -373,7 +373,7 @@
 }
 
 .block-field-blocknodepresentationsfield-category {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
   display: table;
@@ -407,7 +407,7 @@
 
 .block-field-blocknodepresentationsfield-category div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -418,7 +418,7 @@
 .block-field-blocknodepresentationtitle span {
   font-size: 3rem;
   font-weight: 600;
-  color: $black;
+  color: $block-field-main-color;
   line-height: 1.2;
   font-family: "Domine-Regular" !important;
   display: block;

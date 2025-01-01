@@ -10,7 +10,7 @@
 }
 
 .taxonomy-view-title a {
-  color: $light-black;
+  color: $primary-color;
   font-size: 1.5rem;
   font-weight: bold;
 }
@@ -20,13 +20,13 @@
 }
 
 .taxonomy-view-date time {
-  color: $ash;
+  color: $taxonomy-text-color;
   text-transform: uppercase;
   font-size: 0.875rem !important;
 }
 
 .taxonomy-view-category a {
-  color: $ash;
+  color: $taxonomy-text-color;
   text-transform: uppercase;
   font-size: 0.875rem !important;
 }

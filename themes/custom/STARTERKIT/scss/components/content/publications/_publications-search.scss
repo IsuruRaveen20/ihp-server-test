@@ -1,7 +1,7 @@
 /* CSS Search Publication Page */
 
 // .publication-search-view-col {
-//   border-bottom: 1px solid #231f20 !important;
+//   border-bottom: 1px solid $primary-color !important;
 //   padding: 1% 0px;
 // }
 
@@ -41,24 +41,24 @@
 
 // .search-publication-view-date {
 //   float: left;
-//   color: $blue-50;
+//   color: $secondary-color;
 //   text-transform: uppercase;
 //   font-size: 0.875rem !important;
 // }
 
 // .search-publication-view-date:after {
 //   content: "|";
-//   color: $blue-50;
+//   color: $secondary-color;
 //   margin: 0 10px;
 // }
 
 // .search-publication-view-ownership {
-//   color: $blue-50;
+//   color: $secondary-color;
 //   text-transform: uppercase;
 //   font-size: 0.875rem !important;
 // }
 
 // .search-publication-view-short-desc {
-//   border-bottom: 1px solid $light-black;
+//   border-bottom: 1px solid $primary-color;
 //   margin-bottom: 20px;
 // }

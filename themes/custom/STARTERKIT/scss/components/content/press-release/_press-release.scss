@@ -11,7 +11,7 @@
 }
 
 #press-release-title {
-  background: $yellow-50;
+  background: $press-release-title-color;
   position: absolute;
   padding: 0 2%;
   margin-top: 20%;
@@ -27,7 +27,7 @@
 }
 
 .press-release-view-title a {
-  color: $light-black;
+  color: $primary-color;
   font-size: 2rem;
   font-weight: bold;
 }
@@ -37,7 +37,7 @@
 }
 
 .press-release-view-date time {
-  color:$ash;
+  color:$taxonomy-text-color;
   text-transform: uppercase;
   font-size: 1rem !important;
 }

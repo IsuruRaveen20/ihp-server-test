@@ -20,7 +20,7 @@ div#home-discoverourresearch h1 {
 .slide--1 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color:$discover-blue;
+  color:$discover-bg-color;
   font-weight: bold;
 }
 
@@ -44,7 +44,7 @@ div#home-discoverourresearch h1 {
 }
 
 .slide--1 .discover-research-view-body .views-more-link {
-  color:$discover-blue;
+  color:$discover-bg-color;
   font-size: 1rem;
 }
 
@@ -105,14 +105,14 @@ div#home-discoverourresearch h1 {
 
 
 #home-discoverourresearch {
-  background-color: $discover-bg-color;
+  background-color: $views-block-bg-color;
   padding-top: 4%;
   padding-bottom: 0.5%;
 }
 
 #views-block__home-discoverourresearch-block-1 {
 
-  background-color: $blue-300;
+  background-color: $views-block-bg-color;
   padding-bottom: 2%;
   margin-top: -2%;
 }
