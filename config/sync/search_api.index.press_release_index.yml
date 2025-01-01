@@ -1,6 +1,6 @@
 uuid: bf05ec3f-4558-4390-9331-57cbfdeabe29
 langcode: en
-status: false
+status: true
 dependencies:
   config:
     - field.storage.node.field_areas
@@ -10,6 +10,7 @@ dependencies:
     - field.storage.node.field_subtitle
     - field.storage.node.field_tags
     - field.storage.node.field_short_description
+    - search_api.server.ihp_server
   module:
     - taxonomy
     - node
@@ -113,4 +114,4 @@ options:
   cron_limit: 50
   index_directly: true
   track_changes_in_references: true
-server: ''
+server: ihp_server
