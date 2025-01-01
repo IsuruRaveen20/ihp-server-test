@@ -1,23 +1,22 @@
 uuid: bf05ec3f-4558-4390-9331-57cbfdeabe29
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - field.storage.node.field_areas
     - field.storage.node.body
     - field.storage.node.field_date
-    - field.storage.node.field_short_description
     - field.storage.node.field_short_name
     - field.storage.node.field_subtitle
     - field.storage.node.field_tags
-    - search_api.server.ihp_server
+    - field.storage.node.field_short_description
   module:
     - taxonomy
     - node
     - search_api
 id: press_release_index
 name: 'Press Release Index'
-description: 'This index for Press Release search'
+description: 'This index for Press Release search Content Type'
 read_only: false
 field_settings:
   area_name:
@@ -114,4 +113,4 @@ options:
   cron_limit: 50
   index_directly: true
   track_changes_in_references: true
-server: ihp_server
+server: ''

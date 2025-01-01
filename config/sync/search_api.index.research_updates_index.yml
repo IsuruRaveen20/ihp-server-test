@@ -1,23 +1,22 @@
 uuid: cd6372f7-9bc3-47b5-834c-c6fff3863885
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - field.storage.node.body
     - field.storage.node.field_date
-    - field.storage.node.field_short_description
     - field.storage.node.field_short_name
     - field.storage.node.field_subtitle
+    - field.storage.node.field_short_description
     - field.storage.node.field_tags
     - field.storage.node.field_topics
-    - search_api.server.ihp_server
   module:
     - taxonomy
     - node
     - search_api
 id: research_updates_index
 name: 'Research Updates Index'
-description: 'This is search index for Research Update Content Type'
+description: 'This index for Research Update Content Type'
 read_only: false
 field_settings:
   body_processed:
@@ -114,4 +113,4 @@ options:
   cron_limit: 50
   index_directly: true
   track_changes_in_references: true
-server: ihp_server
+server: ''
