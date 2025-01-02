@@ -1,5 +1,4 @@
 @import "colors";
-@import "colors";
 /*----------------VARS------------------------*/
 //main colors
 $primary-color: $light-black;
@@ -13,7 +12,7 @@ $menubar_color: $ash-80;
 $discover-bg-color: $light-blue-50;
 
 // inner main-menu color
-$inner-menu-color: $blue-100;
+$inner-menu-color: $ash-80;
 // card 3 text color
 $card3-text-color: $blue-250;
 // card 2 text color
@@ -72,7 +71,7 @@ $discover-green: $green-80;
 
 // font base
 $font-family-base: "GTAmerica";
-$main-titles: "Montserrat";
+$main-titles: "GTAmerica";
 $font-weight-normal: 400;
 $font-weight-bold: 800;
 $font-family-sub-base: "Montserrat-bold";
