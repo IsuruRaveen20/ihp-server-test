@@ -120,7 +120,7 @@ div#home-ihp p {
 }
 
 a.more-text {
-  color: $off-white-250;
+  color: $link-text-color;
   font-weight: 900;
 }
 
@@ -129,7 +129,7 @@ h2 a div {
 }
 
 a{
-  color:$blue-50;
+  color:$secondary-color;
 }
 
 div#home-services {
@@ -138,7 +138,7 @@ div#home-services {
 
 /* The background of the site logo at the top on the frontpage. */
 .front p.logo-back {
-  background: $ash-50;
+  background: $logo-bg-color;
 }
 
 .unslick .slick__slide,
@@ -189,9 +189,9 @@ li {
   width: 70%;
   text-align: center;
   margin: 0 auto;
-  color: $black;
-  border-top: 1px solid $black;
-  border-bottom: 1px solid $black;
+  color: $block-field-main-color;
+  border-top: 1px solid $block-field-main-color;
+  border-bottom: 1px solid $block-field-main-color;
   text-transform: uppercase;
   padding-top: 5px;
   padding-bottom: 5px;

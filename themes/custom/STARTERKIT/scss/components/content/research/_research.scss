@@ -11,7 +11,7 @@
 }
 
 #research-title {
-  background: $green-400;
+  background: $research-title-color;
   position: absolute;
   padding: 1% 3% 1% 6%;
   margin-top: 20%;
@@ -35,7 +35,7 @@
 }
 
 #research-areas-title {
-  background: #043f21;
+  background: $research-title-color;
   position: absolute;
   padding: 0 2%;
   margin-top: 15%;
@@ -51,7 +51,7 @@
 }
 
 .research-areas-view-read-more-wrapper {
-  background-color: $off-white-100;
+  background-color: $highlights_links;
   padding: 10% 4% 0% 4%;
   height: 40px;
 }
@@ -65,22 +65,22 @@
 
 .research-areas-view-name a {
   font-size: 1.5rem;
-  color: $white;
+  color: $inverse-color;
   font-weight: 600;
-  text-shadow: $black 2px 2px;
+  text-shadow: $block-field-main-color 2px 2px;
 }
 
 .research-areas-view-name a:hover {
-  color: $white !important;
+  color: $inverse-color !important;
 }
 
 .research-areas-view-sidebar-heading {
-  color: $blue-50;
+  color: $secondary-color;
   font-size: 0.9169rem;
 }
 
 .research-areas-view-sidebar-text a {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 0.9169rem;
   margin-left: 15px;
   line-height: 2.5;
@@ -99,7 +99,7 @@
 }
 
 .research-update-view-title a {
-  color: $light-black ;
+  color: $primary-color ;
   font-size: 2rem;
   font-weight: bold;
 }
@@ -121,18 +121,18 @@
 }
 
 .research-update-view-category a {
-  color: $light-black !important;
+  color: $primary-color !important;
 }
 
 .research-update-view-category:after {
   content: "|";
-  color: $light-black;
+  color: $primary-color;
   margin: 0 10px;
 }
 
 .research-update-view-date {
   font-size: 1.125rem;
-  color: $light-black;
+  color: $primary-color;
   text-transform: uppercase;
 }
 
@@ -142,7 +142,7 @@
 
 .uk-accordion-title,
 .uk-form-label {
-  color: $light-black;
+  color: $primary-color;
   font-size: 0.875rem;
 }
 
@@ -159,7 +159,7 @@
 }
 
 #research-update-title {
-  background: $orange-100;
+  background: $esearch-update-title-color;
   position: absolute;
   padding: 0 2%;
   margin-top: 20%;
@@ -172,7 +172,7 @@
 /*** Research Update Single Post ***/
 
 #research-update-section .block-inline-blockbasic p {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1rem;
   text-transform: uppercase;
 }
@@ -192,7 +192,7 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-date div time {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1rem;
   text-transform: uppercase;
 }
@@ -202,7 +202,7 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-tag div a {
-  color: $ash;
+  color: $taxonomy-text-color;
   text-transform: uppercase;
   margin-right: 25%;
   font-size: 0.875rem !important;
@@ -229,7 +229,7 @@
 
 .block-field-blocknoderesearch-updatestitle span {
   font-size: 2rem;
-  color: $blue-50;
+  color: $secondary-color;
   line-height: 1.2;
   font-family: "Montserrat-Bold" !important;
   display: block;
@@ -254,7 +254,7 @@
   content: "By ";
   float: left;
   margin-right: 5px;
-  color: $ash-100;
+  color: $highlights_links;
   font-family: "GTAmerica" !important;
   font-weight: 400;
   font-size: 0.8rem;
@@ -265,7 +265,7 @@
   font-family: "GTAmerica" !important;
   font-weight: 400;
   font-size: 0.8rem;
-  color: $ash-100;
+  color: $highlights_links;
 }
 
 .block-field-blocknoderesearch-updatesfield-authors div:after {
@@ -273,7 +273,7 @@
   font-family: "GTAmerica" !important;
   font-weight: 400;
   font-size: 0.8rem;
-  color: $ash-100;
+  color: $highlights_links;
 }
 
 .block-field-blocknoderesearch-updatesfield-authors div:last-child:after {
@@ -287,7 +287,7 @@
 .block-field-blocknoderesearch-updatesfield-authors h2 {
   margin: 0px;
   font-size: 0.875rem;
-  color: $ash;
+  color: $taxonomy-text-color;
 }
 
 .block-field-blocknoderesearch-updatesfield-authors div div {
@@ -303,7 +303,7 @@
 .block-field-blocknoderesearch-updatesfield-related-content h2,
 .block-field-blocknoderesearch-updatesfield-topics h2,
 .block-field-blocknoderesearch-updatesfield-file h2 {
-  background: $light-black;
+  background: $primary-color;
   padding-left: 5%;
   color: $white;
   font-size: 1rem;
@@ -317,7 +317,7 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-related-content div div a {
-  color: $light-black !important;
+  color: $primary-color !important;
   font-family: "GTAmerica" !important;
   font-size: 1rem;
 }
@@ -331,7 +331,7 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-content div div a {
-  color: $light-black !important;
+  color: $primary-color !important;
   font-family: "GTAmerica" !important;
   font-size: 1rem;
 }
@@ -351,7 +351,7 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-tags ul li a {
-  color: $light-black !important;
+  color: $primary-color !important;
   font-family: "GTAmerica" !important;
   font-size: 1rem !important;
   text-transform: none !important;
@@ -376,19 +376,19 @@
 }
 
 .file--application-pdf a {
-  color: $light-black !important;
+  color: $primary-color !important;
   font-family: "GTAmerica" !important;
   font-size: 1rem;
 }
 
 .file--x-office-spreadsheet a{
-  color: $light-black !important;
+  color: $primary-color !important;
   font-family: "GTAmerica" !important;
   font-size: 1rem;
 }
 
 .block-field-blocknoderesearch-updatesfield-report-materials div div span {
-  border-bottom: 2px solid $off-white-100;
+  border-bottom: 2px solid $highlights_links;
   padding-top: 10px;
   padding-bottom: 10px;
   padding-left: 2%;
@@ -402,13 +402,13 @@
 .block-field-blocknoderesearch-updatesfield-content div div span a,
 .block-field-blocknoderesearch-updatesfield-ref-content div div a,
 .block-field-blocknoderesearch-updatesfield-topics div div a {
-  color: $black;
+  color: $block-field-main-color;
 }
 
 .block-field-blocknoderesearch-updatesfield-additional-text h3 a {
   font-family: "Montserrat" !important;
   font-size: 1.25rem;
-  color: $black-50;
+  color: $block-fied-research-text;
 }
 
 
@@ -416,7 +416,7 @@
   font-family: "GTAmerica" !important;
   font-weight: 400 !important;
   font-size: 0.7rem !important;
-  color: $ash-100 !important;
+  color: $highlights_links !important;
   text-transform: none !important;
 }
 
@@ -427,11 +427,11 @@
 }
 
 #views-block__research-areas-terms-block-1 h3{
-  color: $blue-50;
+  color: $secondary-color;
 }
 
 #views-block__research-areas-terms-block-1 .field-content a{
-  color: $black-100;
+  color: $research-block-text-color;
   margin: 5px;
   line-height: 2;
 }

@@ -19,7 +19,7 @@ body {
   // Container styles for the box
   .refine-box {
     border: 1px solid $highlights-bg-color;
-    //min-width: 400px;
+    // min-width: 400px;
     max-height: 400px;
     overflow: hidden;
     margin-left: 0px;
@@ -108,7 +108,7 @@ body {
     .see-more {
       padding: 10px 0;
       cursor: pointer;
-      color: #666;
+      color: $taxonomy-text-color;
       font-weight: bold;
       border-top: 1px solid $highlights_links;
       margin: 10px 15px;
@@ -121,8 +121,7 @@ body {
   }
 
   .facets-soft-limit-link{
-
-    color: #231f20;
+    color: $primary-color;
     font-weight: 800;
     margin: 10px 0px;
     display: block;
@@ -145,11 +144,23 @@ body {
   }
 
   // Responsive design
+  @media (max-width: 768px) {
+    .refine-box {
+        min-width: auto;
+        width: 90%;
+        margin: 0 auto;
+
+    }
+  }
+
+
+
   @media (max-width: 680px) {
     .refine-box {
       width: 100%;
       max-height: none;
       overflow: visible;
+
     }
   }
   // breadcrumb css
@@ -507,7 +518,7 @@ body {
 /* CSS Search Publication Page */
 
 .publication-search-view-col {
-    border-bottom: 1px solid #231f20 !important;
+    border-bottom: 1px solid $primary-color !important;
     padding: 1% 0px;
   }
 
@@ -588,4 +599,7 @@ body {
     .publication-viewdate{
         margin-bottom: 0.5em;
     }
+}
+.uk-grid{
+    margin-right: -30px;
 }

@@ -5,7 +5,7 @@
 #views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible li a,
 #views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible li a,
 #views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible li a {
-  background: #fff;
+  background: $inverse-color;
   color: #999;
   font-size: 0.875rem;
   font-weight: 400;
@@ -17,9 +17,9 @@
 #views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible {
   width: 100%;
   float: left;
-  background: #fff;
+  background: $inverse-color;
   margin-bottom: 20px;
-  border: 1px solid #666;
+  border: 1px solid $taxonomy-text-color;
   margin-right: 0%;
   margin-left: 0%;
 }
@@ -27,8 +27,8 @@
 #views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible .uk-select,
 #views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible .uk-select,
 #views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible .uk-select {
-  border: 1px solid #e5e5e5 !important;
-  border-top: 1px solid #666 !important;
+  border: 1px solid $border-color-main !important;
+  border-top: 1px solid $taxonomy-text-color !important;
 }
 
 .block-views-exposed-filter-blockpublications-search-rhs-page-1 .fieldset-wrapper{

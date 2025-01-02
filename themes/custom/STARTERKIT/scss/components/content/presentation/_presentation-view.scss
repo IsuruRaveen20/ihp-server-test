@@ -8,7 +8,7 @@
 }
 
 .presentation-view-category a {
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.875rem !important;
 }
@@ -19,7 +19,7 @@
 }
 
 .presentation-view-title {
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: 600;
   font-size: 1.875rem;
   font-family: "Domine-Regular" !important;
@@ -78,8 +78,8 @@
 }
 
 .presentation-view-topics a {
-  color: $black !important;
-  background-color: $off-white-100;
+  color: $block-field-main-color!important;
+  background-color: $highlights-bg-color;
   font-size: initial;
   text-transform: capitalize;
   padding: 0 3%;

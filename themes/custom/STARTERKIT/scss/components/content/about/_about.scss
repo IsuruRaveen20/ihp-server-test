@@ -11,12 +11,12 @@
 }
 
 #values-title {
-  background: #043f21;
+  background: $research-title-color;
   position: absolute;
   padding: 0 2%;
   margin-top: 15%;
   font-size: 3.75rem;
-  color: #fff;
+  color: $inverse-color;
   font-family: 'Montserrat' !important;
   font-weight: 600;
 }
@@ -32,12 +32,12 @@
 }
 
 #hpra-title {
-  background: #043f21;
+  background: $research-title-color;
   position: absolute;
   padding: 0 2%;
   margin-top: 15%;
   font-size: 3.75rem;
-  color: #fff;
+  color: $inverse-color;
   font-family: 'Montserrat' !important;
   font-weight: 600;
 }
