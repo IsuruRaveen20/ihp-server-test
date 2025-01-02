@@ -6,17 +6,10 @@
  Todo @ Remove the font family from here
 */
 
-// font base
-$font-family-base: "GTAmerica";
-$main-titles: "Montserrat";
-$font-weight-normal: 400;
-$font-weight-bold: 800;
-$font-family-sub-base: "Montserrat-bold";
-
 h1 {
   font-family: $main-titles;
   font-size: 2.3125rem;
-  
+
 }
 
 h2 {

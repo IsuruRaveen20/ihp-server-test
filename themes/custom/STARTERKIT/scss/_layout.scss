@@ -1,5 +1,4 @@
-@import "./colors";
-
+@import "./variables";
 /* For some reason, UIkit applied a color: red to all <em> tags. The following is to offset that. */
 em {
   color: inherit;

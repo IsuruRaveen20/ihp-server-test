@@ -1,4 +1,4 @@
-@import "../colors";
+@import "../variables";
 @import "./type";
 
 
@@ -10,12 +10,12 @@
     padding: 0;
     box-sizing: border-box;
   }
-  
+
   *::before,
   *::after {
     box-sizing: inherit;
   }
-  
+
   html {
     -webkit-text-size-adjust: 100%; /* Prevent font scaling in some browsers */
     scroll-behavior: smooth; /* Enables smooth scrolling */
@@ -26,17 +26,17 @@
     color: $primary-color;
     font-size: 1rem;
   }
-  
+
   ul,
   ol {
     list-style: none;
   }
-  
+
   a {
     text-decoration: none;
     color: inherit;
   }
-  
+
   img,
   picture,
   video,
@@ -45,7 +45,7 @@
     max-width: 100%;
     display: block;
   }
-  
+
   input,
   button,
   textarea,
@@ -55,28 +55,28 @@
     border: none;
     background: none;
   }
-  
+
   :focus {
     outline: none;
   }
-  
+
   table {
     border-collapse: collapse;
     border-spacing: 0;
     width: 100%;
   }
-  
+
   blockquote,
   figure {
     margin: 0;
   }
   body {
     font-family: $font-family-base;
-    min-height: 100vh; 
+    min-height: 100vh;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
   }
-  
+
 
 
 
