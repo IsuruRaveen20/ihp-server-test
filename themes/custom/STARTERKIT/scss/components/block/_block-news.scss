@@ -28,20 +28,20 @@ div#views-block__home-news-block-1 {
 .news-view-title .field-content a {
   font-size: 1.4rem;
   color: $primary-color;
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base !important;
   font-weight: 900;
 }
 
 .news-view-body .field-content p {
   font-size: 1rem;
   color: $primary-color;
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base !important;
 }
 
 .news-view-authored-on time {
   font-size: 1rem;
   color: $primary-color;
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base !important;
 }
 
 .news-view-image {
@@ -60,7 +60,7 @@ div#views-block__home-news-block-1 {
   margin-top: 2%;
   font-size: 1rem;
   color: $highlights_links;
-  font-family: "GTAmerica" !important;
+  font-family: $font-family-base !important;
 }
 
 .news-view-body .views-more-link::before {
