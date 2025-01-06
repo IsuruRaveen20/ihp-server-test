@@ -92,6 +92,15 @@ function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestion
   }
 }
 
+/**
+ * Implements hook_theme_suggestions_views_view_alter().
+ */
+function STARTERKIT_theme_suggestions_views_view_alter(array &$suggestions, array $variables) {
+  // Target the 'events' View and the 'page_1' display.
+  if ($variables['view']->id() === 'events' && $variables['display_id'] === 'page_1') {
+    $suggestions[] = 'views_view_fields__events__page_1';
+  }
+}
 
 
 
