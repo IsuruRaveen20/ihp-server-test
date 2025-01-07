@@ -38,3 +38,12 @@
 .block-field-blocknodepagebody h3 a{
   color: #231F20;
 }
+/* Blurb text CSS */
+.blurb-style{
+color: $block-fied-research-text;
+border-top: 1px solid $highlights-bg-color;
+border-bottom: 1px solid $highlights-bg-color;
+margin: 26px 0px;
+padding: 16px;
+font-style: italic;
+}
