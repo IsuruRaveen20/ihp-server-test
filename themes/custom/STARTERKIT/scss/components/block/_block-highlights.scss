@@ -63,9 +63,11 @@ div#views-block__home-highlights-block-1 {
 
 .highlights-view-body .views-more-link::after{
 content: "›"; /* Unicode for single chevron */
-font-size: 16px;
+font-size: 23px;
 margin-left: 5px;
 transition: transform 0.3s ease;
+position:relative;
+top: 2px;
 }
 
 .highlights-view-body .views-more-link:hover::after {

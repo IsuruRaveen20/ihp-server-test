@@ -45,10 +45,12 @@ div#home-discoverourresearch h1 {
 .slide--0 .discover-research-view-body .views-more-link::after{
 
     content: "›"; /* Unicode for single chevron */
-    font-size: 16px;
+    font-size: 23px;
     margin-left: 5px;
     transition: transform 0.3s ease;
     font-weight: 900;
+    position: relative;
+    top:2px;
 }
 .slide--0 .discover-research-view-body .views-more-link:hover::after{
     transform: translateX(5px); /* Move arrow on hover */
@@ -61,10 +63,12 @@ div#home-discoverourresearch h1 {
 
 .slide--1 .discover-research-view-body .views-more-link::after{
     content: "›"; /* Unicode for single chevron */
-    font-size: 16px;
+    font-size: 23px;
     margin-left: 5px;
     transition: transform 0.3s ease;
     font-weight: 900;
+    position: relative;
+    top:2px;
     }
     
 .slide--1 .discover-research-view-body .views-more-link:hover::after{
@@ -78,10 +82,12 @@ div#home-discoverourresearch h1 {
 
 .slide--2 .discover-research-view-body .views-more-link::after{
     content: "›"; /* Unicode for single chevron */
-    font-size: 16px;
+    font-size: 23px;
     margin-left: 5px;
     transition: transform 0.3s ease;
     font-weight: 900;
+    position: relative;
+    top: 2px;
     }
     
 .slide--2 .discover-research-view-body .views-more-link:hover::after{
@@ -96,10 +102,12 @@ div#home-discoverourresearch h1 {
 
 .slide--3 .discover-research-view-body .views-more-link::after{
     content: "›"; /* Unicode for single chevron */
-    font-size: 16px;
+    font-size: 23px;
     margin-left: 5px;
     transition: transform 0.3s ease;
     font-weight: 900;
+    position: relative;
+    top: 2px;
     }
     
 .slide--3 .discover-research-view-body .views-more-link :hover::after{
