@@ -333,7 +333,7 @@ body {
 
   .publication-view-date {
     float: left;
-    color: $ash !important;
+    color: $taxonomy-text-color;
     text-transform: uppercase;
     font-size: 0.8331rem !important;
     margin-top: 24px !important;
@@ -346,14 +346,14 @@ body {
   }
 
   .publication-view-category a {
-    color: $ash !important;
+    color: $taxonomy-text-color;
     text-transform: uppercase;
     font-size: 0.8331rem !important;
   }
 
   .publication-view-category:after {
     content: "|";
-    color: $ash;
+    color: $taxonomy-text-color;
     margin: 0 10px;
   }
 

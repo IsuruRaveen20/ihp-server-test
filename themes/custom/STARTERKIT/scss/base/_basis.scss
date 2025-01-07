@@ -104,7 +104,7 @@ div#views-block__home-highlights-block-1,
 #views-block__home-discoverourresearch-block-1,
 div#home-ihp {
   width: calc(100vw);
-  margin-left: calc(-50vw + 50% + 25px);
+  margin-left: calc(-50vw + 50% + 5px);
   padding-right: 0;
 }
 
@@ -120,9 +120,29 @@ div#home-ihp p {
 }
 
 a.more-text {
-  color: $link-text-color;
+  color: $home-link-text-color;
   font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  color: $secondary-color; /* Link color */
+  text-decoration: none;
+  font-size: 16px;
+
 }
+a.more-text::after {
+    content: "›"; /* Unicode for single chevron */
+    font-size: 16px;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+  }
+
+  a.more-text:hover::after {
+    transform: translateX(5px); /* Move arrow on hover */
+  }
+
+
+
+
 
 h2 a div {
   font-size: 1rem;
@@ -168,6 +188,13 @@ div#home-services {
   content: url('/sites/default/files/inline-images/arrow_right-01.png');
 }
 
+//fix for navigation of sliders on home page
+.slick-prev{
+    left: -45px;
+}
+.slick-next{
+    right:-35px;
+}
 li {
   padding: 5px;
 }
