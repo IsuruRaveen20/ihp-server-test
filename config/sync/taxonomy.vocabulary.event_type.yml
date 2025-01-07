@@ -1,0 +1,8 @@
+uuid: 67c0a66b-eff3-4dc1-90d7-5e8d0aa48355
+langcode: en
+status: true
+dependencies: {  }
+name: 'Event Type'
+vid: event_type
+description: 'This is for Event Types'
+weight: 0

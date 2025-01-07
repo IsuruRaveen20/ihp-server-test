@@ -1,0 +1,7 @@
+ihp_event.event_list:
+  path: '/news/events'
+  defaults:
+    _title: 'Events'
+    _controller: '\Drupal\ihp_event\Controller\IhpEventController::view'
+  requirements:
+    _permission: 'access content'
