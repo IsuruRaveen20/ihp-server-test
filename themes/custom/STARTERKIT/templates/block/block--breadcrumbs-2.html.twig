@@ -28,6 +28,7 @@
  * @ingroup uikit_themeable
  */
 #}
+{% set current_path = path('<current>') %}
 {%
   set classes = [
     'block',
@@ -35,16 +36,28 @@
     'block-' ~ plugin_id|clean_class,
   ]
 %}
-{% if content %}
-  <div{{ attributes.addClass(classes) }}>
-    {{ title_prefix }}
-    {% if label %}
-      <h2{{ title_attributes }}>{{ label }}</h2>
-    {% endif %}
-    {{ title_suffix }}
-
-    {% block content %}
-      {{ content }}
-    {% endblock %}
+{% if current_path == '/search/our-publications-search' %}
+  {# Custom breadcrumb for the specific page #}
+  <div class="breadcrumb-container">
+    <nav role="navigation" aria-labelledby="system-breadcrumb">
+      <h2 id="system-breadcrumb" class="visually-hidden">Breadcrumb</h2>
+      <ul class="breadcrumb">
+        <li><a href="{{ path('<front>') }}">Home</a></li>
+        <li><a href="/publications/our-publications">Our Publications</a></li>
+        <li class="active-breadcrumb"><span>Search</span></li>
+      </ul>
+    </nav>
   </div>
+  {% else %}
+    <div{{ attributes.addClass(classes) }}>
+      {{ title_prefix }}
+      {% if label %}
+        <h2{{ title_attributes }}>{{ label }}</h2>
+      {% endif %}
+      {{ title_suffix }}
+
+      {% block content %}
+        {{ content }}
+      {% endblock %}
+    </div>
 {% endif %}
