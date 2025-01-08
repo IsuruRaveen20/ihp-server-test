@@ -17,18 +17,18 @@
   margin-top: 15%;
   font-size: 3.75rem;
   color: $inverse-color;
-  font-family: 'Montserrat' !important;
+  font-family: $main-titles;
   font-weight: 600;
 }
 
 #networksmenu .uk-active a{
-  color: #231F20;
-  font-family: "Montserrat-Bold" !important;
+  color:$primary-color;
+  font-family: $font-family-base;
 }
 
 #networksmenu a{
-  color: #231F20;
-  font-family: "Montserrat" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 #networksmenu .uk-list>*>ul, #networksmenu .uk-list>:nth-child(n+2) {
@@ -36,5 +36,14 @@
 }
 
 .block-field-blocknodepagebody h3 a{
-  color: #231F20;
+  color: $primary-color;
+}
+/* Blurb text CSS */
+.blurb-style{
+color: $block-fied-research-text;
+border-top: 1px solid $highlights-bg-color;
+border-bottom: 1px solid $highlights-bg-color;
+margin: 26px 0px;
+padding: 16px;
+font-style: italic;
 }

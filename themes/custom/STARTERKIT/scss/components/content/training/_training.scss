@@ -17,18 +17,18 @@
   margin-top: 15%;
   font-size: 3.75rem;
   color: $inverse-color;
-  font-family: 'Montserrat' !important;
+  font-family: $main-titles;
   font-weight: 600;
 }
 
 #trainingmenu .uk-active a{
-  color: #231F20;
-  font-family: "Montserrat-Bold" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 #trainingmenu a{
-  color: #231F20;
-  font-family: "Montserrat" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 #trainingmenu .uk-list>*>ul, #trainingmenu .uk-list>:nth-child(n+2) {

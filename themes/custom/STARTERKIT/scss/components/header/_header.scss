@@ -46,7 +46,7 @@ header h1 {
 .uk-navbar-nav>li>span {
   color: $inverse-color;
   font-size: 0.8331rem;
-  font-family: "Montserrat", sans-serif;
+  font-family: $font-family-base;
   text-transform: uppercase;
   transition: .1s ease-in-out;
   transition-property: color, background-color;
@@ -135,7 +135,7 @@ header h1 {
 .header-breadcrumb .uk-breadcrumb>li>span {
   color: $inverse-color;
   font-size: 0.8331rem;
-  font-family: "Montserrat", sans-serif;
+  font-family: $font-family-base;
   min-height: 30px !important;
   text-transform: uppercase;
 }
@@ -143,7 +143,7 @@ header h1 {
 .uk-breadcrumb>li>a,
 .uk-breadcrumb>li>span {
   font-size: 0.8331rem;
-  font-family: "Montserrat", sans-serif;
+  font-family: $font-family-base;
   min-height: 30px !important;
   text-transform: uppercase;
 }

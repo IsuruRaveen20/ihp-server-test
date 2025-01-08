@@ -257,9 +257,9 @@ display:
             nl2br: false
             max_length: 150
             word_boundary: true
-            ellipsis: true
+            ellipsis: false
             more_link: true
-            more_link_text: 'Read more...'
+            more_link_text: 'Read more'
             more_link_path: 'node/{{ nid }}'
             strip_tags: false
             trim: true
@@ -412,7 +412,6 @@ display:
             body: '0'
           optionset: discover_research_slick
           class: ''
-          id: ''
           image: ''
           link: ''
           overlay: ''
@@ -420,11 +419,12 @@ display:
           vanilla: true
           layout: ''
           cache: 0
-          skin: grid
-          style: grid
           grid: ''
           grid_medium: ''
           grid_small: ''
+          style: grid
+          id: ''
+          skin: grid
           overridables:
             arrows: '0'
             autoplay: '0'

@@ -136,7 +136,7 @@ display:
             preserve_tags: ''
             html: false
           element_type: span
-          element_class: publication-view-category
+          element_class: 'publication-view-category  top-gap-adjustment'
           element_label_type: ''
           element_label_class: ''
           element_label_colon: false
