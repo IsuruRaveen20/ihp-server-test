@@ -336,12 +336,12 @@ body {
     color: $taxonomy-text-color;
     text-transform: uppercase;
     font-size: 0.8331rem !important;
-    margin-top: 24px !important;
+    margin-top: 0px !important;
   }
 
   .publication-view-category {
-    float: left;
-    margin-top: 20px !important;
+    
+    //margin-top: 20px !important;
     margin-bottom: 0px !important;
   }
 
@@ -351,11 +351,11 @@ body {
     font-size: 0.8331rem !important;
   }
 
-  .publication-view-category:after {
-    content: "|";
+ /* .publication-view-category:after {
+   content: "|";
     color: $taxonomy-text-color;
     margin: 0 10px;
-  }
+  }*/
 
   .publications-title {
     text-align: left;
@@ -583,8 +583,8 @@ body {
 .publication-search-view-col {
     margin: 0;
     h2{
-        font-family: $font-family-base;
-        font-weight:$font-weight-bold;
+        
+        font-weight:600;
         float: left;
         clear: left;
         margin-bottom: 0.125em;
@@ -602,4 +602,11 @@ body {
 }
 .uk-grid{
     margin-right: -30px;
+}
+/* Our puplications CSS changes*/
+.top-gap-adjustment {
+
+    display: block;
+    margin-top: 12px;
+    width: 202px;
 }
