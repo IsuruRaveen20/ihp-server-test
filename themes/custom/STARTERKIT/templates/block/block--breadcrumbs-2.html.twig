@@ -36,14 +36,14 @@
     'block-' ~ plugin_id|clean_class,
   ]
 %}
-{% if current_path == '/search/our-publications-search' %}
+{% if current_path == '/publications/search' %}
   {# Custom breadcrumb for the specific page #}
   <div class="breadcrumb-container">
     <nav role="navigation" aria-labelledby="system-breadcrumb">
       <h2 id="system-breadcrumb" class="visually-hidden">Breadcrumb</h2>
       <ul class="breadcrumb">
         <li><a href="{{ path('<front>') }}">Home</a></li>
-        <li><a href="/publications/our-publications">Our Publications</a></li>
+        <li><a href="/publications/our-publications">Publications</a></li>
         <li class="active-breadcrumb"><span>Search</span></li>
       </ul>
     </nav>
