@@ -2,7 +2,7 @@
 /* CSS for highlight block */
 
 div#views-block__home-highlights-block-1 {
-  background-color: $highlights-bg-color;
+  background-color: $blog-background-color;
   padding-top: 4%;
   padding-bottom: 2%;
 }
@@ -58,10 +58,24 @@ div#views-block__home-highlights-block-1 {
   font-size: 1rem;
   color: $highlights_links;
   font-family: $font-family-base !important;
+  font-weight: 900;
 }
 
-.highlights-view-body .views-more-link::before {
+.highlights-view-body .views-more-link::after{
+content: "›"; /* Unicode for single chevron */
+font-size: 23px;
+margin-left: 5px;
+transition: transform 0.3s ease;
+position:relative;
+top: 2px;
+}
+
+.highlights-view-body .views-more-link:hover::after {
+    transform: translateX(5px); /* Move arrow on hover */
+  }
+
+/*.highlights-view-body .views-more-link::before {
   content: url('/sites/default/files/inline-images/arrow-right-gray-circle.png');
   vertical-align: middle;
   display: inline-block;
-}
+}*/

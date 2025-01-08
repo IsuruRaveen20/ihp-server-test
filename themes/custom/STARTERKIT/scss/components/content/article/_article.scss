@@ -17,11 +17,11 @@
   margin-top: 18%;
   font-size: 2.5rem;
   color: $white;
-  font-family: 'Montserrat' !important;
+  font-family: $main-titles;
 }
 
 .uk-article-title span {
-  font-family: "Montserrat-Bold" !important;
+  font-family: $font-family-base;
 }
 
 article.align-center div:nth-child(2) {

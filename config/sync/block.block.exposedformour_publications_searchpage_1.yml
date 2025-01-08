@@ -25,4 +25,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: "/search/our-publications-search\r\n/publications/our-publications"
+    pages: "/publications/our-publications\r\n/publications/search"

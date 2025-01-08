@@ -1,9 +1,22 @@
 .feature-button {
   color: $inverse-color;
   font-size: 1rem;
-  margin-left: 10px;
+  margin-left: 0px;
   display: inline-block;
 }
+.feature-button::after{
+    content: "›"; /* Unicode for single chevron */
+    font-size: 23px;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+    position: relative;
+    top:2px;
+    }
+    
+.feature-button:hover::after{
+    transform: translateX(5px); /* Move arrow on hover */
+    }
+
 
 .uk-icon-button {
   background: transparent;

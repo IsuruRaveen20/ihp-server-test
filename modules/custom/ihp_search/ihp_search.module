@@ -1,0 +1,8 @@
+<?php
+
+/**
+ * Implements hook_preprocess_page().
+ */
+function ihp_search_preprocess_page(&$variables) {
+  $variables['#attached']['library'][] = 'ihp_search/ihp_search_reset_all_facets';
+}

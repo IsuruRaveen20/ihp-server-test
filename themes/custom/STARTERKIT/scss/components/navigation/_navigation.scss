@@ -111,9 +111,9 @@ CHANGED 2nd AUG */
   position: absolute;
   bottom: 0;
   right: 0;
-  background: $card-4-text-color;
+  background: rgba($alert-bg-color,0.5);
   padding: 2%;
-  color: $inverse-color !important;
+  color: $inverse-color;
   width: 22%;
   margin: 5%;
   line-height: 1.2;
@@ -121,12 +121,12 @@ CHANGED 2nd AUG */
 }
 
 .navbar-text p {
-  font-size: 1.0rem !important;
+  font-size: 1.1rem;
 }
 
 /* ADDED 1st AUG */
 .uk-navbar-dropdown-nav {
-  font-family: "Montserrat", sans-serif;
+  font-family: $font-family-base;
 }
 
 #STARTERKIT-account-menu .uk-navbar-nav {

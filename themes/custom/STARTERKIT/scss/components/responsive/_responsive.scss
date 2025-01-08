@@ -119,7 +119,8 @@
   }
 
   .feature-description {
-    bottom: -60px !important;
+   // bottom: -60px !important;
+  
     background-color: transparent !important;
     padding: 5px 0px !important;
   }
@@ -300,9 +301,9 @@
     padding: 0 20px;
   }
 
-  .events-card .feature-description {
+ /* .events-card .feature-description {
     padding-bottom: 70px;
-  }
+  }*/
 
   .training-card {
     padding: 0 20px;
@@ -447,7 +448,7 @@
 
     div#home-slider {
       width: calc(100vw - 10px);
-      margin-left: calc(-50vw + 50% + 25px);
+      margin-left: calc(-50vw + 50% + 12px);
     }
 
     .front #STARTERKIT-main-menu {
@@ -603,7 +604,7 @@
   .discover-research-text {
     color: $inverse-color;
     font-size: 16pt !important;
-    font-family: 'Montserrat' !important;
+    font-family: $font-family-base;
     width: 85% !important;
     margin: auto;
   }
@@ -691,7 +692,7 @@
   }
 
   #ourpublications h2 {
-    font-family: "Montserrat" !important;
+    font-family: $main-titles;
     font-weight: 600;
     font-size: 10pt !important;
     color: $secondary-color;

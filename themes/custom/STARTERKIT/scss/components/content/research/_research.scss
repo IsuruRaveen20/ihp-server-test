@@ -17,7 +17,7 @@
   margin-top: 20%;
   font-size: 2.9169rem;
   color: $white;
-  font-family: 'Montserrat' !important;
+  font-family: $main-titles;
   text-transform: uppercase;
   font-weight: 700;
 }
@@ -41,7 +41,7 @@
   margin-top: 15%;
   font-size: 3.75rem;
   color: $white;
-  font-family: 'Montserrat' !important;
+  font-family: $main-titles;
   font-weight: 600;
 }
 
@@ -165,7 +165,7 @@
   margin-top: 20%;
   font-size: 3.75rem;
   color: $white;
-  font-family: 'Montserrat' !important;
+  font-family: $main-titles;
   font-weight: 600;
 }
 
@@ -231,7 +231,7 @@
   font-size: 2rem;
   color: $secondary-color;
   line-height: 1.2;
-  font-family: "Montserrat-Bold" !important;
+  font-family: $font-family-base;
   display: block;
   clear: both;
 }
@@ -241,7 +241,7 @@
   font-weight: 600;
   color: #231F20;
   line-height: 1.2;
-  font-family: "Montserrat" !important;
+  font-family: $font-family-base;
   display: block;
   clear: both;
 }
@@ -406,7 +406,7 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-additional-text h3 a {
-  font-family: "Montserrat" !important;
+  font-family: $font-family-base;
   font-size: 1.25rem;
   color: $block-fied-research-text;
 }

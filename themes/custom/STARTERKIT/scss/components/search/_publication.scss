@@ -333,29 +333,29 @@ body {
 
   .publication-view-date {
     float: left;
-    color: $ash !important;
+    color: $taxonomy-text-color;
     text-transform: uppercase;
     font-size: 0.8331rem !important;
-    margin-top: 24px !important;
+    margin-top: 0px !important;
   }
 
   .publication-view-category {
-    float: left;
-    margin-top: 20px !important;
+
+    //margin-top: 20px !important;
     margin-bottom: 0px !important;
   }
 
   .publication-view-category a {
-    color: $ash !important;
+    color: $taxonomy-text-color;
     text-transform: uppercase;
     font-size: 0.8331rem !important;
   }
 
-  .publication-view-category:after {
-    content: "|";
-    color: $ash;
+ /* .publication-view-category:after {
+   content: "|";
+    color: $taxonomy-text-color;
     margin: 0 10px;
-  }
+  }*/
 
   .publications-title {
     text-align: left;
@@ -583,12 +583,22 @@ body {
 .publication-search-view-col {
     margin: 0;
     h2{
-        font-family: $font-family-base;
-        font-weight:$font-weight-bold;
+
+        font-weight:600;
         float: left;
         clear: left;
         margin-bottom: 0.125em;
         margin-top: 0.125em;
+
+        a{
+            color: $primary-color;
+
+            &:hover {
+
+                color: $secondary-color;
+            }
+        }
+
     }
     p{
         float: left;
@@ -599,7 +609,59 @@ body {
     .publication-viewdate{
         margin-bottom: 0.5em;
     }
+
+
+
 }
 .uk-grid{
     margin-right: -30px;
+}
+/* Our puplications CSS changes*/
+.top-gap-adjustment {
+
+    display: block;
+    margin-top: 12px;
+    width: 202px;
+}
+//These styles for the RESET ALL for the facets in Publication Search
+/* Style for the card container */
+.facet-reset-card {
+  border: 1px solid $inverse-color;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: $inverse-color;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  display: none; /* Hidden by default */
+}
+
+/* Show the card when facets are selected */
+.facet-reset-card.active {
+  display: block; /* Visible only when 'active' class is added */
+}
+
+/* Reset All Button Styling */
+.btn-reset-all {
+  background-color: $discover-light-red;
+  color: $inverse-color;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover and Focus Effects */
+.btn-reset-all:hover,
+.btn-reset-all:focus {
+  background-color: $discover-light-red;
+}
+
+/* Disabled Button State */
+.btn-reset-all:disabled {
+  background-color: $inverse-color;
+  color: $inverse-color;
+  cursor: not-allowed;
 }
