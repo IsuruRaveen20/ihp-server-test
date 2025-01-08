@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: staff-menu
 label: 'Staff Menu'
-description: ''
+description: 'Menu for the Our Staff'
 locked: false

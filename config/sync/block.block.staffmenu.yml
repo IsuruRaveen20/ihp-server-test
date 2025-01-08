@@ -1,4 +1,4 @@
-uuid: 4bd8a710-8e76-413c-83c6-33644d86dc9b
+uuid: 36a4a503-ecb0-47db-8a56-269533268afd
 langcode: en
 status: true
 dependencies:
@@ -17,7 +17,7 @@ plugin: 'system_menu_block:staff-menu'
 settings:
   id: 'system_menu_block:staff-menu'
   label: 'Staff Menu'
-  label_display: visible
+  label_display: '0'
   provider: system
   level: 1
   depth: 0
