@@ -604,7 +604,7 @@
   .discover-research-text {
     color: $inverse-color;
     font-size: 16pt !important;
-    font-family: 'Montserrat' !important;
+    font-family: $font-family-base;
     width: 85% !important;
     margin: auto;
   }
@@ -692,7 +692,7 @@
   }
 
   #ourpublications h2 {
-    font-family: "Montserrat" !important;
+    font-family: $main-titles;
     font-weight: 600;
     font-size: 10pt !important;
     color: $secondary-color;

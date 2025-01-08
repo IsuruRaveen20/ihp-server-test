@@ -589,6 +589,16 @@ body {
         clear: left;
         margin-bottom: 0.125em;
         margin-top: 0.125em;
+
+        a{
+            color: $primary-color;
+
+            &:hover {
+
+                color: $secondary-color;
+            }
+        }
+
     }
     p{
         float: left;
@@ -599,6 +609,9 @@ body {
     .publication-viewdate{
         margin-bottom: 0.5em;
     }
+   
+
+
 }
 .uk-grid{
     margin-right: -30px;
