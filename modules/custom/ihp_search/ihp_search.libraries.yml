@@ -1,14 +1,4 @@
-# JavaScript library for handling sidebar facets interaction.
-ihp_search_sidebar_facets:
-  version: 1.x
-  js:
-    js/ihp-search-sidebar-facets.js: {}
-  dependencies:
-    - core/jquery
-    - core/drupal
-    - core/drupalSettings
-
-# JavaScript library for managing the main facet tags in the search results.
+# JavaScript library for managing the main facet tags in the search results and sidebar.
 ihp_search_results_facet_tag:
   version: 1.x
   js:
@@ -36,6 +26,5 @@ global:
   js:
     js/preloader.js: {}
     js/ihp-search-results-facet-tag.js: {}
-    js/ihp-search-sidebar-facets.js: {}
   dependencies:
     - core/jquery
