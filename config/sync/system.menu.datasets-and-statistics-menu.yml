@@ -1,8 +1,0 @@
-uuid: 658fc24d-d42c-4741-a0e0-ab3d4f01dac9
-langcode: en
-status: true
-dependencies: {  }
-id: datasets-and-statistics-menu
-label: 'Datasets and Statistics Menu'
-description: ''
-locked: false

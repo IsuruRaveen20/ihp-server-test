@@ -1,15 +1,15 @@
 // Variables for colors
-$navbar-background-color: #231f20;
-$navbar-link-color: #fff;
-$navbar-hover-color: #0079c1;
-$input-border-color: #666;
+/*$navbar-background-color: $primary-color;
+$navbar-link-color: $inverse-color;
+$navbar-hover-color: $secondary-color;
+$input-border-color: $taxonomy-text-color;
 $logo-background-color: #ffffffa3;
-$user-account-hover-color: #58595B;
-$navbar-active-color: black;
+$user-account-hover-color: $menubar_color;
+$navbar-active-color: black;*/
 
 .uk-heading-line,
 header h1 {
-  color: $blue-50;
+  color: $secondary-color;
   text-transform: uppercase;
   padding-top: 5px;
   padding-bottom: 5px;
@@ -18,8 +18,8 @@ header h1 {
 
 .uk-heading-line-white {
   color: $white;
-  border-top: 1px solid $white;
-  border-bottom: 1px solid $white;
+  border-top: 1px solid $inverse-color;
+  border-bottom: 1px solid $inverse-color;
   text-transform: uppercase;
   padding-top: 5px;
   padding-bottom: 5px;
@@ -28,14 +28,14 @@ header h1 {
 
 .uk-heading-line-blue,
 .uk-article-title {
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: 600;
   text-transform: uppercase;
   clear: both;
 }
 
 .uk-navbar-container:not(.uk-navbar-transparent) {
-  background-color: #231f20 !important;
+  background-color: $primary-color !important;
   z-index: 1;
   display: block;
   padding-top: 60px;
@@ -44,7 +44,7 @@ header h1 {
 /* Colors of navbar links (Home, About us, etc.) */
 .uk-navbar-nav>li>a,
 .uk-navbar-nav>li>span {
-  color: #fff;
+  color: $inverse-color;
   font-size: 0.8331rem;
   font-family: "Montserrat", sans-serif;
   text-transform: uppercase;
@@ -65,12 +65,12 @@ header h1 {
 .uk-navbar-nav>li:hover>span,
 .uk-navbar-nav>li>span.uk-open,
 .uk-navbar-nav>li>span:focus {
-  color: #fff !important;
+  color: $inverse-color !important;
 }
 
 .uk-navbar-dropdown-nav>li>a:focus,
 .uk-navbar-dropdown-nav>li>a:hover {
-  color: #0079c1;
+  color: $secondary-color;
 }
 
 .uk-navbar-dropdown {
@@ -82,7 +82,7 @@ header h1 {
 }
 
 .uk-input, .uk-select, .uk-textarea{
-  border: 1px solid #666 !important;
+  border: 1px solid $taxonomy-text-color !important;
 }
 .front-logo {
   z-index: 100000;
@@ -100,7 +100,7 @@ header h1 {
 
 #STARTERKIT-main-menu .uk-navbar-nav>li>a:hover,
 #STARTERKIT-main-menu .uk-navbar-nav>li>span:hover {
-  color: #0079c1 !important;
+  color: $secondary-color !important;
   font-weight: bold;
 }
 
@@ -110,7 +110,7 @@ header h1 {
 
 #useraccountmenu .uk-navbar-nav>li>a:hover,
 #useraccountmenu .uk-navbar-nav>li>span:hover {
-  color: #58595B !important;
+  color: $menubar_color !important;
 }
 
 /* Colours of navbar links (Home, About us, etc.) when active */
@@ -121,7 +121,7 @@ header h1 {
 }
 
 .header-breadcrumb {
-  background-color: #000;
+  background-color: $block-field-main-color;
   padding: 0.01em 5.5em;
 }
 
@@ -133,7 +133,7 @@ header h1 {
 
 .header-breadcrumb .uk-breadcrumb>li>a,
 .header-breadcrumb .uk-breadcrumb>li>span {
-  color: #fff;
+  color: $inverse-color;
   font-size: 0.8331rem;
   font-family: "Montserrat", sans-serif;
   min-height: 30px !important;

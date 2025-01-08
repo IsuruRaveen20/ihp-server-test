@@ -1,0 +1,29 @@
+uuid: 893b92ef-8ed3-40c5-99bf-b4dca6644c22
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.research_updates_topic
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: researchupdatestopic
+theme: STARTERKIT
+region: sidebar_second
+weight: 0
+provider: null
+plugin: 'facet_block:research_updates_topic'
+settings:
+  id: 'facet_block:research_updates_topic'
+  label: Topic
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: researchupdatestopic
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /research-updates

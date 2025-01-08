@@ -9,7 +9,7 @@ dependencies:
 id: pagetitle
 theme: STARTERKIT
 region: content
-weight: -26
+weight: -27
 provider: null
 plugin: page_title_block
 settings:
@@ -21,4 +21,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: "/publications/our-publications\r\n/research"
+    pages: "/research\r\n/publications/our-publications"

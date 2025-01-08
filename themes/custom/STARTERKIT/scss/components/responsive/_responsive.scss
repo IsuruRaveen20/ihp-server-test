@@ -11,7 +11,7 @@
   }
 
   .header-breadcrumb {
-    background-color: #000;
+    background-color: $block-field-main-color;
     padding: 0.01em 1.5em !important;
   }
 
@@ -173,7 +173,7 @@
   .layout--twocol-section.layout--twocol-section--67-33>.layout__region--first {
     flex: 0 1 100%;
     padding: 0 2% 0 0%;
-    border-bottom: 1px solid #231f20;
+    border-bottom: 1px solid $primary-color;
     border-right: 0px !important;
   }
 
@@ -395,7 +395,7 @@
   }
 
   .block-views h1 {
-    color: #0079c1;
+    color: $secondary-color;
     font-weight: 600;
     text-transform: uppercase;
     clear: both;
@@ -416,7 +416,7 @@
   }
 
   .header-breadcrumb {
-    background-color: #000;
+    background-color: $block-field-main-color;
     padding: 0.01em 7.6em !important;
   }
 
@@ -477,7 +477,7 @@
   }
 
   .uk-navbar-toggle {
-    background: #58595B;
+    background: $menubar_color;
   }
 
   .front-logo {
@@ -536,7 +536,7 @@
   #page--navbar svg {
     /*width: 20px !important;*/
     /*padding: 0px;*/
-    /*color: #fff !important;*/
+    /*color: $inverse-color !important;*/
     /*position: fixed;*/
     /*top: 15px;*/
     /*left: 375px;*/
@@ -555,7 +555,7 @@
   div#instituteforhealthpolicy {
     /*width: calc(100vw - 10px);*/
     /*margin-left: calc(-51vw + 50% + 1px) !important;*/
-    background-color: #231f20;
+    background-color: $primary-color;
     padding-top: 30% !important;
     padding-bottom: 2%;
     padding-right: 12px;
@@ -567,7 +567,7 @@
   }
 
   #instituteforhealthpolicy h2 {
-    color: #fff;
+    color: $inverse-color;
     font-size: 27.8pt;
     padding: 0px 0px !important;
     margin-top: -60px;
@@ -576,7 +576,7 @@
   }
 
   div#instituteforhealthpolicy p {
-    color: #fff;
+    color: $inverse-color;
     font-size: 14pt !important;
   }
 
@@ -589,19 +589,19 @@
 
   .uk-icon-button {
     background: transparent;
-    color: #fff;
-    border: 3px solid #fff;
+    color: $inverse-color;
+    border: 3px solid $inverse-color;
     margin: -52px 10px 0 10px !important;
     width: 45px;
     height: 45px;
   }
 
   #services {
-    text-shadow: 1px 1px 1px #000000;
+    text-shadow: 1px 1px 1px $block-field-main-color;
   }
 
   .discover-research-text {
-    color: #fff;
+    color: $inverse-color;
     font-size: 16pt !important;
     font-family: 'Montserrat' !important;
     width: 85% !important;
@@ -610,7 +610,7 @@
 
   #discoverourresearch h2 {
     text-transform: uppercase;
-    color: #fff;
+    color: $inverse-color;
     font-weight: 600;
     font-size: 30pt !important;
     padding: 20px 0px;
@@ -623,14 +623,14 @@
 
   .highlights-view-body .field-content p {
     font-size: 12pt !important;
-    color: #231f20;
-    font-family: "GTAmerica" !important;
+    color: $primary-color;
+    font-family: $font-family-base !important;
   }
 
   .news-view-body .field-content p {
     font-size: 12pt !important;
-    color: #231f20;
-    font-family: "GTAmerica" !important;
+    color: $primary-color;
+    font-family: $font-family-base !important;
   }
 
 
@@ -651,7 +651,7 @@
   }
 
   #edit-field-topics-target-id-collapsible {
-    border: 0px solid #0079c1 !important;
+    border: 0px solid $secondary-color !important;
     margin-right: 15%;
   }
 
@@ -661,7 +661,7 @@
 
   .feature-text-head h2, .feature-heading a {
     margin: 0px !important;
-    color: #fff;
+    color: $inverse-color;
     font-size: 20pt !important;
     text-transform: uppercase;
     position: relative;
@@ -671,10 +671,10 @@
 
   .feature-description {
     font-size: 15pt;
-    color: #fff;
+    color: $inverse-color;
     /* padding-bottom: 20px; */
     line-height: 20px;
-    background-color: #00000085;
+    background-color: $block-field-main-color;
     padding: 7px;
     margin-bottom: 250px;
     position: relative;
@@ -694,7 +694,7 @@
     font-family: "Montserrat" !important;
     font-weight: 600;
     font-size: 10pt !important;
-    color: #0079c1;
+    color: $secondary-color;
   }
 
   #ourpublications .uk-list {
@@ -707,7 +707,7 @@
   }
 
   aside#page--sidebar-first {
-    border-right: 0px solid #231f20 !important;
+    border-right: 0px solid $primary-color !important;
     margin-left: -35px;
     margin-top: -10%;
     padding-left: 0px;
@@ -717,7 +717,7 @@
     margin-right: 1% !important;
     width: 31% !important;
     float: left;
-    background: #fff;
+    background: $inverse-color;
   }
 
   #research-update-title {
@@ -726,11 +726,11 @@
     padding: 0 2%;
     margin-top: 25% !important;
     font-size: 20pt !important;
-    color: #fff;
+    color: $inverse-color;
   }
 
   .research-areas-view-sidebar-heading {
-    color: #0079c1;
+    color: $secondary-color;
     font-size: 15pt !important;
     margin: 45px 0px 0px 0px !important;
   }
@@ -747,12 +747,12 @@
   }
 
   #press-release-title {
-    background: #bd992a;
+    background: $press-release-title-color;
     position: absolute;
     padding: 0px 0%;
     margin-top: 20% !important;
     font-size: 22pt !important;
-    color: #fff;
+    color: $inverse-color;
   }
 
   #page {
@@ -765,23 +765,23 @@
     padding: 0 0%;
     margin-top: 30% !important;
     font-size: 20pt !important;
-    color: #fff;
+    color: $inverse-color;
   }
 
   #events-title {
-    background: #bd992a;
+    background: $press-release-title-color;
     position: absolute;
     padding: 0 0%;
     margin-top: 30% !important;
     font-size: 23pt !important;
-    color: #fff;
+    color: $inverse-color;
   }
 
 
 
   .form-search {
     max-width: 75% !important;
-    background: #ffffff7d;
+    background: $inverse-color;
     border: 5px solid #ffffffb5;
     border-radius: 3px;
   }

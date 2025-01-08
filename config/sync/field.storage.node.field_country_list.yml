@@ -1,0 +1,20 @@
+uuid: 6f9a9ec0-8754-4875-8f93-926444a8e793
+langcode: en
+status: true
+dependencies:
+  module:
+    - country
+    - node
+id: node.field_country_list
+field_name: field_country_list
+entity_type: node
+type: country
+settings:
+  selectable_countries: {  }
+module: country
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

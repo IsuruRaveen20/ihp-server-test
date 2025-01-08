@@ -1,4 +1,4 @@
-uuid: b276d5d0-4809-45f7-b74f-327ea99cf2b1
+uuid: d93b8942-8619-49dd-b8f0-22a2bb000917
 langcode: en
 status: true
 dependencies:
@@ -9,9 +9,9 @@ third_party_settings:
     available_menus:
       - main
     parent: 'main:'
-name: presentation
+name: presentations
 type: presentations
-description: 'This is a content type for ''Presentation'' single posts.'
+description: 'This is a content type for ''Presentations'' single posts.'
 help: ''
 new_revision: false
 preview_mode: 1

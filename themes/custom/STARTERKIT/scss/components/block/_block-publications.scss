@@ -1,7 +1,7 @@
-@import "../../colors";
+@import "../../variables";
 
 .block-field-blocknodepublicationsfield-authors {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -28,7 +28,7 @@
 
 .block-field-blocknodepublicationsfield-authors div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
       margin-right: 5px;**/
 }
 
@@ -44,7 +44,7 @@
 }
 
 .block-field-blocknodepublicationsfield-types {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -68,18 +68,18 @@
 }
 
 .block-field-blocknodepublicationsfield-publications{
-  border: 1px solid $off-white-150;
-  border-top: 3px solid $light-black;
+  border: 1px solid $border-color-main;
+  border-top: 3px solid $primary-color;
 }
 
 .block-field-blocknodepublicationsfield-publications h2 {
   padding-left: 5%;
-  color: $light-black;
+  color: $primary-color;
   font-size: 1rem;
   font-weight: normal;
   padding-top: 0%;
   padding-bottom: 4%;
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-top: 1em;
 }
 
@@ -94,7 +94,7 @@
 }
 
 .block-field-blocknodepublicationsfield-series {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -123,7 +123,7 @@
 
 .block-field-blocknodepublicationsfield-series div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -138,7 +138,7 @@
 }
 
 .block-field-blocknodepublicationsfield-topics {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   width: 95%;
   margin-bottom: 10px !important;
   display: table;
@@ -146,7 +146,7 @@
 
 .block-field-blocknodepublicationsfield-country {
   clear: both;
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -163,7 +163,7 @@
 }
 
 .block-field-blocknodepublicationsfield-dimensions {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -180,7 +180,7 @@
 }
 
 .block-field-blocknodepublicationsfield-pages {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
   clear: both;
@@ -198,7 +198,7 @@
 }
 
 .block-field-blocknodepublicationsfield-isbn-no {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -215,7 +215,7 @@
 }
 
 .block-field-blocknodepublicationsfield-isbn-no-e-version {
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -241,7 +241,7 @@ p.order-button {
 }
 
 p.order-button a {
-  color: #231f20;
+  color: $primary-color;
 }
 
 .block-layout-builder div div::first-child {
@@ -250,12 +250,12 @@ p.order-button a {
 }
 
 h2.sub-heading {
-  color: $blue-50;
+  color: $secondary-color;
   border: 0px;
 }
 
 .block-field-blocknodepublicationsfield-date div {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1.0rem !important;
   text-transform: uppercase;
 }
@@ -271,7 +271,7 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationstype div a {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1.0rem !important;
   text-transform: uppercase;
 }
@@ -293,7 +293,7 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationsfield-publication-taxonomy a {
-  color: $ash;
+  color: $taxonomy-text-color;
   text-transform: uppercase;
   margin-right: 12%;
 }
@@ -304,7 +304,7 @@ h2.sub-heading {
 
 .block-field-blocknodepublicationstitle span {
   font-size: 2rem;
-  color: $blue-50;
+  color: $secondary-color;
   line-height: 1.2;
   font-family: "Montserrat-Bold" !important;
   display: block;
@@ -320,18 +320,18 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationsbody h2 {
-  color: $blue-50;
+  color: $secondary-color;
   padding-top: 5px;
   padding-bottom: 5px;
   border: 0px !important;
 }
 
 .block-field-blocknodepublicationsbody div ol li {
-  color: $blue-50;
+  color: $secondary-color;
 }
 
 .block-field-blocknodepublicationsbody div ul li {
-  color: $light-black;
+  color: $primary-color;
 }
 
 .block-field-blocknodepublicationsfield-abstract div div {
@@ -340,7 +340,7 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationsfield-abstract div div p {
-  color: $light-black;
+  color: $primary-color;
   text-align: justify;
 }
 
@@ -423,7 +423,7 @@ h2.sub-heading {
 
 .block-field-blocknodepublicationsfield-topics div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -456,7 +456,7 @@ h2.sub-heading {
 
 .block-field-blocknodepublicationsfield-keywords {
   clear: both;
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
 }
@@ -469,7 +469,7 @@ h2.sub-heading {
 
 .block-field-blocknodepublicationsfield-keywords div .uk-margin:after {
   /**content: ",";
-  color: #0079c1;
+  color: $secondary-color;
   margin-right: 5px;**/
 }
 
@@ -478,18 +478,18 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationsfield-tags {
-  border: 1px solid $off-white-150;
-  border-top: 3px solid $light-black;
+  border: 1px solid $border-color-main;
+  border-top: 3px solid $primary-color;
 }
 
 .block-field-blocknodepublicationsfield-tags h3 {
   padding-left: 5%;
-  color: $light-black;
+  color: $primary-color;
   font-size: 1rem;
   font-weight: normal;
   padding-top: 0%;
   padding-bottom: 4%;
-  border-bottom: 1px solid $off-white-150;
+  border-bottom: 1px solid $border-color-main;
   margin-top: 1em;
 }
 
@@ -506,8 +506,8 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationsfield-tags ul li a{
-  color: $light-black !important;
-  font-family: "GTAmerica" !important;
+  color: $primary-color !important;
+  font-family: $font-family-base !important;
   font-size: 1rem !important;
   text-transform: none !important;
   display: inline-block !important;
@@ -515,4 +515,83 @@ h2.sub-heading {
 
 .block-field-blocknodepublicationsfield-tags ul li:not(:last-child):after {
   /** content: ", ";**/
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible li .uk-accordion-title::before,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible li .uk-accordion-title::before,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible li .uk-accordion-title::before {
+  content: url("/sites/default/files/inline-images/dropdownarrow.png") !important;
+  margin: 0px;
+  float: right;
+  background-image: none;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible .uk-accordion-content,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible .uk-accordion-content,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible .uk-accordion-content {
+  margin-top: 0px;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible li,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible li,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible li {
+  padding: 0;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible li a,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible li a,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible li a {
+  background: $secondary-color;
+  color: $inverse-color;
+  font-size: 1rem;
+  font-weight: 400;
+  padding: 2% 5%;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-topics-target-id-collapsible,#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible,#views-exposed-form-publications-search-page-1 #edit-field-authors-target-id-collapsible {
+  width: 30%;
+  float: left;
+  background: $inverse-color;
+}
+
+#views-exposed-form-publications-search-page-1 #edit-field-types-target-id-collapsible {
+  border: 1px solid $secondary-color;
+  margin-left: 4.75%;
+  margin-right: 4.75%;
+}
+
+div#edit-actions--2 {
+  display: block;
+  clear: both;
+}
+
+#edit-field-topics-target-id-collapsible--2 li a,#edit-field-types-target-id-collapsible--2 li a,#edit-field-authors-target-id-collapsible--2 li a {
+  padding: 0 10px;
+  background: $inverse-color;
+  color: #999;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+#edit-field-topics-target-id-collapsible--2,#edit-field-types-target-id-collapsible--2,#edit-field-authors-target-id-collapsible--2 {
+  width: 23%;
+  float: left;
+  background: $inverse-color;
+  border: 1px solid $border-color-main;
+}
+
+#edit-field-topics-target-id-collapsible--2,#edit-field-types-target-id-collapsible--2 {
+  border: 1px solid $highlights-bg-color;
+  margin-right: 15.2%;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible li a,#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible li a,#views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible li a {
+  padding: 0 10px;
+  background: $inverse-color;
+  color: #999;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible,#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible,#views-exposed-form-publications-search-rhs-page-1 #edit-field-authors-target-id-collapsible {
+  width: 100%;
+  float: left;
+  background: $inverse-color;
+}
+
+#views-exposed-form-publications-search-rhs-page-1 #edit-field-topics-target-id-collapsible,#views-exposed-form-publications-search-rhs-page-1 #edit-field-types-target-id-collapsible {
+  border: 1px solid $highlights-bg-color;
+  margin-right: 15.2%;
 }

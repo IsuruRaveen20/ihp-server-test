@@ -1,0 +1,22 @@
+uuid: 5f5829d8-0a4d-4343-8cd6-bccf52f4c649
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_country_list
+    - node.type.project
+  module:
+    - country
+id: node.project.field_country_list
+field_name: field_country_list
+entity_type: node
+bundle: project
+label: Country
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  selectable_countries: {  }
+field_type: country

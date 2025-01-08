@@ -1,10 +1,10 @@
-@import "../../colors";
+@import "../../variables";
 /* CSS for discover research block */
 
 #views-block__home-discoverourresearch-block-1 h1,
 div#home-discoverourresearch h1 {
   text-transform: uppercase;
-  color: $white;
+  color: $inverse-color;
   font-weight: bold;
   font-size: 2.0625rem;
   padding: 20px 0px
@@ -13,61 +13,61 @@ div#home-discoverourresearch h1 {
 .slide--0 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $light-red;
+  color: $discover-light-red;
   font-weight: bold;
 }
 
 .slide--1 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $light-blue;
+  color:$discover-bg-color;
   font-weight: bold;
 }
 
 .slide--2 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $green-250;
+  color: $discover-green;
   font-weight: bold;
 }
 
 .slide--3 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $yellow;
+  color: $discover-yellow;
   font-weight: bold;
 }
 
 .slide--0 .discover-research-view-body .views-more-link {
-  color: $light-red-50;
+  color: $discover-light-red;
   font-size: 1rem;
 }
 
 .slide--1 .discover-research-view-body .views-more-link {
-  color: $light-blue-50;
+  color:$discover-bg-color;
   font-size: 1rem;
 }
 
 .slide--2 .discover-research-view-body .views-more-link {
-  color: $green-250;
+  color: $discover-green;
   font-size: 1rem;
 }
 
 .slide--3 .discover-research-view-body .views-more-link {
-  color: $yellow;
+  color: $discover-yellow;
   font-size: 1rem;
 }
 
 .discover-research-text {
-  color: $white;
-  font-family: 'Montserrat' !important;
+  color: $inverse-color;
+  font-family: $font-family-sub-base !important;
   width: 82%;
   margin: auto;
 }
 
 .discover-research-view-body .field-content p {
   font-size: 1rem;
-  color: $white;
+  color: $inverse-color;
 }
 
 .discover-research-view-image {
@@ -105,14 +105,14 @@ div#home-discoverourresearch h1 {
 
 
 #home-discoverourresearch {
-  background-color: $blue-300;
+  background-color: $views-block-bg-color;
   padding-top: 4%;
   padding-bottom: 0.5%;
 }
 
 #views-block__home-discoverourresearch-block-1 {
 
-  background-color: $blue-300;
+  background-color: $views-block-bg-color;
   padding-bottom: 2%;
   margin-top: -2%;
 }

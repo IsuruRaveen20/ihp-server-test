@@ -1,0 +1,28 @@
+uuid: 95503f86-3349-432f-b762-fe739ba0b57f
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.publications_search_bar
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: exposedformpublications_search_barpage_1
+theme: STARTERKIT
+region: content
+weight: -25
+provider: null
+plugin: 'views_exposed_filter_block:publications_search_bar-page_1'
+settings:
+  id: 'views_exposed_filter_block:publications_search_bar-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/publications

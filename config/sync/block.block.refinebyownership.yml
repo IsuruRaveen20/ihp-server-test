@@ -12,7 +12,7 @@ dependencies:
 id: refinebyownership
 theme: STARTERKIT
 region: sidebar_second
-weight: -25
+weight: -20
 provider: null
 plugin: 'facet_block:refine_by_ownership'
 settings:

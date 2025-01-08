@@ -1,0 +1,29 @@
+uuid: e5d27067-a6c2-4ed4-8ab4-3df7d3781a67
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_press_release
+    - node.type.ihp_news_and_media_
+    - node.type.press_release
+id: node.ihp_news_and_media_.field_press_release
+field_name: field_press_release
+entity_type: node
+bundle: ihp_news_and_media_
+label: 'Press Release'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      press_release: press_release
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

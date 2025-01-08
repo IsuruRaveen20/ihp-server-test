@@ -1,0 +1,41 @@
+# JavaScript library for handling sidebar facets interaction.
+ihp_search_sidebar_facets:
+  version: 1.x
+  js:
+    js/ihp-search-sidebar-facets.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings
+
+# JavaScript library for managing the main facet tags in the search results.
+ihp_search_results_facet_tag:
+  version: 1.x
+  js:
+    js/ihp-search-results-facet-tag.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings
+
+# JavaScript library for handling custom search icon behavior. - Click event
+ihp_search_search_icon_submit:
+  version: 1.x
+  js:
+    js/ihp-search-search-icon-submit.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery
+
+# Global library for including the preloader functionality and styling.
+global:
+  version: 1.x
+  css:
+    theme:
+      css/preloader.css: {}
+  js:
+    js/preloader.js: {}
+    js/ihp-search-results-facet-tag.js: {}
+    js/ihp-search-sidebar-facets.js: {}
+  dependencies:
+    - core/jquery

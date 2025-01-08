@@ -57,11 +57,11 @@ div#edit-actions {
 
 #search-block-form #edit-actions>input:hover,
 .uk-button-default {
-  color: $blue-50;
+  color: $secondary-color;
 }
 
 .user-login-form #edit-submit {
-  color: $white;
+  color: $secondary-color ;
 }
 
 /* NOTE this and above CSS is same for both inner and front pages */
@@ -123,7 +123,7 @@ div#edit-actions {
 }
 
 #edit-field-types-target-id-collapsible {
-  border: 1px solid #0079c1;
+  border: 1px solid $secondary-color;
   margin-left: 4.75%;
   margin-right: 4.75%;
 }
@@ -137,7 +137,7 @@ div#edit-actions--2 {
 #edit-field-types-target-id-collapsible--2 li a,
 #edit-field-authors-target-id-collapsible--2 li a {
   padding: 0 10px;
-  background: #fff;
+  background: $inverse-color;
   color: #999;
   font-size: 1rem;
   font-weight: 400;
@@ -148,13 +148,13 @@ div#edit-actions--2 {
 #edit-field-authors-target-id-collapsible--2 {
   width: 23%;
   float: left;
-  background: #fff;
-  border: 1px solid #e5e5e5;
+  background: $inverse-color;
+  border: 1px solid $border-color-main;
 }
 
 #edit-field-topics-target-id-collapsible--2,
 #edit-field-types-target-id-collapsible--2 {
-  border: 1px solid #e5e5e5;
+  border: 1px solid $border-color-main;
   margin-right: 15.2%;
 }
 
