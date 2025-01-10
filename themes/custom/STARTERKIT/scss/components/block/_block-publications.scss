@@ -85,6 +85,7 @@
 
 .block-field-blocknodepublicationsfield-publications .uk-margin {
   padding-left: 5%;
+  padding-right: 4%;
 }
 
 
@@ -238,6 +239,7 @@
 p.order-button {
   text-align: center;
   font-size: 1rem !important;
+  margin-top: 1.5em;
 }
 
 p.order-button a {
@@ -306,7 +308,7 @@ h2.sub-heading {
   font-size: 2rem;
   color: $secondary-color;
   line-height: 1.2;
-  font-family: "Montserrat-Bold" !important;
+  font-family: $font-family-base;
   display: block;
   clear: both;
 }
