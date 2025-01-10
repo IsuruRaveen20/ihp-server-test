@@ -1,0 +1,29 @@
+uuid: 36a4a503-ecb0-47db-8a56-269533268afd
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.staff-menu
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: staffmenu
+theme: STARTERKIT
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'system_menu_block:staff-menu'
+settings:
+  id: 'system_menu_block:staff-menu'
+  label: 'Staff Menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-staff

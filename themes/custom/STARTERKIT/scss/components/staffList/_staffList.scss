@@ -1,10 +1,10 @@
 // staff list
 .grid-content {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(3, minmax(250px, 1fr));
+    gap: 20px ;
     padding: 20px;
-    justify-content: start; 
+    justify-content: start;
   }
   .grid-item {
     list-style: none;
@@ -15,15 +15,13 @@
     overflow: hidden;
     transition: transform 0.3s, box-shadow 0.3s;
     background: $inverse-color;
-    max-width: 400px; 
-    width: 100%; 
+    max-width: 400px;
+    width: 100%;
     margin-top: 0;
-
-    li{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
 
         img{
 
@@ -44,9 +42,6 @@
             text-align: center;
             margin-top: 0.8em;
         }
-
-
-    }
 
 &:hover{
     transform: translateY(-5px);
@@ -73,23 +68,25 @@
             cursor: pointer;
             text-decoration: underline;
           }
-          
+
       }
 
  /* Responsive adjustments */
- @media (max-width: 768px) {
-    .grid-item {
+ @media (min-width: 790px) and (max-width: 890px){
+    .grid-content {
       max-width: 100%; /* Allow full width on smaller screens */
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     }
   }
-  
+
   @media (max-width: 600px) {
-    .grid-item {
+    .grid-content {
       font-size: 0.9rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     }
-   
+
   }
-  
+
   /* individual listing  page*/
 
   .profile{
@@ -156,17 +153,17 @@
       margin-bottom: 0.25em;
       margin-top: 2em;
     }
-  
+
     p {
       margin-bottom: 0;
       margin-top: 0.12em;
     }
-  
+
     ul {
       list-style: disc;
       padding-left: 1em;
       margin-left: 0;
-  
+
       li {
         a {
           font-family: monteserrat;
@@ -183,26 +180,26 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-  
+
       img {
         margin-bottom: 10px;
         width: 100%;
         height: auto;
       }
     }
-  
+
     .profile {
       padding: 15px;
     }
   }
-  
+
   @media (max-width: 480px) {
     header {
       h2 {
         font-size: 1.5rem;
       }
     }
-  
+
     .profile-content {
       p {
         text-align: left;
