@@ -1,9 +1,11 @@
 name: IHP Our Staff
 type: module
-description: Creates a custom page with staff sections
+description:  Creates a dynamic sidebar menu and blocks based on Department taxonomy terms.
 package: Custom
 core_version_requirement: ^9 || ^10
 dependencies:
   - block:block
+  - drupal:taxonomy
+  - drupal:views
 libraries:
   - ihp_our_staff/styles

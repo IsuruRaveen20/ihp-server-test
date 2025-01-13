@@ -1,0 +1,25 @@
+uuid: 2ba00df8-064b-445c-8d77-4db8b479995e
+langcode: en
+status: true
+dependencies:
+  module:
+    - ihp_our_staff
+    - system
+  theme:
+    - STARTERKIT
+id: ourstaffsidebar
+theme: STARTERKIT
+region: sidebar_first
+weight: 0
+provider: null
+plugin: ihp_our_staff_block
+settings:
+  id: ihp_our_staff_block
+  label: 'Our Staff'
+  label_display: visible
+  provider: ihp_our_staff
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /staff

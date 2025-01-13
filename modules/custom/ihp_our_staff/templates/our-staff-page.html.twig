@@ -1,20 +1,11 @@
-<main class="content">
-  <div id="senior-staff">
-    <h1>Senior Staff</h1>
-    <div>
-      {{ senior_staff_view }}
+<div class="our-staff-blocks">
+  {% for block in staff_blocks %}
+{#  <div id="term-{{ block.tid }}" class="staff-block">#}
+    <div id="{{ block.id }}" class="staff-block">
+      <h2>{{ block.title }}</h2>
+      <div class="block-content">
+        {{ block.content }}
+      </div>
     </div>
-  </div>
-  <div id="research-staff">
-    <h1>Research Staff</h1>
-    <div class="staff-section research-staff">
-      {{ research_staff_view }}
-    </div>
-  </div>
-  <div id="finance-staff">
-    <h1>Finance</h1>
-    <div class="staff-section finance">
-      {{ finance_staff_view }}
-    </div>
-  </div>
-</main>
+  {% endfor %}
+</div>
