@@ -25,10 +25,10 @@ class IhpOurStaffController extends ControllerBase {
     // Loop through each taxonomy term to generate a block dynamically.
     foreach ($terms as $term) {
       // Skip "Our Staff" or other terms you want to exclude.
-      if ($term->getName() === 'Our Staff') {
+      // Skip the top-level term (root-level).
+      if ($term->depth == 0) {
         continue;
       }
-
       $view = Views::getView('staff');
       if ($view) {
         // Normalize the term name and use it as the display ID.

@@ -1,4 +1,4 @@
-uuid: 2ba00df8-064b-445c-8d77-4db8b479995e
+uuid: d377a187-3104-4bb0-872e-fe1eecbd37de
 langcode: en
 status: true
 dependencies:
@@ -7,15 +7,15 @@ dependencies:
     - system
   theme:
     - STARTERKIT
-id: ourstaffsidebar
+id: ourstaffdepartmentmenu
 theme: STARTERKIT
 region: sidebar_first
 weight: 0
 provider: null
-plugin: ihp_our_staff_block
+plugin: ihp_our_staff_department_left_side_menu
 settings:
-  id: ihp_our_staff_block
-  label: 'Our Staff'
+  id: ihp_our_staff_department_left_side_menu
+  label: 'Our Staff Department Menu'
   label_display: '0'
   provider: ihp_our_staff
 visibility:

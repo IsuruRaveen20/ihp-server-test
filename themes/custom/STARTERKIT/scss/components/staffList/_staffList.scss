@@ -84,6 +84,16 @@
 
       }
 
+/* Staff Listing Page Department Left Side bar menu */
+.staff-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.staff-list .top-level {
+  font-weight: bold;
+}
  /* Responsive adjustments */
  @media (min-width: 790px) and (max-width: 890px){
     .grid-content {
