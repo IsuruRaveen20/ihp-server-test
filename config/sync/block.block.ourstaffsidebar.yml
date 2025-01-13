@@ -16,7 +16,7 @@ plugin: ihp_our_staff_block
 settings:
   id: ihp_our_staff_block
   label: 'Our Staff'
-  label_display: visible
+  label_display: '0'
   provider: ihp_our_staff
 visibility:
   request_path:
