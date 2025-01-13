@@ -3,60 +3,80 @@
 namespace Drupal\ihp_our_staff\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
+use Drupal\taxonomy\Entity\Term;
 use Drupal\views\Views;
 
+/**
+ * Controller to render the Staff page dynamically.
+ */
 class IhpOurStaffController extends ControllerBase {
 
   /**
-   * Returns a render array for the "Our Staff" page.
+   * Renders the Staff page with dynamically ordered blocks.
    */
   public function content() {
-    // Load each Views block by its machine name and render it.
-    $senior_staff_view = $this->loadStaffView('senior_staff', 'block_1');
-    $research_staff_view = $this->loadStaffView('research_staff', 'block_1');
-    $finance_staff_view = $this->loadStaffView('finance_staff', 'block_1');
+    // Load all terms in the "Department" vocabulary.
+    $terms = $this->entityTypeManager()
+      ->getStorage('taxonomy_term')
+      ->loadTree('department', 0, 2, TRUE);
 
-    // Debug: Check if views are loaded correctly.
-    if (empty($senior_staff_view)) {
-      \Drupal::messenger()->addMessage('Senior Staff view is empty or not loading.', 'error');
-    }
-    if (empty($research_staff_view)) {
-      \Drupal::messenger()->addMessage('Research Staff view is empty or not loading.', 'error');
-    }
-    if (empty($finance_staff_view)) {
-      \Drupal::messenger()->addMessage('Finance view is empty or not loading.', 'error');
+    $blocks = [];
+
+    // Loop through each taxonomy term to generate a block dynamically.
+    foreach ($terms as $term) {
+      // Skip "Our Staff" or other terms you want to exclude.
+      if ($term->getName() === 'Our Staff') {
+        continue;
+      }
+
+      $view = Views::getView('staff');
+      if ($view) {
+        // Normalize the term name and use it as the display ID.
+        $display_id = $this->normalizeTermName($term->getName());
+
+        if ($display_id) {
+          $view->setDisplay($display_id);
+          $view->setArguments([$term->id()]);
+          $view->execute();
+
+          // Add the rendered view block to the array.
+          $blocks[] = [
+            'id' => $display_id, // Unique ID for the block.
+            'title' => $term->getName(),
+            'content' => $view->render(),
+            'weight' => $term->getWeight(),
+          ];
+        }
+      }
     }
 
+    // Sort blocks by taxonomy term weight.
+    usort($blocks, function ($a, $b) {
+      return $a['weight'] <=> $b['weight'];
+    });
+
+    // Render the page with the blocks.
     return [
       '#theme' => 'our_staff_page',
-      '#senior_staff_view' => $senior_staff_view,
-      '#research_staff_view' => $research_staff_view,
-      '#finance_staff_view' => $finance_staff_view,
-      '#cache' => ['max-age' => 0],  // Adjust cache settings as needed
+      '#staff_blocks' => $blocks,
+      '#cache' => [
+        'tags' => ['taxonomy_term_list:department', 'view:staff'],
+      ],
     ];
   }
 
-
   /**
-   * Helper function to load and render a specific Views block.
+   * Normalizes the taxonomy term name to match the view display ID.
    *
-   * @param string $view_name
-   *   The machine name of the view.
-   * @param string $display_id
-   *   The display ID of the view block (usually 'block_1' for the first block display).
+   * @param string $term_name
+   *   The taxonomy term name.
    *
-   * @return array
-   *   A render array for the view output.
+   * @return string
+   *   The normalized term name.
    */
-  protected function loadStaffView($view_name, $display_id) {
-    $view = Views::getView($view_name);
-    if (is_object($view)) {
-      $view->setDisplay($display_id);
-      $view->preExecute();
-      $view->execute();
-      return $view->render();
-    }
-    return ['#markup' => '<p>Content not available</p>'];
+  protected function normalizeTermName($term_name) {
+    // Convert to lowercase and replace spaces with underscores.
+    return strtolower(str_replace(' ', '_', $term_name));
   }
 
 }

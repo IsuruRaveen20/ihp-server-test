@@ -25,3 +25,9 @@ definitions:
     parent: ''
     weight: 10
     expanded: false
+  'taxonomy_menu__menu_link:taxonomy_menu__menu_link__staff_department_menu__327':
+    parent: ''
+    weight: 0
+    expanded: true
+    enabled: true
+    menu_name: staff-menu
