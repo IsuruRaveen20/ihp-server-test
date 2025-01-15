@@ -1,0 +1,29 @@
+uuid: 6005c627-ac2c-4c14-ad21-a764a58acc04
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.status
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: status
+theme: STARTERKIT
+region: sidebar_second
+weight: -26
+provider: null
+plugin: 'facet_block:status'
+settings:
+  id: 'facet_block:status'
+  label: Status
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: status
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

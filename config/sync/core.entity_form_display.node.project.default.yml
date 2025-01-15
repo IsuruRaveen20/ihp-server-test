@@ -5,9 +5,11 @@ dependencies:
   config:
     - field.field.node.project.field_country_list
     - field.field.node.project.field_description
+    - field.field.node.project.field_end_date
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
+    - field.field.node.project.field_media
     - field.field.node.project.field_organization
     - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
@@ -16,12 +18,15 @@ dependencies:
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
+    - field.field.node.project.field_start_date
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
     - country
+    - datetime
+    - media_library
     - paragraphs
     - path
 id: node.project.default
@@ -49,6 +54,12 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
+  field_end_date:
+    type: datetime_default
+    weight: 28
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_featured_project:
     type: boolean_checkbox
     weight: 1
@@ -67,6 +78,13 @@ content:
     weight: 16
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_media:
+    type: media_library_widget
+    weight: 26
+    region: content
+    settings:
+      media_types: {  }
     third_party_settings: {  }
   field_organization:
     type: options_buttons
@@ -125,6 +143,12 @@ content:
   field_role:
     type: options_select
     weight: 11
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_start_date:
+    type: datetime_default
+    weight: 27
     region: content
     settings: {  }
     third_party_settings: {  }

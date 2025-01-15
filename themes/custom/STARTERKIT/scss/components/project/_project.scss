@@ -1,0 +1,73 @@
+/* Container for the Project */
+.project-list {
+  list-style: none; /* Remove bullets for the list */
+  margin: 0;
+  padding: 0;
+
+  h2{
+
+    font-weight:600;
+    float: left;
+    clear: left;
+    margin-bottom: 0.125em;
+    margin-top: 0.125em;
+
+    a{
+      color: $primary-color;
+
+      &:hover {
+
+        color: $secondary-color;
+      }
+    }
+
+  }
+
+  /* Each row in the list */
+  .project-row {
+    display: flex;
+    align-items: flex-start; /* Align content to the top */
+    padding: 15px 0;
+    position: relative;
+  }
+
+  /* Logo section */
+  .project-logo {
+    flex: 0 0 100px; /* Fixed width for the logo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .project-logo img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+
+  /* Content section (status and title) */
+  .project-content {
+    flex: 1; /* Take remaining space */
+    padding-left: 20px; /* Space between logo and content */
+    display: flex;
+    flex-direction: column; /* Stack status above title */
+  }
+
+  /* Status styling */
+  .project-status {
+    font-size: 14px;
+    color: $highlights_links;
+    margin-bottom: 5px;
+  }
+
+  /* Divider line between rows */
+  .project-divider {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid $primary-color;
+  }
+
+}

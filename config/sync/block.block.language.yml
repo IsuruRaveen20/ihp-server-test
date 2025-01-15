@@ -1,0 +1,29 @@
+uuid: 5ac15934-992b-4bad-b85e-08e51d314951
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.language
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: language
+theme: STARTERKIT
+region: sidebar_second
+weight: -20
+provider: null
+plugin: 'facet_block:language'
+settings:
+  id: 'facet_block:language'
+  label: Language
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: language
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects
