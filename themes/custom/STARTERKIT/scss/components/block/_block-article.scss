@@ -5,7 +5,7 @@
 .block-field-blocknodearticlefield-related-links h2,
 .block-field-blocknodearticlefield-press-release h2,
 .block-field-blocknodearticlefield-tags h2 {
-  background: $light-black;
+  background: $primary-color;
   padding-left: 5%;
   color: $white;
   font-size: 1rem;
@@ -29,7 +29,7 @@
 }
 
 .block-field-blocknodearticlefield-category div a {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1.25rem !important;
 }
 
@@ -43,7 +43,7 @@
 }
 
 .block-field-blocknodearticlefield-date div time {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1.25rem !important;
 }
 
@@ -55,9 +55,8 @@
 .block-field-blocknodearticletitle span {
   font-size: 2.5rem;
   font-weight: 600;
-  color: $blue-50;
+  color: $secondary-color;
   line-height: 1.2;
-  font-family: "Montserrat" !important;
   display: block;
   clear: both;
 }
@@ -65,9 +64,8 @@
 .block-field-blocknodearticlefield-subtitle div {
   font-size: 1.6669rem;
   font-weight: 400;
-  color: $red;
+  color: $block-subtitle-color;
   line-height: 1.2;
-  font-family: "Montserrat" !important;
   display: block;
   clear: both;
 }
@@ -92,15 +90,15 @@
 }
 
 .block-field-blocknodearticlefield-tags ul li a {
-  color: $light-black !important;
-  font-family: "GTAmerica" !important;
+  color: $primary-color !important;
+  font-family: $font-family-base !important;
   font-size: 1rem !important;
   text-transform: none !important;
   display: inline-block !important;
 }
 
 .block-field-blocknodearticlecreated span {
-  border-top: 3px solid $black;
+  border-top: 3px solid $block-field-main-color;
   width: fit-content;
 }
 /** news page**/
@@ -110,7 +108,7 @@
 }
 
 .block-field-blocknodearticlefield-taxonomy-term div a {
-  color: $ash;
+  color: $taxonomy-text-color;
   text-transform: uppercase;
   font-size: 0.875rem !important;
 }
@@ -121,6 +119,6 @@
 }
 
 .block-field-blocknodearticlefield-date div time {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1.25rem !important;
 }

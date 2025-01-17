@@ -413,13 +413,13 @@ display:
           exposed: true
           expose:
             operator_id: search_api_fulltext_op
-            label: Search
+            label: ''
             description: ''
             use_operator: false
             operator: search_api_fulltext_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: search_api_fulltext
+            identifier: keyword
             required: false
             remember: false
             multiple: true
@@ -525,7 +525,7 @@ display:
     display_options:
       exposed_block: true
       display_extenders: {  }
-      path: search/our-publications-search
+      path: publications/search
     cache_metadata:
       max-age: -1
       contexts:

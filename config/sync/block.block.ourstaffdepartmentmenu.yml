@@ -1,0 +1,25 @@
+uuid: d377a187-3104-4bb0-872e-fe1eecbd37de
+langcode: en
+status: true
+dependencies:
+  module:
+    - ihp_our_staff
+    - system
+  theme:
+    - STARTERKIT
+id: ourstaffdepartmentmenu
+theme: STARTERKIT
+region: sidebar_first
+weight: 0
+provider: null
+plugin: ihp_our_staff_department_left_side_menu
+settings:
+  id: ihp_our_staff_department_left_side_menu
+  label: 'Our Staff Department Menu'
+  label_display: '0'
+  provider: ihp_our_staff
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /staff

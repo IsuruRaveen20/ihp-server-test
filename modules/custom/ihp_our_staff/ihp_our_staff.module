@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * Implements hook_theme().
+ */
+function ihp_our_staff_theme() {
+  return [
+    'our_staff_page' => [
+      'variables' => [
+        'staff_blocks' => [],
+      ],
+    ],
+    'our_staff_department_left_side_menu' => [
+      'variables' => [
+        'items' => [],
+      ],
+    ],
+  ];
+}

@@ -32,6 +32,6 @@
   top: 50%;
   transform: translateY(-50%);
   /* pointer-events: none;  Prevent the icon from blocking clicks on the input */
-  color: #333; /* Adjust color as needed */
+  color: $block-fied-research-text; /* Adjust color as needed */
   cursor: pointer;
 }

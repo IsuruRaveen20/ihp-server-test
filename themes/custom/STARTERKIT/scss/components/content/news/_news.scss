@@ -4,7 +4,7 @@
 
 .recent-news-view-row {
   padding: 5% 0;
-  border-bottom: 2px solid #666;
+  border-bottom: 2px solid $taxonomy-text-color;
 }
 
 #news-header {
@@ -18,13 +18,13 @@
 }
 
 #news-title {
-  background: $blue-50;
+  background: $secondary-color;
   position: absolute;
   padding: 0 2%;
   margin-top: 20%;
   font-size: 2.5rem;
   color: $white;
-  font-family: 'Montserrat' !important;
+  font-family: $main-titles;
   font-weight: 600;
 }
 
@@ -38,7 +38,7 @@
 }
 
 .latest-news-view-title a {
-  color: #231F20 !important;
+  color: $primary-color !important;
   font-size: 1.5rem;
   font-weight: bold;
 }
@@ -48,7 +48,7 @@
 }
 
 .latest-news-view-date time {
-  color: #666;
+  color: $taxonomy-text-color;
   text-transform: uppercase;
   font-size: 0.875rem !important;
 }
@@ -63,7 +63,7 @@
 }
 
 .latest-news-view-category a {
-  color: #666 !important;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: 0.875rem !important;
 }
@@ -74,7 +74,7 @@
 
 .recent-news-view-row {
   padding: 5% 0;
-  border-bottom: 2px solid #666;
+  border-bottom: 2px solid $taxonomy-text-color;
 }
 
 #views-block__recent-news-block-news h2 {
@@ -86,6 +86,10 @@
     margin: 0;
     display: flex;
     flex-direction: column;
+}
+.first_row{
+    border-top:1px solid $primary-color;
+    margin-top: 1.8em;
 }
 
 .news_media {
@@ -107,13 +111,14 @@
         clear: left;
         margin-bottom: 1.5em;
         margin-top: 0.4em;
-        color:$alert-color-bg;
+        color:$card-4-text-color;
+    
 
      }
 
     }
     .h2-color{
-    color: brown;
+    color: $card-4-text-color;
         }
 
     ul.social-icons{
@@ -150,10 +155,19 @@
         margin-bottom: 0.5em;
         color: $primary-color;     
     }
+
+    h3{
+
+        margin-top: 0em;
+        margin-bottom: 0.3em;
+    }
+
     a{
-    color: $alert-color-bg;
+    color: $card-4-text-color;
     text-decoration: none;
     margin-right: 10px;
     }
 }
-
+.filters{
+    display: inline;
+}

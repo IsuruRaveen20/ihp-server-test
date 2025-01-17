@@ -1,6 +1,6 @@
 uuid: 4572243d-75ed-4825-b8ce-99bb1b7ed9c6
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - views.view.publications_search
@@ -12,7 +12,7 @@ dependencies:
 id: exposedformpublications_searchpage_1
 theme: STARTERKIT
 region: content
-weight: -16
+weight: -14
 provider: null
 plugin: 'views_exposed_filter_block:publications_search-page_1'
 settings:

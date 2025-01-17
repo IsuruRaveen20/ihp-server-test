@@ -3,7 +3,7 @@
 @import "font";
 @import "layout";
 @import "siderbar";
-@import "colors";
+@import "variables";
 
 //Base
 @import "base/basis"; //Base Design
@@ -80,8 +80,13 @@
 
 //Components/search
 @import "components/search/publication";
+@import "components/search/common";
 
 //Components/stafflist
-@import "components/staffList/staffList"
+@import "components/staffList/staffList";
+
+//Components/common
+@import "components/search/common";
+
 
 

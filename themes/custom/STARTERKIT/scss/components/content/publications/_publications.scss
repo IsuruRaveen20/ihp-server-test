@@ -55,7 +55,7 @@
 
 // .publication-view-date {
 //   float: left;
-//   color: $ash !important;
+//   color: $taxonomy-text-color !important;
 //   text-transform: uppercase;
 //   font-size: 0.8331rem !important;
 //   margin-top: 24px !important;
@@ -68,14 +68,14 @@
 // }
 
 // .publication-view-category a {
-//   color: $ash !important;
+//   color: $taxonomy-text-color !important;
 //   text-transform: uppercase;
 //   font-size: 0.8331rem !important;
 // }
 
 // .publication-view-category:after {
 //   content: "|";
-//   color: $ash;
+//   color: $taxonomy-text-color;
 //   margin: 0 10px;
 // }
 
@@ -163,7 +163,7 @@
 //   font-family: "Montserrat" !important;
 //   font-weight: 600;
 //   font-size: 1.25rem;
-//   color: $blue-50;
+//   color: $secondary-color;
 // }
 
 // #ourpublications .uk-list {
@@ -171,7 +171,7 @@
 // }
 
 // #ourpublications .uk-list li a {
-//   color: $light-black;
+//   color: $primary-color;
 // }
 
 // .publications-title a {
@@ -184,14 +184,14 @@
 //   border-bottom: 1px solid grey;
 // }
 // .publication-content-header {
-//   background-color: $off-white;
+//   background-color: $presentation-color-1;
 //   padding: 2% 2% 2% 2% !important;
 //   margin-right: 2%;
 //   flex: 0 1 63% !important;
 // }
 
 // #publication-content-rhs .block-block-content{
-//   background-color: $light-ash;
+//   background-color: $presentation-bg-color;
 //   width: 100%;
 //   display: inline-block;
 // }
@@ -202,7 +202,7 @@
 // }
 
 // .publication-content .block-inline-blockbasic{
-//   border-bottom: 3px solid $off-white-150;
+//   border-bottom: 3px solid $border-color-main;
 //   margin-bottom: 10px !important;
 //   width: 95%;
 // }
@@ -216,7 +216,7 @@
 // }
 
 // .publication-content .block-inline-blockbasic h3 {
-//   color: $blue-50;
+//   color: $secondary-color;
 //   text-transform: uppercase;
 //   padding-top: 5px;
 //   padding-bottom: 0px;
@@ -225,12 +225,12 @@
 
 // .publication-content .ckeditor-accordion-container>dl dt>a>.ckeditor-accordion-toggle:before,
 // .publication-content .ckeditor-accordion-container>dl dt>a>.ckeditor-accordion-toggle:after {
-//   background: $blue-50 !important;
+//   background: $secondary-color !important;
 // }
 
 // .publication-content .ckeditor-accordion-container>dl dt>a,
 // .publication-content .ckeditor-accordion-container>dl dt>a:not(.button) {
-//   color: $blue-50 !important;
+//   color: $secondary-color !important;
 //   font-weight: 600 !important;
 //   font-size: 1rem !important;
 //   background-color: transparent !important;

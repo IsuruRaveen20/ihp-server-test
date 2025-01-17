@@ -106,3 +106,4 @@ hidden:
   field_topics: true
   field_types: true
   field_version: true
+  search_api_excerpt: true
