@@ -118,3 +118,64 @@
 .add_padding{
     padding-bottom: 3em;
 }
+.all_projects_section{
+    display: flex;
+    gap: 1.5em;
+    flex-direction: row;
+}
+.all_projects_section img{
+
+    height: 180px;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+@media(max-width:960px){
+    .project_detail_area{
+
+        flex-direction: column;
+    }
+    .featured_projects{
+
+        width: 100%;
+    }
+    
+}
+.detail_section{
+
+    flex-direction: column;
+}
+/* projects single page */
+.project_details{
+
+    margin: 0;
+   
+    border-top: 1px solid #232323;
+    border-bottom: 1px solid #232323;   
+}
+.project_detail_area h1{
+
+font-weight: 900;
+color: #0079c1;  /*$secondary-color:$blue-50;*/
+margin: 0;
+}
+.project_detail_area h2{
+
+    font-weight: 900;
+    color: #0079c1;  /*$secondary-color:$blue-50;*/
+    margin:0;
+    }
+.info-list {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+}
+
+.info-list li {
+    display: flex;
+}
+
+.info-list li strong {
+  min-width: 150px;
+  display: inline-block;
+
+}
