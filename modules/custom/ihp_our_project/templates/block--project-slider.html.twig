@@ -1,0 +1,21 @@
+<div class="project-slider">
+  {% if roles %}
+    {% for role, organizations in roles %}
+      <div class="slider-category">
+        <h3>{{ role }}</h3>
+        <ul>
+          {% for organization in organizations %}
+            <li>
+              {% if organization.logo %}
+                <img src="{{ organization.logo }}" alt="{{ organization.name }}">
+              {% endif %}
+              <span>{{ organization.name }}({{ organization.short_name }})</span>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>{{ 'No organizations available.'|t }}</p>
+  {% endif %}
+</div>

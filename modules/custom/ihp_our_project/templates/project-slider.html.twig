@@ -1,0 +1,43 @@
+{% if roles %}
+  <div class="project-slider">
+    {% for role, organizations in roles %}
+      <div class="slider-category">
+        <h3>{{ role }}</h3>
+        <div class="slider-container">
+          {% for organization in organizations %}
+            <div class="slider-item">
+              {% if organization.logo %}
+                <img src="{{ organization.logo }}" alt="{{ organization.name }}">
+              {% endif %}
+              <span>{{ organization.name }} ({{ organization.shortname }})</span>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <p>{{ 'No organizations available.'|t }}</p>
+{% endif %}
+
+{#<div class="project-slider">#}
+{#  {% if roles %}#}
+{#    {% for role, organizations in roles %}#}
+{#      <div class="slider-category">#}
+{#        <h3>{{ role }}</h3>#}
+{#        <div class="slider-container">#}
+{#          {% for organization in organizations %}#}
+{#            <div class="slider-item">#}
+{#              {% if organization.logo %}#}
+{#                <img src="{{ organization.logo }}" alt="{{ organization.name }}">#}
+{#              {% endif %}#}
+{#              <span>{{ organization.name }} ({{ organization.shortname }})</span>#}
+{#            </div>#}
+{#          {% endfor %}#}
+{#        </div>#}
+{#      </div>#}
+{#    {% endfor %}#}
+{#  {% else %}#}
+{#    <p>{{ 'No organizations available.'|t }}</p>#}
+{#  {% endif %}#}
+{#</div>#}

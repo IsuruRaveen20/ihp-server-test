@@ -1,0 +1,30 @@
+uuid: e2ae37f4-47c6-4b00-8b3b-30de79d78792
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.project_organizations_slider
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: views_block__project_organizations_slider_block_1
+theme: STARTERKIT
+region: sidebar_second
+weight: 0
+provider: null
+plugin: 'views_block:project_organizations_slider-block_1'
+settings:
+  id: 'views_block:project_organizations_slider-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  context_mapping: {  }
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/project/*'
