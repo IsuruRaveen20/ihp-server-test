@@ -4,9 +4,16 @@
 
     display: flex;
     justify-content: start;
-    gap: 2em;
+   
 }
+.our_projects_maintitles{
 
+    margin: 0;
+}
+.our_projects_maintitles h2{
+
+    margin-top: 1em;
+}
 /* Slideshow container */
 .slideshow-container {
  
@@ -112,8 +119,8 @@
     padding-bottom: 0.8em;
     margin: 0;
     font-style: italic;
-    border-top: 1px solid #232323;
-    border-bottom: 1px solid #232323;
+    border-top: 1px solid #232323; /*$primary-color*/
+    border-bottom: 1px solid #232323; /*$primary-color*/
 }
 .add_padding{
     padding-bottom: 3em;
@@ -149,8 +156,8 @@
 
     margin: 0;
    
-    border-top: 1px solid #232323;
-    border-bottom: 1px solid #232323;   
+    border-top: 1px solid #232323; /*$primary-color*/
+    border-bottom: 1px solid #232323;   /*$primary-color*/
 }
 .project_detail_area h1{
 
@@ -162,7 +169,7 @@ margin: 0;
 
     font-weight: 900;
     color: #0079c1;  /*$secondary-color:$blue-50;*/
-    margin:0;
+    
     }
 .info-list {
     list-style: none;
@@ -178,4 +185,26 @@ margin: 0;
   min-width: 150px;
   display: inline-block;
 
+}
+.rm_padding{
+    padding-right: 0;
+}
+.our_projects {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.our_projects p{
+
+    float: left;
+    clear: left;
+    color: #232323; /*$primary-color*/
+}
+.aside_slider_area{
+    border-bottom: 1px solid #232323;  /*$primary-color*/ 
+    margin-top: 1em;
+}
+.aside_slider_area h2{
+
+    color: #0079c1;/*$secondary-color:$blue-50;*/
 }

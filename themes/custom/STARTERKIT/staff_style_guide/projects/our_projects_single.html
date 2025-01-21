@@ -393,8 +393,25 @@
         <div id="page" class="uk-container uk-margin inner-page">
             <!--carousal area-->
             <div class="project_detail_area detail_section">
+                 <!-- breadcrumb -->
+                <div class="breadcrumb-container">
+                    <nav role="navigation" aria-labelledby="system-breadcrumb">
+                      <h2 id="system-breadcrumb" class="visually-hidden">
+                        Breadcrumb
+                      </h2>
+                      <ul class="breadcrumb">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/search">Search</a></li>
+                        <li class="active-breadcrumb">
+                          <span>Our Publications Search</span>
+                        </li>
+                      </ul>
+                    </nav>
+                  </div>
+                  <!-- end of breadcrumb -->
+                   <div class="our_projects_maintitles">
                 <h1>Evidence for action on NCDs in Samoa and Solomon Islands</h1>
-                <h2>About the project</h2>
+                <h2>About the project</h2></div>
                <div class="project_details">
                 <ul class="info-list">
                     <li><strong>Status</strong>: Complete/ongoing</li>
@@ -405,14 +422,20 @@
                 <p>Pacific Island countries experience some of the highest prevalences of diabetes and related diseases, and their health systems face a growing challenge in how to manage and respond to this burden. IHP, working with collaborators at Fiji National University (FNU), are jointly assessing the cost of NCDs to the health systems of Samoa and Solomon Islands, and modeling the costs and impacts of proposed PEN intervention programs so as to advise their health ministries on how to best optimize the design of such programmes.</p>
               
             <p><strong>Related Projects:</strong> <a href="#">Project 3 (year/status)</a>,<a href="#">Project 15 (year/status)</a></p>
-            </div>
+            <h2>Project documents</h2>    
+        </div>
+        
+            <!-- All project section -->
+
+            <div class="all_projects_section">
 
             </div>
+            </div>
 
-          <div id="page--wrapper" class="uk-grid" uk-grid>
+          <div id="page--wrapper" class="uk-grid " uk-grid>
             <main
               id="page--content"
-              class="uk-width-3-4@l uk-push-pull-@l uk-width-3-4@m uk-push-pull-@m"
+              class="uk-width-3-4@l rm_padding uk-push-pull-@l uk-width-3-4@m uk-push-pull-@m"
             >
               <a id="main-content" tabindex="-1"></a>
 
@@ -447,20 +470,7 @@
    * breadcrumb.html.twig
 -->
                   <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/navigation/breadcrumb--global.html.twig' -->
-                  <div class="breadcrumb-container">
-                    <nav role="navigation" aria-labelledby="system-breadcrumb">
-                      <h2 id="system-breadcrumb" class="visually-hidden">
-                        Breadcrumb
-                      </h2>
-                      <ul class="breadcrumb">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/search">Search</a></li>
-                        <li class="active-breadcrumb">
-                          <span>Our Publications Search</span>
-                        </li>
-                      </ul>
-                    </nav>
-                  </div>
+                
 
                   <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/navigation/breadcrumb--global.html.twig' -->
                 </div>
@@ -495,14 +505,11 @@
                   id="mainpagecontent"
                   class="block block-system block-system-main-block"
                 >
-                <h2>ALL PROJECTS</h2>
-                <div class="display_results">
-                    <p>Displaying 10 of results</p>
-                </div>
+               
                 <div class="latest-news-view-row views-row clearfix row-1">
 
-                    <div class="news_media publication-search-view-row views-row clearfix row-1">
-                      <div class="publication-search-view-col add_padding  views-col col-1" style="width: 100%">
+                    <div class="our_projects publication-search-view-row views-row clearfix row-1">
+                      <div class="publication-search-view-col views-col col-1" style="width: 100%">
                         <!-- THEME DEBUG -->
                         <!-- THEME HOOK: 'views_view_fields' -->
                         <!-- BEGIN OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
@@ -528,46 +535,47 @@
                             <a href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019" hreflang="en">4Ds Sri Lanka Health Spending Projection Model</a>
                             <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-field.html.twig' -->
                         </h2>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
                         </div>
                        
                         <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
                       </div>
                     </div>
-                    <div class="news_media all_projects_section publication-search-view-row views-row clearfix row-2">
-                        <img src="../projects/images/project1.jpg"alt="project thumbnail">
-                        <div class="publication-search-view-col add_padding  views-col col-1" style="width: 100%">
-                          <!-- THEME DEBUG -->
-                          <!-- THEME HOOK: 'views_view_fields' -->
-                          <!-- BEGIN OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
-                          <div class="views-field views-field-field-date">
-                              <p class="publication-viewdate"><span class="field-content publication-search-view-date">
-  
-  
-  
-  
-                                  <time datetime="2021-04-01T12:00:00Z">1  April,  2021</time>
-                                  
-                                  
-                                  
-                                   </span> 
-                                  <span class="field-content publication-search-view-ownership">  IHP Publication</span></p>
+                    <div class="our_projects publication-search-view-row views-row clearfix row-2">
+                        <div class="publication-search-view-col   views-col col-1" style="width: 100%">
+                            <!-- THEME DEBUG -->
+                            <!-- THEME HOOK: 'views_view_fields' -->
+                            <!-- BEGIN OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
+                            <div class="views-field views-field-field-date">
+                                <p class="publication-viewdate"><span class="field-content publication-search-view-date">
+    
+    
+    
+    
+                                    <time datetime="2021-04-01T12:00:00Z">1  April,  2021</time>
+                                    
+                                    
+                                    
+                                     </span> 
+                                    <span class="field-content publication-search-view-ownership">  IHP Publication</span></p>
+                            </div>
+                          
+                            <div class="views-field views-field-title publication-search-view-title-wrap">
+                              <h2>
+                                <!-- THEME DEBUG -->
+                                <!-- THEME HOOK: 'views_view_field' -->
+                                <!-- BEGIN OUTPUT from 'core/themes/stable/templates/views/views-view-field.html.twig' -->
+                                <a href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019" hreflang="en">4Ds Sri Lanka Health Spending Projection Model</a>
+                                <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-field.html.twig' -->
+                            </h2>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                            </div>
+                           
+                            <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
                           </div>
-                        
-                          <div class="views-field views-field-title publication-search-view-title-wrap">
-                            <h2>
-                              <!-- THEME DEBUG -->
-                              <!-- THEME HOOK: 'views_view_field' -->
-                              <!-- BEGIN OUTPUT from 'core/themes/stable/templates/views/views-view-field.html.twig' -->
-                              <a href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019" hreflang="en">4Ds Sri Lanka Health Spending Projection Model</a>
-                              <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-field.html.twig' -->
-                          </h2>
-                          </div>
-                         
-                          <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
-                        </div>
                       </div>
-                      <div class="news_media publication-search-view-row views-row clearfix row-3">
-                        <div class="publication-search-view-col add_padding  views-col col-1" style="width: 100%">
+                      <div class="our_projects publication-search-view-row views-row clearfix row-3">
+                        <div class="publication-search-view-col   views-col col-1" style="width: 100%">
                           <!-- THEME DEBUG -->
                           <!-- THEME HOOK: 'views_view_fields' -->
                           <!-- BEGIN OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
@@ -593,6 +601,7 @@
                               <a href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019" hreflang="en">4Ds Sri Lanka Health Spending Projection Model</a>
                               <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-field.html.twig' -->
                           </h2>
+                          <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
                           </div>
                          
                           <!-- END OUTPUT from 'core/themes/stable/templates/views/views-view-fields.html.twig' -->
@@ -702,893 +711,37 @@
    x region.html.twig
 -->
               <!-- BEGIN OUTPUT from 'themes/contrib/uikit/templates/layout/region.html.twig' -->
-              <div
-                id="region--sidebar_second"
-                class="region region-sidebar-second"
-              >
-                <!-- THEME DEBUG -->
-                <!-- THEME HOOK: 'block' -->
-                <!-- FILE NAME SUGGESTIONS:
-   x block--sidebar-second.html.twig
-   * block--authors.html.twig
-   * block--facet-block--authors.html.twig
-   * block--facet-block.html.twig
-   * block--facets.html.twig
-   * block.html.twig
--->
-                <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-                <div
-                  class="facet-inactive block-facet--links uk-margin refine-box"
-                  id="authors"
-                >
-                  <div class="refine-title">
-                    <h4>Refine by Authors</h4>
-                  </div>
+                <div class="aside_slider_area">
+                    <h2>Funding agency</h2>
+                    <div class="slideshow-container">
 
-                  <!-- THEME DEBUG -->
-                  <!-- THEME HOOK: 'facets_item_list__links__authors' -->
-                  <!-- FILE NAME SUGGESTIONS:
-   * facets-item-list--links--authors.html.twig
-   * facets-item-list--links.html.twig
-   x facets-item-list.html.twig
--->
-                  <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
-
-                  <div
-                    class="facets-widget item-list"
-                    id="facet-authors"
-                    data-facet-id="authors"
-                  >
-                    <div class="filters"></div>
-
-                    <div class="item-list">
-                      <ul
-                        data-drupal-facet-filter-key="f"
-                        data-drupal-facet-id="authors"
-                        data-drupal-facet-alias="authors"
-                        data-drupal-facet-ajax="0"
-                        class="facet-inactive js-facets-links"
-                      >
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3ARavi%20P.%20Rannan-Eliya"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-ravi-p-rannan-eliya"
-                            data-drupal-facet-item-value="Ravi P. Rannan-Eliya"
-                            data-drupal-facet-item-count="22"
-                            data-drupal-facet-filter-value="authors:Ravi P. Rannan-Eliya"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Ravi P. Rannan-Eliya</span
-                            >
-                            <span class="facet-item__count">(22)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3ASarasi%20N.%20Amarasinghe"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-sarasi-n-amarasinghe"
-                            data-drupal-facet-item-value="Sarasi N. Amarasinghe"
-                            data-drupal-facet-item-count="7"
-                            data-drupal-facet-filter-value="authors:Sarasi N. Amarasinghe"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Sarasi N. Amarasinghe</span
-                            >
-                            <span class="facet-item__count">(7)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3AK.C.S.%20Dalpatadu"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-kcs-dalpatadu"
-                            data-drupal-facet-item-value="K.C.S. Dalpatadu"
-                            data-drupal-facet-item-count="4"
-                            data-drupal-facet-filter-value="authors:K.C.S. Dalpatadu"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >K.C.S. Dalpatadu</span
-                            >
-                            <span class="facet-item__count">(4)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3AF.R.%20Thowfeek"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-fr-thowfeek"
-                            data-drupal-facet-item-value="F.R. Thowfeek"
-                            data-drupal-facet-item-count="2"
-                            data-drupal-facet-filter-value="authors:F.R. Thowfeek"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >F.R. Thowfeek</span
-                            >
-                            <span class="facet-item__count">(2)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3AH.S.H%20Fonseka"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-hsh-fonseka"
-                            data-drupal-facet-item-value="H.S.H Fonseka"
-                            data-drupal-facet-item-count="2"
-                            data-drupal-facet-filter-value="authors:H.S.H Fonseka"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >H.S.H Fonseka</span
-                            >
-                            <span class="facet-item__count">(2)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3ANalin%20Kumara"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-nalin-kumara"
-                            data-drupal-facet-item-value="Nalin Kumara"
-                            data-drupal-facet-item-count="2"
-                            data-drupal-facet-filter-value="authors:Nalin Kumara"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Nalin Kumara</span
-                            >
-                            <span class="facet-item__count">(2)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3AJ.%20M.%20H.%20Jayasundara"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-j-m-h-jayasundara"
-                            data-drupal-facet-item-value="J. M. H. Jayasundara"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="authors:J. M. H. Jayasundara"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >J. M. H. Jayasundara</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=authors%3ANilmini%20Wijemunige"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="authors-nilmini-wijemunige"
-                            data-drupal-facet-item-value="Nilmini Wijemunige"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="authors:Nilmini Wijemunige"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--authors.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Nilmini Wijemunige</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
+                        <!-- Full-width images with number and caption text -->
+                        <div class="mySlides fade">
+                          <div class="numbertext">1 / 3</div>
+                          <img src="./images/aside_slide1.jpg" style="width:100%">
+                          <h2>Hello World!!</h2>
+                          <div class="text">Caption Text</div>
+                        </div>
+                      
+                        <div class="mySlides fade">
+                          <div class="numbertext">2 / 3</div>
+                          <img src="img2.jpg" style="width:100%">
+                          <h2>Hello World 2!!</h2>
+                          <div class="text">Caption Two</div>
+                        </div>
+                      
+                        <div class="mySlides fade">
+                          <div class="numbertext">3 / 3</div>
+                          <img src="img3.jpg" style="width:100%">
+                          <h2>Hello World 3!!</h2>
+                          <div class="text">Caption Three</div>
+                        </div>
+                      
+                        <!-- Next and previous buttons -->
+                        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                      </div>
                 </div>
-
-                <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-
-                <!-- THEME DEBUG -->
-                <!-- THEME HOOK: 'block' -->
-                <!-- FILE NAME SUGGESTIONS:
-   x block--sidebar-second.html.twig
-   * block--topicstaxonomytermname.html.twig
-   * block--facet-block--topics.html.twig
-   * block--facet-block.html.twig
-   * block--facets.html.twig
-   * block.html.twig
--->
-                <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-                <div
-                  class="facet-inactive block-facet--links uk-margin refine-box"
-                  id="topicstaxonomytermname"
-                >
-                  <div class="refine-title">
-                    <h4>Refine by Topics</h4>
-                  </div>
-
-                  <!-- THEME DEBUG -->
-                  <!-- THEME HOOK: 'facets_item_list__links__topics' -->
-                  <!-- FILE NAME SUGGESTIONS:
-   * facets-item-list--links--topics.html.twig
-   * facets-item-list--links.html.twig
-   x facets-item-list.html.twig
--->
-                  <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
-
-                  <div
-                    class="facets-widget item-list"
-                    id="facet-topics"
-                    data-facet-id="topics"
-                  >
-                    <div class="filters"></div>
-
-                    <div class="item-list">
-                      <ul
-                        data-drupal-facet-filter-key="f"
-                        data-drupal-facet-id="topics"
-                        data-drupal-facet-alias="topics"
-                        data-drupal-facet-ajax="0"
-                        class="facet-inactive js-facets-links"
-                      >
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=topics%3AHealth%20expenditure"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="topics-health-expenditure"
-                            data-drupal-facet-item-value="Health expenditure"
-                            data-drupal-facet-item-count="3"
-                            data-drupal-facet-filter-value="topics:Health expenditure"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--topics.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Health expenditure</span
-                            >
-                            <span class="facet-item__count">(3)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=topics%3AAgeing"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="topics-ageing"
-                            data-drupal-facet-item-value="Ageing"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="topics:Ageing"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--topics.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Ageing</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=topics%3ACapacity%20building"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="topics-capacity-building"
-                            data-drupal-facet-item-value="Capacity building"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="topics:Capacity building"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--topics.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Capacity building</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=topics%3ADisaster%20management"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="topics-disaster-management"
-                            data-drupal-facet-item-value="Disaster management"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="topics:Disaster management"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--topics.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Disaster management</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=topics%3AFavourability%20rating"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="topics-favourability-rating"
-                            data-drupal-facet-item-value="Favourability rating"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="topics:Favourability rating"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--topics.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Favourability rating</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=topics%3AHealth%20financing"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="topics-health-financing"
-                            data-drupal-facet-item-value="Health financing"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="topics:Health financing"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--topics.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Health financing</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=topics%3AHealth%20planning"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="topics-health-planning"
-                            data-drupal-facet-item-value="Health planning"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="topics:Health planning"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--topics.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Health planning</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
-                </div>
-
-                <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-
-                <!-- THEME DEBUG -->
-                <!-- THEME HOOK: 'block' -->
-                <!-- FILE NAME SUGGESTIONS:
-   x block--sidebar-second.html.twig
-   * block--keywords.html.twig
-   * block--facet-block--keywords.html.twig
-   * block--facet-block.html.twig
-   * block--facets.html.twig
-   * block.html.twig
--->
-                <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-                <div
-                  class="facet-inactive block-facet--links uk-margin refine-box"
-                  id="keywords"
-                >
-                  <div class="refine-title">
-                    <h4>Refine by Keywords</h4>
-                  </div>
-
-                  <!-- THEME DEBUG -->
-                  <!-- THEME HOOK: 'facets_item_list__links__keywords' -->
-                  <!-- FILE NAME SUGGESTIONS:
-   * facets-item-list--links--keywords.html.twig
-   * facets-item-list--links.html.twig
-   x facets-item-list.html.twig
--->
-                  <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
-
-                  <div
-                    class="facets-widget item-list"
-                    id="facet-keywords"
-                    data-facet-id="keywords"
-                  >
-                    <div class="filters"></div>
-
-                    <div class="item-list">
-                      <ul
-                        data-drupal-facet-filter-key="f"
-                        data-drupal-facet-id="keywords"
-                        data-drupal-facet-alias="keywords"
-                        data-drupal-facet-ajax="0"
-                        class="facet-inactive js-facets-links"
-                      >
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=keywords%3AHealth%20Accounts"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="keywords-health-accounts"
-                            data-drupal-facet-item-value="Health Accounts"
-                            data-drupal-facet-item-count="2"
-                            data-drupal-facet-filter-value="keywords:Health Accounts"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--keywords.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Health Accounts</span
-                            >
-                            <span class="facet-item__count">(2)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=keywords%3AHealth%20Expenditure"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="keywords-health-expenditure"
-                            data-drupal-facet-item-value="Health Expenditure"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="keywords:Health Expenditure"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--keywords.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >Health Expenditure</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
-                </div>
-
-                <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-
-                <!-- THEME DEBUG -->
-                <!-- THEME HOOK: 'block' -->
-                <!-- FILE NAME SUGGESTIONS:
-   x block--sidebar-second.html.twig
-   * block--year.html.twig
-   * block--facet-block--year.html.twig
-   * block--facet-block.html.twig
-   * block--facets.html.twig
-   * block.html.twig
--->
-                <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-                <div
-                  class="facet-inactive block-facet--links uk-margin refine-box"
-                  id="year"
-                >
-                  <div class="refine-title">
-                    <h4>Refine By Year</h4>
-                  </div>
-
-                  <!-- THEME DEBUG -->
-                  <!-- THEME HOOK: 'facets_item_list__links__year' -->
-                  <!-- FILE NAME SUGGESTIONS:
-   * facets-item-list--links--year.html.twig
-   * facets-item-list--links.html.twig
-   x facets-item-list.html.twig
--->
-                  <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
-
-                  <div
-                    class="facets-widget item-list"
-                    id="facet-year"
-                    data-facet-id="year"
-                  >
-                    <div class="filters"></div>
-
-                    <div class="item-list">
-                      <ul
-                        data-drupal-facet-filter-key="f"
-                        data-drupal-facet-id="year"
-                        data-drupal-facet-alias="year"
-                        data-drupal-facet-ajax="0"
-                        class="facet-inactive js-facets-links"
-                      >
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2024"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2024"
-                            data-drupal-facet-item-value="2024"
-                            data-drupal-facet-item-count="16"
-                            data-drupal-facet-filter-value="year:2024"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2024</span
-                            >
-                            <span class="facet-item__count">(16)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2006"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2006"
-                            data-drupal-facet-item-value="2006"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="year:2006"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2006</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2009"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2009"
-                            data-drupal-facet-item-value="2009"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="year:2009"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2009</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2011"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2011"
-                            data-drupal-facet-item-value="2011"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="year:2011"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2011</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2014"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2014"
-                            data-drupal-facet-item-value="2014"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="year:2014"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2014</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2015"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2015"
-                            data-drupal-facet-item-value="2015"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="year:2015"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2015</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2018"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2018"
-                            data-drupal-facet-item-value="2018"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="year:2018"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2018</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                        <li class="facet-item">
-                          <a
-                            href="/search/our-publications-search?f%5B0%5D=year%3A2021"
-                            rel="nofollow"
-                            data-drupal-facet-item-id="year-2021"
-                            data-drupal-facet-item-value="2021"
-                            data-drupal-facet-item-count="1"
-                            data-drupal-facet-filter-value="year:2021"
-                            data-drupal-facet-ajax="0"
-                            data-drupal-facet-widget-element-class="facets-link"
-                          >
-                            <!-- THEME DEBUG -->
-                            <!-- THEME HOOK: 'facets_result_item' -->
-                            <!-- FILE NAME SUGGESTIONS:
-   * facets-result-item--links--year.html.twig
-   * facets-result-item--links.html.twig
-   x facets-result-item.html.twig
--->
-                            <!-- BEGIN OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                            <span class="facet-item__value text_deco"
-                              >2021</span
-                            >
-                            <span class="facet-item__count">(1)</span>
-
-                            <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-result-item.html.twig' -->
-                          </a>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/facets-item-list.html.twig' -->
-                </div>
-
-                <!-- END OUTPUT from 'themes/custom/STARTERKIT/templates/block/block--sidebar-second.html.twig' -->
-              </div>
 
               <!-- END OUTPUT from 'themes/contrib/uikit/templates/layout/region.html.twig' -->
             </aside>
