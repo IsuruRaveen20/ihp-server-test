@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_bio
-    - node.type.staff
+    - node.type.people
   module:
     - table_of_contents
     - text
@@ -12,10 +12,10 @@ third_party_settings:
   table_of_contents:
     toc_block: 0
     toc_selector: h2
-id: node.staff.field_bio
+id: node.people.field_bio
 field_name: field_bio
 entity_type: node
-bundle: staff
+bundle: people
 label: Bio
 description: ''
 required: false

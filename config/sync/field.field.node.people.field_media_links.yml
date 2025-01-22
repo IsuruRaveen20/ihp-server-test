@@ -4,11 +4,11 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_media_links
-    - node.type.staff
-id: node.staff.field_media_links
+    - node.type.people
+id: node.people.field_media_links
 field_name: field_media_links
 entity_type: node
-bundle: staff
+bundle: people
 label: 'Media Links'
 description: ''
 required: false

@@ -1,26 +1,26 @@
-uuid: e9a4e357-11ce-42e5-b2d4-5c75116370af
+uuid: 500d4a27-0c85-40f2-a13e-e46f83e26a86
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_media
-    - media.type.image
-    - node.type.staff
-id: node.staff.field_media
-field_name: field_media
+    - field.storage.node.field_publications
+    - node.type.publications
+    - node.type.people
+id: node.people.field_publications
+field_name: field_publications
 entity_type: node
-bundle: staff
-label: 'Profile Picture'
+bundle: people
+label: Publications
 description: ''
 required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:media'
+  handler: 'default:node'
   handler_settings:
     target_bundles:
-      image: image
+      publications: publications
     sort:
       field: _none
       direction: ASC

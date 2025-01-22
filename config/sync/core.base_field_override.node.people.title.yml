@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.staff
-id: node.staff.title
+    - node.type.people
+id: node.people.title
 field_name: title
 entity_type: node
-bundle: staff
+bundle: people
 label: Name
 description: ''
 required: true

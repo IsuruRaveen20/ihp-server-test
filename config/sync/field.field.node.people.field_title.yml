@@ -4,13 +4,13 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_title
-    - node.type.staff
+    - node.type.people
   module:
     - options
-id: node.staff.field_title
+id: node.people.field_title
 field_name: field_title
 entity_type: node
-bundle: staff
+bundle: people
 label: Title
 description: ''
 required: false

@@ -4,13 +4,13 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_social_media_blogs
-    - node.type.staff
+    - node.type.people
   module:
     - link
-id: node.staff.field_social_media_blogs
+id: node.people.field_social_media_blogs
 field_name: field_social_media_blogs
 entity_type: node
-bundle: staff
+bundle: people
 label: 'Social Media/Blogs'
 description: ''
 required: false
