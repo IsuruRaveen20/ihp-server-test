@@ -1,15 +1,15 @@
-uuid: 34a652cf-b3f8-4e51-85f0-3b6f472dee61
+uuid: b8ccbe8b-d3c4-4edd-9c18-bc866c79d1af
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_name
+    - field.storage.node.field_orcid
     - node.type.staff
-id: node.staff.field_name
-field_name: field_name
+id: node.staff.field_orcid
+field_name: field_orcid
 entity_type: node
 bundle: staff
-label: Name
+label: orcid
 description: ''
 required: false
 translatable: false

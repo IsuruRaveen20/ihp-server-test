@@ -478,7 +478,6 @@ display:
             body: '0'
           optionset: highlights_slick
           class: ''
-          id: ''
           image: ''
           link: ''
           overlay: ''
@@ -486,11 +485,12 @@ display:
           vanilla: true
           layout: ''
           cache: 0
-          skin: grid
-          style: grid
           grid: ''
           grid_medium: ''
           grid_small: ''
+          style: grid
+          id: ''
+          skin: grid
           overridables:
             arrows: '0'
             autoplay: '0'

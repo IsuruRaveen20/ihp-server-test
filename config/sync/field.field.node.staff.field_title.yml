@@ -1,0 +1,21 @@
+uuid: 5910fb5e-22bc-4386-a40b-99616ce36296
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_title
+    - node.type.staff
+  module:
+    - options
+id: node.staff.field_title
+field_name: field_title
+entity_type: node
+bundle: staff
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

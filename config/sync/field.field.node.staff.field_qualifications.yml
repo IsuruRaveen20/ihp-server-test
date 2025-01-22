@@ -9,7 +9,7 @@ id: node.staff.field_qualifications
 field_name: field_qualifications
 entity_type: node
 bundle: staff
-label: 'Educational Qualifications'
+label: 'Education and qualifications'
 description: ''
 required: false
 translatable: false

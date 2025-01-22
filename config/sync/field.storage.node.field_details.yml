@@ -1,18 +1,16 @@
-uuid: 5ccaddfd-dc09-4d55-92fd-2d7615c47073
+uuid: cf5e369c-d6f3-4e83-9193-f889d9f10f6e
 langcode: en
 status: true
 dependencies:
   module:
     - node
-id: node.field_name
-field_name: field_name
+    - text
+id: node.field_details
+field_name: field_details
 entity_type: node
-type: string
-settings:
-  max_length: 255
-  case_sensitive: false
-  is_ascii: false
-module: core
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

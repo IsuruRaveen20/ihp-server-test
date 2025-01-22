@@ -1,0 +1,26 @@
+uuid: 75c8e162-1dd2-46cd-9b43-6325ea1502fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_details
+    - node.type.organization
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.organization.field_details
+field_name: field_details
+entity_type: node
+bundle: organization
+label: Details
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

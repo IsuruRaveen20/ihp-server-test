@@ -8,16 +8,19 @@ dependencies:
     - field.field.node.staff.field_email
     - field.field.node.staff.field_media
     - field.field.node.staff.field_media_links
-    - field.field.node.staff.field_name
+    - field.field.node.staff.field_orcid
+    - field.field.node.staff.field_organization
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
     - field.field.node.staff.field_social_media_blogs
+    - field.field.node.staff.field_title
     - node.type.staff
   module:
     - link
     - media
+    - options
     - text
     - user
 id: node.staff.default
@@ -30,7 +33,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 7
+    weight: 8
     region: content
   field_department:
     type: entity_reference_entity_view
@@ -39,14 +42,14 @@ content:
       view_mode: default
       link: true
     third_party_settings: {  }
-    weight: 4
+    weight: 7
     region: content
   field_email:
     type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 9
+    weight: 10
     region: content
   field_media:
     type: media_thumbnail
@@ -57,7 +60,7 @@ content:
       image_loading:
         attribute: lazy
     third_party_settings: {  }
-    weight: 6
+    weight: 5
     region: content
   field_media_links:
     type: string
@@ -65,15 +68,23 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 13
+    weight: 12
     region: content
-  field_name:
+  field_orcid:
     type: string
-    label: hidden
+    label: above
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 1
+    weight: 3
+    region: content
+  field_organization:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 6
     region: content
   field_phone:
     type: string
@@ -81,7 +92,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 8
+    weight: 9
     region: content
   field_position:
     type: string
@@ -89,7 +100,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 3
+    weight: 4
     region: content
   field_publications:
     type: entity_reference_label
@@ -117,7 +128,14 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 10
+    weight: 13
+    region: content
+  field_title:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
     region: content
   links:
     settings: {  }
