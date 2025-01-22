@@ -10,7 +10,9 @@ dependencies:
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
     - field.field.node.project.field_media
-    - field.field.node.project.field_organization
+    - field.field.node.project.field_org_clients
+    - field.field.node.project.field_org_funding_agencies
+    - field.field.node.project.field_org_partners
     - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
     - field.field.node.project.field_publications
@@ -86,9 +88,21 @@ content:
     settings:
       media_types: {  }
     third_party_settings: {  }
-  field_organization:
-    type: options_buttons
-    weight: 14
+  field_org_clients:
+    type: options_select
+    weight: 29
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_org_funding_agencies:
+    type: options_select
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_org_partners:
+    type: options_select
+    weight: 31
     region: content
     settings: {  }
     third_party_settings: {  }

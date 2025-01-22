@@ -1,26 +1,26 @@
-uuid: 0eb0016c-fb2c-431f-b7d0-d4e43dfab44a
+uuid: 6d20f5d7-104c-4711-9af4-842b39605685
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_role
+    - field.storage.node.field_organization_role
     - node.type.organization
-    - taxonomy.vocabulary.role
-id: node.organization.field_role
-field_name: field_role
+    - taxonomy.vocabulary.organization_role
+id: node.organization.field_organization_role
+field_name: field_organization_role
 entity_type: node
 bundle: organization
-label: Role
+label: Organization
 description: ''
 required: false
-translatable: true
+translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
   handler: 'default:taxonomy_term'
   handler_settings:
     target_bundles:
-      role: role
+      organization_role: organization_role
     sort:
       field: name
       direction: asc

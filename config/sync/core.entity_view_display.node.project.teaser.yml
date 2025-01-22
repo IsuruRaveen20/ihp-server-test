@@ -11,7 +11,9 @@ dependencies:
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
     - field.field.node.project.field_media
-    - field.field.node.project.field_organization
+    - field.field.node.project.field_org_clients
+    - field.field.node.project.field_org_funding_agencies
+    - field.field.node.project.field_org_partners
     - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
     - field.field.node.project.field_publications
@@ -44,7 +46,9 @@ hidden:
   field_ihp_team: true
   field_language_list: true
   field_media: true
-  field_organization: true
+  field_org_clients: true
+  field_org_funding_agencies: true
+  field_org_partners: true
   field_presentations: true
   field_project_documents: true
   field_publications: true

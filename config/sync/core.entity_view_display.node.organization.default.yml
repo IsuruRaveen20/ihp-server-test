@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.organization.field_email
     - field.field.node.organization.field_logo
     - field.field.node.organization.field_notes
-    - field.field.node.organization.field_role
+    - field.field.node.organization.field_organization_role
     - field.field.node.organization.field_short_name
     - node.type.organization
   module:
@@ -59,7 +59,7 @@ content:
     third_party_settings: {  }
     weight: 7
     region: content
-  field_role:
+  field_organization_role:
     type: entity_reference_label
     label: above
     settings:

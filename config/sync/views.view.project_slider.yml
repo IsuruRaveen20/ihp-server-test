@@ -166,7 +166,6 @@ display:
           vanilla: true
           layout: ''
           cache: 0
-          admin_uri: '/admin/structure/views/ajax/display/project_slider/page_1/style_options?_wrapper_format=drupal_ajax'
           grid: ''
           grid_medium: ''
           grid_small: ''
@@ -190,6 +189,7 @@ display:
           override: false
           preserve_keys: false
           visible_items: null
+          admin_uri: '/admin/structure/views/ajax/display/project_slider/page_1/style_options?_wrapper_format=drupal_ajax'
       row:
         type: 'entity:node'
         options:

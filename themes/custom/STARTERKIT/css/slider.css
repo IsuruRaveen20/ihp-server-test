@@ -1,0 +1,15 @@
+/*.slick-prev, .slick-next {*/
+/*  z-index: 10;*/
+/*  width: 40px;*/
+/*  height: 40px;*/
+/*  background: rgba(0, 0, 0, 0.5); !* Add background color for visibility *!*/
+/*  border-radius: 50%;*/
+/*}*/
+
+/*.slick-prev {*/
+/*  left: -45px; !* Adjust position *!*/
+/*}*/
+
+/*.slick-next {*/
+/*  right: -45px; !* Adjust position *!*/
+/*}*/
