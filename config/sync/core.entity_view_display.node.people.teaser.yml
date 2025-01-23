@@ -5,6 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.people.field_bio
+    - field.field.node.people.field_category
     - field.field.node.people.field_department
     - field.field.node.people.field_email
     - field.field.node.people.field_media
@@ -142,6 +143,7 @@ content:
     region: content
 hidden:
   field_bio: true
+  field_category: true
   field_email: true
   field_media_links: true
   field_orcid: true
