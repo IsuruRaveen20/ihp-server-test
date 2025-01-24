@@ -8,6 +8,7 @@ dependencies:
     - field.storage.node.field_id
     - field.storage.node.field_media
     - field.storage.node.field_short_description
+    - image.style.new_publicstion_image_style
     - node.type.publications
   module:
     - datetime
@@ -85,7 +86,7 @@ display:
           type: media_thumbnail
           settings:
             image_link: content
-            image_style: ''
+            image_style: new_publicstion_image_style
             image_loading:
               attribute: lazy
           group_column: target_id
@@ -136,7 +137,7 @@ display:
             preserve_tags: ''
             html: false
           element_type: span
-          element_class: publication-view-category
+          element_class: 'publication-view-category  top-gap-adjustment'
           element_label_type: ''
           element_label_class: ''
           element_label_colon: false

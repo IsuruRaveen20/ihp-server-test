@@ -1,0 +1,7 @@
+ihp_our_staff.content:
+  path: '/staff'
+  defaults:
+    _controller: '\Drupal\ihp_our_staff\Controller\IhpOurStaffController::content'
+    _title: 'Our Staff'
+  requirements:
+    _permission: 'access content'

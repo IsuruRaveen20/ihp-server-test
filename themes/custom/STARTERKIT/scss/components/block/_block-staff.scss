@@ -5,7 +5,7 @@
 }
 
 .block-field-blocknodestafftitle {
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: 600;
   font-size: 1.875rem;
   font-family: "Domine-Regular" !important;
@@ -13,9 +13,9 @@
 
 .block-inline-blockbasic h2,
 .block-field-blocknodestafffield-staff-websites h2 {
-  color: $black;
-  border-top: 1px solid $black;
-  border-bottom: 1px solid $black;
+  color: $block-field-main-color;
+  border-top: 1px solid $block-field-main-color;
+  border-bottom: 1px solid $block-field-main-color;
   text-transform: uppercase;
   padding-top: 5px;
   padding-bottom: 5px;
@@ -25,13 +25,13 @@
 
 .block-field-blocknodestafffield-staff-email a,
 .block-field-blocknodestafffield-staff-websites a {
-  color: $blue-50;
+  color: $secondary-color;
   font-size: 1.125rem;
 }
 
 .block-field-blocknodestafffield-staff-email a:hover,
 .block-field-blocknodestafffield-staff-websites a:hover {
-  color:$blue-50;
+  color:$secondary-color;
 }
 
 .block-field-blocknodestafffield-staff-profile p {

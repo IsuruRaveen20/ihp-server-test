@@ -7,10 +7,13 @@ dependencies:
     - node.type.press_release
   module:
     - file
+    - file_field_replace
     - filefield_paths
 third_party_settings:
+  file_field_replace:
+    replace: '1'
   filefield_paths:
-    enabled: true
+    enabled: false
     file_path:
       value: '[node:content-type]'
       options:
@@ -39,7 +42,7 @@ default_value_callback: ''
 settings:
   handler: 'default:file'
   handler_settings: {  }
-  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_directory: press-release
   file_extensions: 'doc docx html htm odt pdf xls xlsx ods ppt pptx txt jpeg gif png'
   max_filesize: 10MB
   description_field: true

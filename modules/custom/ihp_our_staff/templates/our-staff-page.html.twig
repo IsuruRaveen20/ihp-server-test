@@ -1,0 +1,11 @@
+{#This will loop the blocks that are on the Staff View#}
+<div class="our-staff-blocks">
+  {% for block in staff_blocks %}
+    <div id="{{ block.id }}" class="staff-block">
+      <h2>{{ block.title }}</h2>
+      <div class="block-content">
+        {{ block.content }}
+      </div>
+    </div>
+  {% endfor %}
+</div>

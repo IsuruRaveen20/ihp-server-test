@@ -11,24 +11,24 @@
 }
 
 #datasets-title {
-  background: #043f21;
+  background: $research-title-color;
   position: absolute;
   padding: 0 2%;
   margin-top: 15%;
   font-size: 3.75rem;
-  color: #fff;
-  font-family: 'Montserrat' !important;
+  color: $inverse-color;
+  font-family: $main-titles;
   font-weight: 600;
 }
 
 #datasetsandstatisticsmenu .uk-active a{
-  color: #231F20;
-  font-family: "Montserrat-Bold" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 #datasetsandstatisticsmenu a{
-  color: #231F20;
-  font-family: "Montserrat" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 #datasetsandstatisticsmenu .uk-list>*>ul, #datasetsandstatisticsmenu .uk-list>:nth-child(n+2) {
@@ -36,5 +36,5 @@
 }
 
 .block-field-blocknodepagebody h2 a{
-  color: #231F20;
+  color: $primary-color;
 }

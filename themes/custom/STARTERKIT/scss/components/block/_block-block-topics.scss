@@ -1,7 +1,7 @@
-@import "../../colors";
+@import "../../variables";
 
 .block-views-blocktopics-terms-block-1 .field-content a{
-  color: $black-100;
+  color: $research-block-text-color;
   text-align: center;
 }
 
@@ -44,7 +44,7 @@
 }
 
 .block-views-blocktopics-terms-block-1 .pager__items a{
-  color: $black-100;
+  color: $research-block-text-color;
   text-align: center;
   padding: 0%;
 }

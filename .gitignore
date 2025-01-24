@@ -7,7 +7,7 @@
 /themes/contrib/
 /themes/bfd
 /themes/uikit
-#/profiles/contrib/
+/profiles/contrib/
 /private/*
 /web.config
 /INSTALL.txt

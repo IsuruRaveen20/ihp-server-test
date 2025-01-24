@@ -1,0 +1,19 @@
+{#List all the terms and indent the childrens#}
+<div class="our-staff-sidebar">
+  <ul class="staff-list uk-list">
+    {% for item in items %}
+      <li class="top-level">
+        <a href="{{ item.url }}">{{ item.title }}</a>
+        {% if item.children is not empty %}
+          <ul class="uk-list">
+            {% for child in item.children %}
+              <li class="uk-active">
+                <a href="{{ child.url }}">{{ child.title }}</a>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</div>
