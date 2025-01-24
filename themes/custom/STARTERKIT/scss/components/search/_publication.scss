@@ -341,7 +341,7 @@ body {
   }
 
   .publication-view-category {
-    
+
     //margin-top: 20px !important;
     margin-bottom: 0px !important;
   }
@@ -584,7 +584,7 @@ body {
 .publication-search-view-col {
     margin: 0;
     h2{
-        
+
         font-weight:600;
         float: left;
         clear: left;
@@ -610,7 +610,7 @@ body {
     .publication-viewdate{
         margin-bottom: 0.5em;
     }
-   
+
 
 
 }
@@ -623,4 +623,9 @@ body {
     display: block;
     margin-top: 12px;
     width: 202px;
+}
+
+//Added this to fix the Publication Individual Page Publication Order and Related Publication Alignment issue
+.layout--twocol-section.layout--twocol-section--33-67>.layout__region--second, .layout--twocol-section.layout--twocol-section--67-33>.layout__region--first{
+  flex-basis: 65%;
 }
