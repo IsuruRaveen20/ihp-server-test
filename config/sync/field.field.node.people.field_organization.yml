@@ -1,16 +1,16 @@
-uuid: 097dd4c7-d70b-4a46-ad0f-f3e82de7e0e4
+uuid: ddf41aac-a377-4bd2-9621-aae2ea220ce5
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_ihp_team
-    - node.type.project
-    - node.type.staff
-id: node.project.field_ihp_team
-field_name: field_ihp_team
+    - field.storage.node.field_organization
+    - node.type.organization
+    - node.type.people
+id: node.people.field_organization
+field_name: field_organization
 entity_type: node
-bundle: project
-label: 'IHP Team'
+bundle: people
+label: Organization
 description: ''
 required: false
 translatable: false
@@ -20,10 +20,10 @@ settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      staff: staff
+      organization: organization
     sort:
       field: _none
       direction: ASC
     auto_create: false
-    auto_create_bundle: page
+    auto_create_bundle: ''
 field_type: entity_reference

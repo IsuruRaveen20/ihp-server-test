@@ -4,11 +4,11 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_email
-    - node.type.staff
-id: node.staff.field_email
+    - node.type.people
+id: node.people.field_email
 field_name: field_email
 entity_type: node
-bundle: staff
+bundle: people
 label: Email
 description: ''
 required: false

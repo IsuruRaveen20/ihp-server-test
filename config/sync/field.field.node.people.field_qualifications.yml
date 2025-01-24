@@ -4,11 +4,11 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_qualifications
-    - node.type.staff
-id: node.staff.field_qualifications
+    - node.type.people
+id: node.people.field_qualifications
 field_name: field_qualifications
 entity_type: node
-bundle: staff
+bundle: people
 label: 'Education and qualifications'
 description: ''
 required: false

@@ -1,15 +1,15 @@
-uuid: d563da6f-ce9d-4758-b4a2-583f97412c60
+uuid: a76daab9-6cca-433b-944e-35991a51bb20
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_orcid
-    - node.type.staff
-id: node.staff.field_orcid
-field_name: field_orcid
+    - field.storage.node.field_phone
+    - node.type.people
+id: node.people.field_phone
+field_name: field_phone
 entity_type: node
-bundle: staff
-label: orcid
+bundle: people
+label: Phone
 description: ''
 required: false
 translatable: false

@@ -1,16 +1,16 @@
-uuid: 714fdd95-2e55-4148-85ac-55820e4b1c33
+uuid: e291158f-5abb-4983-946a-50f2e5e8565b
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_people_category
-    - node.type.staff
-    - taxonomy.vocabulary.staff_category
-id: node.staff.field_people_category
-field_name: field_people_category
+    - field.storage.node.field_department
+    - node.type.people
+    - taxonomy.vocabulary.department
+id: node.people.field_department
+field_name: field_department
 entity_type: node
-bundle: staff
-label: Category
+bundle: people
+label: Department
 description: ''
 required: false
 translatable: false
@@ -20,7 +20,7 @@ settings:
   handler: 'default:taxonomy_term'
   handler_settings:
     target_bundles:
-      staff_category: staff_category
+      department: department
     sort:
       field: name
       direction: asc

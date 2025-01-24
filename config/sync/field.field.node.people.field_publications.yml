@@ -1,16 +1,16 @@
-uuid: b686df75-c2d5-4b63-8241-6eda9e98d102
+uuid: 500d4a27-0c85-40f2-a13e-e46f83e26a86
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_organization
-    - node.type.organization
-    - node.type.staff
-id: node.staff.field_organization
-field_name: field_organization
+    - field.storage.node.field_publications
+    - node.type.publications
+    - node.type.people
+id: node.people.field_publications
+field_name: field_publications
 entity_type: node
-bundle: staff
-label: Organization
+bundle: people
+label: Publications
 description: ''
 required: false
 translatable: true
@@ -20,7 +20,7 @@ settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      organization: organization
+      publications: publications
     sort:
       field: _none
       direction: ASC
