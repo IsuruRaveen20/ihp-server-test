@@ -1,0 +1,302 @@
+/* carousal css */
+
+.project_detail_area{
+
+    display: flex;
+    justify-content: start;
+   
+}
+.our_projects_maintitles{
+
+    margin: 0;
+}
+.our_projects_maintitles h2{
+
+    margin-top: 1em;
+}
+/* Slideshow container */
+.slideshow-container {
+ text-align: center;
+  position: relative;
+  margin: 0;
+  
+}
+
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+  border: 1px solid #232323; /*$primary-color*/;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: auto;
+
+  padding: 16px;
+  color:#666 ; /*$taxonomy-text-color*/
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+
+}
+.slide_title{
+    margin-bottom: 40px;
+}
+.prev{
+
+    left: -12px;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: -12px;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: #939598; /*$highlights_links*/
+  color: #f2f2f2;
+}
+
+/* Caption text */
+.text {
+ margin-top: 0px;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.slider_control .dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #232323; /*$primary-color*/
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.slider_control .active, .dot:hover {
+  background-color: #0079c1;  /*$secondary-color:$blue-50;*/
+} 
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+/* end of carousal css */
+/* featured projects content */
+.featured_projects{
+    width: 65%;
+    margin-left: 2em;
+}
+.featured_projects h1{
+
+    font-weight: 800;
+}
+.slider_control{
+
+    margin-top: 1em;
+    text-align: center;
+}
+.display_results{
+
+    padding: 2em;
+    padding-bottom: 0.8em;
+    margin: 0;
+    font-style: italic;
+    border-top: 1px solid #232323; /*$primary-color*/
+    border-bottom: 1px solid #232323; /*$primary-color*/
+}
+.add_padding{
+    padding-bottom: 3em;
+}
+.all_projects_section{
+    display: flex;
+    gap: 1.5em;
+    flex-direction: row;
+}
+.all_projects_section img{
+
+    height: 180px;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+@media(max-width:960px){
+    .project_detail_area{
+
+        flex-direction: column;
+    }
+    .featured_projects{
+
+        width: 100%;
+    }
+    
+}
+.detail_section{
+
+    flex-direction: column;
+}
+/* projects single page */
+.project_details{
+
+    margin: 0;
+    border-top: 1px solid #232323; /*$primary-color*/
+    border-bottom: 1px solid #232323;   /*$primary-color*/
+}
+.project_details_sub{
+    margin-top: 5em;
+    margin-bottom: 1em;
+    border-bottom: 1px solid #232323;   /*$primary-color*/
+}
+.project_details_sub h2{
+    color: #0079c1;  /*$secondary-color:$blue-50;*/
+}
+.project_detail_area h1{
+
+font-weight: 900;
+color: #0079c1;  /*$secondary-color:$blue-50;*/
+margin: 0;
+}
+.project_detail_area h2{
+
+    font-weight: 900;
+    color: #0079c1;  /*$secondary-color:$blue-50;*/
+    
+    }
+.info-list {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+}
+
+.info-list li {
+    display: flex;
+}
+
+.info-list li strong {
+  min-width: 150px;
+  display: inline-block;
+
+}
+.rm_padding{
+    padding-right: 0;
+}
+.our_projects {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.our_projects p{
+
+    float: left;
+    clear: left;
+    color: #232323; /*$primary-color*/
+}
+.aside_slider_area{
+    border-bottom: 1px solid #232323;  /*$primary-color*/ 
+    margin-top: 1em;
+    height:337px;
+}
+.aside_slider_area h2{
+
+    color: #0079c1;/*$secondary-color:$blue-50;*/
+}
+
+
+/* new slide css */
+.slider {
+    position: relative;
+    max-width: 600px;
+    margin-top: 21px;
+    overflow: hidden;
+    text-align: center;
+   
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top:-47px;
+    
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.slide h3.text {
+    position: absolute;    
+    color: #232323;  /*$primary-color*/ 
+    top:267px;
+    border-radius: 5px;
+    font-size: 21px;
+}
+
+
+/* Centering text slide */
+.text-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.text-content h2 {
+    font-size: 24px;
+    color: #232323;  /*$primary-color*/ 
+}
+
+/* Navigation Buttons */
+.prev, .next {
+    position: absolute;
+    top: 43%;
+    transform: translateY(-50%);
+    
+    color: #ffffff94; /*$ash-50*/
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.prev { left: -7px; }
+.next { right: -8px; }
+
+.prev:hover, .next:hover {
+    background: #232323;  /*$primary-color*/ 
+}
