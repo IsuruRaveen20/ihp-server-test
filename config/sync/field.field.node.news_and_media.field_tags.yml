@@ -1,15 +1,15 @@
-uuid: 2a622a52-1cdc-4861-9591-47bb17bba2db
+uuid: 4debaaf2-6bd6-464a-8012-098460ec9aae
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_tags
-    - node.type.ihp_news_and_media_
+    - node.type.news_and_media
     - taxonomy.vocabulary.tags
-id: node.ihp_news_and_media_.field_tags
+id: node.news_and_media.field_tags
 field_name: field_tags
 entity_type: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 label: Tags
 description: ''
 required: false

@@ -1,25 +1,25 @@
-uuid: bc4c2aa9-85e9-409d-bbe6-52b588d7cda8
+uuid: e8598128-7dfd-4996-86db-b9a1e5dac39c
 langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.ihp_news_and_media_.body
-    - field.field.node.ihp_news_and_media_.field_date
-    - field.field.node.ihp_news_and_media_.field_link
-    - field.field.node.ihp_news_and_media_.field_news_medias
-    - field.field.node.ihp_news_and_media_.field_press_release
-    - field.field.node.ihp_news_and_media_.field_source_location
-    - field.field.node.ihp_news_and_media_.field_tags
-    - node.type.ihp_news_and_media_
+    - field.field.node.news_and_media.body
+    - field.field.node.news_and_media.field_date
+    - field.field.node.news_and_media.field_link
+    - field.field.node.news_and_media.field_news_medias
+    - field.field.node.news_and_media.field_press_release
+    - field.field.node.news_and_media.field_source_location
+    - field.field.node.news_and_media.field_tags
+    - node.type.news_and_media
   module:
     - datetime
     - link
     - media_library
     - path
     - text
-id: node.ihp_news_and_media_.default
+id: node.news_and_media.default
 targetEntityType: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 mode: default
 content:
   body:
@@ -60,14 +60,10 @@ content:
       media_types: {  }
     third_party_settings: {  }
   field_press_release:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 7
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_source_location:
     type: string_textfield
@@ -78,14 +74,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_tags:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 3
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   path:
     type: path

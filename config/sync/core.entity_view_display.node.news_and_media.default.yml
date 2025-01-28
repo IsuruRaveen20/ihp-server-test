@@ -1,24 +1,24 @@
-uuid: 43992b98-75e9-43b4-859a-45c2fa5e8426
+uuid: d154209c-4801-42a8-84f5-c5244e9056ef
 langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.ihp_news_and_media_.body
-    - field.field.node.ihp_news_and_media_.field_date
-    - field.field.node.ihp_news_and_media_.field_link
-    - field.field.node.ihp_news_and_media_.field_news_medias
-    - field.field.node.ihp_news_and_media_.field_press_release
-    - field.field.node.ihp_news_and_media_.field_source_location
-    - field.field.node.ihp_news_and_media_.field_tags
-    - node.type.ihp_news_and_media_
+    - field.field.node.news_and_media.body
+    - field.field.node.news_and_media.field_date
+    - field.field.node.news_and_media.field_link
+    - field.field.node.news_and_media.field_news_medias
+    - field.field.node.news_and_media.field_press_release
+    - field.field.node.news_and_media.field_source_location
+    - field.field.node.news_and_media.field_tags
+    - node.type.news_and_media
   module:
     - datetime
     - link
     - text
     - user
-id: node.ihp_news_and_media_.default
+id: node.news_and_media.default
 targetEntityType: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 mode: default
 content:
   body:
@@ -53,7 +53,7 @@ content:
     type: entity_reference_entity_view
     label: above
     settings:
-      view_mode: full
+      view_mode: default
       link: false
     third_party_settings: {  }
     weight: 2
