@@ -4,7 +4,7 @@
 
     display: flex;
     justify-content: start;
-   
+
 }
 .our_projects_maintitles{
 
@@ -19,7 +19,7 @@
  text-align: center;
   position: relative;
   margin: 0;
-  
+
 }
 
 
@@ -93,7 +93,7 @@
 
 .slider_control .active, .dot:hover {
   background-color: #0079c1;  /*$secondary-color:$blue-50;*/
-} 
+}
 
 /* Fading animation */
 .fade {
@@ -152,7 +152,7 @@
 
         width: 100%;
     }
-    
+
 }
 .detail_section{
 
@@ -183,12 +183,12 @@ margin: 0;
 
     font-weight: 900;
     color: #0079c1;  /*$secondary-color:$blue-50;*/
-    
+
     }
 .info-list {
     list-style: none;
     padding: 0;
-    max-width: 400px;
+    max-width: 1600px;
 }
 
 .info-list li {
@@ -215,9 +215,9 @@ margin: 0;
     color: #232323; /*$primary-color*/
 }
 .aside_slider_area{
-    border-bottom: 1px solid #232323;  /*$primary-color*/ 
+    border-bottom: 1px solid #232323;  /*$primary-color*/
     margin-top: 1em;
-    height:337px;
+    height:420px;
 }
 .aside_slider_area h2{
 
@@ -232,7 +232,7 @@ margin: 0;
     margin-top: 21px;
     overflow: hidden;
     text-align: center;
-   
+
 }
 
 .slides {
@@ -248,7 +248,7 @@ margin: 0;
     align-items: center;
     position: relative;
     top:-47px;
-    
+
 }
 
 .slide img {
@@ -258,11 +258,13 @@ margin: 0;
 }
 
 .slide h3.text {
-    position: absolute;    
-    color: #232323;  /*$primary-color*/ 
-    top:267px;
+    /*position: absolute;*/
+    color: #232323;  /*$primary-color*/
+    /*top:267px;*/
     border-radius: 5px;
     font-size: 21px;
+    margin-top: 1.5em;
+
 }
 
 
@@ -277,7 +279,7 @@ margin: 0;
 
 .text-content h2 {
     font-size: 24px;
-    color: #232323;  /*$primary-color*/ 
+    color: #232323;  /*$primary-color*/
 }
 
 /* Navigation Buttons */
@@ -285,7 +287,7 @@ margin: 0;
     position: absolute;
     top: 43%;
     transform: translateY(-50%);
-    
+
     color: #ffffff94; /*$ash-50*/
     border: none;
     cursor: pointer;
@@ -298,5 +300,9 @@ margin: 0;
 .next { right: -8px; }
 
 .prev:hover, .next:hover {
-    background: #232323;  /*$primary-color*/ 
+    background: #232323;  /*$primary-color*/
+}
+
+.our_projects-padding-adjustment{
+  padding-right: 2em;
 }

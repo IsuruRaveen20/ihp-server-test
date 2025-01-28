@@ -10,11 +10,10 @@ global-style:
     js/uikit-icons.min.js: {}
     js/custom.js: {}
 
-slick-slider:
+organization-slider:
   version: 1.x
   css:
     theme:
-      css/slider.css: {} # Local slider styles.
       https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css: {} # External Slick styles.
       https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css: {}
   js:

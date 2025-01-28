@@ -38,50 +38,32 @@
  * @ingroup uikit_themeable
  */
 #}
-<style>
-  .slick-prev, .slick-next {
-    z-index: 1000; /* Ensure arrows are above other elements */
-    width: 40px; /* Circle width */
-    height: 40px; /* Circle height */
-    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
-    border-radius: 50%; /* Make the background circular */
-    display: flex; /* Center arrow inside */
-    justify-content: center;
-    align-items: center;
-    color: red; /* Arrow color */
-    border: none; /* Remove borders */
-    cursor: pointer; /* Show pointer on hover */
-    opacity: 1; /* Fully visible */
-    padding: 10px;
-    align-content: center;
-  }
 
-  .slick-prev {
-    left: -50px; /* Adjust position */
-  }
-
-  .slick-next {
-    right: -50px; /* Adjust position */
-  }
-
-</style>
-<aside id="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
-  <div class="aside_slider_area">
-    <h2>Funding Agencies</h2>
-    <div class="slideshow-container">
+<div class="aside_slider_area">
+  <div class="slider">
+    <h2>Partners</h2>
+    <div class="slides">
       {% if partners is not empty %}
         {% for partner in partners %}
-          <div class="mySlides">
+          {% if partner.logo %}
+          <div class="slide active">
             <img src="{{ partner.logo }}" alt="{{ partner.title }}">
             <h3>{{ partner.title }} ({{ partner.shortname }})</h3>
           </div>
+          {% else %}
+            <div class="slide">
+              <div class="text-content">
+                <h3>{{ partner.title }} ({{ partner.shortname }})</h3>
+              </div>
+            </div>
+          {% endif %}
         {% endfor %}
       {% else %}
-        <p>No Funding Agencies found.</p>
+        <p>No Partners found.</p>
       {% endif %}
     </div>
   </div>
-</aside>
+</div>
 
-{% do attach_library('STARTERKIT/slick-slider') %}
+{% do attach_library('STARTERKIT/organization-slider') %}
 

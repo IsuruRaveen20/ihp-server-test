@@ -38,50 +38,31 @@
  * @ingroup uikit_themeable
  */
 #}
-<style>
-  .slick-prev, .slick-next {
-    z-index: 1000; /* Ensure arrows are above other elements */
-    width: 40px; /* Circle width */
-    height: 40px; /* Circle height */
-    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
-    border-radius: 50%; /* Make the background circular */
-    display: flex; /* Center arrow inside */
-    justify-content: center;
-    align-items: center;
-    color: red; /* Arrow color */
-    border: none; /* Remove borders */
-    cursor: pointer; /* Show pointer on hover */
-    opacity: 1; /* Fully visible */
-    padding: 10px;
-    align-content: center;
-  }
-
-  .slick-prev {
-    left: -50px; /* Adjust position */
-  }
-
-  .slick-next {
-    right: -50px; /* Adjust position */
-  }
-
-</style>
-<aside id="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
-  <div class="aside_slider_area">
+<div class="aside_slider_area">
+  <div class="slider">
     <h2>Funding Agencies</h2>
-    <div class="slideshow-container">
+    <div class="slides">
       {% if funding_agencies is not empty %}
-        {% for funding_agnecy in funding_agencies %}
-          <div class="mySlides">
-            <img src="{{ funding_agnecy.logo }}" alt="{{ funding_agnecy.title }}">
-            <h3>{{ funding_agnecy.title }} ({{ funding_agnecy.shortname }})</h3>
-          </div>
+        {% for funding_agency in funding_agencies %}
+          {% if funding_agency.logo %}
+            <div class="slide active">
+              <img src="{{ funding_agency.logo }}" alt="{{ funding_agency.title }}">
+              <h3 class="text">{{ funding_agency.title }} ({{ funding_agency.shortname }})</h3>
+            </div>
+          {% else %}
+            <div class="slide">
+              <div class="text-content">
+                <h3>{{ funding_agency.title }} ({{ funding_agency.shortname }})</h3>
+              </div>
+            </div>
+          {% endif %}
         {% endfor %}
       {% else %}
         <p>No Funding Agencies found.</p>
       {% endif %}
     </div>
   </div>
-</aside>
+</div>
 
-{% do attach_library('STARTERKIT/slick-slider') %}
+{% do attach_library('STARTERKIT/organization-slider') %}
 
