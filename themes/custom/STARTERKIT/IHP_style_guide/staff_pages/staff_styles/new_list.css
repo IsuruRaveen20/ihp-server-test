@@ -206,3 +206,115 @@
       text-align: left;
     }
   }
+  /* new staff single css */
+  .new_profile{
+
+    max-width: 1500px;
+    margin: 0;
+    padding: 1em;
+    display: flex;
+    flex-direction: row;
+    padding-left: 0;
+
+  }
+  .new_profile img{
+
+    width: 270px;
+    order:0;
+    border: 1px solid #232323;  /*$primary-color*/  
+  }
+  .new_profile  .profile-content{
+    display: flex;
+    margin-left: 1em;
+    order: 1;
+    flex-direction: column;
+    justify-content: end;
+  }
+  new_profile  .profile-content .title_row{
+
+    align-items: center;
+  }
+
+  .new_profile  .profile-content h1{
+    color: #0079c1;  /*$secondary-color:$blue-50;*/
+
+    display: inline;
+  }
+  .new_profile  .profile-content h3{
+
+    margin: 0;
+    font-weight: 900;
+  }
+  .new_profile  .profile-content h4{
+
+    margin: 0;
+    font-size: 1.2rem;
+  }
+  .new_profile  .profile-content .orcid{
+
+    margin-bottom: 0;
+  }
+  .new_profile  .profile-content .orcid .label{
+
+    margin-right: 0.75em;
+  }
+  .new_profile  .profile-content .orcid .value{
+
+    color: #0079c1;  /*$secondary-color:$blue-50;*/;
+  }
+  .profile_contact_details h3{
+    font-weight: 900;
+
+  }
+  .profile_contact_details .tel{
+
+    margin-right: 1.2em;
+  }
+
+
+  .profile_contact_detail a{
+
+    margin: 0;
+  }
+  .new_profile  .profile-content p{
+    display: inline;
+  }
+  .profile_contact_details .contacts{
+    margin: 0;
+  }
+
+
+  /* tab structure */
+  .tabs {
+    display: flex;
+   flex-direction: row;
+   
+   justify-content: space-between;
+}
+.tab {
+    padding: 15px 20px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    
+    background: #a09f9f;
+    color: #fff;
+  
+    width: 273px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.tab.active {
+    color: white;
+    font-weight: bold;
+    background: #0079c1;  /*$secondary-color:$blue-50;*/;;
+}
+.content {
+    display: none;
+    padding: 20px;
+    padding-left: 0;
+    padding-right: 0;
+   
+}
+.content.active {
+    display: block;
+}
