@@ -12,7 +12,7 @@ dependencies:
 id: exposedformour_publications_searchpage_1
 theme: STARTERKIT
 region: content
-weight: -26
+weight: -31
 provider: null
 plugin: 'views_exposed_filter_block:our_publications_search-page_1'
 settings:
@@ -20,9 +20,9 @@ settings:
   label: ''
   label_display: visible
   provider: views
-  views_label: ''
+  views_label: Search
 visibility:
   request_path:
     id: request_path
     negate: false
-    pages: /search/our-publications-search
+    pages: "/publications/our-publications\r\n/publications/search"

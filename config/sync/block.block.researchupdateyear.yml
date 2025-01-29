@@ -1,0 +1,29 @@
+uuid: c4343d62-4426-4f43-ada8-fe65668ce88b
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.research_update_year
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: researchupdateyear
+theme: STARTERKIT
+region: sidebar_second
+weight: -24
+provider: null
+plugin: 'facet_block:research_update_year'
+settings:
+  id: 'facet_block:research_update_year'
+  label: Year
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: researchupdateyear
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /research-updates

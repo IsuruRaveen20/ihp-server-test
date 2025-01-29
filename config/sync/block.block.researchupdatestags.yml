@@ -1,0 +1,29 @@
+uuid: 667db9a5-d33e-42cb-ae96-1b985493c053
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.research_updates_tags
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: researchupdatestags
+theme: STARTERKIT
+region: sidebar_second
+weight: -23
+provider: null
+plugin: 'facet_block:research_updates_tags'
+settings:
+  id: 'facet_block:research_updates_tags'
+  label: Tags
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: researchupdatestags
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /research-updates

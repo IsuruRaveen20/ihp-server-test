@@ -1,8 +1,8 @@
-@import "../../colors";
+@import "../../variables";
 /* CSS for highlight block */
 
 div#views-block__home-highlights-block-1 {
-  background-color: $off-white-50;
+  background-color: $blog-background-color;
   padding-top: 4%;
   padding-bottom: 2%;
 }
@@ -20,7 +20,7 @@ div#views-block__home-highlights-block-1 {
 .highlights-view-main-title,
 .block-views-blockhome-highlights-block-1 h1 {
   text-transform: uppercase;
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: bold;
   font-size: 2.0625rem;
   border: 0px;
@@ -28,22 +28,22 @@ div#views-block__home-highlights-block-1 {
 
 .highlights-view-title .field-content a {
   font-size: 1.4rem;
-  color: $light-black;
-  font-family: "GTAmerica" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
   font-weight: 900;
 }
 
 .highlights-view-body .field-content p {
   font-size: 1rem;
-  color: $light-black;
-  font-family: "GTAmerica" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 
 .highlights-view-authored-on time {
   font-size: 1rem;
-  color: $light-black;
-  font-family: "GTAmerica" !important;
+  color: $primary-color;
+  font-family: $font-family-base;
 }
 
 .highlights-view-image {
@@ -56,12 +56,26 @@ div#views-block__home-highlights-block-1 {
   display: block;
   margin-top: 2%;
   font-size: 1rem;
-  color: $ash-100;
-  font-family: "GTAmerica" !important;
+  color: $highlights_links;
+  font-family: $font-family-base !important;
+  font-weight: 900;
 }
 
-.highlights-view-body .views-more-link::before {
+.highlights-view-body .views-more-link::after{
+content: "›"; /* Unicode for single chevron */
+font-size: 23px;
+margin-left: 5px;
+transition: transform 0.3s ease;
+position:relative;
+top: 2px;
+}
+
+.highlights-view-body .views-more-link:hover::after {
+    transform: translateX(5px); /* Move arrow on hover */
+  }
+
+/*.highlights-view-body .views-more-link::before {
   content: url('/sites/default/files/inline-images/arrow-right-gray-circle.png');
   vertical-align: middle;
   display: inline-block;
-}
+}*/

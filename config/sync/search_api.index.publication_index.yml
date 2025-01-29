@@ -29,7 +29,7 @@ dependencies:
     - field.storage.node.field_subtitle
     - field.storage.node.field_tags
     - field.storage.node.field_topics
-    - search_api.server.publications_server
+    - search_api.server.ihp_server
   module:
     - taxonomy
     - node
@@ -448,4 +448,4 @@ options:
   cron_limit: 50
   index_directly: true
   track_changes_in_references: true
-server: publications_server
+server: ihp_server

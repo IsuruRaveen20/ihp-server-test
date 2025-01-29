@@ -74,8 +74,6 @@ But it seems like field items of the content (field_author, field_topics etc.) c
     <div id="press-release-header">
       <p id="press-release-title">Press Releases</p>
     </div>
-{# Default Bredcrumb removed and used custom breadcrumb #}
-{#    <div class="header-breadcrumb">{{ drupal_block('system_breadcrumb_block') }}</div>#}
   </header>
 
   <div{{ page_attributes }}>
@@ -92,7 +90,10 @@ But it seems like field items of the content (field_author, field_topics etc.) c
       {% endif %}
 
       {% if page.sidebar_second %}
-        <aside{{ sidebar_second_attributes }}>
+        <aside id ="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m research-updates-padding-adjustments">
+          <div class="box-refine-results">
+            <h3>Refine your results</h3>
+          </div>
           {{ page.sidebar_second }}
         </aside>
       {% endif %}

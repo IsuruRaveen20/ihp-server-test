@@ -10,31 +10,31 @@ form#user-register-form,
 form#user-pass {
   width: 50%;
   margin: 0 auto;
-  background: $blue-50;
+  background: $secondary-color;
   padding: 2%;
 }
 
 #user-login-form .uk-form-label,
 #user-login-form .uk-text-meta {
-  color: $white;
+  color: $inverse-color;
 }
 
 #user-register-form .uk-form-label,
 #user-register-form .uk-text-meta,
 #user-register-form span,
 #user-register-form div ul li .uk-accordion-title {
-  color: $white;
+  color: $inverse-color;;
 }
 
 #user-register-form div ul li .uk-accordion-title:hover {
-  color: $white !important;
+  color: $inverse-color !important;
 }
 
 #user-register-form input#edit-user-picture-0-upload {
-  color: $white;
+  color: $inverse-color;
 }
 
 #user-pass .uk-form-label,
 #user-pass p {
-  color: #fff;
+  color: $inverse-color;
 }

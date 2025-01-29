@@ -4,7 +4,7 @@
   display: flex;
   width: 100%;
   height: auto;
-  background-color: $off-white-200;
+  background-color: $blog-background-color;
   margin-top: 0px;
 }
 
@@ -31,7 +31,7 @@
 
 /* Navbar links in primary menu at top of blog */
 .blog-header-links .uk-navbar-nav>li>a {
-  color: $green-350;
+  color: $blog-navbar-links-color;
 }
 
 /* Individual social media icons */
@@ -42,7 +42,7 @@
 
 /* Div containing title of the blog */
 #blog-header-title {
-  color: $blue-50;
+  color: $secondary-color;
   padding: 2% 0;
   line-height: 1.2;
   width: 90%;
@@ -58,7 +58,7 @@
 /* So that preceding "BLOG POST" text and title appear closer */
 #blog-header-title p {
   margin-top: 0;
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: 600;
 }
 
@@ -81,7 +81,7 @@
 
 .block-field-blocknodeblogfield-author div div,
 .block-field-blocknodeblogfield-authors div div {
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: bold;
   font-size: 1.25rem;
 }
@@ -89,20 +89,20 @@
 .block-field-blocknodeblogfield-author div div:before,
 .block-field-blocknodeblogfield-authors div div a:before {
   content: "by ";
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: normal;
 }
 
 .block-field-blocknodeblogfield-topics div div {
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: 600;
   font-size: 2rem;
   text-transform: uppercase;
 }
 
 .block-field-blocknodeblogfield-topics div div div a {
-  color: $black;
-  background-color: $off-white-100;
+  color: $block-field-main-color;
+  background-color: $highlights-bg-color;
   font-size: initial;
   text-transform: capitalize;
   padding: 0 3%;
@@ -118,13 +118,13 @@
 
 .block-field-blocknodeblogfield-blog-media {
   margin-top: 15vh;
-  border-top: 5px solid $bright-yellow;
+  border-top: 5px solid $block-fieldmedia-color;
   width: fit-content;
 }
 
 .block-field-blocknodeblogfield-blog-media:before {
   content: "Recommended";
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: 600;
   font-size: 2rem;
   line-height: 3;
@@ -143,7 +143,7 @@
 }
 
 .blog-view-title a {
-  color: $blue-50;
+  color: $secondary-color;
   font-weight: 600;
   font-size: 1.875rem;
 }
@@ -184,10 +184,10 @@ div#blogsidebarmenu {
 }
 
 #blogsidebarmenu li {
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid $highlights-bg-color;
 }
 
 #blogsidebarmenu li a {
-  color: $ash;
+  color: $taxonomy-text-color;
   font-size: 1.25rem;
 }

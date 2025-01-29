@@ -1,17 +1,88 @@
-@import "../colors";
-html {
-  font-family: "GTAmerica" !important;
-  font-weight: 400;
-  line-height: 1.5;
-  -webkit-text-size-adjust: 100%;
-  color: #231F20;
-  font-size: 1rem;
-}
+@import "../variables";
+@import "./type";
+
+
+
+/* Reset CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%; /* Prevent font scaling in some browsers */
+    scroll-behavior: smooth; /* Enables smooth scrolling */
+    font-family: $font-family-base;
+    font-weight: $font-weight-normal;
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    color: $primary-color;
+    font-size: 1rem;
+  }
+
+  ul,
+  ol {
+    list-style: none;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    max-width: 100%;
+    display: block;
+  }
+
+  input,
+  button,
+  textarea,
+  select {
+    font: inherit; /* Match form element fonts to body font */
+    color: inherit;
+    border: none;
+    background: none;
+  }
+
+  :focus {
+    outline: none;
+  }
+
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    width: 100%;
+  }
+
+  blockquote,
+  figure {
+    margin: 0;
+  }
+  body {
+    font-family: $font-family-base;
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+
+
+
 
 /* Removes horizontal scroll-bar */
-body {
-  overflow-x: hidden;
-}
+
 
 /*---------------REMOVES WHITE SPACE FORCEFULLY HIDING OVERFLOW CONTENT------use carefully----------------*/
 
@@ -22,7 +93,7 @@ body {
 div#home-ihp {
   /*width: calc(100vw - 10px);*/
   /*margin-left: calc(-50vw + 50% + 0px);*/
-  background-color: #231f20;
+  background-color: $primary-color;
   padding-top: 2%;
   padding-bottom: 2%;
 }
@@ -33,13 +104,13 @@ div#views-block__home-highlights-block-1,
 #views-block__home-discoverourresearch-block-1,
 div#home-ihp {
   width: calc(100vw);
-  margin-left: calc(-50vw + 50% + 25px);
+  margin-left: calc(-50vw + 50% + 5px);
   padding-right: 0;
 }
 
 div#home-ihp h1 {
   color: $white;
-  font-weight: bold;
+  font-weight: $font-weight-bold;
   padding: 20px 0px;
 }
 
@@ -49,16 +120,36 @@ div#home-ihp p {
 }
 
 a.more-text {
-  color: $off-white-250;
+  color: $home-link-text-color;
   font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  color: $secondary-color; /* Link color */
+  text-decoration: none;
+  font-size: 16px;
+
 }
+a.more-text::after {
+    content: "›"; /* Unicode for single chevron */
+    font-size: 16px;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+  }
+
+  a.more-text:hover::after {
+    transform: translateX(5px); /* Move arrow on hover */
+  }
+
+
+
+
 
 h2 a div {
   font-size: 1rem;
 }
 
 a{
-  color:$blue-50;
+  color:$secondary-color;
 }
 
 div#home-services {
@@ -67,7 +158,7 @@ div#home-services {
 
 /* The background of the site logo at the top on the frontpage. */
 .front p.logo-back {
-  background: $ash-50;
+  background: $logo-bg-color;
 }
 
 .unslick .slick__slide,
@@ -97,6 +188,13 @@ div#home-services {
   content: url('/sites/default/files/inline-images/arrow_right-01.png');
 }
 
+//fix for navigation of sliders on home page
+.slick-prev{
+    left: -45px;
+}
+.slick-next{
+    right:-35px;
+}
 li {
   padding: 5px;
 }
@@ -118,9 +216,9 @@ li {
   width: 70%;
   text-align: center;
   margin: 0 auto;
-  color: $black;
-  border-top: 1px solid $black;
-  border-bottom: 1px solid $black;
+  color: $block-field-main-color;
+  border-top: 1px solid $block-field-main-color;
+  border-bottom: 1px solid $block-field-main-color;
   text-transform: uppercase;
   padding-top: 5px;
   padding-bottom: 5px;

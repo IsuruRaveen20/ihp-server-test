@@ -15,9 +15,9 @@
 /** Staff Page**/
 
 h4.staff-subtitle {
-  color: $black;
-  border-top: 1px solid $black;
-  border-bottom: 1px solid $black;
+  color: $block-field-main-color;
+  border-top: 1px solid $block-field-main-color;
+  border-bottom: 1px solid $block-field-main-color;
   text-transform: uppercase;
   padding-top: 5px;
   padding-bottom: 5px;
@@ -27,6 +27,6 @@ h4.staff-subtitle {
 h3.staff-name,
 h3.staff-name a,
 h3.staff-name a:hover {
-  color: $blue-50;
+  color: $secondary-color;
   font-size: 1.375rem;
 }

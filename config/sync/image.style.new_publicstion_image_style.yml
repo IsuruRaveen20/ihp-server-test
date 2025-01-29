@@ -1,0 +1,14 @@
+uuid: 68f24ec9-bb63-4fa2-9666-f4cef59304e0
+langcode: en
+status: true
+dependencies: {  }
+name: new_publicstion_image_style
+label: new-publicstion-image-style
+effects:
+  8f9a1297-0087-4490-940f-21a79729d09e:
+    uuid: 8f9a1297-0087-4490-940f-21a79729d09e
+    id: image_resize
+    weight: 1
+    data:
+      width: 190
+      height: 267
