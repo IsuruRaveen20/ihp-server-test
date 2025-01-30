@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.news_and_media.body
     - field.field.node.news_and_media.field_date
     - field.field.node.news_and_media.field_link
+    - field.field.node.news_and_media.field_news_and_media_type
     - field.field.node.news_and_media.field_news_medias
     - field.field.node.news_and_media.field_press_release
     - field.field.node.news_and_media.field_source_location
@@ -14,6 +15,7 @@ dependencies:
   module:
     - datetime
     - link
+    - options
     - text
     - user
 id: node.news_and_media.default
@@ -26,7 +28,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 4
+    weight: 5
     region: content
   field_date:
     type: datetime_default
@@ -47,7 +49,14 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 6
+    weight: 7
+    region: content
+  field_news_and_media_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
     region: content
   field_news_medias:
     type: entity_reference_entity_view
@@ -56,7 +65,7 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 2
+    weight: 3
     region: content
   field_press_release:
     type: entity_reference_label
@@ -64,7 +73,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 5
+    weight: 6
     region: content
   field_source_location:
     type: string
@@ -80,12 +89,12 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 3
+    weight: 4
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 7
+    weight: 8
     region: content
 hidden:
   search_api_excerpt: true
