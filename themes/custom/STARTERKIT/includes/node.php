@@ -103,4 +103,11 @@ function STARTERKIT_preprocess_node__news_and_media__full(&$variables) {
   $created_timestamp = $node->getCreatedTime();
   $date = DrupalDateTime::createFromTimestamp($created_timestamp);
   $variables['authored_date'] = $date->format('F Y');  // Format as "Month Year"
+
+  // News and Media Type
+  $variables['field_news_and_media_type'] = $node->hasField('field_news_and_media_type') && !$node->get('field_news_and_media_type')
+    ->isEmpty()
+    ? $node->get('field_news_and_media_type')->value
+    : '';
+
 }
