@@ -33,7 +33,7 @@ display:
           admin_label: ''
           plugin_id: search_api_field
           label: ''
-          exclude: false
+          exclude: true
           alter:
             alter_text: false
             text: ''
@@ -104,7 +104,7 @@ display:
           admin_label: ''
           plugin_id: search_api_field
           label: ''
-          exclude: false
+          exclude: true
           alter:
             alter_text: false
             text: ''
@@ -165,6 +165,108 @@ display:
             use_highlighting: false
             multi_type: separator
             multi_separator: ', '
+        link_text:
+          id: link_text
+          table: search_api_index_news_and_media_index
+          field: link_text
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: '0'
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: '0'
+          element_wrapper_class: ''
+          element_default_classes: false
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          link_to_item: false
+          use_highlighting: false
+          multi_type: separator
+          multi_separator: ', '
+        nothing:
+          id: nothing
+          table: views
+          field: nothing
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: "<div class=\"latest-news-view-row views-row clearfix row\">\r\n    <div class=\"news_media publication-search-view-row views-row clearfix row\">\r\n          <div class=\"publication-search-view-col views-col\" style=\"width: 100%\">\r\n                <div class=\"views-field views-field-field-date\">\r\n                     <p class=\"publication-viewdate\">\r\n                            <span class=\"field-content publication-search-view-date\">\r\n                                     <time datetime=\"2021-04-01T12:00:00Z\">{{ field_date_1 }}</time>\r\n                            </span>\r\n                             <span class=\"field-content publication-search-view-ownership\">  IHP Publication</span>\r\n                     </p>\r\n                  </div>\r\n                  <div class=\"views-field views-field-title publication-search-view-title-wrap\">\r\n                      <h2>{{ title }}</h2>\r\n                   </div>\r\n                   <div class=\"views-field views-field-short-description-processed\">\r\n                      <p> {{ link_text }}  </p>\r\n                   </div>\r\n             </div>\r\n          </div>\r\n</div>"
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: '0'
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: '0'
+          element_wrapper_class: ''
+          element_default_classes: false
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: false
       pager:
         type: mini
         options:
