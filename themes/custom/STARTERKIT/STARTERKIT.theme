@@ -1,11 +1,16 @@
 <?php
+
 use Drupal\Core\Path\PathAliasManagerInterface;
+use Drupal\Core\Url;
+use Drupal\file\Entity\File;
+
+include "includes/node.php";
 /**
  * @file
  * Conditional logic and data processing for STARTERKIT.
  */
 
- /**
+/**
  * Implements hook_theme_suggestions_page_alter().
  */
 /*function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $variables) {
@@ -42,26 +47,26 @@ function STARTERKIT_theme_suggestions_form_element(array &$suggestions, array $v
  */
 function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $variables) {
   // Check if the input element has the specific ID `edit-submit`.
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'],'edit-submit')) {
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit')) {
     // Add a custom suggestion for the login form submit button.
     $suggestions[] = 'input__submit__login';
   }
 
   // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'],'edit-keyword')) {
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-keyword')) {
     $suggestions[] = 'input__submit__publication__search';
   }
 
   // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'],'edit-submit-our-publications-search')) {
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-publications-search')) {
     $suggestions[] = 'input__submit__publication__search_button';
   }
 
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'],'edit-submit-press-release-search')) {
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-press-release-search')) {
     $suggestions[] = 'input__submit__press_release__search_button';
   }
 
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'],'edit-submit-research-updates-search')) {
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-research-updates-search')) {
     $suggestions[] = 'input__submit__research_updates__search_button';
   }
 }
@@ -74,15 +79,16 @@ function STARTERKIT_preprocess_block(&$variables) {
   $current_path = \Drupal::service('path.current')->getPath();
 
   // Resolve the alias (in case the current path is an alias).
-  $alias = \Drupal::service('path_alias.manager')->getAliasByPath($current_path);
+  $alias = \Drupal::service('path_alias.manager')
+    ->getAliasByPath($current_path);
 
   // Set a custom variable to check if the current path is '/publications/our-publications'.
   $variables['is_our_publications'] = ($alias === '/publications/our-publications');
 }
 
-
 /**
- * Implements hook_theme_suggestions_HOOK_alter() for views_view_fields templates.
+ * Implements hook_theme_suggestions_HOOK_alter() for views_view_fields
+ * templates.
  */
 function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestions, array $variables) {
   // Check the view ID and display ID to target this specific view and display.
@@ -105,23 +111,31 @@ function STARTERKIT_theme_suggestions_views_view_alter(array &$suggestions, arra
 
 
 /***function STARTERKIT_form_search_block_form_alter(&$form, &$form_state, $form_id) {
-    $form['search_block_form']['#title'] = t('Search'); // Change the text on the label element
-    $form['search_block_form']['#title_display'] = 'invisible'; // Toggle label visibilty
-    $form['search_block_form']['#size'] = 40;  // define size of the textfield
-    $form['search_block_form']['#default_value'] = t('Search Text'); // Set a default value for the textfield
-    $form['actions']['submit']['#value'] = t('GO!'); // Change the text on the submit button
-    $form['actions']['submit'] = array('#type' => 'image_button', '#src' => base_path() . path_to_theme() . '/images/search-button.png');
-
-    // Add extra attributes to the text box
-    $form['search_block_form']['#attributes']['onblur'] = "if (this.value == '') {this.value = 'Search';}";
-    $form['search_block_form']['#attributes']['onfocus'] = "if (this.value == 'Search') {this.value = '';}";
-    // Prevent user from searching the default text
-    $form['#attributes']['onsubmit'] = "if(this.search_block_form.value=='Search'){ alert('Please enter a search'); return false; }";
-
-    // Alternative (HTML5) placeholder attribute instead of using the javascript
-    $form['search_block_form']['#attributes']['placeholder'] = t('Search');
-}**/
-
+ * $form['search_block_form']['#title'] = t('Search'); // Change the text on
+ * the label element
+ * $form['search_block_form']['#title_display'] = 'invisible'; // Toggle label
+ * visibilty
+ * $form['search_block_form']['#size'] = 40;  // define size of the textfield
+ * $form['search_block_form']['#default_value'] = t('Search Text'); // Set a
+ * default value for the textfield
+ * $form['actions']['submit']['#value'] = t('GO!'); // Change the text on the
+ * submit button
+ * $form['actions']['submit'] = array('#type' => 'image_button', '#src' =>
+ * base_path() . path_to_theme() . '/images/search-button.png');
+ *
+ * // Add extra attributes to the text box
+ * $form['search_block_form']['#attributes']['onblur'] = "if (this.value == '')
+ * {this.value = 'Search';}";
+ * $form['search_block_form']['#attributes']['onfocus'] = "if (this.value ==
+ * 'Search') {this.value = '';}";
+ * // Prevent user from searching the default text
+ * $form['#attributes']['onsubmit'] =
+ * "if(this.search_block_form.value=='Search'){ alert('Please enter a search');
+ * return false; }";
+ *
+ * // Alternative (HTML5) placeholder attribute instead of using the javascript
+ * $form['search_block_form']['#attributes']['placeholder'] = t('Search');
+ * }**/
 
 /**
  * Load STARTERKIT's include files for theme processing.
