@@ -318,3 +318,41 @@
 .content.active {
     display: block;
 }
+/* publication tab option 1 */
+.publication_year{
+
+    margin-bottom: 3em;
+}
+.click_more{
+    text-align: center;
+}
+/* projects tab */
+.all_projects_section{
+    display: flex;
+    gap: 1.5em;
+    flex-direction: row;
+    border-bottom: 1px solid #232323;
+}
+.all_projects_section img{
+
+    height: 145px;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+.full-width-grid-row{
+    width:100%;
+}
+.research_staff{
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+}
+.research_staff h2 a{
+    color: #231f20;
+}
+.research_staff p{
+    float: left;
+    clear: left;
+    margin-bottom: 1.5em;
+    margin-top: .4em;
+}
