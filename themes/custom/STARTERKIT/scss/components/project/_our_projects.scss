@@ -1,19 +1,22 @@
 /* carousal css */
 
-.project_detail_area{
+.project_detail_area {
 
   display: flex;
   justify-content: start;
 
 }
-.our_projects_maintitles{
+
+.our_projects_maintitles {
 
   margin: 0;
 }
-.our_projects_maintitles h2{
+
+.our_projects_maintitles h2 {
 
   margin-top: 1em;
 }
+
 /* Slideshow container */
 .slideshow-container {
   text-align: center;
@@ -26,7 +29,8 @@
 /* Hide the images by default */
 .mySlides {
   display: none;
-  border: 1px solid #232323; /*$primary-color*/;
+  border: 1px solid #232323; /*$primary-color*/
+  width: 1216px;
 }
 
 /* Next & previous buttons */
@@ -37,7 +41,7 @@
   width: auto;
 
   padding: 16px;
-  color:#666 ; /*$taxonomy-text-color*/
+  color: #666; /*$taxonomy-text-color*/
   font-weight: bold;
   font-size: 18px;
   transition: 0.6s ease;
@@ -45,10 +49,12 @@
   user-select: none;
 
 }
-.slide_title{
+
+.slide_title {
   margin-bottom: 40px;
 }
-.prev{
+
+.prev {
 
   left: -12px;
 }
@@ -92,7 +98,7 @@
 }
 
 .slider_control .active, .dot:hover {
-  background-color: #0079c1;  /*$secondary-color:$blue-50;*/
+  background-color: #0079c1; /*$secondary-color:$blue-50;*/
 }
 
 /* Fading animation */
@@ -102,25 +108,33 @@
 }
 
 @keyframes fade {
-  from {opacity: .4}
-  to {opacity: 1}
+  from {
+    opacity: .4
+  }
+  to {
+    opacity: 1
+  }
 }
+
 /* end of carousal css */
 /* featured projects content */
-.featured_projects{
-  width: 65%;
+.featured_projects {
+  //width: 27%;
   margin-left: 2em;
 }
-.featured_projects h1{
+
+.featured_projects h1 {
 
   font-weight: 800;
 }
-.slider_control{
+
+.slider_control {
 
   margin-top: 1em;
   text-align: center;
 }
-.display_results{
+
+.display_results {
 
   padding: 2em;
   padding-bottom: 0.8em;
@@ -129,62 +143,74 @@
   border-top: 1px solid #232323; /*$primary-color*/
   border-bottom: 1px solid #232323; /*$primary-color*/
 }
-.add_padding{
+
+.add_padding {
   padding-bottom: 3em;
+  width: 100%; //Newly added to maintain the hr width to 100%
 }
-.all_projects_section{
+
+.all_projects_section {
   display: flex;
   gap: 1.5em;
   flex-direction: row;
 }
-.all_projects_section img{
 
+.all_projects_section img {
+  width: 260px;
   height: 180px;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-@media(max-width:960px){
-  .project_detail_area{
+
+@media(max-width: 960px) {
+  .project_detail_area {
 
     flex-direction: column;
   }
-  .featured_projects{
+  .featured_projects {
 
     width: 100%;
   }
 
 }
-.detail_section{
+
+.detail_section {
 
   flex-direction: column;
 }
+
 /* projects single page */
-.project_details{
+.project_details {
 
   margin: 0;
   border-top: 1px solid #232323; /*$primary-color*/
-  border-bottom: 1px solid #232323;   /*$primary-color*/
+  border-bottom: 1px solid #232323; /*$primary-color*/
 }
-.project_details_sub{
+
+.project_details_sub {
   margin-top: 5em;
   margin-bottom: 1em;
-  border-bottom: 1px solid #232323;   /*$primary-color*/
+  border-bottom: 1px solid #232323; /*$primary-color*/
 }
-.project_details_sub h2{
-  color: #0079c1;  /*$secondary-color:$blue-50;*/
+
+.project_details_sub h2 {
+  color: #0079c1; /*$secondary-color:$blue-50;*/
 }
-.project_detail_area h1{
+
+.project_detail_area h1 {
 
   font-weight: 900;
-  color: #0079c1;  /*$secondary-color:$blue-50;*/
+  color: #0079c1; /*$secondary-color:$blue-50;*/
   margin: 0;
 }
-.project_detail_area h2{
+
+.project_detail_area h2 {
 
   font-weight: 900;
-  color: #0079c1;  /*$secondary-color:$blue-50;*/
+  color: #0079c1; /*$secondary-color:$blue-50;*/
 
 }
+
 .info-list {
   list-style: none;
   padding: 0;
@@ -200,28 +226,33 @@
   display: inline-block;
 
 }
-.rm_padding{
+
+.rm_padding {
   padding-right: 0;
 }
+
 .our_projects {
   margin: 0;
   display: flex;
   flex-direction: column;
 }
-.our_projects p{
+
+.our_projects p {
 
   float: left;
   clear: left;
   color: #232323; /*$primary-color*/
 }
-.aside_slider_area{
-  border-bottom: 1px solid #232323;  /*$primary-color*/
-  margin-top: 1em;
-  height:420px;
-}
-.aside_slider_area h2{
 
-  color: #0079c1;/*$secondary-color:$blue-50;*/
+.aside_slider_area {
+  border-bottom: 1px solid #232323; /*$primary-color*/
+  margin-top: 1em;
+  height: 420px;
+}
+
+.aside_slider_area h2 {
+
+  color: #0079c1; /*$secondary-color:$blue-50;*/
 }
 
 
@@ -247,7 +278,7 @@
   justify-content: center;
   align-items: center;
   position: relative;
-  top:-47px;
+  top: -47px;
 
 }
 
@@ -259,7 +290,7 @@
 
 .slide h3.text {
   //position: absolute;
-  color: #232323;  /*$primary-color*/
+  color: #232323; /*$primary-color*/
   //top:267px;
   border-radius: 5px;
   font-size: 21px;
@@ -278,7 +309,7 @@
 
 .text-content h2 {
   font-size: 24px;
-  color: #232323;  /*$primary-color*/
+  color: #232323; /*$primary-color*/
 }
 
 /* Navigation Buttons */
@@ -295,13 +326,82 @@
   border-radius: 5px;
 }
 
-.prev { left: -7px; }
-.next { right: -8px; }
-
-.prev:hover, .next:hover {
-  background: #232323;  /*$primary-color*/
+.prev {
+  left: -7px;
 }
 
-.our_projects-padding-adjustment{
+.next {
+  right: -8px;
+}
+
+.prev:hover, .next:hover {
+  background: #232323; /*$primary-color*/
+}
+
+.our_projects-padding-adjustment {
   padding-right: 2em;
+}
+
+.top-wrapper {
+
+  flex-direction: row;
+  justify-content: start;
+  gap: 10px;
+  background: red;
+}
+
+.top-wrapper .region-content-top {
+  display: flex;
+}
+
+.project-second-wrapper {
+  display: flex;
+}
+
+.carousal_section {
+  display: flex;
+}
+
+.project_aside_adjustment{
+  margin-left: 2em;
+}
+/**
+  Media queries for the All project section image
+ */
+@media (max-width: 480px){
+  .all_projects_section{
+    flex-direction:column;
+  }
+  .all_projects_section img{
+    width:100%;
+  }
+
+  .project-second-wrapper{
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width: 768px){
+  .all_projects_section{
+    flex-direction:column;
+  }
+  .all_projects_section img{
+    width:100%;
+  }
+  .project-second-wrapper{
+    flex-direction: column;
+  }
+  #page--sidebar-second{
+    border-left: 0px !important;
+  }
+}
+
+@media (max-width: 959px){
+  .project-second-wrapper{
+    flex-direction: column;
+  }
+  #page--sidebar-second{
+    border-left: 0px !important;
+  }
 }

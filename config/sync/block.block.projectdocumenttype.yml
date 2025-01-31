@@ -1,4 +1,4 @@
-uuid: 15a758f7-3ed2-4e0c-a1f1-e1b7659a5cd7
+uuid: ba64027f-6a8b-4abc-abd8-0088a25c0de5
 langcode: en
 status: true
 dependencies:
@@ -12,12 +12,12 @@ dependencies:
 id: projectdocumenttype
 theme: STARTERKIT
 region: sidebar_second
-weight: -19
+weight: 0
 provider: null
 plugin: 'facet_block:project_document_type'
 settings:
   id: 'facet_block:project_document_type'
-  label: 'Project Document'
+  label: 'Project Document Type'
   label_display: visible
   provider: facets
   context_mapping: {  }

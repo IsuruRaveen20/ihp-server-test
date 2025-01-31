@@ -7,9 +7,9 @@ dependencies:
     - node.type.organization
     - taxonomy.vocabulary.organization_role
   content:
-    - 'taxonomy_term:organization_role:361256fb-8574-433b-9e46-c95fcbcffec8'
-    - 'taxonomy_term:organization_role:5528ce2a-0794-4528-99e0-1913e2677ea2'
-    - 'taxonomy_term:organization_role:c0af5add-f8bb-46af-b855-a56dbd6b7ed8'
+    - 'taxonomy_term:organization_role:66c3d04f-7c49-42cc-8bc7-eb88be90117c'
+    - 'taxonomy_term:organization_role:8d4e4995-20c3-403c-92c2-4b3d9c9d5786'
+    - 'taxonomy_term:organization_role:f981a9e7-6a89-4a8f-8bb0-4b5b88369210'
   module:
     - media
     - node
@@ -301,7 +301,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 340
+            - 327
           group: 1
           exposed: false
           expose:
@@ -403,7 +403,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 342
+            - 329
           group: 1
           exposed: false
           expose:
@@ -505,7 +505,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 341
+            - 328
           group: 1
           exposed: false
           expose:

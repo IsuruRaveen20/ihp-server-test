@@ -21,3 +21,11 @@ organization-slider:
     https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js: {} # External Slick JS.
   dependencies:
     - core/jquery
+
+#Slider JS - Featured Slider on Our Projects
+project-featured-slider:
+  version: 1.x
+  js:
+    js/slideshow.js: {}
+
+

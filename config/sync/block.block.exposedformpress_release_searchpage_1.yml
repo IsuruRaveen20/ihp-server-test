@@ -12,7 +12,7 @@ dependencies:
 id: exposedformpress_release_searchpage_1
 theme: STARTERKIT
 region: content
-weight: -29
+weight: -28
 provider: null
 plugin: 'views_exposed_filter_block:press_release_search-page_1'
 settings:

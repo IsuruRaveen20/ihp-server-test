@@ -29,7 +29,13 @@ dependencies:
     - country
     - datetime
     - entity_reference_revisions
+    - layout_builder
+    - layout_discovery
     - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
 id: node.project.default
 targetEntityType: node
 bundle: project

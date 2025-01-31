@@ -9,7 +9,7 @@ dependencies:
 id: breadcrumbs_2
 theme: STARTERKIT
 region: content
-weight: -33
+weight: -34
 provider: null
 plugin: system_breadcrumb_block
 settings:
@@ -21,4 +21,4 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: '<front>'
+    pages: "<front>\r\n/our-projects"

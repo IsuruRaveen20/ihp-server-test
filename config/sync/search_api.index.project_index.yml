@@ -6,8 +6,8 @@ dependencies:
     - field.storage.node.field_country_list
     - field.storage.node.field_description
     - field.storage.node.field_end_date
+    - field.storage.node.field_featured_project
     - field.storage.node.field_language_list
-    - field.storage.node.field_organization
     - field.storage.node.field_project_documents
     - field.storage.paragraph.field_project_document_type
     - field.storage.node.field_region_project
@@ -18,8 +18,8 @@ dependencies:
     - search_api.server.ihp_server
   module:
     - taxonomy
-    - node
     - paragraphs
+    - node
     - search_api
 id: project_index
 name: 'Project Index'
@@ -51,6 +51,14 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_end_date
+  field_featured_project:
+    label: 'Featured project'
+    datasource_id: 'entity:node'
+    property_path: field_featured_project
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.node.field_featured_project
   field_start_date:
     label: 'Start Date'
     datasource_id: 'entity:node'
@@ -101,18 +109,8 @@ field_settings:
         - field.storage.node.field_role
       module:
         - taxonomy
-  sponsor_name:
-    label: 'Organization » Content » Title'
-    datasource_id: 'entity:node'
-    property_path: 'field_organization:entity:title'
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_organization
-      module:
-        - node
   status:
-    label: 'Status » Taxonomy term » Name'
+    label: Status
     datasource_id: 'entity:node'
     property_path: 'field_status:entity:name'
     type: string
