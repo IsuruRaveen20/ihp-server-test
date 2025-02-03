@@ -68,8 +68,8 @@
     <script src="/core/misc/modernizr-additional-tests.js?v=3.11.7"></script>
   </head>
   <body>
-    <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
-      <div id="page-wrapper" class="uk-offcanvas-content">
+    <div>
+      <div id="page-wrapper">
         <header id="page--header">
           <!-- start of main navigation -->
           <nav id="page--navbar" class="uk-navbar-container inner" uk-navbar="">
@@ -263,253 +263,386 @@
         <div id="page" class="uk-container uk-margin inner-page">
           <div id="page--wrapper" class="uk-grid" uk-grid>
             <main id="page--content" class="uk-width-1-1">
-              <a id="main-content" tabindex="-1"></a>
-              <div id="region--content" class="region region-content">
-                <div data-drupal-messages-fallback class="hidden"></div>
-                <span
-                  data-big-pipe-placeholder-id="callback=Drupal%5CCore%5CRender%5CElement%5CStatusMessages%3A%3ArenderMessages&amp;args%5B0%5D&amp;token=_HAdUpwWmet0TOTe2PSiJuMntExoshbm1kh2wQzzzAA"
-                ></span>
-                <!-- start of breadcrumb -->
+              <span
+                data-big-pipe-placeholder-id="callback=Drupal%5CCore%5CRender%5CElement%5CStatusMessages%3A%3ArenderMessages&amp;args%5B0%5D&amp;token=_HAdUpwWmet0TOTe2PSiJuMntExoshbm1kh2wQzzzAA"
+              ></span>
+              <!-- start of breadcrumb -->
+              <div
+                id="breadcrumbs-2"
+                class="contextual-region block block-system block-system-breadcrumb-block"
+              >
                 <div
-                  id="breadcrumbs-2"
-                  class="contextual-region block block-system block-system-breadcrumb-block"
+                  data-contextual-id="block:block=breadcrumbs_2:langcode=en"
+                  data-contextual-token="W9rVF73TbHfu4-dlfBcFR7qqL12zcWHY-jdIZI5gB1Y"
+                ></div>
+
+                <div class="breadcrumb-container">
+                  <nav role="navigation" aria-labelledby="system-breadcrumb">
+                    <h2 id="system-breadcrumb" class="visually-hidden">
+                      Breadcrumb
+                    </h2>
+                    <ul class="breadcrumb">
+                      <li><a href="/">Home</a></li>
+                      <li class="active-breadcrumb">
+                        <span>Student Internships</span>
+                      </li>
+                    </ul>
+                  </nav>
+                </div>
+              </div>
+              <!-- end of breadcrumb -->
+
+              <div
+                id="mainpagecontent"
+                class="block block-system block-system-main-block"
+              >
+                <article
+                  data-history-node-id="411"
+                  role="article"
+                  class="contextual-region uk-article"
                 >
                   <div
-                    data-contextual-id="block:block=breadcrumbs_2:langcode=en"
-                    data-contextual-token="W9rVF73TbHfu4-dlfBcFR7qqL12zcWHY-jdIZI5gB1Y"
+                    data-contextual-id="node:node=411:changed=1722913692&amp;langcode=en"
+                    data-contextual-token="CJc-8HQ1oDsHmIQm5-ZfxynfLu0DmkQuMED9EZ8Isdk"
                   ></div>
 
-                  <div class="breadcrumb-container">
-                    <nav role="navigation" aria-labelledby="system-breadcrumb">
-                      <h2 id="system-breadcrumb" class="visually-hidden">
-                        Breadcrumb
-                      </h2>
-                      <ul class="breadcrumb">
-                        <li><a href="/">Home</a></li>
-                        <li class="active-breadcrumb">
-                          <span>Student Internships</span>
-                        </li>
-                      </ul>
-                    </nav>
-                  </div>
-                </div>
-                <!-- end of breadcrumb -->
-
-                <div
-                  id="mainpagecontent"
-                  class="block block-system block-system-main-block"
-                >
-                  <article
-                    data-history-node-id="411"
-                    role="article"
-                    class="contextual-region uk-article"
-                  >
-                    <div
-                      data-contextual-id="node:node=411:changed=1722913692&amp;langcode=en"
-                      data-contextual-token="CJc-8HQ1oDsHmIQm5-ZfxynfLu0DmkQuMED9EZ8Isdk"
-                    ></div>
-
-                    <div>
-                      <div class="layout layout--onecol">
-                        <div class="layout__region layout__region--content">
-                          <div
-                            class="block block-layout-builder block-field-blocknodepagebody"
-                          >
-                            <div class="new_profile">
-                              <div class="profile-content">
-                                <div class="title_row">
-                                  <h1>Dr. Ravi Rannan-Eliya</h1>
-                                  <span
-                                    >MA, MBBChir (Cantab), MPH, DPH
-                                    (Harvard)</span
-                                  >
-                                </div>
-                                <h3>Director and Fellow</h3>
-                                <h4>Institute for Health Policy</h4>
-
-                                <p class="orcid">
-                                  <span class="label">ORCID: </span
-                                  ><span class="value"
-                                    >0000-0002-5013-2816</span
-                                  >
-                                </p>
+                  <div>
+                    <div class="layout layout--onecol">
+                      <div class="layout__region layout__region--content">
+                        <div
+                          class="block block-layout-builder block-field-blocknodepagebody"
+                        >
+                          <div class="new_profile">
+                            <div class="profile-content">
+                              <div class="title_row">
+                                <h1>Dr. Ravi Rannan-Eliya</h1>
+                                <span
+                                  >MA, MBBChir (Cantab), MPH, DPH
+                                  (Harvard)</span
+                                >
                               </div>
-                              <img
-                                src="./images/profile_pic2.jpg"
-                                alt="Dr. Ravi Rannan"
-                              />
+                              <h3>Director and Fellow</h3>
+                              <h4>Institute for Health Policy</h4>
+
+                              <p class="orcid">
+                                <span class="label">ORCID: </span
+                                ><span class="value">0000-0002-5013-2816</span>
+                              </p>
                             </div>
-                            <!-- tabular structure begins -->
+                            <img
+                              src="./images/profile_pic2.jpg"
+                              alt="Dr. Ravi Rannan"
+                            />
+                          </div>
+                          <!-- tabular structure begins -->
 
-                            <div class="uk-margin">
-                              <div class="tabs">
-                                <div class="tab active" data-tab="profile">
-                                  Profile
-                                </div>
-                                <div class="tab" data-tab="publications">
-                                  Publications
-                                </div>
-                                <div class="tab" data-tab="projects">
-                                  Projects
-                                </div>
-                                <div class="tab" data-tab="media">Media</div>
+                          <div class="uk-margin">
+                            <div class="tabs">
+                              <div class="tab active" data-tab="profile">
+                                Profile
                               </div>
-                              <!-- tab content area (tab 1) -->
-                              <div class="content active" id="profile">
-                                <p>
-                                  Dr. Ravindra P. Rannan-Eliya is Executive
-                                  Director & Fellow of the Institute for Health
-                                  (IHP). He has expertise in a number of areas
-                                  relating to health systems equity, health
-                                  financing and policy, social protection and
-                                  public expenditure analysis, with research,
-                                  consulting and field experience in UK, Serbia,
-                                  Turkey, Kyrgyz Republic, Egypt, Lebanon,
-                                  Palestine, Bangladesh, India, Sri Lanka,
-                                  Thailand, Malaysia, Singapore, Indonesia,
-                                  Brunei, Korea, China, Hong Kong, Taiwan,
-                                  Mongolia, USA, Mexico, Guatemala, Ecuador,
-                                  Bolivia, Kenya, Ghana, Zambia.
-                                </p>
-                                <p>
-                                  He is a leading international expert in health
-                                  expenditure estimation and projection methods
-                                  and health accounts systems, collaborating
-                                  extensively with WHO, World Bank, OECD and
-                                  Eurostat and has been lead analyst of several
-                                  assessments of pension and social security
-                                  schemes in Sri Lanka, and currently leading
-                                  team designing new pension scheme for informal
-                                  workers. He has extensive experience in design
-                                  and analysis of large household and health
-                                  care provider surveys, in a diverse range of
-                                  settings (Africa, Asia, Latin America).
-                                </p>
-                                <p>
-                                  His doctoral work from Harvard University USA
-                                  focused on research on developing comparable
-                                  indicators of trends in productivity of public
-                                  sector health delivery systems.
-                                </p>
-                                <div class="profile_contact_details">
-                                  <h3>CONTACT INFORMATION</h3>
-                                  <p class="contacts">
-                                    <span class="tel"
-                                      >Tel: + 94-11-2314041/2/3/5</span
-                                    ><span>Ext : 401</span>
-                                  </p>
-                                  <a href="mailto: ravi@ihp.lk"> ravi@ihp.lk</a>
-                                </div>
+                              <div class="tab" data-tab="publications">
+                                Publications
                               </div>
-                              <!-- tab content area (tab 1) ends  -->
-                              <!--tab content area (tab 2) begins  -->
-                              <div class="content" id="publications">
-                                <section class="publication_year">
-                                  <h2>2024</h2>
-                                  <p>
-                                    Rannan-Eliya, R. P., & Wijemunige, N.
-                                    (2024). Machine learning approaches for
-                                    asthma disease prediction among adults in
-                                    Sri Lanka. Health Informatics Journal,
-                                    30(3), 14604582241283968.
-                                    https://doi.org/10.1177/14604582241283968
-                                  </p>
-                                  <p>
-                                    Wijemunige, N., Gamage,A., Rannan-Eliya,
-                                    R.P., & Kularatna, S. (2024). Population
-                                    Norms and Disutility Catalog for Chronic
-                                    Conditions in Sri Lanka. Value in Health
-                                    Regional Issues, 45, 101033.
-                                    https://doi.org/10.1016/j.vhri.2024.101033
-                                  </p>
-                                  <p>
-                                    Wijemunige, N., van Baal, P., Rannan-Eliya,
-                                    R.P., & O’Donnell, O. (2024). Health
-                                    outcomes and healthcare utilization
-                                    associated with four undiagnosed chronic
-                                    conditions: evidence from nationally
-                                    representative survey data in Sri Lanka. BMC
-                                    Global Public Health, 2, 45.
-                                    https://doi.org/10.1186/s44263-024-00075-0
-                                  </p>
-                                </section>
-                                <section class="publication_year">
-                                  <h2>2023</h2>
-                                  <p>
-                                    Rannan-Eliya, R. P., & Wijemunige, N.
-                                    (2024). Machine learning approaches for
-                                    asthma disease prediction among adults in
-                                    Sri Lanka. Health Informatics Journal,
-                                    30(3), 14604582241283968.
-                                    https://doi.org/10.1177/14604582241283968
-                                  </p>
-                                  <p>
-                                    Wijemunige, N., Gamage,A., Rannan-Eliya,
-                                    R.P., & Kularatna, S. (2024). Population
-                                    Norms and Disutility Catalog for Chronic
-                                    Conditions in Sri Lanka. Value in Health
-                                    Regional Issues, 45, 101033.
-                                    https://doi.org/10.1016/j.vhri.2024.101033
-                                  </p>
-                                  <p>
-                                    Wijemunige, N., van Baal, P., Rannan-Eliya,
-                                    R.P., & O’Donnell, O. (2024). Health
-                                    outcomes and healthcare utilization
-                                    associated with four undiagnosed chronic
-                                    conditions: evidence from nationally
-                                    representative survey data in Sri Lanka. BMC
-                                    Global Public Health, 2, 45.
-                                    https://doi.org/10.1186/s44263-024-00075-0
-                                  </p>
-                                </section>
-                                <section class="publication_year">
-                                  <h2>2022</h2>
-                                  <p>
-                                    Rannan-Eliya, R. P., & Wijemunige, N.
-                                    (2024). Machine learning approaches for
-                                    asthma disease prediction among adults in
-                                    Sri Lanka. Health Informatics Journal,
-                                    30(3), 14604582241283968.
-                                    https://doi.org/10.1177/14604582241283968Chronic
-                                    Conditions in Sri Lanka. Value in Health
-                                    Regional Issues, 45, 101033.
-                                    https://doi.org/10.1016/j.vhri.2024.101033
-                                  </p>
-                                </section>
-                                <div class="click_more">
-                                  <a href="#"
-                                    >Click here for a full list of
-                                    publications...</a
-                                  >
-                                </div>
+                              <div class="tab" data-tab="projects">
+                                Projects
                               </div>
-                              <!-- tab content area (tab 2) ends  -->
-                              <!-- tab content area (tab 3) begins  -->
-                              <div class="content" id="projects">
-                                <div class="latest-news-view-row views-row">
+                              <div class="tab" data-tab="media">Media</div>
+                            </div>
+                            <!-- tab content area (tab 1) -->
+                            <div class="content active" id="profile">
+                              <p>
+                                Dr. Ravindra P. Rannan-Eliya is Executive
+                                Director & Fellow of the Institute for Health
+                                (IHP). He has expertise in a number of areas
+                                relating to health systems equity, health
+                                financing and policy, social protection and
+                                public expenditure analysis, with research,
+                                consulting and field experience in UK, Serbia,
+                                Turkey, Kyrgyz Republic, Egypt, Lebanon,
+                                Palestine, Bangladesh, India, Sri Lanka,
+                                Thailand, Malaysia, Singapore, Indonesia,
+                                Brunei, Korea, China, Hong Kong, Taiwan,
+                                Mongolia, USA, Mexico, Guatemala, Ecuador,
+                                Bolivia, Kenya, Ghana, Zambia.
+                              </p>
+                              <p>
+                                He is a leading international expert in health
+                                expenditure estimation and projection methods
+                                and health accounts systems, collaborating
+                                extensively with WHO, World Bank, OECD and
+                                Eurostat and has been lead analyst of several
+                                assessments of pension and social security
+                                schemes in Sri Lanka, and currently leading team
+                                designing new pension scheme for informal
+                                workers. He has extensive experience in design
+                                and analysis of large household and health care
+                                provider surveys, in a diverse range of settings
+                                (Africa, Asia, Latin America).
+                              </p>
+                              <p>
+                                His doctoral work from Harvard University USA
+                                focused on research on developing comparable
+                                indicators of trends in productivity of public
+                                sector health delivery systems.
+                              </p>
+                              <div class="profile_contact_details">
+                                <h3>CONTACT INFORMATION</h3>
+                                <p class="contacts">
+                                  <span class="tel"
+                                    >Tel: + 94-11-2314041/2/3/5</span
+                                  ><span>Ext : 401</span>
+                                </p>
+                                <a href="mailto: ravi@ihp.lk"> ravi@ihp.lk</a>
+                              </div>
+                            </div>
+                            <!-- tab content area (tab 1) ends  -->
+                            <!--tab content area (tab 2) begins  -->
+                            <div class="content" id="publications">
+                              <div class="full-width-grid-row">
+                                <div class="news_media">
                                   <div
-                                    class="news_media all_projects_section publication-search-view-row views-row clearfix row-1"
+                                    class="publication-search-view-col"
+                                    style="width: 100%"
                                   >
-                                    <img
-                                      src="./images/staff_project.jpg"
-                                      alt="project thumbnail"
-                                    />
                                     <div
-                                      class="add_padding views-col col-1"
+                                      class="views-field views-field-field-date"
+                                    >
+                                      <p class="publication-viewdate">
+                                        <span
+                                          class="field-content publication-search-view-date"
+                                        >
+                                          <time datetime="2021-04-01T12:00:00Z"
+                                            >1 April, 2021</time
+                                          >
+                                        </span>
+                                        <span
+                                          class="field-content publication-search-view-ownership"
+                                        >
+                                          IHP Publication</span
+                                        >
+                                      </p>
+                                    </div>
+                                    <h2>
+                                      <a
+                                        href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                        hreflang="en"
+                                        >Sri Lanka Health Accounts: National
+                                        Health Expenditures 1990–2019</a
+                                      >
+                                    </h2>
+                                    <p>
+                                      This publication presents estimates of
+                                      health spending in Sri Lanka for 1990–2019
+                                      that comply with the System of Health
+                                      Accounts (SHA) which is the global
+                                      standard for reporting health expenditures
+                                      published by the WHO and OECD.
+                                    </p>
+                                  </div>
+                                </div>
+                                <div class="news_media">
+                                  <div
+                                    class="publication-search-view-col"
+                                    style="width: 100%"
+                                  >
+                                    <div
+                                      class="views-field views-field-field-date"
+                                    >
+                                      <p class="publication-viewdate">
+                                        <span
+                                          class="field-content publication-search-view-date"
+                                        >
+                                          <time datetime="2021-04-01T12:00:00Z"
+                                            >1 April, 2021</time
+                                          >
+                                        </span>
+                                        <span
+                                          class="field-content publication-search-view-ownership"
+                                        >
+                                          IHP Publication</span
+                                        >
+                                      </p>
+                                    </div>
+                                    <h2>
+                                      <a
+                                        href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                        hreflang="en"
+                                        >Sri Lanka Health Accounts: National
+                                        Health Expenditures 1990–2019</a
+                                      >
+                                    </h2>
+                                    <p>
+                                      This publication presents estimates of
+                                      health spending in Sri Lanka for 1990–2019
+                                      that comply with the System of Health
+                                      Accounts (SHA) which is the global
+                                      standard for reporting health expenditures
+                                      published by the WHO and OECD.
+                                    </p>
+                                  </div>
+                                </div>
+                                <div class="news_media">
+                                  <div
+                                    class="publication-search-view-col"
+                                    style="width: 100%"
+                                  >
+                                    <div
+                                      class="views-field views-field-field-date"
+                                    >
+                                      <p class="publication-viewdate">
+                                        <span
+                                          class="field-content publication-search-view-date"
+                                        >
+                                          <time datetime="2021-04-01T12:00:00Z"
+                                            >1 April, 2021</time
+                                          >
+                                        </span>
+                                        <span
+                                          class="field-content publication-search-view-ownership"
+                                        >
+                                          IHP Publication</span
+                                        >
+                                      </p>
+                                    </div>
+                                    <h2>
+                                      <a
+                                        href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                        hreflang="en"
+                                        >Sri Lanka Health Accounts: National
+                                        Health Expenditures 1990–2019</a
+                                      >
+                                    </h2>
+                                    <p>
+                                      This publication presents estimates of
+                                      health spending in Sri Lanka for 1990–2019
+                                      that comply with the System of Health
+                                      Accounts (SHA) which is the global
+                                      standard for reporting health expenditures
+                                      published by the WHO and OECD.
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <!-- tab content area (tab 2) ends  -->
+                            <!-- tab content area (tab 3) begins  -->
+                            <div class="content" id="projects">
+                              <div class="latest-news-view-row views-row">
+                                <div class="all_projects_section">
+                                  <img
+                                    src="./images/staff_project.jpg"
+                                    alt="project thumbnail"
+                                  />
+                                  <div
+                                    class="add_padding views-col col-1"
+                                    style="width: 100%"
+                                  >
+                                    <div
+                                      class="views-field views-field-field-date"
+                                    >
+                                      <p class="publication-viewdate">
+                                        <span
+                                          class="field-content publication-search-view-date"
+                                        >
+                                          <time datetime="2021-04-01T12:00:00Z"
+                                            >1 April, 2021</time
+                                          >
+                                        </span>
+                                        <span
+                                          class="field-content publication-search-view-date"
+                                        >
+                                          <time datetime="2021-04-01T12:00:00Z"
+                                            >1 April, 2021</time
+                                          >
+                                        </span>
+                                        <span
+                                          class="field-content publication-search-view-ownership"
+                                        >
+                                          IHP Publication</span
+                                        >
+                                      </p>
+                                    </div>
+
+                                    <div
+                                      class="views-field views-field-title publication-search-view-title-wrap"
+                                    >
+                                      <h2>
+                                        <a
+                                          href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                          hreflang="en"
+                                          >Capacity Building for NHA and Disease
+                                          Accounts in Asia-Pacific Region</a
+                                        >
+                                      </h2>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="all_projects_section">
+                                  <img
+                                    src="./images/staff_project.jpg"
+                                    alt="project thumbnail"
+                                  />
+                                  <div
+                                    class="add_padding views-col col-1"
+                                    style="width: 100%"
+                                  >
+                                    <div
+                                      class="views-field views-field-field-date"
+                                    >
+                                      <p class="publication-viewdate">
+                                        <span
+                                          class="field-content publication-search-view-date"
+                                        >
+                                          <time datetime="2021-04-01T12:00:00Z"
+                                            >1 April, 2021</time
+                                          >
+                                        </span>
+                                        <span
+                                          class="field-content publication-search-view-date"
+                                        >
+                                          <time datetime="2021-04-01T12:00:00Z"
+                                            >1 April, 2021</time
+                                          >
+                                        </span>
+                                        <span
+                                          class="field-content publication-search-view-ownership"
+                                        >
+                                          IHP Publication</span
+                                        >
+                                      </p>
+                                    </div>
+
+                                    <div
+                                      class="views-field views-field-title publication-search-view-title-wrap"
+                                    >
+                                      <h2>
+                                        <a
+                                          href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                          hreflang="en"
+                                          >Capacity Building for NHA and Disease
+                                          Accounts in Asia-Pacific Region</a
+                                        >
+                                      </h2>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <!-- tab content area (tab 3) ends  -->
+                            <!-- tab content area (tab 4) begins  -->
+                            <div class="content" id="media">
+                              <div class="uk-grid">
+                                <div class="full-width-grid-row">
+                                  <div class="news_media">
+                                    <div
+                                      class="publication-search-view-col media"
                                       style="width: 100%"
                                     >
                                       <div
                                         class="views-field views-field-field-date"
                                       >
                                         <p class="publication-viewdate">
-                                          <span
-                                            class="field-content publication-search-view-date"
-                                          >
-                                            <time
-                                              datetime="2021-04-01T12:00:00Z"
-                                              >1 April, 2021</time
-                                            >
-                                          </span>
                                           <span
                                             class="field-content publication-search-view-date"
                                           >
@@ -526,44 +659,27 @@
                                         </p>
                                       </div>
 
-                                      <div
-                                        class="views-field views-field-title publication-search-view-title-wrap"
-                                      >
-                                        <h2>
-                                          <a
-                                            href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
-                                            hreflang="en"
-                                            >Capacity Building for NHA and
-                                            Disease Accounts in Asia-Pacific
-                                            Region</a
-                                          >
-                                        </h2>
-                                      </div>
+                                      <h2>
+                                        <a
+                                          href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                          hreflang="en"
+                                          >Covid situation in SL - Interview
+                                          with Dr. Ravi</a
+                                        >
+                                      </h2>
+
+                                      <p>HIRU NEWS</p>
                                     </div>
                                   </div>
-                                  <div
-                                    class="news_media all_projects_section publication-search-view-row views-row clearfix row-2"
-                                  >
-                                    <img
-                                      src="./images/staff_project.jpg"
-                                      alt="project thumbnail"
-                                    />
+                                  <div class="news_media">
                                     <div
-                                      class="add_padding views-col col-1"
+                                      class="publication-search-view-col media"
                                       style="width: 100%"
                                     >
                                       <div
                                         class="views-field views-field-field-date"
                                       >
                                         <p class="publication-viewdate">
-                                          <span
-                                            class="field-content publication-search-view-date"
-                                          >
-                                            <time
-                                              datetime="2021-04-01T12:00:00Z"
-                                              >1 April, 2021</time
-                                            >
-                                          </span>
                                           <span
                                             class="field-content publication-search-view-date"
                                           >
@@ -580,133 +696,66 @@
                                         </p>
                                       </div>
 
+                                      <h2>
+                                        <a
+                                          href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                          hreflang="en"
+                                          >Taking PCR testing seriously...</a
+                                        >
+                                      </h2>
+
+                                      <p>CEYLON TODAY</p>
+                                    </div>
+                                  </div>
+                                  <div class="news_media">
+                                    <div
+                                      class="publication-search-view-col media"
+                                      style="width: 100%"
+                                    >
                                       <div
-                                        class="views-field views-field-title publication-search-view-title-wrap"
+                                        class="views-field views-field-field-date"
                                       >
-                                        <h2>
-                                          <a
-                                            href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
-                                            hreflang="en"
-                                            >Capacity Building for NHA and
-                                            Disease Accounts in Asia-Pacific
-                                            Region</a
+                                        <p class="publication-viewdate">
+                                          <span
+                                            class="field-content publication-search-view-date"
                                           >
-                                        </h2>
+                                            <time
+                                              datetime="2021-04-01T12:00:00Z"
+                                              >1 April, 2021</time
+                                            >
+                                          </span>
+                                          <span
+                                            class="field-content publication-search-view-ownership"
+                                          >
+                                            IHP Publication</span
+                                          >
+                                        </p>
                                       </div>
+
+                                      <h2>
+                                        <a
+                                          href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
+                                          hreflang="en"
+                                          >National Consultative Meeting to
+                                          adopt the Country Diagnostic Study on
+                                          Long-Term Care for Elders in Sri
+                                          Lanka</a
+                                        >
+                                      </h2>
+
+                                      <p>DAILY MIRROR</p>
                                     </div>
                                   </div>
                                 </div>
                               </div>
-                              <!-- tab content area (tab 3) ends  -->
-                              <!-- tab content area (tab 4) begins  -->
-                              <div class="content" id="media">
-                                <div class="uk-grid">
-                                  <div class="full-width-grid-row">
-                                    <div
-                                      class="news_media publication-search-view-row views-row clearfix row-1"
-                                    >
-                                      <div
-                                        class="publication-search-view-col first_row views-col col-1"
-                                        style="width: 100%"
-                                      >
-                                        <div
-                                          class="views-field views-field-field-date"
-                                        >
-                                          <p class="publication-viewdate">
-                                            <span
-                                              class="field-content publication-search-view-date"
-                                            >
-                                              <time
-                                                datetime="2021-04-01T12:00:00Z"
-                                                >1 April, 2021</time
-                                              >
-                                            </span>
-                                            <span
-                                              class="field-content publication-search-view-ownership"
-                                            >
-                                              IHP Publication</span
-                                            >
-                                          </p>
-                                        </div>
-
-                                        <div
-                                          class="views-field views-field-title publication-search-view-title-wrap"
-                                        >
-                                          <h2>
-                                            <a
-                                              href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
-                                              hreflang="en"
-                                              >Sri Lanka Health Accounts:
-                                              National Health Expenditures
-                                              1990–2019</a
-                                            >
-                                          </h2>
-                                        </div>
-                                        <div
-                                          class="views-field views-field-short-description-processed"
-                                        >
-                                          <p>IN THE NEWS - HIRU NEWS</p>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div
-                                      class="news_media publication-search-view-row views-row clearfix row-2"
-                                    >
-                                      <div
-                                        class="publication-search-view-col views-col col-1"
-                                        style="width: 100%"
-                                      >
-                                        <div
-                                          class="views-field views-field-field-date"
-                                        >
-                                          <p class="publication-viewdate">
-                                            <span
-                                              class="field-content publication-search-view-date"
-                                            >
-                                              <time
-                                                datetime="2021-04-01T12:00:00Z"
-                                                >1 April, 2021</time
-                                              >
-                                            </span>
-                                            <span
-                                              class="field-content publication-search-view-ownership"
-                                            >
-                                              IHP Publication</span
-                                            >
-                                          </p>
-                                        </div>
-
-                                        <div
-                                          class="views-field views-field-title publication-search-view-title-wrap"
-                                        >
-                                          <h2>
-                                            <a
-                                              href="https://ihp5.pairsite.com/publications/our-publications/sri-lanka-health-accounts-national-health-expenditure-1990-2019"
-                                              hreflang="en"
-                                              >Sri Lanka Health Accounts:
-                                              National Health Expenditures
-                                              1990–2019</a
-                                            >
-                                          </h2>
-                                        </div>
-                                        <div
-                                          class="views-field views-field-short-description-processed"
-                                        >
-                                          <p>IN THE NEWS - HIRU NEWS</p>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                              <!-- tab content area (tab 4) ends  -->
                             </div>
+                            <!-- tab content area (tab 4) ends  -->
                           </div>
                         </div>
                       </div>
                     </div>
-                  </article>
-                </div>
+                  </div>
+                </article>
               </div>
             </main>
           </div>

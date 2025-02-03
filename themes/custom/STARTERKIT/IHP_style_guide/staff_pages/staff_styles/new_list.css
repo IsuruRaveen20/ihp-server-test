@@ -206,6 +206,8 @@
       text-align: left;
     }
   }
+
+
   /* new staff single css */
   .new_profile{
 
@@ -219,7 +221,8 @@
   }
   .new_profile img{
 
-    width: 270px;
+    width: 265px;
+    height: 265px;
     order:0;
     border: 1px solid #232323;  /*$primary-color*/  
   }
@@ -355,4 +358,36 @@
     clear: left;
     margin-bottom: 1.5em;
     margin-top: .4em;
+}
+.publication-search-view-col p{
+
+    color: #232323;
+}
+.media p{
+
+    /* $card-4-text-color  */
+    color: #ea0306; 
+}
+@media (max-width: 768px){
+
+    .new_profile{
+        flex-direction: column;
+    }
+    .title_row span{
+
+        display: block;
+    }
+
+    .new_profile img{
+        width:100%;
+        height: 100%;
+    }
+    .tabs{
+        flex-direction: column;
+    }
+    .tab{
+        width: 100%;
+    }
+
+
 }
