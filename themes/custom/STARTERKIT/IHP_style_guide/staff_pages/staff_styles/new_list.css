@@ -391,3 +391,20 @@
 
 
 }
+/* research staff */
+.research_staff_section{
+
+    display: flex;
+    justify-content: center;
+    width: 94%;
+}
+.research_staff_list{
+
+    width: 90%;
+    gap:8em;
+}
+.research_staff_list .grid-item h4{
+
+    font-size: 1.5em;
+    font-weight: 900;
+}
