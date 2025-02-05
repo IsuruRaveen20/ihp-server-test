@@ -110,4 +110,9 @@ function STARTERKIT_preprocess_node__news_and_media__full(&$variables) {
     ? $node->get('field_news_and_media_type')->value
     : '';
 
+  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'news_and_media') {
+    $block_manager = \Drupal::service('plugin.manager.block');
+    $block_plugin = $block_manager->createInstance('social_sharing_block');
+    $variables['social_sharing_block'] = $block_plugin->build();
+  }
 }

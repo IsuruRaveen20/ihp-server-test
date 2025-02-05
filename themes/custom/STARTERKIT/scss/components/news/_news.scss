@@ -32,6 +32,12 @@
   margin-bottom: 15px;
 }
 
+.news-search-view-date {
+  float: left;
+  text-transform: uppercase;
+  font-size: 0.8331rem !important;
+}
+
 .latest-news-view-col {
   border-bottom: 2px solid;
   padding: 1% 0;
@@ -111,8 +117,6 @@
         clear: left;
         margin-bottom: 1.5em;
         margin-top: 0.4em;
-        color:$card-4-text-color;
-    
 
      }
 
@@ -132,7 +136,7 @@
         list-style: none;
         padding: 0;
     }
-   
+
     }
 
 .media-space{
@@ -153,7 +157,7 @@
 
     p{
         margin-bottom: 0.5em;
-        color: $primary-color;     
+        color: $primary-color;
     }
 
     h3{

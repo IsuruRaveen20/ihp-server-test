@@ -93,41 +93,11 @@
             <h2 class="h2-color">{{ source }}</h2>
 
             <h3><span>{{ field_news_and_media_type }}</span> | <span>{{ authored_date }}</span></h3>
-            <ul class="social-icons">
-              <li>
-                <a href="#"
-                ><img
-                    src="../news-media/images/facebook.png"
-                    width="35"
-                    height="35"
-                  /></a>
-              </li>
-              <li>
-                <a href="#"
-                ><img
-                    src="../news-media/images/facebook.png"
-                    width="35"
-                    height="35"
-                  /></a>
-              </li>
-              <li>
-                <a href="#"
-                ><img
-                    src="../news-media/images/facebook.png"
-                    width="35"
-                    height="35"
-                  /></a>
-              </li>
-              <li>
-                <a href="#"
-                ><img
-                    src="../news-media/images/facebook.png"
-                    width="35"
-                    height="35"
-                  /></a>
-              </li>
-            </ul>
-          </div>
+            {% if social_sharing_block %}
+              <div class="social-sharing-block">
+                {{ social_sharing_block|raw }}
+              </div>
+            {% endif %}
           <div class="media-space">
             {% if remote_video %}
               {{ remote_video }}
