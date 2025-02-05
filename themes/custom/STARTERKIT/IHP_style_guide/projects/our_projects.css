@@ -1,3 +1,39 @@
+/* header */
+.our_projects_header{
+    display: flex;
+    flex-direction: column-reverse;
+    width: 100%;
+    background: url(./images/projects_banner.jpg);
+    margin-top: 0;
+   background-size: cover;
+    min-height: 480px;
+    background-position: center;
+}
+.our_projects_header h1{
+
+   
+    
+    background: #0079c1; /*$secondary-color*/
+    padding-top: 0.2em;
+    padding-right: 6em;
+    padding-bottom: 0.2em;
+    margin-top: 20%;
+    font-size: 3.75rem;
+    color: #fff;
+    font-family: GTAmerica;
+    font-weight: 600;
+    text-transform: none;
+    width: 49%;
+    padding-left: 2.4em;
+    position: relative;
+    left: 0em;
+}
+
+
+
+
+
+
 /* carousal css */
 
 .project_detail_area{
