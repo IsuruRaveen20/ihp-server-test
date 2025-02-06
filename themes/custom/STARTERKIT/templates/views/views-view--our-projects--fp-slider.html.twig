@@ -30,12 +30,10 @@
  * @see template_preprocess_views_view()
  */
 #}
-{%
-  set classes = [
+{% set classes = [
   dom_id ? 'js-view-dom-id-' ~ dom_id,
   'carousal_section'
-]
-%}
+] %}
 <div{{ attributes.addClass(classes) }}>
 
   <div class="slideshow-container">
@@ -47,19 +45,5 @@
     {% endif %}
   </div>
 
-{#  {{ drupal_view('our_projects', 'fp_description') }}#}
-
-{#    <div class="featured_projects">#}
-{#    <h1>Featured projects</h1>#}
-{#    <p>this is hard coded code Es nobiti conesti isitat voluptam fugiatiis utempelit, isto volores#}
-{#      temped quae. Velias dolor sum ratia vendaecture et quis mo blabore#}
-{#      res eum iuritia spitem sitatus maximpo rrupta delitat uscient ex et#}
-{#      rerempore est, quiande ssitiisto intur, eriorae rem vollaboribus#}
-{#      idusape dolestrum l orumqui nimil eni consectet lam ipsum eum aut#}
-{#      omnis as quamusam. Velias dolor sum ratia vendaecture et quis mo#}
-{#      blabore res eum iuritia spitem sitatus maximpo rrupta delitat#}
-{#      uscient ex et rerempore est, quiande ssitiisto intur, eriorae rem#}
-{#      vollaboribus idusape</p>#}
-{#  </div>#}
 </div>
 

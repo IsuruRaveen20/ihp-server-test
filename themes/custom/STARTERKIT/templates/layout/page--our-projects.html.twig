@@ -1,7 +1,7 @@
 {%
   set classes = [
   dom_id ? 'js-view-dom-id-' ~ dom_id,
-  'carousal_section'
+  'carousal_section',
 ]
 %}
 <header{{ header_attributes }} >
@@ -22,17 +22,19 @@
 
     </nav>
     {% endif %}
+    <div class="our_projects_header">
+      <h1>Our Projects</h1>
+    </div>
 </header>
 
 <div id="page" class="uk-container uk-margin inner-page">
+
   <div class="project_detail_area">
     {{ page.content_top }}
   </div>
   <div class="project-second-wrapper">
     <main{{ content_attributes }}>
-      <h1>Content Start</h1>
       {{ page.content }}
-      <h1>Content End</h1>
     </main>
 
     {% if page.sidebar_second %}

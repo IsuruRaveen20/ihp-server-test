@@ -29,7 +29,7 @@
 /* Hide the images by default */
 .mySlides {
   display: none;
-  border: 1px solid #232323; /*$primary-color*/
+  border: 1px solid $primary-color; /*$primary-color*/
   width: 1216px;
 }
 
@@ -41,7 +41,7 @@
   width: auto;
 
   padding: 16px;
-  color: #666; /*$taxonomy-text-color*/
+  color: $taxonomy-text-color; /*$taxonomy-text-color*/
   font-weight: bold;
   font-size: 18px;
   transition: 0.6s ease;
@@ -67,7 +67,7 @@
 
 /* On hover, add a black background color with a little bit see-through */
 .prev:hover, .next:hover {
-  background-color: #939598; /*$highlights_links*/
+  background-color: $highlights_links; /*$highlights_links*/
   color: #f2f2f2;
 }
 
@@ -91,14 +91,14 @@
   height: 15px;
   width: 15px;
   margin: 0 2px;
-  background-color: #232323; /*$primary-color*/
+  background-color: $primary-color; /*$primary-color*/
   border-radius: 50%;
   display: inline-block;
   transition: background-color 0.6s ease;
 }
 
 .slider_control .active, .dot:hover {
-  background-color: #0079c1; /*$secondary-color:$blue-50;*/
+  background-color: $secondary-color; /*$secondary-color:$blue-50;*/
 }
 
 /* Fading animation */
@@ -140,8 +140,8 @@
   padding-bottom: 0.8em;
   margin: 0;
   font-style: italic;
-  border-top: 1px solid #232323; /*$primary-color*/
-  border-bottom: 1px solid #232323; /*$primary-color*/
+  border-top: 1px solid $primary-color; /*$primary-color*/
+  border-bottom: 1px solid $primary-color; /*$primary-color*/
 }
 
 .add_padding {
@@ -183,31 +183,31 @@
 .project_details {
 
   margin: 0;
-  border-top: 1px solid #232323; /*$primary-color*/
-  border-bottom: 1px solid #232323; /*$primary-color*/
+  border-top: 1px solid $primary-color; /*$primary-color*/
+  border-bottom: 1px solid $primary-color; /*$primary-color*/
 }
 
 .project_details_sub {
   margin-top: 5em;
   margin-bottom: 1em;
-  border-bottom: 1px solid #232323; /*$primary-color*/
+  border-bottom: 1px solid $primary-color; /*$primary-color*/
 }
 
 .project_details_sub h2 {
-  color: #0079c1; /*$secondary-color:$blue-50;*/
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
 }
 
 .project_detail_area h1 {
 
   font-weight: 900;
-  color: #0079c1; /*$secondary-color:$blue-50;*/
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
   margin: 0;
 }
 
 .project_detail_area h2 {
 
   font-weight: 900;
-  color: #0079c1; /*$secondary-color:$blue-50;*/
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
 
 }
 
@@ -241,18 +241,18 @@
 
   float: left;
   clear: left;
-  color: #232323; /*$primary-color*/
+  color: $primary-color; /*$primary-color*/
 }
 
 .aside_slider_area {
-  border-bottom: 1px solid #232323; /*$primary-color*/
+  border-bottom: 1px solid $primary-color; /*$primary-color*/
   margin-top: 1em;
   height: 420px;
 }
 
 .aside_slider_area h2 {
 
-  color: #0079c1; /*$secondary-color:$blue-50;*/
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
 }
 
 
@@ -271,31 +271,31 @@
   transition: transform 0.5s ease-in-out;
 }
 
-.slide {
-  min-width: 100%;
-  height: 300px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-  top: -47px;
-
-}
-
-.slide img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.slide h3.text {
-  //position: absolute;
-  color: #232323; /*$primary-color*/
-  //top:267px;
-  border-radius: 5px;
-  font-size: 21px;
-  margin-top: 1.5em;
-}
+//.slide {
+//  min-width: 100%;
+//  height: 300px;
+//  display: flex;
+//  justify-content: center;
+//  align-items: center;
+//  position: relative;
+//  top: -47px;
+//
+//}
+//
+//.slide img {
+//  width: 100%;
+//  height: auto;
+//  display: block;
+//}
+//
+//.slide h3.text {
+//  //position: absolute;
+//  color: #232323; /*$primary-color*/
+//  //top:267px;
+//  border-radius: 5px;
+//  font-size: 21px;
+//  margin-top: 1.5em;
+//}
 
 
 /* Centering text slide */
@@ -309,7 +309,7 @@
 
 .text-content h2 {
   font-size: 24px;
-  color: #232323; /*$primary-color*/
+  color: $primary-color; /*$primary-color*/
 }
 
 /* Navigation Buttons */
@@ -318,7 +318,7 @@
   top: 43%;
   transform: translateY(-50%);
 
-  color: #ffffff94; /*$ash-50*/
+  color: $ash-50; /*$ash-50*/
   border: none;
   cursor: pointer;
   padding: 10px;
@@ -335,7 +335,7 @@
 }
 
 .prev:hover, .next:hover {
-  background: #232323; /*$primary-color*/
+  background: $primary-color; /*$primary-color*/
 }
 
 .our_projects-padding-adjustment {
@@ -347,7 +347,7 @@
   flex-direction: row;
   justify-content: start;
   gap: 10px;
-  background: red;
+  background: $block-subtitle-color;
 }
 
 .top-wrapper .region-content-top {
@@ -362,46 +362,84 @@
   display: flex;
 }
 
-.project_aside_adjustment{
+.project_aside_adjustment {
   margin-left: 2em;
 }
+
 /**
   Media queries for the All project section image
  */
-@media (max-width: 480px){
-  .all_projects_section{
-    flex-direction:column;
+@media (max-width: 480px) {
+  .all_projects_section {
+    flex-direction: column;
   }
-  .all_projects_section img{
-    width:100%;
+  .all_projects_section img {
+    width: 100%;
   }
 
-  .project-second-wrapper{
+  .project-second-wrapper {
     flex-direction: column;
   }
 }
 
 
-@media (max-width: 768px){
-  .all_projects_section{
-    flex-direction:column;
-  }
-  .all_projects_section img{
-    width:100%;
-  }
-  .project-second-wrapper{
+@media (max-width: 768px) {
+  .all_projects_section {
     flex-direction: column;
   }
-  #page--sidebar-second{
+  .all_projects_section img {
+    width: 100%;
+  }
+  .project-second-wrapper {
+    flex-direction: column;
+  }
+  #page--sidebar-second {
     border-left: 0px !important;
   }
 }
 
-@media (max-width: 959px){
-  .project-second-wrapper{
+@media (max-width: 959px) {
+  .project-second-wrapper {
     flex-direction: column;
   }
-  #page--sidebar-second{
+  #page--sidebar-second {
     border-left: 0px !important;
   }
+}
+
+
+/* header */
+.our_projects_header {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  background: url(/sites/default/files/inline-images/projects_banner.jpg);
+  margin-top: 0;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+}
+
+.our_projects_header h1 {
+  background: $secondary-color; /*$secondary-color*/
+  padding-top: 0.2em;
+  padding-right: 6em;
+  padding-bottom: 0.2em;
+  margin-top: 20%;
+  font-size: 3.75rem;
+  color: #fff;
+  font-family: GTAmerica;
+  font-weight: 600;
+  text-transform: none;
+  width: 49%;
+  padding-left: 2.4em;
+  position: relative;
+  left: 0em;
+}
+
+
+.project-content-wrapper {
+  display: flex;
+  gap: 20px; /* Space between the image and the text */
+  align-items: flex-start;
 }
