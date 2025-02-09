@@ -1,4 +1,4 @@
-uuid: 91bd2971-a655-40e2-9119-4ea9d0a149ea
+uuid: 26bec8af-f742-45dc-9782-1bf00089a634
 langcode: en
 status: true
 dependencies:
@@ -6,17 +6,19 @@ dependencies:
     - system
   theme:
     - STARTERKIT
-id: breadcrumbs_2
+id: tabs
 theme: STARTERKIT
-region: content
-weight: -33
+region: header
+weight: -29
 provider: null
-plugin: system_breadcrumb_block
+plugin: local_tasks_block
 settings:
-  id: system_breadcrumb_block
-  label: 'Breadcrumbs system'
+  id: local_tasks_block
+  label: Tabs
   label_display: '0'
-  provider: system
+  provider: core
+  primary: true
+  secondary: true
 visibility:
   request_path:
     id: request_path

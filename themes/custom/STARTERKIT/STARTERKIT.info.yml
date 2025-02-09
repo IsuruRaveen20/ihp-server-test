@@ -6,6 +6,7 @@ base theme: uikit
 core_version_requirement: ^8 || ^9 
 
 regions:
+  header: 'Header'
   navbar: 'Navigation Bar'
   offcanvas: 'Offcanvas Navigation'
   content: Content

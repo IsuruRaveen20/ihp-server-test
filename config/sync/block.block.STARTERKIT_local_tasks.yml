@@ -9,7 +9,7 @@ _core:
 id: STARTERKIT_local_tasks
 theme: STARTERKIT
 region: content
-weight: -10
+weight: -12
 provider: null
 plugin: local_tasks_block
 settings:
