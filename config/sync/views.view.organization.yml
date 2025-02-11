@@ -7,9 +7,9 @@ dependencies:
     - node.type.organization
     - taxonomy.vocabulary.organization_role
   content:
-    - 'taxonomy_term:organization_role:66c3d04f-7c49-42cc-8bc7-eb88be90117c'
-    - 'taxonomy_term:organization_role:8d4e4995-20c3-403c-92c2-4b3d9c9d5786'
-    - 'taxonomy_term:organization_role:f981a9e7-6a89-4a8f-8bb0-4b5b88369210'
+    - 'taxonomy_term:organization_role:02d57623-66a6-4f4e-adac-39447b7a288d'
+    - 'taxonomy_term:organization_role:3b62a29d-23e2-4b02-be86-de3a962d9214'
+    - 'taxonomy_term:organization_role:e93649ca-c7de-454f-a979-eb2d824eed8f'
   module:
     - media
     - node
@@ -301,7 +301,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 327
+            - 758
           group: 1
           exposed: false
           expose:
@@ -347,6 +347,7 @@ display:
           search_fields:
             title: title
       defaults:
+        relationships: true
         filters: false
         filter_groups: false
       display_description: ''
@@ -403,7 +404,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 329
+            - 760
           group: 1
           exposed: false
           expose:
@@ -449,8 +450,10 @@ display:
           search_fields:
             title: title
       defaults:
+        relationships: false
         filters: false
         filter_groups: false
+      relationships: {  }
       display_description: ''
       display_extenders: {  }
     cache_metadata:
@@ -505,7 +508,7 @@ display:
           plugin_id: taxonomy_index_tid
           operator: or
           value:
-            - 328
+            - 759
           group: 1
           exposed: false
           expose:
@@ -551,8 +554,19 @@ display:
           search_fields:
             title: title
       defaults:
+        relationships: false
         filters: false
         filter_groups: false
+      relationships:
+        field_organization_role:
+          id: field_organization_role
+          table: node__field_organization_role
+          field: field_organization_role
+          relationship: none
+          group_type: group
+          admin_label: 'Organization Role'
+          plugin_id: standard
+          required: true
       display_description: ''
       display_extenders: {  }
     cache_metadata:

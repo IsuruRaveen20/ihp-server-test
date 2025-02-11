@@ -472,7 +472,7 @@ display:
     position: 1
     display_options:
       enabled: true
-      title: 'Our Projects Page View'
+      title: 'Our Projects'
       fields:
         field_end_date:
           id: field_end_date

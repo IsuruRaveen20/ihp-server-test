@@ -28,7 +28,11 @@
 </header>
 
 <div id="page" class="uk-container uk-margin inner-page">
-
+  {% if page.header %}
+    <div class="header">
+      {{ page.header }}
+    </div>
+  {% endif %}
   <div class="project_detail_area">
     {{ page.content_top }}
   </div>
