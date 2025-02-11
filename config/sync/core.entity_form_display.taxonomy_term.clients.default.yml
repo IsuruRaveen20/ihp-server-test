@@ -1,0 +1,53 @@
+uuid: d240caf8-77bd-4dcd-b641-230c10605832
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.clients.field_image
+    - taxonomy.vocabulary.clients
+  module:
+    - media_library
+    - path
+    - text
+id: taxonomy_term.clients.default
+targetEntityType: taxonomy_term
+bundle: clients
+mode: default
+content:
+  description:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 1
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden: {  }

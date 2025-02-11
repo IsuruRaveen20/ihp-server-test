@@ -1,0 +1,28 @@
+uuid: 320c3dff-b011-40a2-829d-e158ad783edf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_organization_role
+    - node.type.organization
+id: node.organization.field_organization_role
+field_name: field_organization_role
+entity_type: node
+bundle: organization
+label: Organization
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      organization: organization
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

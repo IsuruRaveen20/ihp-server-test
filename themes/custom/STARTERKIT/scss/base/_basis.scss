@@ -26,11 +26,11 @@
     color: $primary-color;
     font-size: 1rem;
   }
-
-  ul,
-  ol {
-    list-style: none;
-  }
+  //Commented because Ol(s) and Ul(s) not displaying the style properly
+  //ul,
+  //ol {
+  //  list-style: none;
+  //}
 
   a {
     text-decoration: none;

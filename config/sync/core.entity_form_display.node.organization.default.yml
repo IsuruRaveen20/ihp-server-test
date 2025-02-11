@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.organization.field_email
     - field.field.node.organization.field_logo
     - field.field.node.organization.field_notes
-    - field.field.node.organization.field_role
+    - field.field.node.organization.field_organization_role
     - field.field.node.organization.field_short_name
     - node.type.organization
   module:
@@ -65,7 +65,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_role:
+  field_organization_role:
     type: options_select
     weight: 9
     region: content
