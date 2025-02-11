@@ -81,6 +81,11 @@ But it seems like field items of the content (field_author, field_topics etc.) c
   <div{{ page_attributes }}>
     <div id="page--wrapper" class="uk-grid" uk-grid>
       <main{{ content_attributes }}>
+        {% if page.header %}
+          <div class="header">
+            {{ page.header }}
+          </div>
+        {% endif %}
         <a id="main-content" tabindex="-1"></a>
         {{ page.content }}
       </main>

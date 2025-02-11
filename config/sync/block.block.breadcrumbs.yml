@@ -1,6 +1,6 @@
 uuid: 8f00f902-7b59-4ae0-a3c6-b8f5e7f58631
 langcode: en
-status: false
+status: true
 dependencies:
   module:
     - system
@@ -8,8 +8,8 @@ dependencies:
     - STARTERKIT
 id: breadcrumbs
 theme: STARTERKIT
-region: content
-weight: -13
+region: header
+weight: -30
 provider: null
 plugin: system_breadcrumb_block
 settings:
@@ -21,4 +21,4 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: '/*'
+    pages: '<front>'
