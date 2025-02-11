@@ -1,17 +1,17 @@
-uuid: 491111c8-8ed1-4bb8-b845-b449c8e2353d
+uuid: e4994603-e1ab-4b99-a6cb-74be32c94136
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field__social_media_blogs
-    - node.type.staff
+    - field.storage.node.field_social_media_blogs
+    - node.type.people
   module:
     - link
-id: node.staff.field__social_media_blogs
-field_name: field__social_media_blogs
+id: node.people.field_social_media_blogs
+field_name: field_social_media_blogs
 entity_type: node
-bundle: staff
-label: 'Social media/Blogs'
+bundle: people
+label: 'Social Media/Blogs'
 description: ''
 required: false
 translatable: false

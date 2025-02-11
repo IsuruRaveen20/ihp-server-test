@@ -1,25 +1,20 @@
-uuid: c6e9f5a4-44e6-448e-8551-3dc88159c3ee
+uuid: 45a559d4-a16d-4a67-9330-49050655f3e9
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_media
+    - field.storage.taxonomy_term.field_image
     - media.type.image
-    - node.type.staff
-  content:
-    - 'media:image:14c0ae10-a248-4f64-b17c-37a4b6be969b'
-id: node.staff.field_media
-field_name: field_media
-entity_type: node
-bundle: staff
-label: 'Profile Picture'
+    - taxonomy.vocabulary.clients
+id: taxonomy_term.clients.field_image
+field_name: field_image
+entity_type: taxonomy_term
+bundle: clients
+label: Image
 description: ''
 required: false
 translatable: true
-default_value:
-  -
-    target_uuid: 14c0ae10-a248-4f64-b17c-37a4b6be969b
-    weight: 0
+default_value: {  }
 default_value_callback: ''
 settings:
   handler: 'default:media'

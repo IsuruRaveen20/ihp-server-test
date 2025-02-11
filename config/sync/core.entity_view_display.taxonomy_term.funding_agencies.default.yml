@@ -1,0 +1,32 @@
+uuid: 88f1171f-79d9-45cc-9fb7-73605a552cff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.funding_agencies.field_image
+    - taxonomy.vocabulary.funding_agencies
+  module:
+    - text
+id: taxonomy_term.funding_agencies.default
+targetEntityType: taxonomy_term
+bundle: funding_agencies
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

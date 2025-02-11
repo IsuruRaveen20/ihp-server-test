@@ -1,6 +1,6 @@
 uuid: adff01e2-e398-4fee-b449-510c550df3bb
 langcode: en
-status: false
+status: true
 dependencies:
   module:
     - system
@@ -10,8 +10,8 @@ _core:
   default_config_hash: xTavfpdw2vnRvDzoxdF4cZblUzdpdlnarnOOkEFF2KY
 id: STARTERKIT_messages
 theme: STARTERKIT
-region: content
-weight: -9
+region: header
+weight: -29
 provider: null
 plugin: system_messages_block
 settings:

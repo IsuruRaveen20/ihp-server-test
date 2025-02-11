@@ -10,9 +10,9 @@ third_party_settings:
       - main
     parent: 'main:'
 name: people
-type: staff
-description: 'This is a content type for ''People'''
+type: people
+description: 'This is a content type for ''people'''
 help: ''
-new_revision: true
+new_revision: false
 preview_mode: 1
 display_submitted: true

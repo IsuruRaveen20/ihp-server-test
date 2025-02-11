@@ -1,26 +1,26 @@
-uuid: 500d4a27-0c85-40f2-a13e-e46f83e26a86
+uuid: d8ca3baf-8065-478c-98ec-6f681cb4fbd8
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_publications
-    - node.type.publications
-    - node.type.staff
-id: node.staff.field_publications
-field_name: field_publications
-entity_type: node
-bundle: staff
-label: Publications
+    - field.storage.taxonomy_term.field_image
+    - media.type.image
+    - taxonomy.vocabulary.partners
+id: taxonomy_term.partners.field_image
+field_name: field_image
+entity_type: taxonomy_term
+bundle: partners
+label: Image
 description: ''
 required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''
 settings:
-  handler: 'default:node'
+  handler: 'default:media'
   handler_settings:
     target_bundles:
-      publications: publications
+      image: image
     sort:
       field: _none
       direction: ASC

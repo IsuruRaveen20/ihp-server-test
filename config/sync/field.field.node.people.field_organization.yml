@@ -1,19 +1,19 @@
-uuid: b686df75-c2d5-4b63-8241-6eda9e98d102
+uuid: ddf41aac-a377-4bd2-9621-aae2ea220ce5
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_organization
     - node.type.organization
-    - node.type.staff
-id: node.staff.field_organization
+    - node.type.people
+id: node.people.field_organization
 field_name: field_organization
 entity_type: node
-bundle: staff
+bundle: people
 label: Organization
 description: ''
 required: false
-translatable: true
+translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:

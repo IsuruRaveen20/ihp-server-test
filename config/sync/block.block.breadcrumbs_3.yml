@@ -1,24 +1,24 @@
-uuid: 272c66de-96fb-4a78-871d-0686b5c8a48f
+uuid: 8f00f902-7b59-4ae0-a3c6-b8f5e7f58631
 langcode: en
-status: false
+status: true
 dependencies:
   module:
     - system
   theme:
     - STARTERKIT
-id: breadcrumbs_3
+id: breadcrumbs
 theme: STARTERKIT
-region: navbar
-weight: -34
+region: header
+weight: -30
 provider: null
 plugin: system_breadcrumb_block
 settings:
   id: system_breadcrumb_block
   label: Breadcrumbs
-  label_display: visible
+  label_display: '0'
   provider: system
 visibility:
   request_path:
     id: request_path
-    negate: false
-    pages: /our-projects
+    negate: true
+    pages: '<front>'
