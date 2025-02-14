@@ -38,7 +38,6 @@
 @import "components/content/file/file";
 @import "components/content/gallery/gallery";
 @import "components/content/network/network";
-@import "components/news/news";
 @import "components/content/presentation/presentation-view";
 @import "components/content/press-release/press-release";
 @import "components/content/projects/projects";
@@ -80,6 +79,8 @@
 
 //Components/search
 @import "components/search/publication";
+
+@import "components/news/news";
 @import "components/search/common";
 
 //Components/stafflist
