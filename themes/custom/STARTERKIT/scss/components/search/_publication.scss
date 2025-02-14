@@ -169,6 +169,7 @@ body {
     max-width: 800px;
     margin: 0;
     padding: 0px;
+    margin-bottom: 1.25em;
 
     .breadcrumb {
         font-family:$main-titles;
@@ -340,7 +341,7 @@ body {
   }
 
   .publication-view-category {
-
+    
     //margin-top: 20px !important;
     margin-bottom: 0px !important;
   }
@@ -438,7 +439,7 @@ body {
   }
 
   #ourpublications h2 {
-    font-family: "Montserrat" !important;
+    font-family: $main-titles;
     font-weight: 600;
     font-size: 1.25rem;
     color: $blue-50;
@@ -583,7 +584,7 @@ body {
 .publication-search-view-col {
     margin: 0;
     h2{
-
+        
         font-weight:600;
         float: left;
         clear: left;
@@ -609,7 +610,7 @@ body {
     .publication-viewdate{
         margin-bottom: 0.5em;
     }
-
+   
 
 
 }
@@ -664,4 +665,7 @@ body {
   background-color: $inverse-color;
   color: $inverse-color;
   cursor: not-allowed;
+}
+.layout--twocol-section.layout--twocol-section--33-67>.layout__region--second, .layout--twocol-section.layout--twocol-section--67-33>.layout__region--first{
+    flex-basis: 65%;
 }

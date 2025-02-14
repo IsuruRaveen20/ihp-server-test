@@ -10,14 +10,13 @@ dependencies:
     - field.field.node.staff.field_email
     - field.field.node.staff.field_media
     - field.field.node.staff.field_media_links
-    - field.field.node.staff.field_name
     - field.field.node.staff.field_orcid
     - field.field.node.staff.field_organization
-    - field.field.node.staff.field_people_category
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
+    - field.field.node.staff.field_title
     - node.type.staff
   module:
     - blazy
@@ -46,12 +45,9 @@ content:
       overlay: ''
       title: ''
       vanilla: false
-      by_delta: -1
       layout: ''
       view_mode: ''
       cache: 0
-      admin_uri: ''
-      use_lb: false
       background: false
       box_caption: ''
       box_caption_custom: ''
@@ -75,19 +71,11 @@ content:
       svg_sanitize_remote: false
       svg_hide_caption: false
       svg_attributes: ''
+      by_delta: -1
+      admin_uri: ''
+      use_lb: false
     third_party_settings: {  }
     weight: 6
-    region: content
-  field_name:
-    type: blazy_title
-    label: above
-    settings:
-      delimiter: '|'
-      tag: small
-      break: false
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 2
     region: content
   field_phone:
     type: blazy_title
@@ -146,5 +134,5 @@ hidden:
   field_media_links: true
   field_orcid: true
   field_organization: true
-  field_people_category: true
+  field_title: true
   search_api_excerpt: true

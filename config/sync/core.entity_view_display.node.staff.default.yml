@@ -9,17 +9,17 @@ dependencies:
     - field.field.node.staff.field_email
     - field.field.node.staff.field_media
     - field.field.node.staff.field_media_links
-    - field.field.node.staff.field_name
     - field.field.node.staff.field_orcid
     - field.field.node.staff.field_organization
-    - field.field.node.staff.field_people_category
     - field.field.node.staff.field_phone
     - field.field.node.staff.field_position
     - field.field.node.staff.field_publications
     - field.field.node.staff.field_qualifications
+    - field.field.node.staff.field_title
     - node.type.staff
   module:
     - link
+    - options
     - text
     - user
 id: node.staff.default
@@ -37,7 +37,7 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 14
+    weight: 13
     region: content
   field_bio:
     type: text_default
@@ -60,7 +60,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 11
+    weight: 10
     region: content
   field_media:
     type: entity_reference_label
@@ -76,15 +76,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 13
-    region: content
-  field_name:
-    type: string
-    label: hidden
-    settings:
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 1
+    weight: 12
     region: content
   field_orcid:
     type: string
@@ -102,21 +94,13 @@ content:
     third_party_settings: {  }
     weight: 6
     region: content
-  field_people_category:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 9
-    region: content
   field_phone:
     type: string
     label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 10
+    weight: 9
     region: content
   field_position:
     type: string
@@ -132,7 +116,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 12
+    weight: 11
     region: content
   field_qualifications:
     type: string
@@ -141,6 +125,13 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 2
+    region: content
+  field_title:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
     region: content
   links:
     settings: {  }
