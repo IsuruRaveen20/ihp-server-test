@@ -7,7 +7,7 @@ dependencies:
     - field.storage.node.field_media
     - field.storage.node.field_position
     - field.storage.node.field_title
-    - node.type.staff
+    - node.type.people
     - taxonomy.vocabulary.department
   module:
     - media

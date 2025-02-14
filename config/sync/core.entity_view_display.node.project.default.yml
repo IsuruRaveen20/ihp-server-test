@@ -5,10 +5,14 @@ dependencies:
   config:
     - field.field.node.project.field_country_list
     - field.field.node.project.field_description
+    - field.field.node.project.field_end_date
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
-    - field.field.node.project.field_organization
+    - field.field.node.project.field_media
+    - field.field.node.project.field_org_clients
+    - field.field.node.project.field_org_funding_agencies
+    - field.field.node.project.field_org_partners
     - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
     - field.field.node.project.field_publications
@@ -16,14 +20,22 @@ dependencies:
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
+    - field.field.node.project.field_start_date
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
     - country
+    - datetime
     - entity_reference_revisions
+    - layout_builder
+    - layout_discovery
     - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
 id: node.project.default
 targetEntityType: node
 bundle: project
@@ -42,6 +54,15 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 6
+    region: content
+  field_end_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 20
     region: content
   field_featured_project:
     type: boolean
@@ -69,13 +90,37 @@ content:
     third_party_settings: {  }
     weight: 16
     region: content
-  field_organization:
+  field_media:
     type: entity_reference_label
     label: above
     settings:
       link: true
     third_party_settings: {  }
-    weight: 17
+    weight: 18
+    region: content
+  field_org_clients:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 21
+    region: content
+  field_org_funding_agencies:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 22
+    region: content
+  field_org_partners:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 23
     region: content
   field_presentations:
     type: entity_reference_label
@@ -133,6 +178,15 @@ content:
       link: true
     third_party_settings: {  }
     weight: 11
+    region: content
+  field_start_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 19
     region: content
   field_status:
     type: entity_reference_label

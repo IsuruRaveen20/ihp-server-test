@@ -74,6 +74,11 @@
   {% endif %}
     <div id="page--wrapper" class="uk-grid" uk-grid>
       <main{{ content_attributes }}>
+        {% if page.header %}
+          <div class="header">
+            {{ page.header }}
+          </div>
+        {% endif %}
         <a id="main-content" tabindex="-1"></a>
         {{ page.content }}
       </main>

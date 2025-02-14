@@ -1,0 +1,18 @@
+uuid: 8af5240e-a63c-4825-bacf-514a3d38bcf1
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: people
+type: people
+description: 'This is a content type for ''people'''
+help: ''
+new_revision: false
+preview_mode: 1
+display_submitted: true
