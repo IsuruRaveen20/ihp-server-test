@@ -1,16 +1,16 @@
-uuid: 60a31906-a751-47fd-8224-04d03c0eee23
+uuid: 41ae9002-b829-479b-a520-41f095b47343
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_link
-    - node.type.ihp_news_and_media_
+    - node.type.news_and_media
   module:
     - link
-id: node.ihp_news_and_media_.field_link
+id: node.news_and_media.field_link
 field_name: field_link
 entity_type: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 label: Link
 description: ''
 required: false

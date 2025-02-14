@@ -1,16 +1,16 @@
-uuid: 7e17b15f-d420-4bc9-9739-e8ac77cd1ec0
+uuid: 55599529-8200-41e9-9ba8-83c110c05225
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_date
-    - node.type.ihp_news_and_media_
+    - node.type.news_and_media
   module:
     - datetime
-id: node.ihp_news_and_media_.field_date
+id: node.news_and_media.field_date
 field_name: field_date
 entity_type: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 label: Date
 description: ''
 required: false

@@ -1,16 +1,16 @@
-uuid: fd160c46-cb2a-4fcf-8736-d70966bc1ecc
+uuid: eb54c805-b830-4459-9463-e3a2a3a06a46
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.body
-    - node.type.ihp_news_and_media_
+    - node.type.news_and_media
   module:
     - text
-id: node.ihp_news_and_media_.body
+id: node.news_and_media.body
 field_name: body
 entity_type: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 label: Body
 description: ''
 required: false

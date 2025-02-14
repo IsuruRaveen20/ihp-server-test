@@ -1,23 +1,24 @@
-uuid: b22a59cb-ac22-42e5-9070-59740b576286
+uuid: f5396260-9d2c-437b-814a-db99d2caa722
 langcode: en
 status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
-    - field.field.node.ihp_news_and_media_.body
-    - field.field.node.ihp_news_and_media_.field_date
-    - field.field.node.ihp_news_and_media_.field_link
-    - field.field.node.ihp_news_and_media_.field_news_medias
-    - field.field.node.ihp_news_and_media_.field_press_release
-    - field.field.node.ihp_news_and_media_.field_source_location
-    - field.field.node.ihp_news_and_media_.field_tags
-    - node.type.ihp_news_and_media_
+    - field.field.node.news_and_media.body
+    - field.field.node.news_and_media.field_date
+    - field.field.node.news_and_media.field_link
+    - field.field.node.news_and_media.field_news_and_media_type
+    - field.field.node.news_and_media.field_news_medias
+    - field.field.node.news_and_media.field_press_release
+    - field.field.node.news_and_media.field_source_location
+    - field.field.node.news_and_media.field_tags
+    - node.type.news_and_media
   module:
     - text
     - user
-id: node.ihp_news_and_media_.teaser
+id: node.news_and_media.teaser
 targetEntityType: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 mode: teaser
 content:
   body:
@@ -36,6 +37,7 @@ content:
 hidden:
   field_date: true
   field_link: true
+  field_news_and_media_type: true
   field_news_medias: true
   field_press_release: true
   field_source_location: true

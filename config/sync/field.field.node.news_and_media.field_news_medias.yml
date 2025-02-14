@@ -1,4 +1,4 @@
-uuid: 79988908-29f6-483e-a482-f2770b42da95
+uuid: f48696c6-5000-4fb8-addf-513fa121a318
 langcode: en
 status: true
 dependencies:
@@ -8,11 +8,11 @@ dependencies:
     - media.type.image
     - media.type.remote_video
     - media.type.video
-    - node.type.ihp_news_and_media_
-id: node.ihp_news_and_media_.field_news_medias
+    - node.type.news_and_media
+id: node.news_and_media.field_news_medias
 field_name: field_news_medias
 entity_type: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 label: 'News Medias'
 description: ''
 required: false

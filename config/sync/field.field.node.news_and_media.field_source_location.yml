@@ -1,14 +1,14 @@
-uuid: fa1fd9c1-98ab-4eaf-a2bc-0e69a8a00b27
+uuid: ad46d882-0b29-4923-9cdb-a9173906b4cb
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_source_location
-    - node.type.ihp_news_and_media_
-id: node.ihp_news_and_media_.field_source_location
+    - node.type.news_and_media
+id: node.news_and_media.field_source_location
 field_name: field_source_location
 entity_type: node
-bundle: ihp_news_and_media_
+bundle: news_and_media
 label: 'Source / Location'
 description: ''
 required: false

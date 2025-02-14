@@ -1,0 +1,30 @@
+uuid: 37a8cbc5-9bca-49c4-abb7-aa54a4fd65b4
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_news_and_media_type
+field_name: field_news_and_media_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: Video
+      label: Video
+    -
+      value: 'Paper Article'
+      label: 'Paper Article'
+    -
+      value: 'Press Release'
+      label: 'Press Release'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
