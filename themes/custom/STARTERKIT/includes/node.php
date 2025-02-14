@@ -98,9 +98,7 @@ function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$vari
     foreach ($node->get('field_ihp_team')->referencedEntities() as $person) {
       if ($person) {
         // Extract name and role
-        $name = $person->hasField('field_name') && !$person->get('field_name')->isEmpty()
-          ? $person->get('field_name')->value
-          : 'N/A';
+          $name = $person->getTitle();
 
         $position = $person->hasField('field_position') && !$person->get('field_position')->isEmpty()
           ? $person->get('field_position')->value
