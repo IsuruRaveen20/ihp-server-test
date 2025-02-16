@@ -1,0 +1,26 @@
+uuid: 26bec8af-f742-45dc-9782-1bf00089a634
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: tabs
+theme: STARTERKIT
+region: header
+weight: -29
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '<front>'

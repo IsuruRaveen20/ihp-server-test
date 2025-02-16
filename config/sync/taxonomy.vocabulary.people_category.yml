@@ -1,0 +1,8 @@
+uuid: eeabbf05-da8f-43fb-8f59-3c59ff9d6bda
+langcode: en
+status: true
+dependencies: {  }
+name: 'People Category'
+vid: people_category
+description: 'This is for People Category - e.g. Author, Staff, Collaborator'
+weight: 0

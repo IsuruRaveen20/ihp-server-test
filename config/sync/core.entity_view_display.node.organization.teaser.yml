@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.organization.field_email
     - field.field.node.organization.field_logo
     - field.field.node.organization.field_notes
-    - field.field.node.organization.field_role
+    - field.field.node.organization.field_organization_role
     - field.field.node.organization.field_short_name
     - node.type.organization
   module:
@@ -30,6 +30,6 @@ hidden:
   field_email: true
   field_logo: true
   field_notes: true
-  field_role: true
+  field_organization_role: true
   field_short_name: true
   search_api_excerpt: true

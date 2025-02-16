@@ -1,0 +1,31 @@
+uuid: 66af3edd-00e0-48e0-9a59-e37f701ffed7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.clients.field_image
+    - taxonomy.vocabulary.clients
+  module:
+    - text
+id: taxonomy_term.clients.default
+targetEntityType: taxonomy_term
+bundle: clients
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true
