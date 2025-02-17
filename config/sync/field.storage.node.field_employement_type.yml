@@ -1,0 +1,33 @@
+uuid: 11335340-73f3-444c-9a39-222432c4267d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_employement_type
+field_name: field_employement_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: 'Full Time'
+      label: 'Full Time'
+    -
+      value: Part-Time
+      label: Part-Time
+    -
+      value: Contract
+      label: Contract
+    -
+      value: Partnership
+      label: Partnership
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

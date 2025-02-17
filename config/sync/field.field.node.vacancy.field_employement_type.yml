@@ -1,0 +1,21 @@
+uuid: f54091af-f278-480f-bed7-e2abc496522e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_employement_type
+    - node.type.vacancy
+  module:
+    - options
+id: node.vacancy.field_employement_type
+field_name: field_employement_type
+entity_type: node
+bundle: vacancy
+label: 'Employment Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
