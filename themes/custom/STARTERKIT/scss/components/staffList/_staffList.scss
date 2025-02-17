@@ -428,3 +428,32 @@
         font-weight: 900;
     }
 }
+
+/* header */
+.our_staff_header {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  background: url(/sites/default/files/inline-images/our_staff.png);
+  margin-top: 0;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+}
+
+.our-staff-blocks{
+  margin-left: 2em;
+}
+
+.staff_custom_text_area {
+  justify-content: start;
+
+}
+
+.staff_custom_text_area h2 {
+  font-weight: $font-weight-bold;
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+  margin: 0;
+  text-transform: uppercase;
+  font-family:$font-family-base;
+}

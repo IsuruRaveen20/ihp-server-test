@@ -129,9 +129,11 @@ content:
 hidden:
   field__social_media_blogs: true
   field_bio: true
+  field_category: true
   field_email: true
   field_media_links: true
   field_orcid: true
   field_organization: true
+  field_social_media_blogs: true
   field_title: true
   search_api_excerpt: true

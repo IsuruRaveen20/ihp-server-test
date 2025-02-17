@@ -138,4 +138,6 @@ content:
     weight: 0
     region: content
 hidden:
+  field_category: true
+  field_social_media_blogs: true
   search_api_excerpt: true

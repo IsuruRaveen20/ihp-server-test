@@ -172,3 +172,5 @@ content:
     third_party_settings: {  }
 hidden:
   field__social_media_blogs: true
+  field_category: true
+  field_social_media_blogs: true

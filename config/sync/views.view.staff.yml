@@ -385,7 +385,7 @@ display:
           entity_field: type
           plugin_id: bundle
           value:
-            staff: staff
+            people: people
           expose:
             operator_limit_selection: false
             operator_list: {  }
@@ -1197,7 +1197,7 @@ display:
           entity_field: type
           plugin_id: bundle
           value:
-            staff: staff
+            people: people
           expose:
             operator_limit_selection: false
             operator_list: {  }
@@ -1311,7 +1311,7 @@ display:
           entity_field: type
           plugin_id: bundle
           value:
-            staff: staff
+            people: people
           expose:
             operator_limit_selection: false
             operator_list: {  }
@@ -1712,7 +1712,7 @@ display:
           entity_field: type
           plugin_id: bundle
           value:
-            staff: staff
+            people: people
           expose:
             operator_limit_selection: false
             operator_list: {  }
@@ -2156,7 +2156,7 @@ display:
           entity_field: type
           plugin_id: bundle
           value:
-            staff: staff
+            people: people
           expose:
             operator_limit_selection: false
             operator_list: {  }
