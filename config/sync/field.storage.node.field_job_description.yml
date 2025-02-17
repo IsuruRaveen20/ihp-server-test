@@ -1,0 +1,19 @@
+uuid: 84d41386-fa04-4d2a-a58a-5aa9a3a1ce30
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_job_description
+field_name: field_job_description
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

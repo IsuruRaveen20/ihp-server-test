@@ -1,0 +1,47 @@
+uuid: a91dfd4a-5525-427f-be5a-5e7d437e46a7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.vacancy.field_department
+    - field.field.node.vacancy.field_employement_type
+    - field.field.node.vacancy.field_job_description
+    - node.type.vacancy
+  module:
+    - options
+    - text
+    - user
+id: node.vacancy.default
+targetEntityType: node
+bundle: vacancy
+mode: default
+content:
+  field_department:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_employement_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_job_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true
