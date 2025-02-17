@@ -1,0 +1,20 @@
+uuid: 97147575-8cc9-4170-81ea-d5cc1985b359
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - webform
+id: node.field_application_form
+field_name: field_application_form
+entity_type: node
+type: webform
+settings:
+  target_type: webform
+module: webform
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

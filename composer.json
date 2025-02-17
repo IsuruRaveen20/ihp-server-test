@@ -79,6 +79,7 @@
         "drupal/twig_tweak": "^3.3",
         "drupal/uikit": "3.15",
         "drupal/views_year_filter": "^2.1",
+        "drupal/webform": "^6.1",
         "drush/drush": "^11.6"
     },
     "conflict": {
