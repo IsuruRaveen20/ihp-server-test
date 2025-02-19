@@ -1,0 +1,52 @@
+uuid: b8c8a218-d018-4f33-a286-715bc9a790cd
+langcode: en
+status: true
+dependencies:
+  module:
+    - webform_workflows_element
+id: app
+label: 'Applicant Shortlisting'
+type: webform_workflows_element
+type_settings:
+  initial_state: new_submission
+  states:
+    approved_by_secretary:
+      label: 'Approved by Secretary'
+      weight: 0
+    new_submission:
+      label: 'New Submission'
+      weight: -3
+    rejected_by_assistant:
+      label: 'Rejected by Assistant'
+      weight: -1
+    rejected_by_secretary:
+      label: 'Rejected by Secretary'
+      weight: 1
+    reviewed_by_assistant:
+      label: 'Reviewed by Assistant'
+      weight: -2
+  transitions:
+    rejected_assistant_actions:
+      label: 'Rejected - Assistant Actions'
+      from:
+        - reviewed_by_assistant
+      to: rejected_by_assistant
+      weight: -1
+    rejected_secretary_actions:
+      label: 'Rejected - Secretary Actions'
+      from:
+        - reviewed_by_assistant
+      to: rejected_by_secretary
+      weight: 1
+    reviewing:
+      label: 'Assistant Actions - Reviewing'
+      from:
+        - new_submission
+      to: reviewed_by_assistant
+      weight: -2
+    secretary_actions_approving:
+      label: 'Secretary Actions - Approving'
+      from:
+        - reviewed_by_assistant
+      to: approved_by_secretary
+      weight: 0
