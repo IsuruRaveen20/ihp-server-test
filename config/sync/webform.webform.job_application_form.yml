@@ -27,6 +27,12 @@ elements: |-
     '#title': Resume
     '#file_placeholder': '<p>Attach your resume here</p>'
     '#file_extensions': 'pdf doc docx '
+  workflow:
+    '#type': webform_workflows_element
+    '#title': Status
+    '#workflow': app
+    '#log_public_setting': Optional
+    '#log_admin_setting': Optional
 css: ''
 javascript: ''
 settings:
