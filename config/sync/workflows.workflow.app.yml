@@ -12,41 +12,50 @@ type_settings:
   states:
     approved_by_secretary:
       label: 'Approved by Secretary'
-      weight: 0
+      weight: 3
     new_submission:
       label: 'New Submission'
       weight: -3
     rejected_by_assistant:
       label: 'Rejected by Assistant'
-      weight: -1
+      weight: 1
     rejected_by_secretary:
       label: 'Rejected by Secretary'
-      weight: 1
-    reviewed_by_assistant:
-      label: 'Reviewed by Assistant'
-      weight: -2
+      weight: 4
+    shortlisted:
+      label: 'Shortlisted (Sent to Secretary)'
+      weight: 2
+    under_review:
+      label: 'Under Review (Assistant)'
+      weight: 0
   transitions:
-    rejected_assistant_actions:
-      label: 'Rejected - Assistant Actions'
+    assistant_reject:
+      label: 'Assistant - Reject'
       from:
-        - reviewed_by_assistant
+        - under_review
       to: rejected_by_assistant
-      weight: -1
-    rejected_secretary_actions:
-      label: 'Rejected - Secretary Actions'
-      from:
-        - reviewed_by_assistant
-      to: rejected_by_secretary
       weight: 1
-    reviewing:
-      label: 'Assistant Actions - Reviewing'
+    assistant_send_to_secretary:
+      label: 'Assistant - Send to Secretary'
+      from:
+        - under_review
+      to: shortlisted
+      weight: 2
+    assistant_start_review:
+      label: 'Assistant - Start Review'
       from:
         - new_submission
-      to: reviewed_by_assistant
-      weight: -2
-    secretary_actions_approving:
-      label: 'Secretary Actions - Approving'
-      from:
-        - reviewed_by_assistant
-      to: approved_by_secretary
+      to: under_review
       weight: 0
+    secretary_approve:
+      label: 'Secretary - Approve'
+      from:
+        - shortlisted
+      to: approved_by_secretary
+      weight: 3
+    secretary_reject:
+      label: 'Secretary - Reject'
+      from:
+        - shortlisted
+      to: rejected_by_secretary
+      weight: 4
