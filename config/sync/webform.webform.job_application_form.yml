@@ -19,6 +19,9 @@ elements: |-
   last_name:
     '#type': textfield
     '#title': 'Last Name'
+  email:
+    '#type': email
+    '#title': Email
   message:
     '#type': textarea
     '#title': Message
@@ -30,6 +33,16 @@ elements: |-
   workflow:
     '#type': webform_workflows_element
     '#title': Status
+    '#access_transition_assistant_start_review_roles':
+      - assistant
+    '#access_transition_assistant_reject_roles':
+      - assistant
+    '#access_transition_assistant_send_to_secretary_roles':
+      - assistant
+    '#access_transition_secretary_approve_roles':
+      - secretary
+    '#access_transition_secretary_reject_roles':
+      - secretary
     '#workflow': app
     '#log_public_setting': Optional
     '#log_admin_setting': Optional
