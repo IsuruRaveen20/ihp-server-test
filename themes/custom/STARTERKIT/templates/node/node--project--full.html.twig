@@ -156,30 +156,36 @@
           <div class="project_details_sub">
             <h2>Publications</h2>
           </div>
+          {% if project_publications %}
+          {% for project_publication in project_publications %}
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
-            <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 100%">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
               <div
                 class="views-field views-field-title publication-search-view-title-wrap">
-
-                <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.
-                  Increased intensity of PCR testing reduced COVID-19
-                  transmission within countries during the first pandemic
-                  wave. Health Affairs. 2020;40.</p>
-                <p>Institute for Health Policy, December 2022, “Sri Lanka
-                  Consumer Confidence: November sees significant gains in
-                  consumer confidence, driven by future expectations”,
-                  SLOTS Report #2022-16.</p>
+                <p>{{ project_publication.title }}, {{ project_publication.short_description }}</p>
+{#                <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.#}
+{#                  Increased intensity of PCR testing reduced COVID-19#}
+{#                  transmission within countries during the first pandemic#}
+{#                  wave. Health Affairs. 2020;40.</p>#}
+{#                <p>Institute for Health Policy, December 2022, “Sri Lanka#}
+{#                  Consumer Confidence: November sees significant gains in#}
+{#                  consumer confidence, driven by future expectations”,#}
+{#                  SLOTS Report #2022-16.</p>#}
               </div>
             </div>
-
+            {% endfor %}
+            {% else %}
+              <p>No Presentations available.</p>
+            {% endif %}
           </div>
+
           <div class="project_details_sub">
             <h2>Presentations</h2>
           </div>
           <div
             class="our_projects publication-search-view-row views-row clearfix row-5">
-            <div class="publication-search-view-col  our_projects-padding-adjustment views-col col-1"
+            <div class="our_projects-padding-adjustment views-col col-1"
                  style="width: 100%">
               <div class="views-field views-field-title publication-search-view-title-wrap">
 
@@ -192,39 +198,6 @@
                   in Sri Lanka and the cost of raising coverage to
                   developed country levels”.</p>
               </div>
-            </div>
-          </div>
-        </div>
-        <div class="views-element-container uk-form-row uk-margin">
-          <div class="js-view-dom-id-5105f2f7ffb4ff078af8c667f8b1e7a70a516eaf96ecb8423b5919f50545f230">
-            <div class="views-view-grid horizontal cols-1 clearfix">
-              <nav class="pager" role="navigation" aria-labelledby="pagination-heading">
-                <h4 id="pagination-heading" class="visually-hidden">
-                  Pagination
-                </h4>
-                <ul class="pager__items js-pager__items uk-pagination uk-flex-center">
-                  <li class="pager__item is-active uk-active">
-                    <span>1</span>
-                  </li>
-                  <li class="pager__item">
-                    <a href="?page=1" title="Go to page 2">
-                      <span class="visually-hidden"> Page </span>2</a
-                    >
-                  </li>
-                  <li class="pager__item pager__item--next">
-                    <a href="?page=1" title="Go to next page" rel="next">
-                      Next
-                      <span class="uk-margin-small-left" uk-pagination-next></span>
-                    </a>
-                  </li>
-                  <li class="pager__item pager__item--last">
-                    <a href="?page=1" title="Go to last page">
-                      Last
-                      <span class="uk-margin-small-left" uk-pagination-next></span>
-                    </a>
-                  </li>
-                </ul>
-              </nav>
             </div>
           </div>
         </div>
