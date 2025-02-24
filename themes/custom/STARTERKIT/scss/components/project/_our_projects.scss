@@ -421,9 +421,9 @@
 }
 
 .our_projects_header h1 {
-  background: $secondary-color; /*$secondary-color*/
+  background: $headerbg_color; /*$secondary-color*/
   padding-top: 0.2em;
-  padding-right: 6em;
+  
   padding-bottom: 0.2em;
   margin-top: 20%;
   font-size: 3.75rem;
@@ -431,7 +431,7 @@
   font-family: GTAmerica;
   font-weight: 600;
   text-transform: none;
-  width: 49%;
+  width: 55%;
   padding-left: 2.4em;
   position: relative;
   left: 0em;

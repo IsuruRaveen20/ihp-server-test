@@ -46,7 +46,7 @@
 
 .grid-item img {
   max-width: 100%;
-  border-radius: 50%;
+  border: 1px solid #a09f9f;
 }
 
 .grid-item h4 {
