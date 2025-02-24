@@ -643,7 +643,7 @@ body {
 }
 /* Reset All Button Styling */
 .btn-reset-all {
-  background-color: $discover-light-red;
+  background-color: $secondary-color;
   color: $inverse-color;
   padding: 10px 20px;
   font-size: 16px;
@@ -655,7 +655,7 @@ body {
 /* Hover and Focus Effects */
 .btn-reset-all:hover,
 .btn-reset-all:focus {
-  background-color: $discover-light-red;
+  //background-color: $discover-light-red;
 }
 /* Disabled Button State */
 .btn-reset-all:disabled {
