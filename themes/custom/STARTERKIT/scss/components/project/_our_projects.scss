@@ -30,7 +30,7 @@
 .mySlides {
   display: none;
   border: 1px solid $primary-color; /*$primary-color*/
-  width: 1216px;
+  width: 100%;
 }
 
 /* Next & previous buttons */
@@ -208,6 +208,7 @@
 
   font-weight: 900;
   color: $secondary-color; /*$secondary-color:$blue-50;*/
+ 
 
 }
 
@@ -428,7 +429,7 @@
   margin-top: 20%;
   font-size: 3.75rem;
   color: #fff;
-  font-family: GTAmerica;
+ 
   font-weight: 600;
   text-transform: none;
   width: 55%;
