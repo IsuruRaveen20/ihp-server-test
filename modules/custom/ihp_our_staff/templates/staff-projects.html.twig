@@ -1,0 +1,40 @@
+{#Paths to check the current path#}
+{% set profile_path = path('<current>') %}
+{% set profile_segments = profile_path|split('/') %}
+{% set base_profile_url = profile_segments|slice(0, profile_segments|length - 1)|join('/') %}
+
+{#Display Profile Common Data#}
+  {{ profile_data }}
+{#End of Display Profile Common Data#}
+<div class="uk-margin">
+  <div class="tabs">
+    <a href="{{ base_profile_url }}" class="tab{% if current_path == profile_path %} active{% endif %}" data-tab="#profile">Profile</a>
+    <a href="{{ base_profile_url }}/publications" class="tab{% if current_path starts with profile_path ~ '/publications' %} active{% endif %}" data-tab="#publications">Publications</a>
+    <a href="{{ base_profile_url }}/projects" class="tab{% if profile_path ~ '/projects' %} active{% endif %}" data-tab="#projects">Projects</a>
+    <a href="{{ base_profile_url }}/media" class="tab{% if current_path starts with profile_path ~ '/media' %} active{% endif %}" data-tab="#media">Media</a>
+  </div>
+</div>
+{% if projects %}
+  <div class="latest-news-view-row views-row">
+    {% for project in projects %}
+      <div class="all_projects_section">
+        <img src="{{ project.media_url }}" alt="{{ project.label }}"/>
+        <div class="add_padding views-col col-1" style="width: 100%">
+          <div class="views-field views-field-field-date">
+            <p class="publication-viewdate">
+              <span class="field-content publication-search-view-date">
+                <time datetime="2021-04-01T12:00:00Z">{{ project.year }}</time>
+              </span>
+                <span class="field-content publication-search-view-ownership">{{ project.status }}</span>
+            </p>
+          </div>
+          <div class="views-field views-field-title publication-search-view-title-wrap">
+            <h2><a href="{{ project.url }}" hreflang="en">{{ project.title }}</a></h2>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <p>No projects available.</p>
+{% endif %}

@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.publications.field_abstract
     - field.field.node.publications.field_areas
     - field.field.node.publications.field_authors
+    - field.field.node.publications.field_authors_
     - field.field.node.publications.field_category
     - field.field.node.publications.field_country
     - field.field.node.publications.field_date
@@ -726,6 +727,22 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 46
             additional: {  }
+          19359958-8a2d-4497-b487-cfdde23fd2d8:
+            uuid: 19359958-8a2d-4497-b487-cfdde23fd2d8
+            region: content
+            configuration:
+              id: 'field_block:node:publications:field_authors_'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 47
+            additional: {  }
         third_party_settings: {  }
 id: node.publications.default
 targetEntityType: node
@@ -761,6 +778,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 103
+    region: content
+  field_authors_:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 149
     region: content
   field_category:
     type: entity_reference_label
