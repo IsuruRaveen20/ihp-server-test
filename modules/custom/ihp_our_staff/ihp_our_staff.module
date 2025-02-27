@@ -1,5 +1,8 @@
 <?php
 
+use Drupal\Core\Path\PathValidatorInterface;
+use Drupal\node\NodeInterface;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 /**
  * Implements hook_theme().
  */
@@ -10,10 +13,46 @@ function ihp_our_staff_theme() {
         'staff_blocks' => [],
       ],
     ],
+
     'our_staff_department_left_side_menu' => [
       'variables' => [
         'items' => [],
       ],
     ],
+
+    'staff_publications' => [
+      'variables' => [
+        'publications' => NULL,
+        'node' => NULL,
+        'profile_data' => NULL,
+      ],
+      'template' => 'staff-publications',
+    ],
+
+    'staff_projects' => [
+      'variables' => [
+        'projects' => NULL,
+        'node' => NULL,
+        'profile_data' => NULL,
+      ],
+      'template' => 'staff-projects',
+    ],
+
+    'staff_medias' => [
+      'variables' => [
+        'medias' => NULL,
+        'node' => NULL,
+        'profile_data' => NULL,
+      ],
+      'template' => 'staff-medias',
+    ],
+
+    'staff_header' => [
+      'variables' => [
+        'profile_data' => NULL,
+      ],
+      'template' => 'staff-header',
+    ],
   ];
 }
+

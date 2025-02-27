@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.publications.field_abstract
     - field.field.node.publications.field_areas
     - field.field.node.publications.field_authors
+    - field.field.node.publications.field_authors_
     - field.field.node.publications.field_category
     - field.field.node.publications.field_country
     - field.field.node.publications.field_date
@@ -867,6 +868,7 @@ content:
     region: content
 hidden:
   field_areas: true
+  field_authors_: true
   field_country: true
   field_date: true
   field_keywords: true

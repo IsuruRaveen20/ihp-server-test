@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.people.field_bio
+    - field.field.node.people.field_category
     - field.field.node.people.field_department
     - field.field.node.people.field_email
     - field.field.node.people.field_media
@@ -12,12 +13,11 @@ dependencies:
     - field.field.node.people.field_organization
     - field.field.node.people.field_phone
     - field.field.node.people.field_position
-    - field.field.node.people.field_publications
     - field.field.node.people.field_qualifications
+    - field.field.node.people.field_social_media_blogs
     - field.field.node.people.field_title
     - node.type.people
   module:
-    - link
     - options
     - text
     - user
@@ -108,14 +108,6 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 4
-    region: content
-  field_publications:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 11
     region: content
   field_qualifications:
     type: string
