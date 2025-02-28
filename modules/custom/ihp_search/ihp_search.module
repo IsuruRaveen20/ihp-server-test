@@ -1,8 +1,40 @@
 <?php
-
+use Drupal\taxonomy\Entity\Term;
+use Drupal\Core\Form\FormStateInterface;
 /**
  * Implements hook_preprocess_page().
  */
 function ihp_search_preprocess_page(&$variables) {
   $variables['#attached']['library'][] = 'ihp_search/ihp_search_reset_all_facets';
+}
+
+
+/**
+ * Implements hook_form_alter() to modify the publication search form.
+ */
+function ihp_search_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+  if ($form_id == 'views_exposed_form_publications_individual_page_search_sidebar_page_1') {
+    $form['#submit'][] = 'ihp_search_publication_search_form_submit';
+  }
+}
+
+/**
+ * Custom submit handler to replace taxonomy term IDs with term names.
+ */
+function ihp_search_publication_search_form_submit($form, FormStateInterface $form_state) {
+  $values = $form_state->getValues();
+
+  // Replace the taxonomy term ID with term name
+  $taxonomy_fields = ['field_areas', 'field_topics', 'field_authors']; // Replace with actual field machine names
+
+  foreach ($taxonomy_fields as $field) {
+    if (!empty($values[$field])) {
+      $term_id = $values[$field];
+      $term = Term::load($term_id);
+      if ($term) {
+        $term_name = $term->getName();
+        $form_state->setValue($field, $term_name); // Replace ID with term name
+      }
+    }
+  }
 }
