@@ -241,8 +241,8 @@
     padding-left: 0;
     
     img {
-        width: 265px;
-        height: 265px;
+        width: 212px;
+        height: 212px;
         order: 0;
         border: 1px solid $primary-color;
     }
@@ -259,12 +259,16 @@
         }
         
         h1 {
-            color: $secondary-color;
-            display: inline;
+          font-size: 1.8rem !important;
+          font-weight: 900;
+          display: inline;
         }
         
-        h3, h4 {
+        h3 {
             margin: 0;
+            font-weight: 900;
+            font-family: $font-family-base !important ; /*$font-family-base*/
+            font-size: 1.4rem;
         }
         
         h3 {
@@ -272,6 +276,8 @@
         }
         
         h4 {
+            font-size: 1.2rem;
+            font-family: $font-family-base !important ; /*$font-family-base*/
             font-size: 1.2rem;
         }
         
@@ -457,4 +463,18 @@
   margin: 0;
   text-transform: uppercase;
   font-family:$font-family-base;
+}
+
+.staff-media{
+  align-items: center;
+  display: flex;
+  justify-content: center;
+
+  img{
+    max-width: 80%;
+    border: 1px solid $presentation-bg-color; /* $presentation-bg-color */
+  }
+}
+.views-field-title{
+  margin-top: 10px;
 }
