@@ -7,23 +7,23 @@
 */
 
 h1 {
-  font-family: $main-titles;
+  font-family: $main-titles !important;
   font-size: 2.3125rem !important;
 
 }
 
 h2 {
-  font-family: $main-titles ;
+  font-family: $main-titles !important;
   font-size: 1.6875rem !important;
   font-weight: 600;
 }
 
 h3 {
-  font-family: $font-family-sub-base ;
+  font-family: $main-titles !important;
 }
 
 h4 {
-  font-family: $main-titles ;
+  font-family: $main-titles !important;
   font-size: 1rem;
 }
 
