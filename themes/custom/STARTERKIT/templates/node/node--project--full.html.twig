@@ -156,30 +156,36 @@
           <div class="project_details_sub">
             <h2>Publications</h2>
           </div>
+          {% if project_publications %}
+          {% for project_publication in project_publications %}
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
-            <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 100%">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
               <div
                 class="views-field views-field-title publication-search-view-title-wrap">
-
-                <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.
-                  Increased intensity of PCR testing reduced COVID-19
-                  transmission within countries during the first pandemic
-                  wave. Health Affairs. 2020;40.</p>
-                <p>Institute for Health Policy, December 2022, “Sri Lanka
-                  Consumer Confidence: November sees significant gains in
-                  consumer confidence, driven by future expectations”,
-                  SLOTS Report #2022-16.</p>
+                <p>{{ project_publication.title }}, {{ project_publication.short_description }}</p>
+{#                <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.#}
+{#                  Increased intensity of PCR testing reduced COVID-19#}
+{#                  transmission within countries during the first pandemic#}
+{#                  wave. Health Affairs. 2020;40.</p>#}
+{#                <p>Institute for Health Policy, December 2022, “Sri Lanka#}
+{#                  Consumer Confidence: November sees significant gains in#}
+{#                  consumer confidence, driven by future expectations”,#}
+{#                  SLOTS Report #2022-16.</p>#}
               </div>
             </div>
-
+            {% endfor %}
+            {% else %}
+              <p>No Presentations available.</p>
+            {% endif %}
           </div>
+
           <div class="project_details_sub">
             <h2>Presentations</h2>
           </div>
           <div
             class="our_projects publication-search-view-row views-row clearfix row-5">
-            <div class="publication-search-view-col  our_projects-padding-adjustment views-col col-1"
+            <div class="our_projects-padding-adjustment views-col col-1"
                  style="width: 100%">
               <div class="views-field views-field-title publication-search-view-title-wrap">
 
