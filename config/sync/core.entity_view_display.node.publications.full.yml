@@ -459,25 +459,6 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 13
             additional: {  }
-          0028a6d0-9630-4b5f-a67e-4a5871515308:
-            uuid: 0028a6d0-9630-4b5f-a67e-4a5871515308
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_isbn_no_e_version'
-              label: 'ISBN No e-version'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: string
-                label: inline
-                settings:
-                  link_to_entity: false
-                third_party_settings: {  }
-            weight: 14
-            additional: {  }
           c6c40db8-1516-4137-9d40-9a2034cc9a2b:
             uuid: c6c40db8-1516-4137-9d40-9a2034cc9a2b
             region: second
@@ -548,6 +529,45 @@ third_party_settings:
                   link: true
                 third_party_settings: {  }
             weight: 10
+            additional: {  }
+          0028a6d0-9630-4b5f-a67e-4a5871515308:
+            uuid: 0028a6d0-9630-4b5f-a67e-4a5871515308
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_isbn_no_e_version'
+              label: 'ISBN No e-version'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: inline
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 15
+            additional: {  }
+          4c76b996-2852-4baa-8e55-2d00f305b349:
+            uuid: 4c76b996-2852-4baa-8e55-2d00f305b349
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_date'
+              label: 'Year of publication'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_default
+                label: inline
+                settings:
+                  timezone_override: ''
+                  format_type: html_year
+                third_party_settings: {  }
+            weight: 17
             additional: {  }
         third_party_settings: {  }
       -
