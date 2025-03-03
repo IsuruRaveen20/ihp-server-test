@@ -4,7 +4,6 @@ use Drupal\Core\Url;
 use Drupal\file\Entity\File;
 use Drupal\Core\Datetime\DrupalDateTime;
 use Drupal\Core\Render\Markup;
-
 /**
  * Helper function to process referenced entities for a field.
  *

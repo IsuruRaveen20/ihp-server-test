@@ -7,34 +7,34 @@
 */
 
 h1 {
-  font-family: $main-titles;
-  font-size: 2.3125rem;
+  font-family: $main-titles !important;
+  font-size: 2.3125rem !important;
 
 }
 
 h2 {
-  font-family: $main-titles ;
-  font-size: 1.6875rem;
+  font-family: $main-titles !important;
+  font-size: 1.6875rem !important;
   font-weight: 600;
 }
 
 h3 {
-  font-family: $main-titles ;
+  font-family: $main-titles !important;
 }
 
 h4 {
-  font-family: $main-titles ;
+  font-family: $main-titles !important;
   font-size: 1rem;
 }
 
 h5 {
   font-family: $main-titles;
-  font-size: 0.875rem;
+  font-size: 0.875rem !important;
 }
 
 h6 {
   font-family: $main-titles;
-  font-size: 0.625rem;
+  font-size: 0.625rem !important;
 }
 
 p {

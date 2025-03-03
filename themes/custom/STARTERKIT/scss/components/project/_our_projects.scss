@@ -148,7 +148,10 @@
   padding-bottom: 3em;
   width: 100%; //Newly added to maintain the hr width to 100%
 }
-
+.all_projects{
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+  font-size: 1.5rem !important;
+}
 .all_projects_section {
   display: flex;
   gap: 1.5em;
@@ -244,17 +247,19 @@
   color: $primary-color; /*$primary-color*/
 }
 
-.aside_slider_area {
-  border-bottom: 1px solid $block-fied-research-text; /*$primary-color*/
+.aside_slider_area_feature{
+  border-bottom: 1px solid $highlights-bg-color; /*$primary-color*/
   margin-top: 1em;
-  height: 420px;
+  height: 433px;
+
 }
 
 .aside_slider_area h2 {
-
   color: $secondary-color; /*$secondary-color:$blue-50;*/
 }
-
+.remove_aside_border {
+  border-bottom: none;
+}
 
 /* new slide css */
 .slider {
@@ -420,24 +425,38 @@
   background-position: center;
 }
 
+//.our_projects_header h1 {
+//  background: $headerbg_color; /*$secondary-color*/
+//  padding-top: 0.2em;
+//
+//  padding-bottom: 0.2em;
+//  margin-top: 20%;
+//  font-size: 3.75rem;
+//  color: #fff;
+//  font-family: $main-titles;
+//  font-weight: 600;
+//  text-transform: none;
+//  width: 60%;
+//  padding-left: 2.4em;
+//  position: relative;
+//  left: 0em;
+//}
+
 .our_projects_header h1 {
-  background: $secondary-color; /*$secondary-color*/
+  background: $headerbg_color; /*$secondary-color*/
   padding-top: 0.2em;
-  padding-right: 6em;
   padding-bottom: 0.2em;
   margin-top: 20%;
-  font-size: 3.75rem;
+  font-size: 3.75rem !important;
+  padding-right: 1em;
   color: #fff;
-  font-family: GTAmerica;
   font-weight: 600;
   text-transform: none;
-  width: 60%;
+  width: 45%;
   padding-left: 2.4em;
   position: relative;
   left: 0em;
 }
-
-
 .project-content-wrapper {
   display: flex;
   gap: 20px; /* Space between the image and the text */
@@ -478,8 +497,16 @@
   }
 }
 
-.project-search-view-date {
+.project-search-date {
   float: left;
   text-transform: uppercase;
   font-size: 0.8331rem !important;
+}
+@media(max-width:1280px){
+
+  .our_projects_header h1{
+
+    width: 100%;
+  }
+
 }
