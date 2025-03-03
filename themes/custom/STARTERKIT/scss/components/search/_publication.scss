@@ -519,7 +519,7 @@ body {
 /* CSS Search Publication Page */
 
 .publication-search-view-col {
-    // border-bottom: 1px solid $primary-color !important;
+    border-bottom: 1px solid $primary-color !important;
     padding: 1% 0px;
   }
 
@@ -669,4 +669,17 @@ body {
 }
 .layout--twocol-section.layout--twocol-section--33-67>.layout__region--second, .layout--twocol-section.layout--twocol-section--67-33>.layout__region--first{
     flex-basis: 65%;
+}
+
+/**
+  Individual publication sidebar search form reset button alignment fix
+ */
+#edit-actions #edit-reset-publications-individual-page-search-sidebar {
+  margin-left: 0;
+}
+
+@media (max-width: 1281px) {
+  #edit-actions #edit-reset-publications-individual-page-search-sidebar {
+    margin-left: 0; margin-top: 4px;
+  }
 }
