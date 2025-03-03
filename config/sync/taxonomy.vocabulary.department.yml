@@ -1,14 +1,7 @@
 uuid: ac141153-52a4-4dac-be35-f3addd7031f9
 langcode: en
 status: true
-dependencies:
-  module:
-    - menu_ui
-third_party_settings:
-  menu_ui:
-    available_menus:
-      - staff-menu
-    parent: 'staff-menu:'
+dependencies: {  }
 name: Department
 vid: department
 description: 'Staff department or category'

@@ -1,4 +1,4 @@
-uuid: 09882bdd-70b3-4ed6-be9b-39049701c9b1
+uuid: f4dcfa06-78fe-49ac-a807-76ff74a4f67e
 langcode: en
 status: true
 dependencies:
@@ -12,7 +12,7 @@ bundle: organization
 label: Email
 description: ''
 required: false
-translatable: false
+translatable: true
 default_value: {  }
 default_value_callback: ''
 settings: {  }

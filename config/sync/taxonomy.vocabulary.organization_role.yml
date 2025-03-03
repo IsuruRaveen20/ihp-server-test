@@ -1,0 +1,8 @@
+uuid: 02a6f52d-ca58-407b-ba2f-c76209be3b2f
+langcode: en
+status: true
+dependencies: {  }
+name: 'Organization Role'
+vid: organization_role
+description: 'Role for Organization - eg : ''Funding Agency, Client'''
+weight: 0

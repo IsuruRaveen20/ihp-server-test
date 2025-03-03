@@ -1,6 +1,6 @@
 uuid: 46e3c7af-d59a-49b3-b105-2e836a3fd3da
 langcode: en
-status: false
+status: true
 dependencies:
   config:
     - field.storage.node.field_date
@@ -133,7 +133,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
+          element_type: h2
           element_class: research-update-view-title
           element_label_type: ''
           element_label_class: ''

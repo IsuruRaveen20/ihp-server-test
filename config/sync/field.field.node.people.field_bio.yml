@@ -1,0 +1,28 @@
+uuid: a0abc3f3-eeca-442b-a8b6-f63b85a8fbd0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_bio
+    - node.type.people
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.people.field_bio
+field_name: field_bio
+entity_type: node
+bundle: people
+label: Bio
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+field_type: text_with_summary
