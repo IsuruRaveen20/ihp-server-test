@@ -3,6 +3,7 @@ use Drupal\Core\Path\PathAliasManagerInterface;
 use Drupal\Core\Url;
 use Drupal\file\Entity\File;
 use Drupal\Core\Datetime\DrupalDateTime;
+use Drupal\Core\Render\Markup;
 
 /**
  * Helper function to process referenced entities for a field.
@@ -228,6 +229,52 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
 
   //People
   $variables['ihp_team'] = $variables['content']['field_ihp_team'];
+
+  $variables['field_publications'] = [];
+
+  //Get Publications
+  if ($node->hasField('field_publications') && !$node->get('field_publications')->isEmpty()) {
+
+    $variables['project_publications'] = []; // Initialize array
+
+    // Loop through each referenced publication
+    foreach ($node->get('field_publications')->referencedEntities() as $publication) {
+
+      // Extract the publication title
+      $title = $publication->getTitle();
+
+      // Extract description and remove HTML tags
+      $short_description = $publication->hasField('field_short_description') && !$publication->get('field_short_description')->isEmpty()
+        ? strip_tags($publication->get('field_short_description')->value) // Remove HTML tags
+        : 'N/A';
+
+      // Store the extracted values
+      $variables['project_publications'][] = [
+        'title' => $title,
+        'short_description' => $short_description,
+      ];
+    }
+  }
+
+  //Get Presentations
+  if ($node->hasField('field_presentations') && !$node->get('field_presentations')->isEmpty()) {
+    $variables['project_presentations'] = [];
+    foreach ($node->get('field_presentations')->referencedEntities() as $presentation) {
+
+      //Extract the presentation title
+      $title = $presentation->getTitle();
+
+      //Extract description and remove HTML tags
+      $short_description = $presentation->hasField('field_short_description') && !$presentation->get('field_short_description')->isEmpty()
+        ? strip_tags($presentation->get('field_short_description')->value) // Remove HTML tags
+        : 'N/A';
+
+      $variables['project_presentations'][] = [
+        'title' => $title,
+        'short_description' => $short_description,
+      ];
+    }
+  }
 
 }
 

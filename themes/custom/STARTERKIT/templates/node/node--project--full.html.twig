@@ -133,7 +133,7 @@
             <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 100%">
               <div class="views-field views-field-field-date">
                 <p class="publication-viewdate">
-                  <span class="field-content publication-search-view-date">
+                  <span class="field-content project-search-view-date">
                     <time datetime="2021-04-01T12:00:00Z">{{ project_document.date }}</time>
                   </span>
                 </p>
@@ -156,43 +156,55 @@
           <div class="project_details_sub">
             <h2>Publications</h2>
           </div>
+          {% if project_publications %}
+          {% for project_publication in project_publications %}
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
-            <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 100%">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
               <div
                 class="views-field views-field-title publication-search-view-title-wrap">
-
-                <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.
-                  Increased intensity of PCR testing reduced COVID-19
-                  transmission within countries during the first pandemic
-                  wave. Health Affairs. 2020;40.</p>
-                <p>Institute for Health Policy, December 2022, “Sri Lanka
-                  Consumer Confidence: November sees significant gains in
-                  consumer confidence, driven by future expectations”,
-                  SLOTS Report #2022-16.</p>
+                <p>{{ project_publication.title }}, {{ project_publication.short_description }}</p>
+                {# <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.#}
+                {# Increased intensity of PCR testing reduced COVID-19#}
+                {# transmission within countries during the first pandemic#}
+                {# wave. Health Affairs. 2020;40.</p>#}
+                {# <p>Institute for Health Policy, December 2022, “Sri Lanka#}
+                {# Consumer Confidence: November sees significant gains in#}
+                {# consumer confidence, driven by future expectations”,#}
+                {# LOTS Report #2022-16.</p>#}
               </div>
             </div>
-
+            {% endfor %}
+            {% else %}
+              <p>No Publications available.</p>
+            {% endif %}
           </div>
+
           <div class="project_details_sub">
             <h2>Presentations</h2>
           </div>
+          {% if project_presentations %}
+          {% for project_presentation in project_presentations %}
           <div
             class="our_projects publication-search-view-row views-row clearfix row-5">
-            <div class="publication-search-view-col  our_projects-padding-adjustment views-col col-1"
+            <div class="our_projects-padding-adjustment views-col col-1"
                  style="width: 100%">
               <div class="views-field views-field-title publication-search-view-title-wrap">
-
-                <p>Presentation at 27th Asian Parliamentarians's Meeting
-                  on Population and Development, 18 Nov 2011, “The
-                  Demographic Transition: Opportunities and Challenges -
-                  The Case of Sri Lanka”.</p>
-                <p>Presentation at iHEA Eighth World Congress, Jul 2011,
-                  “Assessment of disparities in utilization of medicines
-                  in Sri Lanka and the cost of raising coverage to
-                  developed country levels”.</p>
+                <p>{{ project_presentation.title }}, {{ project_presentation.short_description }}</p>
+                {# <p>Presentation at 27th Asian Parliamentarians's Meeting#}
+                {# on Population and Development, 18 Nov 2011, “The#}
+                {# Demographic Transition: Opportunities and Challenges -#}
+                {# The Case of Sri Lanka”.</p>#}
+                {# <p>Presentation at iHEA Eighth World Congress, Jul 2011,#}
+                {# “Assessment of disparities in utilization of medicines#}
+                {# in Sri Lanka and the cost of raising coverage to#}
+                {# developed country levels”.</p>#}
               </div>
             </div>
+            {% endfor %}
+            {% else %}
+              <p>No Presentations available.</p>
+            {% endif %}
           </div>
         </div>
       </div>
