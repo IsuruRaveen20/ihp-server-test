@@ -27,6 +27,7 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
 function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, array $variables) {
   // Add a global breadcrumb template suggestion for every page.
   $suggestions[] = 'breadcrumb__global';
+  $suggestions[] = 'breadcrumb__publications';
 }
 
 /**
