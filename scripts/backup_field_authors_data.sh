@@ -7,7 +7,7 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 OUTPUT_FILE="$SCRIPT_DIR/field_data_backup.json"
 
 # Run the Drush command to extract field data and save it to a JSON file
-drush php-eval "
+vdrush php-eval "
 \$nodes = \Drupal::entityTypeManager()->getStorage('node')->loadByProperties(['type' => 'publications']);
 \$data = [];
 foreach (\$nodes as \$node) {

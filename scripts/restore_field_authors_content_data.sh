@@ -13,7 +13,7 @@ if [ ! -f "$INPUT_FILE" ]; then
 fi
 
 # Run the Drush command to restore field data from the JSON file
-drush php-eval "
+vdrush php-eval "
 \$data = json_decode(file_get_contents('$INPUT_FILE'), TRUE);
 if (\$data === NULL) {
     throw new \Exception('Error: Failed to parse JSON from $INPUT_FILE');
