@@ -39,30 +39,33 @@
  */
 #}
 <div class="aside_slider_area_feature">
-  <div class="slider organization">
-    <h2>Clients</h2>
-    <div class="slides">
-      {% if clients is not empty %}
-        {% for client in clients %}
-          {% if client.logo %}
-          <div class="slide active">
-            <img src="{{ client.logo }}" alt="{{ client.title }}">
-            <h3>{{ client.title }} ({{ client.shortname }})</h3>
-          </div>
-          {% else %}
-            <div class="slide">
-              <div class="text-content">
-                <h3>{{ client.title }} ({{ client.shortname }})</h3>
-              </div>
+    <div class="slider organization">
+        <h2>Clients</h2>
+        <div class="slides-container">
+            <button class="prev-slide" aria-label="Previous"></button> <!-- Left Arrow -->
+            <div class="slides">
+                {% if clients is not empty %}
+                    {% for client in clients %}
+                        {% if client.logo %}
+                            <div class="slide active">
+                                <img src="{{ client.logo }}" alt="{{ client.title }}">
+                                <h3>{{ client.title }} ({{ client.shortname }})</h3>
+                            </div>
+                        {% else %}
+                            <div class="slide">
+                                <div class="text-content">
+                                    <h3 class="organization-text">{{ client.title }} ({{ client.shortname }})</h3>
+                                </div>
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+                {% else %}
+                    <p>No clients found.</p>
+                {% endif %}
             </div>
-          {% endif %}
-        {% endfor %}
-      {% else %}
-        <p>No clients found.</p>
-      {% endif %}
+            <button class="next-slide" aria-label="Next"></button> <!-- Right Arrow -->
+        </div>
     </div>
-  </div>
 </div>
-
 {% do attach_library('STARTERKIT/organization-slider') %}
 
