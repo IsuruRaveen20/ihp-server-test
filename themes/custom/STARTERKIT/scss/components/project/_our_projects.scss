@@ -71,10 +71,10 @@
   color: #f2f2f2;
 }
 
-/* Caption text */
-.text {
-  margin-top: 0px;
-}
+///* Caption text */
+//.text {
+//  margin-top: 0px;
+//}
 
 /* Number text (1/3 etc) */
 .numbertext {
@@ -276,11 +276,11 @@
   display: flex;
   transition: transform 0.5s ease-in-out;
 }
-
-.slider.organization .slide.active{
-  display:flex !important;
-  flex-direction:column;
-}
+//
+//.slider.organization .slide.active{
+//  display:flex !important;
+//  flex-direction:column;
+//}
 //.slide {
 //  min-width: 100%;
 //  height: 300px;
@@ -497,4 +497,74 @@
     width: 100%;
   }
 
+}
+
+/**
+  Organization Slider
+ */
+
+/* Ensure the slider container is properly styled */
+.slides-container {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+
+  /* Style each slide */
+  .slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+
+    .slide {
+      flex: 0 0 100%;
+      text-align: center;
+
+      img {
+        max-width: 75%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+      }
+    }
+  }
+  /* Left Arrow */
+  .prev-slide {
+    left: -1px; /* Adjust position */
+    background-image: url('/sites/default/files/inline-images/rs_left.png') !important;
+  }
+
+  /* Right Arrow */
+  .next-slide {
+    right: -1px; /* Adjust position */
+    background-image: url('/sites/default/files/inline-images/rs_right.png') !important;
+  }
+  /* Navigation Buttons */
+  .prev-slide, .next-slide {
+    position: absolute;
+    top: 30%;
+    transform: translateY(-50%);
+    width: 40px; /* Adjust width */
+    height: 40px; /* Adjust height */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent; /* Ensure no background color */
+    border: none;
+    cursor: pointer;
+    z-index: 100;
+    padding: 0;
+    display: block; /* Ensure it's displayed */
+  }
+
+
+
+  /* Remove default focus outline */
+  .prev-slide:focus,
+  .next-slide:focus {
+    outline: none;
+  }
+}
+
+.organization-text{
+  font-size: 1.7rem;
 }

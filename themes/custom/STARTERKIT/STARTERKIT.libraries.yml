@@ -12,13 +12,8 @@ global-style:
 
 organization-slider:
   version: 1.x
-  css:
-    theme:
-      https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css: {} # External Slick styles.
-      https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css: {}
   js:
     js/organization-slider.js: {} # Local slider JS.
-    https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js: {} # External Slick JS.
   dependencies:
     - core/jquery
 
