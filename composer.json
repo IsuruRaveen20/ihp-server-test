@@ -155,6 +155,9 @@
         "patches": {
             "drupal/image_slider": {
                 "Slider and the text displayign fix": "./patches/image_slider-Slider-and-text-displaying-issue-fix.patch"
+            },
+            "drupal/file_field_replace": {
+                "Fix getThirdPartySettings() issue": "https://www.drupal.org/files/issues/2024-01-25/3416992-2.patch"
             }
         }
 

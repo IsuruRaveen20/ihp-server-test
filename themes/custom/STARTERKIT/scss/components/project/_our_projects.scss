@@ -187,13 +187,14 @@
 
   margin: 0;
   border-top: 1px solid $primary-color; /*$primary-color*/
-  border-bottom: 1px solid $primary-color; /*$primary-color*/
+  //border-bottom: 1px solid $primary-color; /*$primary-color*/
 }
 
 .project_details_sub {
   margin-top: 5em;
   margin-bottom: 1em;
   border-bottom: 1px solid $primary-color; /*$primary-color*/
+  width:98%;
 }
 
 .project_details_sub h2 {
@@ -250,7 +251,7 @@
 .aside_slider_area_feature{
   border-bottom: 1px solid $highlights-bg-color; /*$primary-color*/
   margin-top: 1em;
-  height: 483px;
+  //height: 483px;
 
 }
 
@@ -276,6 +277,10 @@
   transition: transform 0.5s ease-in-out;
 }
 
+.slider.organization .slide.active{
+  display:flex !important;
+  flex-direction:column;
+}
 //.slide {
 //  min-width: 100%;
 //  height: 300px;

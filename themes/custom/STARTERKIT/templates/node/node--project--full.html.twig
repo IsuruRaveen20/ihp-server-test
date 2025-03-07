@@ -130,7 +130,7 @@
           <div class="our_projects publication-search-view-row views-row clearfix row-1">
             {% if project_documents %}
             {% for project_document in project_documents %}
-            <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 100%">
+            <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 98%">
               <div class="views-field views-field-field-date">
                 <p class="publication-viewdate">
                   <span class="field-content project-search-date">
@@ -142,7 +142,7 @@
               <div
                 class="views-field views-field-title publication-search-view-title-wrap">
                 <h2>
-                  <a href="#" hreflang="en">{{ project_document.document_type }}</a>
+                  {{ project_document.document_type }}
                 </h2>
                 <p>{{ project_document.description }}</p>
               </div>
