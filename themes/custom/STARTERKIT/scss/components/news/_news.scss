@@ -29,7 +29,7 @@
   font-weight: 600;
   text-transform: none;
   width: 54%;
-  padding-left: 2.4em;
+  padding-left: 1.8em;
   position: relative;
   left: 0em;
 }
@@ -151,7 +151,7 @@
 
     }
     .h2-color{
-    color: $card-4-text-color;
+    color: $secondary-color;
         }
 
     ul.social-icons{
@@ -196,11 +196,29 @@
     }
 
     a{
-    color: $card-4-text-color;
+    color: $secondary-color;
     text-decoration: none;
     margin-right: 10px;
     }
+
+  h4{
+    font-size: 1.4rem;
+  }
 }
 .filters{
     display: inline;
+}
+@media(max-width:1280px){
+
+  .news_media_header h1{
+
+    width: 100%;
+    padding-left: 1.5em;
+  }
+
+}
+.media-source{
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 1.4rem;
 }
