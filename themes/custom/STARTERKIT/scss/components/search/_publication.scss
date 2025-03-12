@@ -23,7 +23,7 @@ body {
     max-height: 400px;
     overflow: hidden;
     margin-left: 0px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    //box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     background-color: $inverse-color;
     transition: max-height 0.3s ease;
 
@@ -341,7 +341,7 @@ body {
   }
 
   .publication-view-category {
-    
+
     //margin-top: 20px !important;
     margin-bottom: 0px !important;
   }
@@ -584,7 +584,7 @@ body {
 .publication-search-view-col {
     margin: 0;
     h2{
-        
+
         font-weight:600;
         float: left;
         clear: left;
@@ -611,7 +611,7 @@ body {
     .publication-viewdate{
         margin-bottom: 0.5em;
     }
-   
+
 
 
 }
@@ -633,7 +633,7 @@ body {
   padding: 15px;
   margin-bottom: 10px;
   background-color: $inverse-color;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  //box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
   text-align: left;
   display: none; /* Hidden by default */
 }
