@@ -4,6 +4,7 @@ status: false
 dependencies:
   config:
     - core.entity_view_mode.node.search_result
+    - field.field.node.project.field_category
     - field.field.node.project.field_country_list
     - field.field.node.project.field_description
     - field.field.node.project.field_end_date
@@ -218,4 +219,5 @@ content:
     weight: 0
     region: content
 hidden:
+  field_category: true
   search_api_excerpt: true

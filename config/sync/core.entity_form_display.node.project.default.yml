@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.project.field_category
     - field.field.node.project.field_country_list
     - field.field.node.project.field_description
     - field.field.node.project.field_end_date
@@ -42,9 +43,15 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_category:
+    type: options_select
+    weight: 9
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_country_list:
     type: country_default
-    weight: 13
+    weight: 14
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -58,7 +65,7 @@ content:
     third_party_settings: {  }
   field_end_date:
     type: datetime_default
-    weight: 28
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -83,32 +90,32 @@ content:
     third_party_settings: {  }
   field_media:
     type: media_library_widget
-    weight: 26
+    weight: 24
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_org_clients:
     type: options_select
-    weight: 29
+    weight: 27
     region: content
     settings: {  }
     third_party_settings: {  }
   field_org_funding_agencies:
     type: options_select
-    weight: 30
+    weight: 28
     region: content
     settings: {  }
     third_party_settings: {  }
   field_org_partners:
     type: options_select
-    weight: 31
+    weight: 29
     region: content
     settings: {  }
     third_party_settings: {  }
   field_presentations:
     type: options_select
-    weight: 10
+    weight: 11
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -132,13 +139,13 @@ content:
     third_party_settings: {  }
   field_publications:
     type: options_select
-    weight: 9
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
   field_region_project:
     type: options_select
-    weight: 12
+    weight: 13
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -156,13 +163,13 @@ content:
     third_party_settings: {  }
   field_role:
     type: options_select
-    weight: 11
+    weight: 12
     region: content
     settings: {  }
     third_party_settings: {  }
   field_start_date:
     type: datetime_default
-    weight: 27
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
