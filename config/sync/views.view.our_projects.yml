@@ -849,6 +849,18 @@ display:
         row: false
         fields: false
         sorts: false
+        header: false
+      header:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: false
+          content: "<h2 class=\"all_projects\">ALL PROJECTS</h2>\r\n<div class=\"display_results\">\r\n     <p>Displaying @start - @end of @total results</p>\r\n</div>"
       display_extenders: {  }
       path: our-projects
     cache_metadata:
