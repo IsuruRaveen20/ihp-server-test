@@ -23,4 +23,11 @@ project-featured-slider:
   js:
     js/slideshow.js: {}
 
-
+#The library used on a single publication page search form.
+custom_search:
+  version: 1.x
+  js:
+    js/publication_search_individual.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery
