@@ -30,7 +30,7 @@
 .mySlides {
   display: none;
   border: 1px solid $primary-color; /*$primary-color*/
-  width: 960px;
+  width: 830px;
 }
 
 /* Next & previous buttons */
@@ -121,6 +121,7 @@
 .featured_projects {
   //width: 27%;
   margin-left: 2em;
+  margin-top: 0.8em;
 }
 
 .featured_projects h1 {
@@ -440,8 +441,8 @@
   color: #fff;
   font-weight: 600;
   text-transform: none;
-  width: 45%;
-  padding-left: 2.4em;
+  width: 42%;
+  padding-left: 1.8em;
   position: relative;
   left: 0em;
 }
@@ -495,6 +496,11 @@
   .our_projects_header h1{
 
     width: 100%;
+    padding-left: 1.5em;
+  }
+
+  .mySlides{
+    width: 690px;
   }
 
 }
