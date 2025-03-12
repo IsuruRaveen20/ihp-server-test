@@ -23,6 +23,13 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
   if ($node instanceof \Drupal\node\NodeInterface) {
     $suggestions[] = 'page__' . $node->bundle();
   }
+
+  $current_route_name = \Drupal::routeMatch()->getRouteName();
+
+  // Check for specific route and add your custom template suggestion.
+  if ($current_route_name == 'view.news_and_media.page_1') {
+    $suggestions[] = 'page__news_and_media__full';
+  }
 }
 
 /**
