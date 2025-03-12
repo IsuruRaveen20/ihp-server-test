@@ -84,13 +84,14 @@
               {{ title }}
             </h1>
             <div class="news-related-links">
-              {% if direct_link %} <h3>Direct link: <a
+              {% if direct_link %}
+                <h4>Direct link: <a
                   href="{{ direct_link.url }}" target="_blank"
                   rel="noopener noreferrer">{{ direct_link.title }}</a>
-                </h3>{% endif %}
+                </h4>{% endif %}
               {# <h3>View PDF: <a href="#">IHP website</a></h3> #}
             </div>
-            <h2 class="h2-color">{{ source }}</h2>
+            <h4 class="h2-color media-source">{{ source }}</h4>
 
             <h3><span>{{ field_news_and_media_type }}</span> | <span>{{ authored_date }}</span></h3>
             {% if social_sharing_block %}
