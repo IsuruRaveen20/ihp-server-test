@@ -281,112 +281,245 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
  * Implements hook_preprocess_node__news_and_media__full().
  */
 function STARTERKIT_preprocess_node__news_and_media__full(&$variables) {
-    if ($variables['node']->bundle() == 'news_and_media') {
-        $node = $variables['node'];
+  if ($variables['node']->bundle() == 'news_and_media') {
+    $node = $variables['node'];
 
-        // Get title
-        $variables['title'] = $node->getTitle();
+    // Get title
+    $variables['title'] = $node->getTitle();
 
-        // Source or Location
-        $variables['source'] = $node->hasField('field_source_location') && !$node->get('field_source_location')
-            ->isEmpty()
-            ? $node->get('field_source_location')->value
-            : '';
+    // Source or Location
+    $variables['source'] = $node->hasField('field_source_location') && !$node->get('field_source_location')
+      ->isEmpty()
+      ? $node->get('field_source_location')->value
+      : '';
 
-        // Get tags (multi-value taxonomy field)
-        $variables['tags'] = [];
-        foreach ($node->get('field_tags')->referencedEntities() as $term) {
-            $variables['tags'][] = $term->label();
-        }
+    // Get tags (multi-value taxonomy field)
+    $variables['tags'] = [];
+    foreach ($node->get('field_tags')->referencedEntities() as $term) {
+      $variables['tags'][] = $term->label();
+    }
 
-        // Get body and clean it
-        $body_value = $node->hasField('body') ? $node->get('body')->value : '';
-        $clean_body = html_entity_decode(strip_tags($body_value));
-        $variables['body'] = $clean_body;
+    // Get body and clean it
+    $body_value = $node->hasField('body') ? $node->get('body')->value : '';
+    $clean_body = html_entity_decode(strip_tags($body_value));
+    $variables['body'] = $clean_body;
 
-        // Handle News Medias field
-        if ($node->hasField('field_news_medias') && !$node->get('field_news_medias')->isEmpty()) {
-            $media_entity = $node->get('field_news_medias')->entity;
+    // Handle News Medias field
+    if ($node->hasField('field_news_medias') && !$node->get('field_news_medias')
+        ->isEmpty()) {
+      $media_entity = $node->get('field_news_medias')->entity;
 
-            if ($media_entity) {
-                $media_type = $media_entity->bundle();
-                $file_url_generator = \Drupal::service('file_url_generator');
+      if ($media_entity) {
+        $media_type = $media_entity->bundle();
+        $file_url_generator = \Drupal::service('file_url_generator');
 
-                switch ($media_type) {
-                    case 'remote_video':
-                        // Render the field value directly without extracting the URL
-                        $variables['remote_video'] = $media_entity->get('field_media_oembed_video')->view('full');
-                        break;
+        switch ($media_type) {
+          case 'remote_video':
+            // Render the field value directly without extracting the URL
+            $variables['remote_video'] = $media_entity->get('field_media_oembed_video')
+              ->view('full');
+            break;
 
-                    case 'image':
-                        $image_file = $media_entity->get('field_media_image')->entity;
-                        if ($image_file) {
-                            $variables['image'] = $file_url_generator->generateAbsoluteString($image_file->getFileUri());
-                        }
-                        break;
-
-                    case 'video':
-                        $video_file = $media_entity->get('field_media_video_file')->entity;
-                        if ($video_file) {
-                            $variables['video'] = [
-                                'url' => $file_url_generator->generateAbsoluteString($video_file->getFileUri()),
-                            ];
-                        }
-                        break;
-
-                    case 'document':
-                        // Determine the correct field that holds the document file.
-                        if ($media_entity->hasField('field_file') && !$media_entity->get('field_file')->isEmpty()) {
-                            $doc_file = $media_entity->get('field_file')->entity;
-                            if ($doc_file) {
-                                $file_url = \Drupal::service('file_url_generator')->generateAbsoluteString($doc_file->getFileUri());
-
-                                // Check if the file is a PDF to enable inline preview.
-                                $mime_type = $doc_file->getMimeType();
-                                $is_pdf = ($mime_type === 'application/pdf');
-
-                                $variables['document'] = [
-                                    'url' => $file_url,
-                                    'is_pdf' => $is_pdf,
-                                ];
-                            }
-                        } else {
-                            \Drupal::logger('custom')->error('Field field_file not found on the document media type.');
-                        }
-                        break;
-                }
+          case 'image':
+            $image_file = $media_entity->get('field_media_image')->entity;
+            if ($image_file) {
+              $variables['image'] = $file_url_generator->generateAbsoluteString($image_file->getFileUri());
             }
+            break;
+
+          case 'video':
+            $video_file = $media_entity->get('field_media_video_file')->entity;
+            if ($video_file) {
+              $variables['video'] = [
+                'url' => $file_url_generator->generateAbsoluteString($video_file->getFileUri()),
+              ];
+            }
+            break;
+
+          case 'document':
+            // Determine the correct field that holds the document file.
+            if ($media_entity->hasField('field_file') && !$media_entity->get('field_file')
+                ->isEmpty()) {
+              $doc_file = $media_entity->get('field_file')->entity;
+              if ($doc_file) {
+                $file_url = \Drupal::service('file_url_generator')
+                  ->generateAbsoluteString($doc_file->getFileUri());
+
+                // Check if the file is a PDF to enable inline preview.
+                $mime_type = $doc_file->getMimeType();
+                $is_pdf = ($mime_type === 'application/pdf');
+
+                $variables['document'] = [
+                  'url' => $file_url,
+                  'is_pdf' => $is_pdf,
+                ];
+              }
+            }
+            else {
+              \Drupal::logger('custom')
+                ->error('Field field_file not found on the document media type.');
+            }
+            break;
         }
-
-        if ($node->hasField('field_link') && !$node->get('field_link')->isEmpty()) {
-            $link_field = $node->get('field_link')->first();
-
-            // Get the URL and title.
-            $link_url = $link_field->getUrl()->toString();
-            $link_title = $link_field->get('title')->getValue();
-
-            // Fallback to the URL if no title is set.
-            $variables['direct_link'] = [
-                'url' => $link_url,
-                'title' => !empty($link_title) ? $link_title : $link_url,
-            ];
-        }
+      }
     }
 
-    // Get the authored date (created date)
-    $created_timestamp = $node->getCreatedTime();
-    $date = DrupalDateTime::createFromTimestamp($created_timestamp);
-    $variables['authored_date'] = $date->format('F Y');  // Format as "Month Year"
+    if ($node->hasField('field_link') && !$node->get('field_link')->isEmpty()) {
+      $link_field = $node->get('field_link')->first();
 
-    // News and Media Type
-    $variables['field_news_and_media_type'] = $node->hasField('field_news_and_media_type') && !$node->get('field_news_and_media_type')
-        ->isEmpty()
-        ? $node->get('field_news_and_media_type')->value
-        : '';
+      // Get the URL and title.
+      $link_url = $link_field->getUrl()->toString();
+      $link_title = $link_field->get('title')->getValue();
 
-    if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'news_and_media') {
-        $block_manager = \Drupal::service('plugin.manager.block');
-        $block_plugin = $block_manager->createInstance('social_sharing_block');
-        $variables['social_sharing_block'] = $block_plugin->build();
+      // Fallback to the URL if no title is set.
+      $variables['direct_link'] = [
+        'url' => $link_url,
+        'title' => !empty($link_title) ? $link_title : $link_url,
+      ];
     }
+  }
+
+  // Get the authored date (created date)
+  $created_timestamp = $node->getCreatedTime();
+  $date = DrupalDateTime::createFromTimestamp($created_timestamp);
+  $variables['authored_date'] = $date->format('F Y');  // Format as "Month Year"
+
+  // News and Media Type
+  $variables['field_news_and_media_type'] = $node->hasField('field_news_and_media_type') && !$node->get('field_news_and_media_type')
+    ->isEmpty()
+    ? $node->get('field_news_and_media_type')->value
+    : '';
+
+  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'news_and_media') {
+    $block_manager = \Drupal::service('plugin.manager.block');
+    $block_plugin = $block_manager->createInstance('social_sharing_block');
+    $variables['social_sharing_block'] = $block_plugin->build();
+  }
+}
+
+/**
+ * Implements hook_theme_suggestions_node_alter().
+ */
+function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $variables) {
+  // Get the current node from the route
+  $route_match = \Drupal::routeMatch();
+  $node = $route_match->getParameter('node');
+
+  // Ensure $node is a valid Node entity
+  if ($node instanceof \Drupal\node\NodeInterface) {
+    // Check if the node is of type 'people'
+    if ($node->bundle() === 'people') {
+      // Check if the node has a Department taxonomy field
+      if ($node->hasField('field_department') && !$node->get('field_department')
+          ->isEmpty()) {
+        $department_terms = $node->get('field_department')
+          ->referencedEntities();
+
+        if (!empty($department_terms)) {
+          // Use the first department term
+          $department = strtolower(str_replace(' ', '_', $department_terms[0]->getName()));
+          $template_suggestion = 'node__people__' . $department;
+        }
+      }
+
+      // Add the final suggestion
+      $suggestions[] = $template_suggestion;
+    }
+  }
+}
+
+function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
+  if ($variables['node']->bundle() == 'people') {
+    $node = $variables['node'];
+    $variables['title'] = $node->getTitle();
+
+    // Get Position
+    $variables['position'] = !$node->get('field_position')->isEmpty()
+      ? $node->get('field_position')->value
+      : 'N/A';
+
+    // Get Profile Picture (Media Field)
+    $variables['profile_picture_url'] = NULL; // Default to NULL
+
+    if (!$node->get('field_media')->isEmpty()) {
+      $media = $node->get('field_media')->entity; // Get media entity
+      if ($media && $media->hasField('field_media_image')) {
+        $file = $media->get('field_media_image')->entity; // Get file entity
+        if ($file instanceof File) {
+          $file_uri = $file->getFileUri();
+          $variables['profile_picture_url'] = \Drupal::service('file_url_generator')
+            ->generateAbsoluteString($file_uri);
+        }
+      }
+    }
+    $qualifications = [];
+    if ($node->hasField('field_qualifications') && !$node->get('field_qualifications')
+        ->isEmpty()) {
+      foreach ($node->get('field_qualifications')->getValue() as $item) {
+        $qualifications[] = $item['value'];
+      }
+    }
+
+    $variables['qualifications'] = $qualifications;
+    $bio_value = $node->hasField('field_bio') ? $node->get('field_bio')->value : '';
+    $clean_bio = html_entity_decode(strip_tags($bio_value));
+    $variables['bio'] = $clean_bio;
+
+    $variables['phone'] = !$node->get('field_phone')->isEmpty()
+      ? $node->get('field_phone')->value
+      : 'N/A';
+
+    $variables['email'] = !$node->get('field_email')->isEmpty()
+      ? $node->get('field_email')->value
+      : 'N/A';
+  }
+}
+
+/**
+ * Implements template_preprocess_node__people__senior_staff().
+ */
+function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
+  if ($variables['node']->bundle() === 'people') {
+    //Profile Tab Data
+    $node = $variables['node'];
+
+    // Get Profile Picture (Media Field)
+    $variables['profile_picture_url'] = NULL; // Default to NULL
+
+    if (!$node->get('field_media')->isEmpty()) {
+      $media = $node->get('field_media')->entity; // Get media entity
+      if ($media && $media->hasField('field_media_image')) {
+        $file = $media->get('field_media_image')->entity; // Get file entity
+        if ($file instanceof File) {
+          $file_uri = $file->getFileUri();
+          $variables['profile_picture_url'] = \Drupal::service('file_url_generator')
+            ->generateAbsoluteString($file_uri);
+        }
+      }
+    }
+
+    // Retrieve multi-valued field 'field_qualifications'
+    $qualifications = [];
+    if ($node->hasField('field_qualifications') && !$node->get('field_qualifications')
+        ->isEmpty()) {
+      foreach ($node->get('field_qualifications')->getValue() as $item) {
+        $qualifications[] = $item['value'];
+      }
+    }
+
+    // Prepare profile data in a structured array
+    $variables['senior_profile_data'] = [
+      'title' => $node->getTitle(),
+      'position' => !$node->get('field_position')
+        ->isEmpty() ? $node->get('field_position')->value : 'N/A',
+      'orcid' => !$node->get('field_orcid')
+        ->isEmpty() ? $node->get('field_orcid')->value : 'N/A',
+      'bio' => $node->hasField('field_bio') ? html_entity_decode(strip_tags($node->get('field_bio')->value)) : '',
+      'phone' => !$node->get('field_phone')
+        ->isEmpty() ? $node->get('field_phone')->value : 'N/A',
+      'email' => !$node->get('field_email')
+        ->isEmpty() ? $node->get('field_email')->value : 'N/A',
+      'qualifications' => $qualifications,
+    ];
+  }
 }

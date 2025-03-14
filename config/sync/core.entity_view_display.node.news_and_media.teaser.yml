@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.teaser
     - field.field.node.news_and_media.body
     - field.field.node.news_and_media.field_date
+    - field.field.node.news_and_media.field_ihp_team
     - field.field.node.news_and_media.field_link
     - field.field.node.news_and_media.field_news_and_media_type
     - field.field.node.news_and_media.field_news_medias
@@ -36,6 +37,7 @@ content:
     region: content
 hidden:
   field_date: true
+  field_ihp_team: true
   field_link: true
   field_news_and_media_type: true
   field_news_medias: true

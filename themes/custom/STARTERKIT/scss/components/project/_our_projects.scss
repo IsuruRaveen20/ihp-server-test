@@ -148,6 +148,10 @@
 .add_padding {
   padding-bottom: 3em;
   width: 100%; //Newly added to maintain the hr width to 100%
+
+  a{
+    color: $primary-color;
+  }
 }
 .all_projects{
   color: $secondary-color; /*$secondary-color:$blue-50;*/

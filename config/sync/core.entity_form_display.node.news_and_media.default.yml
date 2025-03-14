@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.news_and_media.body
     - field.field.node.news_and_media.field_date
+    - field.field.node.news_and_media.field_ihp_team
     - field.field.node.news_and_media.field_link
     - field.field.node.news_and_media.field_news_and_media_type
     - field.field.node.news_and_media.field_news_medias
@@ -44,6 +45,16 @@ content:
     weight: 1
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_ihp_team:
+    type: entity_reference_autocomplete
+    weight: 26
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_link:
     type: link_default
