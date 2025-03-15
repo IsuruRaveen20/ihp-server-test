@@ -1,0 +1,27 @@
+uuid: f0b75062-e134-4032-adf6-fdd6e78ad417
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.vacancy.field_department
+    - field.field.node.vacancy.field_employement_type
+    - field.field.node.vacancy.field_job_description
+    - node.type.vacancy
+  module:
+    - user
+id: node.vacancy.teaser
+targetEntityType: node
+bundle: vacancy
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_department: true
+  field_employement_type: true
+  field_job_description: true
+  search_api_excerpt: true
