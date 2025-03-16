@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.vacancy.field_application_form
     - field.field.node.vacancy.field_department
     - field.field.node.vacancy.field_employement_type
     - field.field.node.vacancy.field_job_description
@@ -21,6 +22,7 @@ content:
     weight: 100
     region: content
 hidden:
+  field_application_form: true
   field_department: true
   field_employement_type: true
   field_job_description: true

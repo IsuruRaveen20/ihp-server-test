@@ -1,111 +1,278 @@
-// /* Vacancy Page SCSS */
-// .vacancy_content {
-//   display: flex;
-//   justify-content: center;
-//   background: $inverse-color;
-//   padding: 20px;
-//   border-radius: 8px;
-//   box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
-// }
+/* vacancy page css */
+.vacancy_content {
+  background: $inverse-color;
+  padding: 20px;
+}
 
-// .available_possitions {
-//   height: 380px;
-//   overflow-y: auto;
-//   padding-right: 1.1em;
-// }
+.available_possitions {
+  height: 380px;
+  overflow-y: auto;
+  padding-right: 1.1em;
+}
 
-// .vacancies {
-//   flex: 1;
-//   padding-right: 20px;
-// }
+.vacancies {
+  padding-right: 20px;
+}
 
-// .vacancy-card {
-//   background: $inverse-color;
-//   border: 1px solid $highlights-links;
-//   border-radius: 5px;
-//   padding: 15px;
-//   margin-bottom: 15px;
-//   cursor: pointer;
-//   transition: 0.3s ease-in-out;
+.vacancy_row {
+  float: left;
+}
 
-//   h3 {
-//     color: $secondary-color;
-//     margin-bottom: 5px;
-//   }
+.vacancies h4 {
+  margin-top: 0;
+}
 
-//   p {
-//     font-size: 14px;
-//     color: $primary-color;
-//     margin-bottom: 0;
-//     margin-top: 0.7em;
-//   }
-// }
+.vacancy_summary {
 
-// .vacancy-details {
-//   max-height: 0;
-//   overflow: hidden;
-//   transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
-//   padding: 0 15px;
-// }
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  border-top: 1px solid $primary-color;
+  padding-top: 1em;
 
-// .vacancy-card.active .vacancy-details {
-//   max-height: 200px;
-//   padding: 10px 15px;
-// }
+}
 
-// .apply-form {
-//   flex: 1;
-//   padding-left: 20px;
-//   border-left: 1px solid $highlights-links;
-// }
+.vacancy_summary li {
+  margin-bottom: 0.5em;
+}
 
-// .vacancies h2,
-// .apply-form h2 {
-//   margin-bottom: 15px;
-// }
+.vacancy_summary li p {
+  margin: 0;
+}
 
-// label {
-//   font-weight: bold;
-//   display: block;
-//   margin-top: 10px;
-// }
+.vacancy_summary li strong {
+  display: inline-block;
+  width: 14%;
+}
 
-// input,
-// select,
-// textarea,
-// button {
-//   width: 100%;
-//   padding: 10px;
-//   margin-top: 5px;
-//   border: 1px solid $highlights-links;
-//   border-radius: 5px;
-//   font-size: 16px;
-// }
+.vacancy-card {
+  background: $inverse-color;
+  border: 1px solid $highlights_links;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
 
-// button {
-//   background-color: $secondary-color;
-//   color: $inverse-color;
-//   cursor: pointer;
-//   margin-top: 15px;
-//   border: none;
+.vacancy-card h3 {
+  color: $secondary-color;
+  margin-bottom: 5px;
+}
 
-//   &:hover {
-//     background-color: $secondary-color;
-//   }
-// }
+.vacancy-card p {
+  font-size: 14px;
+  color: $primary-color;
+  margin-bottom: 0;
+  margin-top: 0.7em;
+}
 
-// @media (max-width: 768px) {
-//   .vacancy_content {
-//     flex-direction: column;
-//   }
-//   .apply-form {
-//     border-left: none;
-//     padding-left: 0;
-//   }
-//   .apply-form h2 {
-//     margin-top: 15px;
-//   }
-//   .vacancies {
-//     padding-right: 0;
-//   }
-// }
+.vacancy-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+  padding: 0 15px;
+}
+
+.vacancy-card.active .vacancy-details {
+  max-height: 200px;
+  padding: 10px 15px;
+}
+
+.apply-form {
+  padding-top: 1.5em;
+  width: 50%;
+}
+
+.vacancies h2,
+.apply-form h2 {
+  margin-bottom: 15px;
+}
+
+form.webform-submission-job-application-form-form {
+  // Vacancy form specific input elements styling
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+  }
+
+  input[type='text'],
+  input[type='email'],
+  input[type='file'],
+  textarea {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid $highlights-links;
+    width: 100%;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+
+  // Submit button styling for vacancy form
+  input[type='submit'] {
+    background-color: $secondary-color;
+    color: $inverse-color;
+    padding: 1px 20px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: $secondary-color;
+    }
+  }
+
+  .uk-margin {
+    margin-top: 0;
+  }
+
+}
+
+// Common styles matching Drupal's webform vacancy submission results table
+.webform-results-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th, td {
+    padding: 10px 15px;
+    border-bottom: 1px solid $table-head;
+    vertical-align: middle;
+  }
+
+  thead {
+    background-color: $table-head;
+    font-weight: 600;
+
+    th {
+      padding: 15px;
+      font-size: 14px;
+      color: #292126;
+      text-align: left;
+      white-space: nowrap;
+    }
+  }
+
+  tbody {
+    tr {
+      &:hover {
+        background-color: $table-th-hover;
+      }
+
+      td {
+        padding: 12px 15px;
+
+        a {
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+
+        .dropbutton-wrapper {
+          display: inline-block;
+
+          .dropbutton-toggle {
+            background: $link-text-color;
+            color: $primary-color;
+
+            &:hover, &:focus {
+              background: $link-text-color;
+            }
+
+            button {
+              color: $primary-color;
+              background: $link-text-color;
+
+              &:hover, &:focus {
+                background: $link-text-color;
+                text-decoration: none;
+              }
+            }
+            .dropbutton-arrow{
+              color: $primary-color;
+              border-top-color: $primary-color;
+            }
+          }
+
+          .dropbutton-widget {
+            background-color: $link-text-color;
+            border-radius: 4px;
+
+            .dropbutton {
+              li {
+                padding: 0;
+              }
+            }
+          }
+        }
+
+        .dropbutton .dropbutton-action > a {
+          color: $primary-color;
+
+          &:hover {
+            background-color: transparent !important;
+            color: inherit !important;
+            text-decoration: none !important;
+          }
+        }
+      }
+    }
+
+    tr:nth-child(odd) {
+      background-color: $white;
+    }
+
+    tr:hover {
+      background-color: $table-tr-hover;
+    }
+  }
+
+  .dropbutton-wrapper {
+    .dropbutton-widget {
+      ul.dropbutton {
+        li, button {
+          &.dropbutton-action {
+            a:hover, button:hover {
+              background-color: transparent;
+            }
+          }
+        }
+      }
+
+      .dropbutton-toggle {
+        a:hover, button:hover, button:focus {
+          background-color: transparent;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .vacancy_content {
+    flex-direction: column;
+  }
+  .apply-form {
+    border-left: none;
+    padding-left: 0;
+  }
+  .apply-form h2 {
+    margin-top: 15px;
+  }
+  .vacancies {
+    padding-right: 0;
+  }
+  button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1366px) {
+  button {
+    width: 100%;
+  }
+
+}

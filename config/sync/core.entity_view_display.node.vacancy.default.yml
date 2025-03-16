@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.vacancy.field_application_form
     - field.field.node.vacancy.field_department
     - field.field.node.vacancy.field_employement_type
     - field.field.node.vacancy.field_job_description
@@ -11,11 +12,21 @@ dependencies:
     - options
     - text
     - user
+    - webform
 id: node.vacancy.default
 targetEntityType: node
 bundle: vacancy
 mode: default
 content:
+  field_application_form:
+    type: webform_entity_reference_entity_view
+    label: above
+    settings:
+      source_entity: true
+      lazy: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
   field_department:
     type: entity_reference_label
     label: above

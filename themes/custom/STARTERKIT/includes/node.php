@@ -1,9 +1,11 @@
 <?php
+
 use Drupal\Core\Path\PathAliasManagerInterface;
 use Drupal\Core\Url;
 use Drupal\file\Entity\File;
 use Drupal\Core\Datetime\DrupalDateTime;
 use Drupal\Core\Render\Markup;
+
 /**
  * Helper function to process referenced entities for a field.
  *
@@ -15,7 +17,8 @@ use Drupal\Core\Render\Markup;
  * @return array
  *   An array of processed entities.
  */
-function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'node') {
+function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'node')
+{
   $entities = [];
 
   // Convert EntityReferenceFieldItemList to a plain array if necessary.
@@ -66,7 +69,8 @@ function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'no
 /**
  * Implements hook_preprocess_HOOK() for field_org_clients field.
  */
-function STARTERKIT_preprocess_field__node__field_org_clients__project(array &$variables) {
+function STARTERKIT_preprocess_field__node__field_org_clients__project(array &$variables)
+{
   $variables['clients'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
   \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['clients'], TRUE) . '</pre>');
 }
@@ -74,7 +78,8 @@ function STARTERKIT_preprocess_field__node__field_org_clients__project(array &$v
 /**
  * Implements hook_preprocess_HOOK() for field_org_funding_agencies field.
  */
-function STARTERKIT_preprocess_field__node__field_org_funding_agencies__project(array &$variables) {
+function STARTERKIT_preprocess_field__node__field_org_funding_agencies__project(array &$variables)
+{
   $variables['funding_agencies'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
   \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['funding_agencies'], TRUE) . '</pre>');
 }
@@ -82,7 +87,8 @@ function STARTERKIT_preprocess_field__node__field_org_funding_agencies__project(
 /**
  * Implements hook_preprocess_HOOK() for field_org_partners field.
  */
-function STARTERKIT_preprocess_field__node__field_org_partners__project(array &$variables) {
+function STARTERKIT_preprocess_field__node__field_org_partners__project(array &$variables)
+{
   $variables['partners'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
   \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['partners'], TRUE) . '</pre>');
 }
@@ -90,7 +96,8 @@ function STARTERKIT_preprocess_field__node__field_org_partners__project(array &$
 /**
  * Implements hook_preprocess_HOOK() for field_ihp_team in project content type.
  */
-function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$variables) {
+function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$variables)
+{
   $variables['ihp_team'] = [];
 
   // Get the project node
@@ -101,7 +108,7 @@ function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$vari
     foreach ($node->get('field_ihp_team')->referencedEntities() as $person) {
       if ($person) {
         // Extract name and role
-          $name = $person->getTitle();
+        $name = $person->getTitle();
 
         $position = $person->hasField('field_position') && !$person->get('field_position')->isEmpty()
           ? $person->get('field_position')->value
@@ -134,7 +141,8 @@ function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$vari
 /**
  * Implements hook_preprocess_node__project__full().
  */
-function STARTERKIT_preprocess_node__project__full(&$variables) {
+function STARTERKIT_preprocess_node__project__full(&$variables)
+{
   if ($variables['node']->bundle() == 'project') {
     $node = $variables['node'];
 
@@ -173,11 +181,11 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
       foreach ($node->get('field_related_projects')->referencedEntities() as $related_project) {
         $variables['related_projects'][] = [
           'title' => $related_project->getTitle(),
-          'url'   => $related_project->toUrl()->toString(), // Fixed: Added ()
-          'year'  => $related_project->hasField('field_start_date') && !$related_project->get('field_start_date')->isEmpty()
+          'url' => $related_project->toUrl()->toString(), // Fixed: Added ()
+          'year' => $related_project->hasField('field_start_date') && !$related_project->get('field_start_date')->isEmpty()
             ? date('Y', strtotime($related_project->get('field_start_date')->value))
             : 'N/A',
-          'status'=> $related_project->hasField('field_status') && $related_project->field_status->entity
+          'status' => $related_project->hasField('field_status') && $related_project->field_status->entity
             ? $related_project->field_status->entity->label()
             : 'N/A',
         ];
@@ -280,7 +288,8 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
 /**
  * Implements hook_preprocess_node__news_and_media__full().
  */
-function STARTERKIT_preprocess_node__news_and_media__full(&$variables) {
+function STARTERKIT_preprocess_node__news_and_media__full(&$variables)
+{
   if ($variables['node']->bundle() == 'news_and_media') {
     $node = $variables['node'];
 
@@ -354,8 +363,7 @@ function STARTERKIT_preprocess_node__news_and_media__full(&$variables) {
                   'is_pdf' => $is_pdf,
                 ];
               }
-            }
-            else {
+            } else {
               \Drupal::logger('custom')
                 ->error('Field field_file not found on the document media type.');
             }
@@ -400,7 +408,8 @@ function STARTERKIT_preprocess_node__news_and_media__full(&$variables) {
 /**
  * Implements hook_theme_suggestions_node_alter().
  */
-function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $variables) {
+function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $variables)
+{
   // Get the current node from the route
   $route_match = \Drupal::routeMatch();
   $node = $route_match->getParameter('node');
@@ -428,7 +437,8 @@ function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $var
   }
 }
 
-function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__finance_staff(&$variables)
+{
   if ($variables['node']->bundle() == 'people') {
     $node = $variables['node'];
     $variables['title'] = $node->getTitle();
@@ -478,7 +488,8 @@ function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
 /**
  * Implements template_preprocess_node__people__senior_staff().
  */
-function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__senior_staff(&$variables)
+{
   if ($variables['node']->bundle() === 'people') {
     //Profile Tab Data
     $node = $variables['node'];
@@ -523,3 +534,66 @@ function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
     ];
   }
 }
+
+
+function STARTERKIT_preprocess_node__vacancy__full(&$variables)
+{
+  if ($variables['node']->bundle() == 'vacancy') {
+    $node = $variables['node'];
+
+    // Get the title
+    $variables['title'] = $node->getTitle();
+
+    // Get the created time (timestamp)
+    $created_timestamp = $node->getCreatedTime();
+
+    // Format the timestamp into a readable date format
+    $variables['created_date'] = \Drupal::service('date.formatter')->format($created_timestamp, 'custom', 'd M Y h:i A');
+
+    // Get the Description
+    $job_description_view = $node->get('field_job_description')->view([
+      'label' => 'hidden',
+      'type' => 'full_html'
+    ]);
+
+    $variables['job_description'] = \Drupal::service('renderer')->renderPlain($job_description_view);
+
+    // Get the Employment type
+    $variables['employment_type'] = $node->get('field_employement_type')->value;
+
+    // Get the Department
+    if ($node->hasField('field_department') && !$node->get('field_department')->isEmpty()) {
+      $department_entity = $node->get('field_department')->entity;
+      if ($department_entity) {
+        $variables['department'] = $department_entity->label();
+      } else {
+        $variables['department'] = '';
+      }
+    } else {
+      $variables['department'] = ''; // handle empty field gracefully
+    }
+
+    $variables['employment_type'] = $node->get('field_employement_type')->value;
+
+    // Get the Webform entity from the field
+    if ($node->hasField('field_application_form') && !$node->get('field_application_form')->isEmpty()) {
+      $webform = $node->get('field_application_form')->entity;
+
+      if ($webform) {
+        $webform_id = $webform->id();
+
+        // Load the Webform entity separately
+        $webform_entity = \Drupal::entityTypeManager()->getStorage('webform')->load($webform_id);
+
+        // Generate the render array
+        $webform_view = \Drupal::entityTypeManager()->getViewBuilder('webform')->view($webform_entity);
+
+        // Render the Webform
+        $variables['application_form'] = \Drupal::service('renderer')->render($webform_view);
+      }
+    }
+  }
+}
+
+
+
