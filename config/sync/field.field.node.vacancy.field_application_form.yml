@@ -1,0 +1,33 @@
+uuid: d3b76f01-03b1-47bc-989a-bad4b81f0d38
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_application_form
+    - node.type.vacancy
+    - webform.webform.job_application_form
+  module:
+    - webform
+id: node.vacancy.field_application_form
+field_name: field_application_form
+entity_type: node
+bundle: vacancy
+label: 'Application Form'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    target_uuid: 32b002b1-6224-4168-850f-b2fa388a1893
+    default_data: ''
+    status: open
+    open: ''
+    close: ''
+    webform_access_group: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:webform'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: webform
