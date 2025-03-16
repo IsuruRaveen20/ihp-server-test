@@ -1,0 +1,57 @@
+uuid: 14aa6236-8bc6-4636-83d9-93e59528afe7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_job_description
+    - search_api.server.ihp_server
+  module:
+    - node
+    - search_api
+id: vacancy_index
+name: 'Vacancy Index'
+description: 'This index for Vacancy Content Type'
+read_only: false
+field_settings:
+  job_description:
+    label: 'Job Description » Processed text'
+    datasource_id: 'entity:node'
+    property_path: 'field_job_description:processed'
+    type: text
+    boost: !!float 2
+    dependencies:
+      config:
+        - field.storage.node.field_job_description
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    boost: !!float 3
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - vacancy
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  custom_value: {  }
+  entity_type: {  }
+  language_with_fallback: {  }
+  rendered_item: {  }
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 50
+  index_directly: true
+  track_changes_in_references: true
+server: ihp_server
