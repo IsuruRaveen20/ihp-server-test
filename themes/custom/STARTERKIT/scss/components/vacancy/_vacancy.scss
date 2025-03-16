@@ -89,7 +89,7 @@
   margin-bottom: 15px;
 }
 
-form.webform-submission-job-application-form-form{
+form.webform-submission-job-application-form-form {
   // Vacancy form specific input elements styling
   label {
     font-weight: bold;
@@ -123,10 +123,132 @@ form.webform-submission-job-application-form-form{
       background-color: $secondary-color;
     }
   }
-  .uk-margin{
-    margin-top:0;
+
+  .uk-margin {
+    margin-top: 0;
   }
 
+}
+
+// Common styles matching Drupal's webform vacancy submission results table
+.webform-results-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th, td {
+    padding: 10px 15px;
+    border-bottom: 1px solid $table-head;
+    vertical-align: middle;
+  }
+
+  thead {
+    background-color: $table-head;
+    font-weight: 600;
+
+    th {
+      padding: 15px;
+      font-size: 14px;
+      color: #292126;
+      text-align: left;
+      white-space: nowrap;
+    }
+  }
+
+  tbody {
+    tr {
+      &:hover {
+        background-color: $table-th-hover;
+      }
+
+      td {
+        padding: 12px 15px;
+
+        a {
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+
+        .dropbutton-wrapper {
+          display: inline-block;
+
+          .dropbutton-toggle {
+            background: $link-text-color;
+            color: $primary-color;
+
+            &:hover, &:focus {
+              background: $link-text-color;
+            }
+
+            button {
+              color: $primary-color;
+              background: $link-text-color;
+
+              &:hover, &:focus {
+                background: $link-text-color;
+                text-decoration: none;
+              }
+            }
+            .dropbutton-arrow{
+              color: $primary-color;
+              border-top-color: $primary-color;
+            }
+          }
+
+          .dropbutton-widget {
+            background-color: $link-text-color;
+            border-radius: 4px;
+
+            .dropbutton {
+              li {
+                padding: 0;
+              }
+            }
+          }
+        }
+
+        .dropbutton .dropbutton-action > a {
+          color: $primary-color;
+
+          &:hover {
+            background-color: transparent !important;
+            color: inherit !important;
+            text-decoration: none !important;
+          }
+        }
+      }
+    }
+
+    tr:nth-child(odd) {
+      background-color: $white;
+    }
+
+    tr:hover {
+      background-color: $table-tr-hover;
+    }
+  }
+
+  .dropbutton-wrapper {
+    .dropbutton-widget {
+      ul.dropbutton {
+        li, button {
+          &.dropbutton-action {
+            a:hover, button:hover {
+              background-color: transparent;
+            }
+          }
+        }
+      }
+
+      .dropbutton-toggle {
+        a:hover, button:hover, button:focus {
+          background-color: transparent;
+        }
+      }
+    }
+  }
 }
 
 @media (max-width: 768px) {
