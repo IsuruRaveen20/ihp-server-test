@@ -113,7 +113,7 @@ class IhpOurStaffController extends ControllerBase {
       return NULL;
     }
 
-    // Extract profile data
+    // Extract profile data.
     $profile_data = [
       'profile_picture_url' => NULL,
       'title' => $node->getTitle(),
@@ -147,7 +147,7 @@ class IhpOurStaffController extends ControllerBase {
         }
       }
     }
-    // Return a render array that will be processed by _staff-profile-header.html.twig
+    // Return a render array that will be processed by _staff-profile-header.html.twig.
     return [
       '#theme' => 'staff_header',
       '#profile_data' => $profile_data,
@@ -161,11 +161,11 @@ class IhpOurStaffController extends ControllerBase {
   public function publicationsPage($person) {
     $node = $this->getPersonNode($person);
 
-    // Fetch publications related to the staff member
+    // Fetch publications related to the staff member.
     $publications = $this->entityTypeManager->getStorage('node')
       ->loadByProperties([
         'type' => 'publications',
-        'field_authors_' => $node->id(),
+        'field_authors_content' => $node->id(),
       ]);
 
     $publication_data = [];
