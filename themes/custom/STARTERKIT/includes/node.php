@@ -1,0 +1,276 @@
+<?php
+use Drupal\Core\Path\PathAliasManagerInterface;
+use Drupal\Core\Render\Markup;
+
+/**
+ * Helper function to process referenced entities for a field.
+ *
+ * @param mixed $field_items
+ *   The field items to process, either an array or EntityReferenceFieldItemList.
+ * @param string $entity_type
+ *   The type of entity to process (e.g., 'node').
+ *
+ * @return array
+ *   An array of processed entities.
+ */
+function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'node') {
+  $entities = [];
+
+  // Convert EntityReferenceFieldItemList to a plain array if necessary.
+  if ($field_items instanceof \Drupal\Core\Field\EntityReferenceFieldItemList) {
+    $field_items = $field_items->getValue();
+  }
+
+  foreach ($field_items as $item) {
+    // Load the referenced entity.
+    $entity = \Drupal::entityTypeManager()
+      ->getStorage($entity_type)
+      ->load($item['target_id']);
+
+    if ($entity) {
+      $logo_url = NULL;
+
+      // Check for field_logo.
+      if ($entity->hasField('field_logo') && !$entity->get('field_logo')->isEmpty()) {
+        $media_entity = $entity->get('field_logo')->entity;
+
+        if ($media_entity && $media_entity->hasField('field_media_image')) {
+          $file = $media_entity->get('field_media_image')->entity;
+          if ($file) {
+            $logo_url = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+          }
+        }
+      }
+
+      // Check for field_short_name.
+      $short_name = NULL;
+      if ($entity->hasField('field_short_name') && !$entity->get('field_short_name')->isEmpty()) {
+        $short_name = $entity->get('field_short_name')->value;
+      }
+
+      // Add entity data to the array.
+      $entities[] = [
+        'title' => $entity->getTitle(),
+        'url' => $entity->toUrl()->toString(),
+        'logo' => $logo_url,
+        'shortname' => $short_name,
+      ];
+    }
+  }
+
+  return $entities;
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for field_org_clients field.
+ */
+function STARTERKIT_preprocess_field__node__field_org_clients__project(array &$variables) {
+  $variables['clients'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
+  \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['clients'], TRUE) . '</pre>');
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for field_org_funding_agencies field.
+ */
+function STARTERKIT_preprocess_field__node__field_org_funding_agencies__project(array &$variables) {
+  $variables['funding_agencies'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
+  \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['funding_agencies'], TRUE) . '</pre>');
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for field_org_partners field.
+ */
+function STARTERKIT_preprocess_field__node__field_org_partners__project(array &$variables) {
+  $variables['partners'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
+  \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['partners'], TRUE) . '</pre>');
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for field_ihp_team in project content type.
+ */
+function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$variables) {
+  $variables['ihp_team'] = [];
+
+  // Get the project node
+  $node = $variables['element']['#object'];
+
+  // Ensure we are working with the correct field and it has values
+  if ($node->hasField('field_ihp_team') && !$node->get('field_ihp_team')->isEmpty()) {
+    foreach ($node->get('field_ihp_team')->referencedEntities() as $person) {
+      if ($person) {
+        // Extract name and role
+          $name = $person->getTitle();
+
+        $position = $person->hasField('field_position') && !$person->get('field_position')->isEmpty()
+          ? $person->get('field_position')->value
+          : 'N/A';
+
+        // Extract profile picture (RAW URL without <img> tag)
+        $profile_picture_url = NULL;
+        if ($person->hasField('field_media') && !$person->get('field_media')->isEmpty()) {
+          $media_entity = $person->get('field_media')->entity;
+          if ($media_entity && $media_entity->hasField('field_media_image')) {
+            $file = $media_entity->get('field_media_image')->entity;
+            if ($file) {
+              $profile_picture_url = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+            }
+          }
+        }
+
+        $variables['ihp_team'][] = [
+          'name' => $name,
+          'position' => $position,
+          'url' => $person->toUrl()->toString(),
+          'profile_picture' => $profile_picture_url, // Now contains only the URL
+        ];
+      }
+    }
+  }
+}
+
+
+/**
+ * Implements hook_preprocess_node__project__full().
+ */
+function STARTERKIT_preprocess_node__project__full(&$variables) {
+  if ($variables['node']->bundle() == 'project') {
+    $node = $variables['node'];
+
+    // Get title
+    $variables['title'] = $node->getTitle();
+
+    // Get status (if the field is a single-value list field)
+    $variables['status'] = $node->get('field_status')->entity ? $node->get('field_status')->entity->label() : 'N/A';
+
+    // Get research areas (multi-value taxonomy field)
+    $variables['research_area'] = [];
+    foreach ($node->get('field_research_areas')->referencedEntities() as $term) {
+      $variables['research_area'][] = $term->label();
+    }
+
+    // Get topics (multi-value taxonomy field)
+    $variables['topics'] = [];
+    foreach ($node->get('field_topics')->referencedEntities() as $term) {
+      $variables['topics'][] = $term->label();
+    }
+
+    // Get tags (multi-value taxonomy field)
+    $variables['tags'] = [];
+    foreach ($node->get('field_tags')->referencedEntities() as $term) {
+      $variables['tags'][] = $term->label();
+    }
+
+    //Get description
+    $variables['description'] = $node->hasField('field_description') && !$node->get('field_description')->isEmpty()
+      ? $node->get('field_description')->value
+      : 'N/A';
+
+    //Get related projects
+    $variables['related_projects'] = [];
+    if ($node->hasField('field_related_projects') && !$node->get('field_related_projects')->isEmpty()) {
+      foreach ($node->get('field_related_projects')->referencedEntities() as $related_project) {
+        $variables['related_projects'][] = [
+          'title' => $related_project->getTitle(),
+          'url'   => $related_project->toUrl()->toString(), // Fixed: Added ()
+          'year'  => $related_project->hasField('field_start_date') && !$related_project->get('field_start_date')->isEmpty()
+            ? date('Y', strtotime($related_project->get('field_start_date')->value))
+            : 'N/A',
+          'status'=> $related_project->hasField('field_status') && $related_project->field_status->entity
+            ? $related_project->field_status->entity->label()
+            : 'N/A',
+        ];
+      }
+    }
+  }
+
+  //Get Project Documents
+  $variables['project_documents'] = [];
+
+  if ($node->hasField('field_project_documents') && !$node->get('field_project_documents')->isEmpty()) {
+    foreach ($node->get('field_project_documents')->referencedEntities() as $paragraph) {
+
+      // Extract date, formatted as "1 April, 2025"
+      $date = $paragraph->hasField('field_date') && !$paragraph->get('field_date')->isEmpty()
+        ? date('j F, Y', strtotime($paragraph->get('field_date')->value))
+        : 'N/A';
+
+      // Extract description and remove HTML tags
+      $description = $paragraph->hasField('field_description') && !$paragraph->get('field_description')->isEmpty()
+        ? strip_tags($paragraph->get('field_description')->value)
+        : 'N/A';
+
+      // Extract project document type correctly
+      $document_type = 'N/A';
+      if ($paragraph->hasField('field_project_document_type') && !$paragraph->get('field_project_document_type')->isEmpty()) {
+        $document_type_entity = $paragraph->get('field_project_document_type')->entity; // Load entity
+        $document_type = $document_type_entity ? $document_type_entity->label() : 'N/A';
+      }
+
+      // Store the extracted values
+      $variables['project_documents'][] = [
+        'date' => $date,
+        'description' => $description,
+        'document_type' => $document_type,
+      ];
+    }
+  }
+
+  // Funding Agency
+  $variables['funding_agency'] = $variables['content']['field_org_funding_agencies'];
+
+  //Clients
+  $variables['clients'] = $variables['content']['field_org_clients'];
+
+  //Partners
+  $variables['partners'] = $variables['content']['field_org_partners'];
+
+  //People
+  $variables['ihp_team'] = $variables['content']['field_ihp_team'];
+
+  $variables['field_publications'] = [];
+
+  //Get Publications
+  if ($node->hasField('field_publications') && !$node->get('field_publications')->isEmpty()) {
+
+    $variables['project_publications'] = []; // Initialize array
+
+    // Loop through each referenced publication
+    foreach ($node->get('field_publications')->referencedEntities() as $publication) {
+
+      // Extract the publication title
+      $title = $publication->getTitle();
+
+      // Extract description and remove HTML tags
+      $short_description = $publication->hasField('field_short_description') && !$publication->get('field_short_description')->isEmpty()
+        ? strip_tags($publication->get('field_short_description')->value) // Remove HTML tags
+        : 'N/A';
+
+      // Store the extracted values
+      $variables['project_publications'][] = [
+        'title' => $title,
+        'short_description' => $short_description,
+      ];
+    }
+  }
+
+  //Get Presentations
+  if ($node->hasField('field_presentations') && !$node->get('field_presentations')->isEmpty()) {
+    $variables['project_presentations'] = [];
+    foreach ($node->get('field_presentations')->referencedEntities() as $presentation) {
+
+      //Extract the presentation title
+      $title = $presentation->getTitle();
+
+      //Extract description and remove HTML tags
+      $short_description = $presentation->hasField('field_short_description') && !$presentation->get('field_short_description')->isEmpty()
+        ? strip_tags($presentation->get('field_short_description')->value) // Remove HTML tags
+        : 'N/A';
+
+      $variables['project_presentations'][] = [
+        'title' => $title,
+        'short_description' => $short_description,
+      ];
+    }
+  }
+
+}

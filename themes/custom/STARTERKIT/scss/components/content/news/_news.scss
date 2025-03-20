@@ -87,6 +87,10 @@
     display: flex;
     flex-direction: column;
 }
+.first_row{
+    border-top:1px solid $primary-color;
+    margin-top: 1.8em;
+}
 
 .news_media {
     h2{
@@ -108,6 +112,7 @@
         margin-bottom: 1.5em;
         margin-top: 0.4em;
         color:$card-4-text-color;
+    
 
      }
 
@@ -150,10 +155,19 @@
         margin-bottom: 0.5em;
         color: $primary-color;     
     }
+
+    h3{
+
+        margin-top: 0em;
+        margin-bottom: 0.3em;
+    }
+
     a{
-    color:$card-4-text-color;
+    color: $card-4-text-color;
     text-decoration: none;
     margin-right: 10px;
     }
 }
-
+.filters{
+    display: inline;
+}

@@ -1,0 +1,77 @@
+{%
+  set classes = [
+  dom_id ? 'js-view-dom-id-' ~ dom_id,
+  'carousal_section',
+]
+%}
+<header{{ header_attributes }} >
+  {% if page.navbar %}
+  {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
+  {% if is_front %}
+  <nav{{ navbar_attributes.addClass('front') }}>
+    {% else %}
+    <nav{{ navbar_attributes.addClass('inner') }}>
+      {% endif %}
+
+      {% if page.offcanvas %}
+        <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle
+           uk-navbar-toggle-icon></a>
+      {% endif %}
+
+      <div class="main-menu">{{ page.navbar }}</div>
+
+    </nav>
+    {% endif %}
+    <div class="our_projects_header">
+      <h1>Our Projects</h1>
+    </div>
+</header>
+
+<div id="page" class="uk-container uk-margin inner-page">
+  {% if page.header %}
+    <div class="header">
+      {{ page.header }}
+    </div>
+  {% endif %}
+  <div class="project_detail_area">
+    {{ page.content_top }}
+  </div>
+  <div class="project-second-wrapper">
+    <main{{ content_attributes }}>
+      {{ page.content }}
+    </main>
+
+    {% if page.sidebar_second %}
+      <aside{{ sidebar_second_attributes }}>
+        {{ page.sidebar_second }}
+      </aside>
+    {% endif %}
+  </div>
+  <!-- Closing div for project-second-wrapper -->
+
+  {% if page.sidebar_first %}
+    <aside{{ sidebar_first_attributes }}>
+      {{ page.sidebar_first }}
+    </aside>
+  {% endif %}
+</div>
+
+{% if page.footer %}
+    {% if is_front %} {# ADDED 2nd AUG - ensure no space between "Gallery" section of front page and footer. #}
+<footer role="contentinfo" style="margin-top: -20px;">
+  {% else %}
+  <footer role="contentinfo">
+    {% endif %}
+    <div class="uk-container uk-margin-top">
+      {{ page.footer }}
+    </div>
+  </footer>
+  {% endif %}
+
+  {% if page.offcanvas %}
+    <div id="offcanvas" uk-offcanvas>
+      {{ page.offcanvas }}
+    </div>
+  {% endif %}
+
+
