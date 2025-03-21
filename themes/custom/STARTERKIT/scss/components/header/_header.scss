@@ -37,18 +37,21 @@ header h1 {
 .uk-navbar-container:not(.uk-navbar-transparent) {
   background-color: $primary-color !important;
   z-index: 1;
-  display: block;
+  // display: block;
   padding-top: 60px;
+
+  display: flexbox;
+  flex-direction: row-reverse;
 }
 
 /* Colors of navbar links (Home, About us, etc.) */
-.uk-navbar-nav>li>a,
-.uk-navbar-nav>li>span {
+.uk-navbar-nav > li > a,
+.uk-navbar-nav > li > span {
   color: $inverse-color;
   font-size: 0.8331rem;
   font-family: $font-family-base;
   text-transform: uppercase;
-  transition: .1s ease-in-out;
+  transition: 0.1s ease-in-out;
   transition-property: color, background-color;
   display: flex;
   justify-content: center;
@@ -59,17 +62,17 @@ header h1 {
   text-decoration: none;
 }
 
-.uk-navbar-nav>li:hover>a,
-.uk-navbar-nav>li>a.uk-open,
-.uk-navbar-nav>li>a:focus,
-.uk-navbar-nav>li:hover>span,
-.uk-navbar-nav>li>span.uk-open,
-.uk-navbar-nav>li>span:focus {
+.uk-navbar-nav > li:hover > a,
+.uk-navbar-nav > li > a.uk-open,
+.uk-navbar-nav > li > a:focus,
+.uk-navbar-nav > li:hover > span,
+.uk-navbar-nav > li > span.uk-open,
+.uk-navbar-nav > li > span:focus {
   color: $inverse-color !important;
 }
 
-.uk-navbar-dropdown-nav>li>a:focus,
-.uk-navbar-dropdown-nav>li>a:hover {
+.uk-navbar-dropdown-nav > li > a:focus,
+.uk-navbar-dropdown-nav > li > a:hover {
   color: $secondary-color;
 }
 
@@ -77,11 +80,13 @@ header h1 {
   width: 300px !important;
 }
 
-.uk-nav>li>a {
+.uk-nav > li > a {
   padding: 0px 0px !important;
 }
 
-.uk-input, .uk-select, .uk-textarea{
+.uk-input,
+.uk-select,
+.uk-textarea {
   border: 1px solid $taxonomy-text-color !important;
 }
 .front-logo {
@@ -98,8 +103,8 @@ header h1 {
   margin: -3em 0 0em 0em !important;
 }
 
-#STARTERKIT-main-menu .uk-navbar-nav>li>a:hover,
-#STARTERKIT-main-menu .uk-navbar-nav>li>span:hover {
+#STARTERKIT-main-menu .uk-navbar-nav > li > a:hover,
+#STARTERKIT-main-menu .uk-navbar-nav > li > span:hover {
   color: $secondary-color !important;
   font-weight: bold;
 }
@@ -108,13 +113,13 @@ header h1 {
   float: right;
 }
 
-#useraccountmenu .uk-navbar-nav>li>a:hover,
-#useraccountmenu .uk-navbar-nav>li>span:hover {
+#useraccountmenu .uk-navbar-nav > li > a:hover,
+#useraccountmenu .uk-navbar-nav > li > span:hover {
   color: $menubar_color !important;
 }
 
 /* Colours of navbar links (Home, About us, etc.) when active */
-.uk-navbar-nav>li .uk-active>a {
+.uk-navbar-nav > li .uk-active > a {
   /*color: #2f933c; -- Previous color */
   color: black;
   /*New color*/
@@ -131,8 +136,8 @@ header h1 {
   margin: 10px 0px;
 }
 
-.header-breadcrumb .uk-breadcrumb>li>a,
-.header-breadcrumb .uk-breadcrumb>li>span {
+.header-breadcrumb .uk-breadcrumb > li > a,
+.header-breadcrumb .uk-breadcrumb > li > span {
   color: $inverse-color;
   font-size: 0.8331rem;
   font-family: $font-family-base;
@@ -140,8 +145,8 @@ header h1 {
   text-transform: uppercase;
 }
 
-.uk-breadcrumb>li>a,
-.uk-breadcrumb>li>span {
+.uk-breadcrumb > li > a,
+.uk-breadcrumb > li > span {
   font-size: 0.8331rem;
   font-family: $font-family-base;
   min-height: 30px !important;
@@ -154,4 +159,3 @@ header h1 {
 a:hover {
   text-decoration: none !important;
 }
-
