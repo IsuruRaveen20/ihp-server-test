@@ -5,8 +5,8 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.project.field_country_list
+    - field.field.node.project.field_date_range
     - field.field.node.project.field_description
-    - field.field.node.project.field_end_date
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
@@ -21,7 +21,6 @@ dependencies:
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
-    - field.field.node.project.field_start_date
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
@@ -40,8 +39,8 @@ content:
     region: content
 hidden:
   field_country_list: true
+  field_date_range: true
   field_description: true
-  field_end_date: true
   field_featured_project: true
   field_ihp_team: true
   field_language_list: true
@@ -56,7 +55,6 @@ hidden:
   field_related_projects: true
   field_research_areas: true
   field_role: true
-  field_start_date: true
   field_status: true
   field_tags: true
   field_topics: true

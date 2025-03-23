@@ -1,17 +1,17 @@
-uuid: 68f3d8cd-dd5e-4cff-b846-a26f3e19abfb
+uuid: 33e4f5b7-3bd3-4031-81ce-3f2f690d9cee
 langcode: en
 status: true
 dependencies:
   module:
-    - datetime
+    - datetime_range
     - node
-id: node.field_start_date
-field_name: field_start_date
+id: node.field_date_range
+field_name: field_date_range
 entity_type: node
-type: datetime
+type: daterange
 settings:
-  datetime_type: datetime
-module: datetime
+  datetime_type: date
+module: datetime_range
 locked: false
 cardinality: 1
 translatable: true

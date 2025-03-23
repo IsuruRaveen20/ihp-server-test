@@ -1,0 +1,8 @@
+ihp_hide_end_date_when_ongoing:
+  version: 1.x
+  js:
+    js/hide_end_date.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings

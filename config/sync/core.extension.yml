@@ -23,6 +23,7 @@ module:
   country: 0
   crop: 0
   datetime: 0
+  datetime_range: 0
   dblog: 0
   devel: 0
   devel_generate: 0
@@ -50,6 +51,7 @@ module:
   help: 0
   history: 0
   ihp_event: 0
+  ihp_hide_end_date_when_ongoing: 0
   ihp_organization: 0
   ihp_our_project: 0
   ihp_our_staff: 0
