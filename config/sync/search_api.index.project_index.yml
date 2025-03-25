@@ -4,15 +4,14 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_country_list
+    - field.storage.node.field_date_range
     - field.storage.node.field_description
-    - field.storage.node.field_end_date
     - field.storage.node.field_featured_project
     - field.storage.node.field_language_list
     - field.storage.node.field_project_documents
     - field.storage.paragraph.field_project_document_type
     - field.storage.node.field_region_project
     - field.storage.node.field_role
-    - field.storage.node.field_start_date
     - field.storage.node.field_status
     - field.storage.node.field_topics
     - search_api.server.ihp_server
@@ -43,14 +42,22 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_description
-  field_end_date:
-    label: 'End Date'
+  end_date_value:
+    label: 'Date » End date value'
     datasource_id: 'entity:node'
-    property_path: field_end_date
+    property_path: 'field_date_range:end_value'
     type: date
     dependencies:
       config:
-        - field.storage.node.field_end_date
+        - field.storage.node.field_date_range
+  field_date_range:
+    label: 'Date Range'
+    datasource_id: 'entity:node'
+    property_path: field_date_range
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_date_range
   field_featured_project:
     label: 'Featured project'
     datasource_id: 'entity:node'
@@ -59,14 +66,6 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_featured_project
-  field_start_date:
-    label: 'Start Date'
-    datasource_id: 'entity:node'
-    property_path: field_start_date
-    type: date
-    dependencies:
-      config:
-        - field.storage.node.field_start_date
   language:
     label: 'Language » Taxonomy term » Name'
     datasource_id: 'entity:node'

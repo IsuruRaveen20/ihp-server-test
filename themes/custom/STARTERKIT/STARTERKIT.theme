@@ -1,6 +1,8 @@
 <?php
 
 use Drupal\Core\Path\PathAliasManagerInterface;
+use Drupal\Core\Url;
+use Drupal\node\NodeInterface;
 
 /**
  * @file
@@ -46,6 +48,55 @@ function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, arra
 {
   // Add a global breadcrumb template suggestion for every page.
   $suggestions[] = 'breadcrumb__global';
+}
+
+/**
+ * Implements hook_preprocess_breadcrumb().
+ *
+ * Customizes the breadcrumb for node pages to ensure a consistent navigation hierarchy.
+ * Adds parent links for specific content types (e.g., "OUR PROJECTS" for Project nodes),
+ * makes the current page non-clickable, and styles it grey for consistency.
+ *
+ * Why: Default Drupal breadcrumb lacks custom parent pages (e.g., /our-projects for Project nodes).
+ * This improves navigation and aligns with site design (e.g., matching "Research Updates").
+ */
+function STARTERKIT_preprocess_breadcrumb(&$variables) {
+  // Check if the current page is a node view page.
+  $node = \Drupal::routeMatch()->getParameter('node');
+  if ($node && $node instanceof NodeInterface) {
+    // Get the existing breadcrumb links.
+    $breadcrumb = $variables['breadcrumb'];
+
+    // Create a new breadcrumb array.
+    $new_breadcrumb = [];
+
+    // Add the "Home" link (first link in the default breadcrumb).
+    if (!empty($breadcrumb)) {
+      $new_breadcrumb[] = $breadcrumb[0]; // Home link.
+    }
+
+    // Add a parent link for "Project" nodes.
+    if ($node->getType() === 'project') {
+      // Add "OUR PROJECTS" as the parent for Project nodes.
+      $parent_url = Url::fromUri('internal:/our-projects');
+      $parent_link = [
+        'text' => t('OUR PROJECTS'),
+        'url' => $parent_url,
+        'attributes' => [],
+      ];
+      $new_breadcrumb[] = $parent_link;
+
+      // Add the current node's title as the last item (non-clickable).
+      $new_breadcrumb[] = [
+        'text' => $node->getTitle(),
+        // Do not include a 'url' key to make it non-clickable.
+        'attributes' => ['class' => ['breadcrumb-current']], // Add a class for styling.
+      ];
+
+      // Update the breadcrumb in the variables.
+      $variables['breadcrumb'] = $new_breadcrumb;
+    }
+  }
 }
 
 /**

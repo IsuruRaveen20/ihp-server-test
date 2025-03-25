@@ -1,0 +1,75 @@
+<?php
+
+use Drupal\Core\Form\FormStateInterface;
+
+/**
+ * Implements hook_form_alter() to modify project forms.
+ */
+function ihp_hide_end_date_when_ongoing_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+  if ($form_id == 'node_project_form' || $form_id == 'node_project_edit_form') { // Ensures this applies to the Project content type
+    $form['#attached']['library'][] = 'ihp_hide_end_date_when_ongoing/ihp_hide_end_date_when_ongoing';
+
+    // Retrieve the status field value
+    $status = $form_state->getValue('field_status');
+
+    if (isset($status) && is_array($status) && in_array('Ongoing', $status)) {
+      // Remove required validation from the full date range field
+      $form['field_date_range']['#required'] = FALSE;
+
+      // Set a default end date to prevent validation errors if missing
+      $start_date = $form_state->getValue(['field_date_range', 0, 'value']);
+      $form_state->setValue(['field_date_range', 0, 'end_value'], $start_date ?? '9999-12-31');
+    }
+  }
+}
+
+//use Drupal\Core\Form\FormStateInterface;
+//
+///**
+// * Implements hook_form_alter() for the Project node form (Create & Edit).
+// */
+//function ihp_hide_end_date_when_ongoing_form_alter(&$form, FormStateInterface $form_state, $form_id)
+//{
+//  if ($form_id === 'node_project_form') { // Ensure it matches the Project content type form.
+//
+//    // Attach our custom JavaScript file.
+//    $form['#attached']['library'][] = 'ihp_hide_end_date_when_ongoing/ihp_hide_end_date_when_ongoing';
+//
+//    // Check if we're editing an existing node.
+//    $node = $form_state->getFormObject()->getEntity();
+//    $is_editing = (!empty($node) && !$node->isNew());
+//
+//    // Get the current status field value (handles both create & edit cases).
+//    $status = $form_state->getValue('field_status', $is_editing ? $node->get('field_status')->getValue() : []);
+//
+//    // Ensure $status is an array before using in_array()
+//    if (!empty($status) && is_array($status)) {
+//      $status_values = array_column($status, 'value'); // Extract status values for edit mode
+//
+//      if (in_array('Ongoing', $status_values)) {
+//
+//        // Remove validation from the date range field
+//        $form['field_date_range']['#required'] = FALSE;
+//
+//        // Get the start date value (Handles both create & edit forms)
+//        $start_date = $form_state->getValue(['field_date_range', 0, 'value']['date'])
+//          ?? ($is_editing ? $node->get('field_date_range')->get(0)->getValue()['value'] ?? '' : '');
+//
+//        // Set the end date only if it's currently empty
+//        if (empty($form_state->getValue(['field_date_range', 0, 'end_value']['date']))) {
+//          $form_state->setValue(['field_date_range', 0, 'end_value']['date'], $start_date ?: '9999-12-31');
+//        }
+//      }
+//    }
+//  }
+//}
+
+//use Drupal\Core\Form\FormStateInterface;
+///**
+// * Implements hook_preprocess_HOOK() for node forms.
+// */
+//function ihp_hide_end_date_when_ongoing_form_alter(&$form, &$form_state, $form_id) {
+//  if ($form_id == 'node_project_form') { // Make sure this is the correct form ID.
+//    $form['#attached']['library'][] = 'ihp_hide_end_date_when_ongoing/ihp_hide_end_date_when_ongoing';
+//  }
+//}
