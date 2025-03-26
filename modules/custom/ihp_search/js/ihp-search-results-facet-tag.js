@@ -34,51 +34,28 @@
         setCookie(cookieName, JSON.stringify(facets), 1);
       }
 
-      // Display tags in results area
+      // Display tags in results area with `data-id` injection
       function displayTags() {
         const facets = getFacets();
 
-        const container = document.querySelector('.results-filters .filters');
-        if (container) {
-          container.innerHTML = '';
-          facets.forEach(facet => {
+        facets.forEach(facet => {
+          // Locate the facet container using data-facet-id
+          const container = document.querySelector(`.facets-widget[data-facet-id="${facet.name}"] .filters`);
+
+          console.log("Container for", facet.name, container);
+
+          if (container) {
+            // Clear existing tags for this specific facet
+            container.innerHTML = '';
+
+            // Create and append facet tag
             const tag = createFacetTag(facet);
             container.appendChild(tag);
-          });
-        }
-      }
 
-      // Display tags in sidebar
-      function displayFacetTagsFromCookies() {
-        showPreloader(); // Start preloader before operation
-        const clickedFacets = getFacets();
-        console.log("Clicked facets from cookie:", clickedFacets);
-
-        // Clear existing tags in each facet's filters container
-        document.querySelectorAll('.facets-widget .filters').forEach(container => {
-          container.innerHTML = '';
-        });
-
-        // Display each tag in the correct container
-        clickedFacets.forEach(facet => {
-          console.log(`Processing facet: ${facet.name}, ID: ${facet.id}`);
-
-          // Extract the facet type (e.g., 'authors', 'topics') from the name
-          const [facetType, facetValue] = facet.name.split(':'); // Split 'authors:H.S.H Fonseka'
-          const facetContainer = document.querySelector(
-            `.facets-widget[data-facet-id="${facetType}"] .filters`
-          );
-
-          console.log("Matching container:", facetContainer);
-
-          if (facetContainer) {
-            const tag = createFacetTag({ id: facet.id, name: facetValue });
-            facetContainer.appendChild(tag);
-            console.log(`Tag appended to container for facet type: ${facetType}`);
+            console.log(`Injected tag "${facet.name}" into .filters for facet: ${facet.name}`);
           } else {
-            console.warn(`No container found for facet type: ${facetType}`);
+            console.error(`No container found for facet: ${facet.name}`);
           }
-          hidePreloader();
         });
       }
 
@@ -88,6 +65,7 @@
         const tag = document.createElement('span');
         tag.className = 'filter-tag';
         const capitalizeName = facet.name.charAt(0).toUpperCase() + facet.name.slice(1);
+        console.log("Capitalize Name",capitalizeName);
         tag.innerHTML = `${capitalizeName} <span class="close-btn">x</span>`;
 
         tag.querySelector('.close-btn').addEventListener('click', () => {
@@ -124,23 +102,38 @@
         const activeFacets = [];
 
         urlParams.forEach((value, key) => {
-          // Exclude the 'keyword' parameter (or any other parameter you don't want as a tag)
+          // Exclude unwanted parameters like 'keyword'
           if (key !== 'keyword') {
             activeFacets.push({ id: key, name: value });
           }
         });
 
-        showPreloader();
-        saveFacets(activeFacets);
-        displayTags();
-        displayFacetTagsFromCookies();
+        saveFacets(activeFacets); // Save facets in cookies
+        displayTags(); // Update displayed tags
       }
 
       // Sidebar facet click handling
       function setupSidebarFacetClick() {
-        document.querySelectorAll('.facets-widget .facet-item').forEach(item => {
-          item.addEventListener('click', function () {
-            showPreloader(); // Show preloader on click
+        document.querySelectorAll('.facet-item .a[data-drupal-facet-widget-element-class="facets-link"]').forEach(item => {
+          item.addEventListener('click', function (event) {
+            event.preventDefault();
+            const facetItem = event.target.closest('.facet-item');
+            const facetLink = facetItem.querySelector('a[data-drupal-facet-item-id]');
+            console.log("FacetTtem",facetItem);
+            if (facetLink) {
+              const facetId = facetLink.getAttribute('data-drupal-facet-item-id');
+
+              // Traverse to the grandparent and find `.filters`
+              const grandParent = facetItem.closest('.facets-widget');
+              const filtersContainer = grandParent.querySelector('.filters');
+
+              if (filtersContainer) {
+                filtersContainer.setAttribute('data-id', facetId);
+                console.log(`Added data-id "${facetId}" to .filters container`);
+              }
+            }
+
+            showPreloader();
             setTimeout(() => {
               syncFacetsWithURL();
             }, 0);
