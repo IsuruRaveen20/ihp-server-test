@@ -29,7 +29,7 @@ global:
   dependencies:
     - core/jquery
 
-#for RESET ALL functionality in Sidebar facets
+#for RESET ALL functionality in Sidebar facets.
 ihp_search_reset_all_facets:
   version: 1.x
   js:

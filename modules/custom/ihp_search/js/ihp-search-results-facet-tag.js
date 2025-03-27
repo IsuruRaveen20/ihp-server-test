@@ -1,138 +1,136 @@
 (function (Drupal, $) {
   Drupal.behaviors.ihpSearchMainTags = {
     attach: function (context, settings) {
-      const cookieName = 'facetTags'; // Unified shared cookie name
+      const cookieName = 'facetTags'; // Unified shared cookie name.
 
-      // Preloader functionality
+      // Preloader functionality.
       function showPreloader() {
         if (!$('.preloader-mask').length) {
           $('body').append('<div class="preloader-mask"><div class="spinner"></div></div>');
         }
         $('.preloader-mask').addClass('active');
       }
-
       function hidePreloader() {
         $('.preloader-mask').removeClass('active');
       }
 
-      // Cookie Helpers
+      // Cookie helper functions.
       function setCookie(name, value, days) {
         const expires = new Date(Date.now() + days * 864e5).toUTCString();
         document.cookie = `${name}=${encodeURIComponent(value)}; expires=${expires}; path=/`;
       }
 
+      // Get the cookie.
       function getCookie(name) {
         const match = document.cookie.match(new RegExp(`(^| )${name}=([^;]+)`));
         return match ? decodeURIComponent(match[2]) : null;
       }
 
+      // Get facets.
       function getFacets() {
         return JSON.parse(getCookie(cookieName) || '[]');
       }
 
+      // Save facets.
       function saveFacets(facets) {
         setCookie(cookieName, JSON.stringify(facets), 1);
       }
 
-      // Display tags in results area with `data-id` injection
+      // Display tags in the overall results area (if any).
       function displayTags() {
         const facets = getFacets();
-
-        facets.forEach(facet => {
-          // Locate the facet container using data-facet-id
-          const container = document.querySelector(`.facets-widget[data-facet-id="${facet.name}"] .filters`);
-
-          console.log("Container for", facet.name, container);
-
-          if (container) {
-            // Clear existing tags for this specific facet
-            container.innerHTML = '';
-
-            // Create and append facet tag
+        const container = document.querySelector('.results-filters .filters');
+        if (container) {
+          container.innerHTML = '';
+          facets.forEach(facet => {
             const tag = createFacetTag(facet);
             container.appendChild(tag);
-
-            console.log(`Injected tag "${facet.name}" into .filters for facet: ${facet.name}`);
-          } else {
-            console.error(`No container found for facet: ${facet.name}`);
-          }
-        });
+          });
+        }
       }
 
-      // Create a facet tag element with remove functionality
+      // Display tags in each facet widget dynamically by reading the alias.
+      function displayFacetTagsFromCookies() {
+        showPreloader();
+        const clickedFacets = getFacets();
+
+        // Clear existing tags in each facet widget's filters container.
+        document.querySelectorAll('.facets-widget .filters').forEach(container => {
+          container.innerHTML = '';
+        });
+
+        clickedFacets.forEach(facet => {
+          // Split the facet string (e.g. "tags:CCI" becomes alias "tags" and value "CCI").
+          const [facetAlias, facetValue] = facet.name.split(':');
+
+          // Dynamically find the widget that contains a <ul> with data-drupal-facet-alias equal to facetAlias.
+          const widget = Array.from(document.querySelectorAll('.facets-widget')).find(widget => {
+            const ul = widget.querySelector('ul[data-drupal-facet-alias]');
+            return ul && ul.getAttribute('data-drupal-facet-alias') === facetAlias;
+          });
+
+          if (widget) {
+            const facetContainer = widget.querySelector('.filters');
+            if (facetContainer) {
+              // Create a tag using just the facet value.
+              const tag = createFacetTag({ id: facet.id, name: facetValue });
+              facetContainer.appendChild(tag);
+            } else {
+            }
+          } else {
+          }
+        });
+        hidePreloader();
+      }
+
+      // Create a facet tag element with a close button.
       function createFacetTag(facet) {
         showPreloader();
         const tag = document.createElement('span');
         tag.className = 'filter-tag';
-        const capitalizeName = facet.name.charAt(0).toUpperCase() + facet.name.slice(1);
-        console.log("Capitalize Name",capitalizeName);
-        tag.innerHTML = `${capitalizeName} <span class="close-btn">x</span>`;
-
+        // Capitalize first letter of the facet value.
+        const displayText = facet.name.charAt(0).toUpperCase() + facet.name.slice(1);
+        tag.innerHTML = `${displayText} <span class="close-btn">x</span>`;
         tag.querySelector('.close-btn').addEventListener('click', () => {
           removeFacet(facet);
         });
         return tag;
       }
 
-      // Remove a facet, update cookies, URL, and reload both sections
+      // Remove a facet: update URL, cookies, and reload.
       function removeFacet(facet) {
         try {
           const url = new URL(window.location.href);
+          // Adjust deletion logic if facets are stored as f[] parameters.
           url.searchParams.delete(facet.id);
-
           showPreloader();
-
-          // Update the browser's URL
           history.pushState({}, '', url);
-
-          // Synchronize facets and update the displayed tags
           syncFacetsWithURL();
-
-          // Reload the page to reflect updated search results
           window.location.reload();
         } catch (error) {
-          console.error('Error removing facet:', error);
           hidePreloader();
         }
       }
 
-      // Synchronize facets with URL and display tags
+      // Synchronize facets from the URL, update cookies, and refresh tags.
       function syncFacetsWithURL() {
         const urlParams = new URLSearchParams(window.location.search);
         const activeFacets = [];
-
         urlParams.forEach((value, key) => {
-          // Exclude unwanted parameters like 'keyword'
           if (key !== 'keyword') {
             activeFacets.push({ id: key, name: value });
           }
         });
-
-        saveFacets(activeFacets); // Save facets in cookies
-        displayTags(); // Update displayed tags
+        showPreloader();
+        saveFacets(activeFacets);
+        displayTags();
+        displayFacetTagsFromCookies();
       }
 
-      // Sidebar facet click handling
+      // Bind click events for facet sidebar items.
       function setupSidebarFacetClick() {
-        document.querySelectorAll('.facet-item .a[data-drupal-facet-widget-element-class="facets-link"]').forEach(item => {
-          item.addEventListener('click', function (event) {
-            event.preventDefault();
-            const facetItem = event.target.closest('.facet-item');
-            const facetLink = facetItem.querySelector('a[data-drupal-facet-item-id]');
-            console.log("FacetTtem",facetItem);
-            if (facetLink) {
-              const facetId = facetLink.getAttribute('data-drupal-facet-item-id');
-
-              // Traverse to the grandparent and find `.filters`
-              const grandParent = facetItem.closest('.facets-widget');
-              const filtersContainer = grandParent.querySelector('.filters');
-
-              if (filtersContainer) {
-                filtersContainer.setAttribute('data-id', facetId);
-                console.log(`Added data-id "${facetId}" to .filters container`);
-              }
-            }
-
+        document.querySelectorAll('.facets-widget .facet-item').forEach(item => {
+          item.addEventListener('click', function () {
             showPreloader();
             setTimeout(() => {
               syncFacetsWithURL();
@@ -141,13 +139,11 @@
         });
       }
 
-      // Initial load
+      // Initial load.
       showPreloader();
       syncFacetsWithURL();
       setupSidebarFacetClick();
       hidePreloader();
-
-      // Handle browser navigation
       window.addEventListener('popstate', syncFacetsWithURL);
     }
   };
