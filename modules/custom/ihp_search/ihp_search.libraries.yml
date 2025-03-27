@@ -26,10 +26,11 @@ global:
   js:
     js/preloader.js: {}
     js/ihp-search-results-facet-tag.js: {}
+    js/ihp_search_reset_all_facets: {}
   dependencies:
     - core/jquery
 
-#for RESET ALL functionality in Sidebar facets
+#for RESET ALL functionality in Sidebar facets.
 ihp_search_reset_all_facets:
   version: 1.x
   js:
