@@ -7,34 +7,34 @@ div#home-discoverourresearch h1 {
   color: $inverse-color;
   font-weight: bold;
   font-size: 2.0625rem;
-  padding: 20px 0px
+  padding: 20px 0px;
 }
 
 .slide--0 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $discover-light-red;
+  color: $discover-bg-color;
   font-weight: bold;
 }
 
 .slide--1 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color:$discover-bg-color;
+  color: $discover-green;
   font-weight: bold;
 }
 
 .slide--2 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $discover-green;
+  color: $discover-yellow;
   font-weight: bold;
 }
 
 .slide--3 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $discover-yellow;
+  color: $secondary-color;
   font-weight: bold;
 }
 
@@ -42,77 +42,75 @@ div#home-discoverourresearch h1 {
   color: $discover-light-red;
   font-size: 1rem;
 }
-.slide--0 .discover-research-view-body .views-more-link::after{
-
-    content: "›"; /* Unicode for single chevron */
-    font-size: 23px;
-    margin-left: 5px;
-    transition: transform 0.3s ease;
-    font-weight: 900;
-    position: relative;
-    top:2px;
+.slide--0 .discover-research-view-body .views-more-link::after {
+  content: "›"; /* Unicode for single chevron */
+  font-size: 23px;
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+  font-weight: 900;
+  position: relative;
+  top: 2px;
 }
-.slide--0 .discover-research-view-body .views-more-link:hover::after{
-    transform: translateX(5px); /* Move arrow on hover */
-    }
+.slide--0 .discover-research-view-body .views-more-link:hover::after {
+  transform: translateX(5px); /* Move arrow on hover */
+}
 
 .slide--1 .discover-research-view-body .views-more-link {
-  color:$discover-bg-color;
+  color: $discover-bg-color;
   font-size: 1rem;
 }
 
-.slide--1 .discover-research-view-body .views-more-link::after{
-    content: "›"; /* Unicode for single chevron */
-    font-size: 23px;
-    margin-left: 5px;
-    transition: transform 0.3s ease;
-    font-weight: 900;
-    position: relative;
-    top:2px;
-    }
-    
-.slide--1 .discover-research-view-body .views-more-link:hover::after{
-    transform: translateX(5px); /* Move arrow on hover */
-    }
+.slide--1 .discover-research-view-body .views-more-link::after {
+  content: "›"; /* Unicode for single chevron */
+  font-size: 23px;
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+  font-weight: 900;
+  position: relative;
+  top: 2px;
+}
+
+.slide--1 .discover-research-view-body .views-more-link:hover::after {
+  transform: translateX(5px); /* Move arrow on hover */
+}
 
 .slide--2 .discover-research-view-body .views-more-link {
   color: $discover-green;
   font-size: 1rem;
 }
 
-.slide--2 .discover-research-view-body .views-more-link::after{
-    content: "›"; /* Unicode for single chevron */
-    font-size: 23px;
-    margin-left: 5px;
-    transition: transform 0.3s ease;
-    font-weight: 900;
-    position: relative;
-    top: 2px;
-    }
-    
-.slide--2 .discover-research-view-body .views-more-link:hover::after{
-    transform: translateX(5px); /* Move arrow on hover */
-    }
+.slide--2 .discover-research-view-body .views-more-link::after {
+  content: "›"; /* Unicode for single chevron */
+  font-size: 23px;
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+  font-weight: 900;
+  position: relative;
+  top: 2px;
+}
 
+.slide--2 .discover-research-view-body .views-more-link:hover::after {
+  transform: translateX(5px); /* Move arrow on hover */
+}
 
 .slide--3 .discover-research-view-body .views-more-link {
   color: $discover-yellow;
   font-size: 1rem;
 }
 
-.slide--3 .discover-research-view-body .views-more-link::after{
-    content: "›"; /* Unicode for single chevron */
-    font-size: 23px;
-    margin-left: 5px;
-    transition: transform 0.3s ease;
-    font-weight: 900;
-    position: relative;
-    top: 2px;
-    }
-    
-.slide--3 .discover-research-view-body .views-more-link :hover::after{
-    transform: translateX(5px); /* Move arrow on hover */
-    }
+.slide--3 .discover-research-view-body .views-more-link::after {
+  content: "›"; /* Unicode for single chevron */
+  font-size: 23px;
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+  font-weight: 900;
+  position: relative;
+  top: 2px;
+}
+
+.slide--3 .discover-research-view-body .views-more-link :hover::after {
+  transform: translateX(5px); /* Move arrow on hover */
+}
 
 .discover-research-text {
   color: $inverse-color;
@@ -159,7 +157,6 @@ div#home-discoverourresearch h1 {
   display: inline-block;
 }*/
 
-
 #home-discoverourresearch {
   background-color: $views-block-bg-color;
   padding-top: 4%;
@@ -167,7 +164,6 @@ div#home-discoverourresearch h1 {
 }
 
 #views-block__home-discoverourresearch-block-1 {
-
   background-color: $views-block-bg-color;
   padding-bottom: 2%;
   margin-top: -2%;
