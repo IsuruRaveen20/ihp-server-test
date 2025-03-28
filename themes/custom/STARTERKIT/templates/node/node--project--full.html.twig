@@ -70,7 +70,7 @@
 #}
 <div class="project_detail_area detail_section">
 <div class="our_projects_maintitles">
-  <h1>{{ title }}</h1>
+  <h2>{{ title }}</h2>
   <h2>About the project</h2>
 </div>
 <div class="project_details">
@@ -104,7 +104,7 @@
   <p>No related projects found.</p>
   {% endif %}
   </p>
-  <h2>Project documents</h2>
+  <h4>Project documents</h4>
 </div>
 
 <!-- All project section -->
@@ -141,9 +141,9 @@
 
               <div
                 class="views-field views-field-title publication-search-view-title-wrap">
-                <h2>
+                <h3>
                   {{ project_document.document_type }}
-                </h2>
+                </h3>
                 <p>{{ project_document.description }}</p>
               </div>
             </div>
@@ -154,7 +154,7 @@
           </div>
 
           <div class="project_details_sub">
-            <h2>Publications</h2>
+            <h4>Publications</h4>
           </div>
           {% if project_publications %}
           {% for project_publication in project_publications %}
@@ -181,7 +181,7 @@
           </div>
 
           <div class="project_details_sub">
-            <h2>Presentations</h2>
+            <h4>Presentations</h4>
           </div>
           {% if project_presentations %}
           {% for project_presentation in project_presentations %}

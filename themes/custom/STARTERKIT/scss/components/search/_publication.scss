@@ -1,31 +1,28 @@
 body {
-
-    font-size: 16px;
-  }
-  .h1-color {
-
-    color: $secondary-color;
-    font-weight: $font-weight-bold;
-    font-family: $font-family-sub-base;
-    text-transform: uppercase;
-  }
-  .remove-padding{
-
-    padding: 0;
-  }
-  .margin-20{
-    margin-top: 20px;
-  }
-  // Container styles for the box
-  .refine-box {
-    border: 1px solid $highlights-bg-color;
-    // min-width: 400px;
-    max-height: 400px;
-    overflow: hidden;
-    margin-left: 0px;
-    //box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    background-color: $inverse-color;
-    transition: max-height 0.3s ease;
+  font-size: 16px;
+}
+.h1-color {
+  color: $secondary-color;
+  font-weight: $font-weight-bold;
+  font-family: $font-family-sub-base;
+  text-transform: uppercase;
+}
+.remove-padding {
+  padding: 0;
+}
+.margin-20 {
+  margin-top: 20px;
+}
+// Container styles for the box
+.refine-box {
+  border: 1px solid $highlights-bg-color;
+  // min-width: 400px;
+  max-height: 400px;
+  overflow: hidden;
+  margin-left: 0px;
+  //box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: $inverse-color;
+  transition: max-height 0.3s ease;
 
     &.expanded {
       max-height: none; // Remove the height limit
@@ -594,36 +591,29 @@ body {
         a{
             color: $primary-color;
 
-            &:hover {
-
-                color: $secondary-color;
-            }
-        }
-
+      &:hover {
+        color: $secondary-color;
+      }
     }
-    p{
-        float: left;
-        clear: left;
-        margin-bottom: 1.5em;
-        margin-top: 0.4em;
-        color: $primary-color;
-    }
-    .publication-viewdate{
-        margin-bottom: 0.5em;
-    }
-
-
-
+  }
+  p {
+    float: left;
+    clear: left;
+    margin-bottom: 1.5em;
+    margin-top: 0.4em;
+  }
+  .publication-viewdate {
+    margin-bottom: 0.5em;
+  }
 }
-.uk-grid{
-    margin-right: -30px;
+.uk-grid {
+  margin-right: -30px;
 }
 /* Our puplications CSS changes*/
 .top-gap-adjustment {
-
-    display: block;
-    margin-top: 12px;
-    width: 202px;
+  display: block;
+  margin-top: 12px;
+  width: 202px;
 }
 //These styles for the RESET ALL for the facets in Publication Search
 /* Style for the card container */
@@ -645,7 +635,7 @@ body {
 
 /* Reset All Button Styling */
 .btn-reset-all {
-  background-color: $secondary-color;
+  background-color: $discover-light-red;
   color: $inverse-color;
   padding: 10px 20px;
   font-size: 16px;
@@ -658,7 +648,7 @@ body {
 /* Hover and Focus Effects */
 .btn-reset-all:hover,
 .btn-reset-all:focus {
-  background-color: $secondary-color;
+  background-color: $discover-light-red;
 }
 
 /* Disabled Button State */
@@ -667,8 +657,11 @@ body {
   color: $inverse-color;
   cursor: not-allowed;
 }
-.layout--twocol-section.layout--twocol-section--33-67>.layout__region--second, .layout--twocol-section.layout--twocol-section--67-33>.layout__region--first{
-    flex-basis: 65%;
+
+//Added this to fix the Publication Individual Page Publication Order and Related Publication Alignment issue
+.layout--twocol-section.layout--twocol-section--33-67 > .layout__region--second,
+.layout--twocol-section.layout--twocol-section--67-33 > .layout__region--first {
+  flex-basis: 65%;
 }
 
 /**

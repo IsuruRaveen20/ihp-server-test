@@ -308,7 +308,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<p class=\"publication-viewdate\"><span class=\"field-content publication-search-view-date\">{{ field_date }} </span> \r\n<span class=\"field-content publication-search-view-ownership\">  {{ field_ownership }}</span></p>\r\n<h2>{{ title }}</h2>\r\n{{ short_description_processed }}\r\n"
+            text: "<p class=\"publication-viewdate\"><span class=\"field-content publication-search-view-date\">{{ field_date }} </span> \r\n<span class=\"field-content publication-search-view-ownership\">  {{ field_ownership }}</span></p>\r\n<h3 class=\"publication-search-view-title\">{{ title }}</h3>\r\n{{ short_description_processed }}\r\n"
             make_link: false
             path: ''
             absolute: false

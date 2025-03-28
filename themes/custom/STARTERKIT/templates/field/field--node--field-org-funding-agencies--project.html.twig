@@ -38,34 +38,9 @@
  * @ingroup uikit_themeable
  */
 #}
-{# <div class="aside_slider_area_feature"> #}
-{#  <div class="slider organization"> #}
-{#    <h2>Funding Agencies</h2> #}
-{#    <div class="slides"> #}
-{#      {% if funding_agencies is not empty %} #}
-{#        {% for funding_agency in funding_agencies %} #}
-{#          {% if funding_agency.logo %} #}
-{#            <div class="slide active"> #}
-{#              <img src="{{ funding_agency.logo }}" alt="{{ funding_agency.title }}"> #}
-{#              <h3 class="text">{{ funding_agency.title }} ({{ funding_agency.shortname }})</h3> #}
-{#            </div> #}
-{#          {% else %} #}
-{#            <div class="slide"> #}
-{#              <div class="text-content"> #}
-{#                <h3>{{ funding_agency.title }} ({{ funding_agency.shortname }})</h3> #}
-{#              </div> #}
-{#            </div> #}
-{#          {% endif %} #}
-{#        {% endfor %} #}
-{#      {% else %} #}
-{#        <p>No Funding Agencies found.</p> #}
-{#      {% endif %} #}
-{#    </div> #}
-{#  </div> #}
-{# </div> #}
 <div class="aside_slider_area_feature">
     <div class="slider organization">
-        <h2>Funding Agencies</h2>
+        <h4>Funding Agencies</h2>
         <div class="slides-container">
             <button class="prev-slide" aria-label="Previous"></button> <!-- Left Arrow -->
             <div class="slides">

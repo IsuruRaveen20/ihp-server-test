@@ -3,7 +3,7 @@
 $footer-white-color: $inverse-color;
 $footer-text-color: $inverse-color;
 
-footer[role=contentinfo] {
+footer[role="contentinfo"] {
   background-color: $primary-color;
   color: $footer-white-color;
 }
@@ -13,12 +13,12 @@ footer[role=contentinfo] {
 }
 
 .footer-text {
-  font-family: $main-titles;
+  font-family: $font-family-base;
   font-size: 0.75rem;
   color: $footer-text-color;
 }
 
-#content-footer{
+#content-footer {
   padding-top: 5em;
 }
 
@@ -36,7 +36,7 @@ footer[role=contentinfo] {
 }
 
 .copyright-text .footer-text {
-  font-family:$main-titles;
+  font-family: $font-family-base;
   font-size: 0.5831rem;
   color: $inverse-color;
 }

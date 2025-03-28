@@ -1,19 +1,15 @@
 /* carousal css */
 
 .project_detail_area {
-
   display: flex;
   justify-content: start;
-
 }
 
 .our_projects_maintitles {
-
   margin: 0;
 }
 
 .our_projects_maintitles h2 {
-
   margin-top: 1em;
 }
 
@@ -22,7 +18,6 @@
   text-align: center;
   position: relative;
   margin: 0;
-
 }
 
 
@@ -55,7 +50,6 @@
 }
 
 .prev {
-
   left: -12px;
 }
 
@@ -155,7 +149,7 @@
 }
 .all_projects{
   color: $secondary-color; /*$secondary-color:$blue-50;*/
-  font-size: 1.5rem !important;
+  font-size: 1.15rem !important;
 }
 .all_projects_section {
   display: flex;
@@ -424,31 +418,35 @@
 
 
 /* header */
-.our_projects_header {
+#our_projects_header {
   display: flex;
-  flex-direction: column-reverse;
   width: 100%;
   background: url(/sites/default/files/inline-images/projects_banner.jpg);
-  margin-top: 0;
+  margin-top: 0px;
   background-size: cover;
   min-height: 480px;
   background-position: center;
 }
 
-.our_projects_header h1 {
+#projects_banner_title {
   background: $headerbg_color; /*$secondary-color*/
-  padding-top: 0.2em;
-  padding-bottom: 0.2em;
+  position: absolute;
+  padding: 0 2%;
   margin-top: 20%;
-  font-size: 3.75rem !important;
-  padding-right: 1em;
-  color: #fff;
+  font-size: 3.5rem;
+  color: $white;
+  font-family: $main-titles;
   font-weight: 600;
-  text-transform: none;
-  width: 42%;
-  padding-left: 1.8em;
-  position: relative;
-  left: 0em;
+}
+
+.project-title{
+  a {
+    color: $primary-color;
+
+    &:hover {
+      color: $secondary-color;
+    }
+  }
 }
 .project-content-wrapper {
   display: flex;
