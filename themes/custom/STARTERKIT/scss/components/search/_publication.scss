@@ -309,9 +309,18 @@ body {
 
   .publication-view-title {
     font-size: 1.1669rem;
-    display: inline-block;
+    display: block;
     font-weight: 600;
     margin-top: 0px !important;
+    clear: left;
+
+    a{
+      color: $primary-color;
+
+      &:hover{
+        color: $secondary-color;
+      }
+    }
   }
 
   .publication-view-short-desc p {
@@ -635,7 +644,7 @@ body {
 
 /* Reset All Button Styling */
 .btn-reset-all {
-  background-color: $discover-light-red;
+  background-color: $secondary-color;
   color: $inverse-color;
   padding: 10px 20px;
   font-size: 16px;
@@ -648,7 +657,7 @@ body {
 /* Hover and Focus Effects */
 .btn-reset-all:hover,
 .btn-reset-all:focus {
-  background-color: $discover-light-red;
+  background-color: $secondary-color;
 }
 
 /* Disabled Button State */
