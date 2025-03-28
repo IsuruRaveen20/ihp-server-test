@@ -1,11 +1,11 @@
 (function (Drupal, $) {
   Drupal.behaviors.ihpSearchResetAll = {
     attach: function (context, settings) {
-      const resetCard = $('#facet-reset-card'); // The card container
-      const resetButton = $('#reset-all-facets'); // The Reset All button
+      const resetCard = $('#facet-reset-card'); // The card container.
+      const resetButton = $('#reset-all-facets'); // The Reset All button.
       const cookieName = 'facetTags';
 
-      // Show the preloader
+      // Show the preloader.
       function showPreloader() {
         if (!$('.preloader-mask').length) {
           $('body').append('<div class="preloader-mask"><div class="spinner"></div></div>');
@@ -13,18 +13,18 @@
         $('.preloader-mask').addClass('active');
       }
 
-      // Hide the preloader
+      // Hide the preloader.
       function hidePreloader() {
         $('.preloader-mask').removeClass('active');
       }
 
-      // Helper to get facets from cookies
+      // Helper to get facets from cookies.
       function getFacets() {
         const match = document.cookie.match(new RegExp(`(^| )${cookieName}=([^;]+)`));
         return JSON.parse(match ? decodeURIComponent(match[2]) : '[]');
       }
 
-      // Show or hide the card and button based on selected facets
+      // Show or hide the card and button based on selected facets.
       function toggleResetCard() {
         const facets = getFacets();
         if (facets.length > 0) {
@@ -36,21 +36,21 @@
         }
       }
 
-      // Attach the Reset All functionality
+      // Attach the Reset All functionality.
       resetButton.once('reset-facet').on('click', function () {
         showPreloader(); // Show preloader before resetting
-        document.cookie = `${cookieName}=[]; path=/; max-age=0`; // Clear cookie
+        document.cookie = `${cookieName}=[]; path=/; max-age=0`; // Clear cookie.
         const url = new URL(window.location.href);
         url.search = ''; // Remove URL params
-        history.pushState({}, '', url); // Update the browser URL
+        history.pushState({}, '', url); // Update the browser URL.
 
-        // Simulate a slight delay for better UX before reloading
+        // Simulate a slight delay for better UX before reloading.
         setTimeout(() => {
-          window.location.reload(); // Reload the page
-        }, 500); // Adjust delay as needed
+          window.location.reload(); // Reload the page.
+        }, 500); // Adjust delay as needed.
       });
 
-      // Initial toggle check
+      // Initial toggle check.
       toggleResetCard();
     }
   };

@@ -179,8 +179,18 @@ function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestion
 {
   // Check the view ID and display ID to target this specific view and display.
   if ($variables['view']->id() === 'our_publications_search' && $variables['view']->current_display === 'page_1') {
-    // Add a custom template suggestion.
+    // Add a custom template suggestion - to display facet tags under the search bar in search results.
     $suggestions[] = 'views_view_fields__our_publications_search_page_1';
+  }
+
+  if ($variables['view']->id() === 'press_release_search' && $variables['view']->current_display === 'page_1') {
+    // Add a custom template suggestion - to display facet tags under the search bar in search results.
+    $suggestions[] = 'views_view_fields__press_release_search_page_1';
+  }
+
+  if ($variables['view']->id() === 'research_updates_search' && $variables['view']->current_display === 'page_1') {
+    // Add a custom template suggestion - to display facet tags under the search bar in search results.
+    $suggestions[] = 'views_view_fields__research_updates_search_page_1';
   }
 }
 
