@@ -56,28 +56,29 @@ function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, arra
  * Adds parent links for specific content types (e.g., "OUR PROJECTS" for Project nodes),
  * makes the current page non-clickable, and styles it grey for consistency.
  *
+ * Truncate the last item's text if it's longer than 40 characters.
+ * 
  * Why: Default Drupal breadcrumb lacks custom parent pages (e.g., /our-projects for Project nodes).
  * This improves navigation and aligns with site design (e.g., matching "Research Updates").
  */
 function STARTERKIT_preprocess_breadcrumb(&$variables) {
+  // Get the current breadcrumb.
+  $breadcrumb = isset($variables['breadcrumb']) ? $variables['breadcrumb'] : [];
+
+  // Initialize a new breadcrumb array.
+  $new_breadcrumb = [];
+
+  // Add the "Home" link if available.
+  if (!empty($breadcrumb)) {
+    $new_breadcrumb[] = $breadcrumb[0]; // Assuming the first item is "Home".
+  }
+
   // Check if the current page is a node view page.
   $node = \Drupal::routeMatch()->getParameter('node');
-  if ($node && $node instanceof NodeInterface) {
-    // Get the existing breadcrumb links.
-    $breadcrumb = $variables['breadcrumb'];
-
-    // Create a new breadcrumb array.
-    $new_breadcrumb = [];
-
-    // Add the "Home" link (first link in the default breadcrumb).
-    if (!empty($breadcrumb)) {
-      $new_breadcrumb[] = $breadcrumb[0]; // Home link.
-    }
-
-    // Add a parent link for "Project" nodes.
+  if ($node && $node instanceof \Drupal\node\NodeInterface) {
+    // For 'project' nodes, add "OUR PROJECTS" as a parent link.
     if ($node->getType() === 'project') {
-      // Add "OUR PROJECTS" as the parent for Project nodes.
-      $parent_url = Url::fromUri('internal:/our-projects');
+      $parent_url = \Drupal\Core\Url::fromUri('internal:/our-projects');
       $parent_link = [
         'text' => t('OUR PROJECTS'),
         'url' => $parent_url,
@@ -85,18 +86,40 @@ function STARTERKIT_preprocess_breadcrumb(&$variables) {
       ];
       $new_breadcrumb[] = $parent_link;
 
-      // Add the current node's title as the last item (non-clickable).
+      // Append the current node title as a non-clickable item.
       $new_breadcrumb[] = [
         'text' => $node->getTitle(),
-        // Do not include a 'url' key to make it non-clickable.
-        'attributes' => ['class' => ['breadcrumb-current']], // Add a class for styling.
+        'attributes' => ['class' => ['breadcrumb-current']],
       ];
-
-      // Update the breadcrumb in the variables.
-      $variables['breadcrumb'] = $new_breadcrumb;
+    }
+    else {
+      // If needed, you can add additional node-based breadcrumb logic here.
+      $new_breadcrumb = $breadcrumb;
     }
   }
+  else {
+    // If not a node, simply work with the existing breadcrumb.
+    $new_breadcrumb = $breadcrumb;
+  }
+
+  // Additional logic: Filter out any breadcrumb with text 'Publications'.
+  $new_breadcrumb = array_filter($new_breadcrumb, function ($item) {
+    return isset($item['text']) && $item['text'] !== 'Publications';
+  });
+  $new_breadcrumb = array_values($new_breadcrumb); // Reindex array.
+
+  // Truncate the last item's text if it's longer than 40 characters.
+  if (!empty($new_breadcrumb)) {
+    $last_key = array_key_last($new_breadcrumb);
+    if (isset($new_breadcrumb[$last_key]['text']) && mb_strlen($new_breadcrumb[$last_key]['text']) > 40) {
+      $new_breadcrumb[$last_key]['text'] = mb_substr($new_breadcrumb[$last_key]['text'], 0, 40) . '...';
+    }
+  }
+
+  // Set the modified breadcrumb array back to the variables.
+  $variables['breadcrumb'] = $new_breadcrumb;
 }
+
 
 /**
  * Implements hook_theme_suggestions_form_element().
@@ -214,40 +237,6 @@ function STARTERKIT_preprocess_views_view__our_projects__fp_slider(&$variables)
   if ($variables['view']->id() === 'our_projects' && $variables['display_id'] === 'fp_slider') {
     // Attach the custom slider library defined in your libraries.yml file.
     $variables['#attached']['library'][] = 'STARTERKIT/project-featured-slider';
-  }
-}
-
-/**
- * Implements hook_preprocess_breadcrumb().
- *
- * This hook allows customization of the breadcrumb before it's rendered.
- */
-function STARTERKIT_preprocess_breadcrumb(&$variables) {
-  // Check if the breadcrumb array exists and is not empty.
-  if (!empty($variables['breadcrumb'])) {
-    // Store the current breadcrumb items.
-    $items = $variables['breadcrumb'];
-
-    // Filter out the breadcrumb item with the text 'Publications'.
-    // This prevents 'Publications' from appearing in the breadcrumb trail.
-    $items = array_filter($items, function ($item) {
-      return isset($item['text']) && $item['text'] !== 'Publications';
-    });
-
-    // Reindex the array to maintain proper numeric keys after filtering.
-    $items = array_values($items);
-
-    // Get the last breadcrumb item to potentially truncate its text.
-    $last_key = array_key_last($items);
-
-    // If the last item's text exists and is longer than 40 characters,
-    // truncate it and append ellipsis (...) to indicate shortening.
-    if (isset($items[$last_key]['text']) && mb_strlen($items[$last_key]['text']) > 40) {
-      $items[$last_key]['text'] = mb_substr($items[$last_key]['text'], 0, 40) . '...';
-    }
-
-    // Reassign the modified breadcrumb items back to the variables array.
-    $variables['breadcrumb'] = $items;
   }
 }
 
