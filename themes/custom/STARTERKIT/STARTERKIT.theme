@@ -5,15 +5,6 @@ use Drupal\Core\Path\PathAliasManagerInterface;
  * Conditional logic and data processing for STARTERKIT.
  */
 
- /**
- * Implements hook_theme_suggestions_page_alter().
- */
-/*function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $variables) {
-    if ($node = \Drupal::routeMatch()->getParameter('node')){
-        $suggetions[] = 'page__' . $node->bundle();
-    }
-}*/
-
 function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $variables) {
   $node = \Drupal::routeMatch()->getParameter('node');
   if ($node instanceof \Drupal\node\NodeInterface) {
@@ -102,7 +93,39 @@ function STARTERKIT_theme_suggestions_views_view_alter(array &$suggestions, arra
   }
 }
 
+/**
+ * Implements hook_preprocess_breadcrumb().
+ *
+ * This hook allows customization of the breadcrumb before it's rendered.
+ */
+function STARTERKIT_preprocess_breadcrumb(&$variables) {
+  // Check if the breadcrumb array exists and is not empty.
+  if (!empty($variables['breadcrumb'])) {
+    // Store the current breadcrumb items.
+    $items = $variables['breadcrumb'];
 
+    // Filter out the breadcrumb item with the text 'Publications'.
+    // This prevents 'Publications' from appearing in the breadcrumb trail.
+    $items = array_filter($items, function ($item) {
+      return isset($item['text']) && $item['text'] !== 'Publications';
+    });
+
+    // Reindex the array to maintain proper numeric keys after filtering.
+    $items = array_values($items);
+
+    // Get the last breadcrumb item to potentially truncate its text.
+    $last_key = array_key_last($items);
+
+    // If the last item's text exists and is longer than 40 characters,
+    // truncate it and append ellipsis (...) to indicate shortening.
+    if (isset($items[$last_key]['text']) && mb_strlen($items[$last_key]['text']) > 40) {
+      $items[$last_key]['text'] = mb_substr($items[$last_key]['text'], 0, 40) . '...';
+    }
+
+    // Reassign the modified breadcrumb items back to the variables array.
+    $variables['breadcrumb'] = $items;
+  }
+}
 
 /***function STARTERKIT_form_search_block_form_alter(&$form, &$form_state, $form_id) {
     $form['search_block_form']['#title'] = t('Search'); // Change the text on the label element
