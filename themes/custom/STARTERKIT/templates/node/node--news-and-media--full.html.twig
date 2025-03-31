@@ -85,15 +85,15 @@
             </h2>
             <div class="news-related-links">
               {% if direct_link %}
-                <h4>Direct link: <a
+                <p>Direct link: <a
                   href="{{ direct_link.url }}" target="_blank"
                   rel="noopener noreferrer">{{ direct_link.title }}</a>
-                </h4>{% endif %}
+                </p>{% endif %}
               {# <h3>View PDF: <a href="#">IHP website</a></h3> #}
             </div>
-            <h4 class="h2-color media-source">{{ source }}</h4>
+            <h4>{{ source }}</h4>
 
-            <h3><span>{{ field_news_and_media_type }}</span> | <span>{{ authored_date }}</span></h3>
+            <p class="n_media_date"><span>{{ field_news_and_media_type }}</span> | <span>{{ authored_date }}</span></p>
             {% if social_sharing_block %}
               <div class="social-sharing-block">
                 {{ social_sharing_block|raw }}
@@ -127,7 +127,7 @@
           </div>
           <div class="results-filters">
             {% for tag in tags %}
-              <span class="filter-tag">{{ tag }}</span>
+              <span class="filter-tag n_media_tags">{{ tag }}</span>
             {% endfor %}
           </div>
           <p>{{ body }}</p>
@@ -145,14 +145,14 @@
           <div id="region--sidebar_second" class="region region-sidebar-second">
             <div class="facet-inactive block-facet--links uk-margin refine-box"
                  id="keywords">
-              <div class="refine-title">
-                <h4>Related</h4>
+              <div class="refine-title n_media_related_title">
+                <p>Related</p>
               </div>
               <div class="facets-widget item-list">
                 <div class="filters"></div>
 
                 <div class="item-list">
-                  <ul class="facet-inactive js-facets-links">
+                  <ul class="facet-inactive js-facets-links n_media_related_body">
                     <li>XXX XXXXXXX XXXXX</li>
                   </ul>
                 </div>

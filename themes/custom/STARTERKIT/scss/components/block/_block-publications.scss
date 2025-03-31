@@ -70,6 +70,10 @@
 .block-field-blocknodepublicationsfield-publications{
   border: 1px solid $border-color-main;
   border-top: 3px solid $primary-color;
+
+  h3{
+    margin-left: 1rem;
+  }
 }
 
 .block-field-blocknodepublicationsfield-publications h2 {
@@ -219,6 +223,8 @@
   border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
+  font-size: 0.7rem !important;
+  color: $highlights_links;
 }
 
 .block-field-blocknodepublicationsfield-date div .uk-margin{
@@ -289,8 +295,8 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationstype div a {
-  color: $taxonomy-text-color;
-  font-size: 1.0rem !important;
+  color: $highlights_links;
+  font-size: 0.7rem !important;
   text-transform: uppercase;
 }
 

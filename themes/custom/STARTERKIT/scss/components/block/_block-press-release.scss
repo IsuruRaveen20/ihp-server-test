@@ -1,9 +1,9 @@
 @import "../../variables";
 /** Press Release Single Content Page**/
 
-.block-field-blocknodepress-releasefield-file h2,
-.block-field-blocknodepress-releasefield-related-materials h2,
-.block-field-blocknodepress-releasefield-related-links h2, .block-field-blocknodepress-releasefield-tags h2 {
+.block-field-blocknodepress-releasefield-file p,
+.block-field-blocknodepress-releasefield-related-materials p,
+.block-field-blocknodepress-releasefield-related-links p, .block-field-blocknodepress-releasefield-tags p {
   background: $primary-color;
   padding-left: 5%;
   color: $white;
@@ -44,8 +44,8 @@
 }
 
 .block-field-blocknodepress-releasefield-date div time {
-  color: $taxonomy-text-color;
-  font-size: 1rem;
+  color: $highlights_links;
+  font-size: 0.7rem;
   text-transform: uppercase;
 }
 
@@ -107,8 +107,8 @@
 
 .block-field-blocknodepress-releasetype div a,
 #press-release-section .block-inline-blockbasic p {
-  color: $taxonomy-text-color;
-  font-size: 1rem;
+  color: $highlights_links;
+  font-size: 0.7rem;
   text-transform: uppercase;
 }
 
@@ -124,4 +124,31 @@
 
 .block-field-blocknodepress-releasefield-additional-text {
   margin-top: 80px;
+}
+
+.press-release-downloads{
+  margin-left: 1rem;
+  font-size: 1rem;
+}
+
+.press-release-tags {
+  margin-left: 1rem;
+  font-size: 1rem;
+}
+
+.press-related-title{
+  margin-left: 1rem;
+  font-size: 1rem;
+}
+
+.press-related-links{
+  margin-left: 1rem;
+
+  a{
+    color:$primary-color;
+
+    &:hover{
+      color: $secondary-color;
+    }
+  }
 }

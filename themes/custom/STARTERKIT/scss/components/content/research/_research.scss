@@ -99,7 +99,7 @@
 }
 
 .research-update-view-title a {
-  color: $primary-color ;
+  color: $black ;
   font-weight: bold;
 }
 
@@ -130,8 +130,8 @@
 }
 
 .research-update-view-date {
-  font-size: 1.125rem;
-  color: $primary-color;
+  font-size: 0.7rem;
+  color: $highlights_links;
   text-transform: uppercase;
 }
 
@@ -171,8 +171,8 @@
 /*** Research Update Single Post ***/
 
 #research-update-section .block-inline-blockbasic p {
-  color: $taxonomy-text-color;
-  font-size: 1rem;
+  color: $highlights_links;
+  font-size: 0.7rem;
   text-transform: uppercase;
 }
 
@@ -191,8 +191,8 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-date div time {
-  color: $taxonomy-text-color;
-  font-size: 1rem;
+  color: $highlights_links;
+  font-size: 0.7rem;
   text-transform: uppercase;
 }
 
@@ -295,13 +295,13 @@
   font-weight: 600;
 }
 
-.block-field-blocknoderesearch-updatesfield-report h2, .block-field-blocknoderesearch-updatesfield-related-links h2,
-.block-field-blocknoderesearch-updatesfield-tags h2, .block-field-blocknoderesearch-updatesfield-related-materials h2,
-.block-field-blocknoderesearch-updatesfield-content h2,
-.block-field-blocknoderesearch-updatesfield-ref-content h2,
-.block-field-blocknoderesearch-updatesfield-related-content h2,
-.block-field-blocknoderesearch-updatesfield-topics h2,
-.block-field-blocknoderesearch-updatesfield-file h2 {
+.block-field-blocknoderesearch-updatesfield-report p, .block-field-blocknoderesearch-updatesfield-related-links p,
+.block-field-blocknoderesearch-updatesfield-tags p, .block-field-blocknoderesearch-updatesfield-related-materials p,
+.block-field-blocknoderesearch-updatesfield-content p,
+.block-field-blocknoderesearch-updatesfield-ref-content p,
+.block-field-blocknoderesearch-updatesfield-related-content p,
+.block-field-blocknoderesearch-updatesfield-topics p,
+.block-field-blocknoderesearch-updatesfield-file p {
   background: $primary-color;
   padding-left: 5%;
   color: $white;
@@ -433,4 +433,15 @@
   color: $research-block-text-color;
   margin: 5px;
   line-height: 2;
+}
+
+.ru_technical_title{
+  font-size: 1.5rem;
+  color: $secondary-color;
+  font-weight: bold;
+}
+
+.ru_technical_body {
+  font-size: 1rem;
+  color: $highlights_links;
 }

@@ -175,7 +175,7 @@ body {
         list-style: none;
         padding: 0;
         margin: 0;
-        font-size: 0.8331rem;
+        font-size: 0.875rem;
         color:$menubar_color;
 
         li {
@@ -308,11 +308,12 @@ body {
   }
 
   .publication-view-title {
-    font-size: 1.1669rem;
+    font-size: 1.25rem;
     display: block;
-    font-weight: 600;
+    font-weight: bold;
     margin-top: 0px !important;
     clear: left;
+    color: $black;
 
     a{
       color: $primary-color;
@@ -340,9 +341,9 @@ body {
 
   .publication-view-date {
     float: left;
-    color: $taxonomy-text-color;
+    color: $highlights_links;
     text-transform: uppercase;
-    font-size: 0.8331rem !important;
+    font-size: 0.7rem !important;
     margin-top: 0px !important;
   }
 
@@ -353,9 +354,9 @@ body {
   }
 
   .publication-view-category a {
-    color: $taxonomy-text-color;
+    color: $highlights_links;
     text-transform: uppercase;
-    font-size: 0.8331rem !important;
+    font-size: 0.7rem !important;
   }
 
  /* .publication-view-category:after {
@@ -456,7 +457,7 @@ body {
   }
 
   #ourpublications .uk-list li a {
-    color: $light-black;
+    color: $highlights_links;
   }
 
   .publications-title a {
@@ -532,7 +533,7 @@ body {
   .publication-search-view-date {
     float: left;
     text-transform: uppercase;
-    font-size: 0.8331rem !important;
+    font-size: 0.7rem !important;
   }
 
   .publication-search-view-date::after {
@@ -543,7 +544,7 @@ body {
   .publication-search-view-ownership {
     float: left;
     text-transform: uppercase;
-    font-size: 0.8331rem !important;
+    font-size: 0.7rem !important;
   }
 
   .publication-search-view-title-wrap {
@@ -557,8 +558,9 @@ body {
   }
 
   span.results-count {
-    font-weight: 600;
-    font-size: 1.25rem;
+    font-weight: bold;
+    font-size: 0.8rem;
+    color: $black;
   }
 
   /* CSS Search Publication Page */
@@ -684,4 +686,8 @@ body {
   #edit-actions #edit-reset-publications-individual-page-search-sidebar {
     margin-left: 0; margin-top: 4px;
   }
+}
+
+.pub_content_title {
+  color: $secondary-color;
 }
