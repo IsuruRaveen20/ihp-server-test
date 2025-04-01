@@ -33,3 +33,18 @@
   padding-left: 2.4em;
   left: 0em;
 }
+
+.content-type-date{
+  position: relative;
+  top: 5px;
+  font-size: 0.7rem;
+}
+
+.side-menu-heading {
+  color:$secondary-color;
+}
+
+.side-menu-list {
+  font-size: 1rem;
+  color: $highlights_links;
+}

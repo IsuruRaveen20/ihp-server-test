@@ -129,14 +129,13 @@ body {
   .refine-title {
     border-bottom: 1px solid $highlights-bg-color;
     padding: 0 15px;
+    font-size: 1rem;
   }
 
   .refine-title{
-
-    h4{
-        margin-top: 1em;
-        margin-bottom: 0.75em;
-        font-weight: $font-weight-bold;
+    p {
+      margin-top: 10px;
+      font-weight: bold;
     }
   }
 
@@ -175,7 +174,7 @@ body {
         list-style: none;
         padding: 0;
         margin: 0;
-        font-size: 0.875rem;
+        font-size: 0.8331rem;
         color:$menubar_color;
 
         li {
@@ -314,7 +313,6 @@ body {
     margin-top: 0px !important;
     clear: left;
     color: $black;
-
     a{
       color: $primary-color;
 
@@ -341,9 +339,9 @@ body {
 
   .publication-view-date {
     float: left;
-    color: $highlights_links;
+    color: $taxonomy-text-color;
     text-transform: uppercase;
-    font-size: 0.7rem !important;
+    font-size: 0.8331rem !important;
     margin-top: 0px !important;
   }
 
@@ -354,16 +352,10 @@ body {
   }
 
   .publication-view-category a {
-    color: $highlights_links;
-    text-transform: uppercase;
-    font-size: 0.7rem !important;
-  }
-
- /* .publication-view-category:after {
-   content: "|";
     color: $taxonomy-text-color;
-    margin: 0 10px;
-  }*/
+    text-transform: uppercase;
+    font-size: 0.8331rem !important;
+  }
 
   .publications-title {
     text-align: left;
@@ -457,7 +449,7 @@ body {
   }
 
   #ourpublications .uk-list li a {
-    color: $highlights_links;
+    color: $light-black;
   }
 
   .publications-title a {
@@ -533,7 +525,7 @@ body {
   .publication-search-view-date {
     float: left;
     text-transform: uppercase;
-    font-size: 0.7rem !important;
+    font-size: 0.71rem !important;
   }
 
   .publication-search-view-date::after {
@@ -558,9 +550,8 @@ body {
   }
 
   span.results-count {
-    font-weight: bold;
+    font-weight: 600;
     font-size: 0.8rem;
-    color: $black;
   }
 
   /* CSS Search Publication Page */
@@ -688,6 +679,71 @@ body {
   }
 }
 
-.pub_content_title {
+
+/**
+  Our Publication Landing Page blocks content - Titles
+  Key publications
+  Featured publications
+  Latest publications
+ */
+.our-publication-view-title {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: $black;
+  display: block;
+  clear: left;
+
+  a{
+    color: $primary-color;
+
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+}
+
+
+.our-publication-view-short-desc p {
+  font-size: 1rem !important;
+}
+
+.our-publication-view-category {
+  a{
+    color: $highlights_links;
+    text-transform: uppercase;
+    font-size: 0.7rem !important;
+  }
+}
+
+.our-publication-view-date {
+  float: left;
+  color: $highlights_links;
+  text-transform: uppercase;
+  font-size: 0.7rem !important;
+  margin-top: 0px !important;
+}
+
+
+/**
+  Single Publication Page
+ */
+.our-publication-content-type {
+  color: $highlights_links;
+  font-size: 0.7rem;
+}
+
+.pub_content_title{
   color: $secondary-color;
+}
+
+.content-type-date{
+  time{
+    font-size: 1rem;
+    color: $primary-color;
+  }
+}
+
+.publication-date-of-title:first-of-type {
+  color: $primary-color;
+  font-size: 1rem;
 }
