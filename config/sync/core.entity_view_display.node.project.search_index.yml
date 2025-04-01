@@ -198,5 +198,6 @@ content:
     weight: 0
     region: content
 hidden:
+  field_category: true
   field_date_range: true
   search_api_excerpt: true

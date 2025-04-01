@@ -278,7 +278,7 @@ display:
           group_type: group
           admin_label: ''
           plugin_id: search_api_fulltext
-          operator: and
+          operator: or
           value: ''
           group: 1
           exposed: true
@@ -305,6 +305,8 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
             expose_fields: false
             placeholder: 'Search by Keyword'
             searched_fields_id: search_api_fulltext_searched_fields
@@ -396,7 +398,7 @@ display:
     display_plugin: page
     position: 1
     display_options:
-      exposed_block: true
+      exposed_block: false
       display_extenders: {  }
       path: press-releases
     cache_metadata:
