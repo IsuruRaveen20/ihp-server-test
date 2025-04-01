@@ -1,0 +1,29 @@
+uuid: 1c7dd1cc-01ef-4c99-819d-41ba92b608a9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_authors_content
+    - node.type.people
+    - node.type.presentations
+id: node.presentations.field_authors_content
+field_name: field_authors_content
+entity_type: node
+bundle: presentations
+label: Authors
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      people: people
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
