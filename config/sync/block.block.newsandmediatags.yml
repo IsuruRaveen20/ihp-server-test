@@ -1,0 +1,29 @@
+uuid: afd790eb-3da4-431d-a0d1-03090d1d3bce
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.news_and_media_tags
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: newsandmediatags
+theme: STARTERKIT
+region: sidebar_second
+weight: 0
+provider: null
+plugin: 'facet_block:news_and_media_tags'
+settings:
+  id: 'facet_block:news_and_media_tags'
+  label: 'News and Media Tags'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: newsandmediatags
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /news-and-media

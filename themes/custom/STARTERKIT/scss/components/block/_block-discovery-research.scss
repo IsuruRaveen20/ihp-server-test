@@ -6,33 +6,33 @@ div#home-discoverourresearch h1 {
   text-transform: uppercase;
   color: $inverse-color;
   font-weight: bold;
-  font-size: 2.0625rem;
+  font-size: 2.0625rem !important;
   padding: 20px 0px
 }
 
 .slide--0 .discover-research-view-title .field-content a {
-  font-size: 1.8rem;
+  font-size: 2.0625rem;
   text-transform: uppercase;
   color: $discover-light-red;
   font-weight: bold;
 }
 
 .slide--1 .discover-research-view-title .field-content a {
-  font-size: 1.8rem;
+    font-size: 2.0625rem;
   text-transform: uppercase;
   color:$discover-bg-color;
   font-weight: bold;
 }
 
 .slide--2 .discover-research-view-title .field-content a {
-  font-size: 1.8rem;
+  font-size: 2.0625rem;
   text-transform: uppercase;
   color: $discover-green;
   font-weight: bold;
 }
 
 .slide--3 .discover-research-view-title .field-content a {
-  font-size: 1.8rem;
+   font-size: 2.0625rem;
   text-transform: uppercase;
   color: $discover-yellow;
   font-weight: bold;
@@ -116,7 +116,7 @@ div#home-discoverourresearch h1 {
 
 .discover-research-text {
   color: $inverse-color;
-  font-family: $font-family-sub-base !important;
+  font-family: $main-titles;
   width: 82%;
   margin: auto;
 }

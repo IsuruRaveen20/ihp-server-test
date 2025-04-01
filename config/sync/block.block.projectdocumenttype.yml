@@ -1,0 +1,29 @@
+uuid: ba64027f-6a8b-4abc-abd8-0088a25c0de5
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.project_document_type
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: projectdocumenttype
+theme: STARTERKIT
+region: sidebar_second
+weight: 0
+provider: null
+plugin: 'facet_block:project_document_type'
+settings:
+  id: 'facet_block:project_document_type'
+  label: 'Project Document Type'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: projectdocumenttype
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

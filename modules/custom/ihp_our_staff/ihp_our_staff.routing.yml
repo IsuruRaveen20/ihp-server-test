@@ -1,5 +1,5 @@
 ihp_our_staff.content:
-  path: '/staff'
+  path: '/people'
   defaults:
     _controller: '\Drupal\ihp_our_staff\Controller\IhpOurStaffController::content'
     _title: 'Our Staff'

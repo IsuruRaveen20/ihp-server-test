@@ -1,0 +1,27 @@
+uuid: f2b6462d-dbcd-4ef4-86e3-e24010fb763d
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: featuredprojects
+theme: STARTERKIT
+region: content_top
+weight: 0
+provider: null
+plugin: 'block_content:0f928a29-9c1e-4dec-9e77-65451bf9e55e'
+settings:
+  id: 'block_content:0f928a29-9c1e-4dec-9e77-65451bf9e55e'
+  label: 'Featured projects'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

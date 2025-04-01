@@ -1,0 +1,101 @@
+{#
+/**
+ * @file
+ * Theme override to display a field.
+ *
+ * To override output, copy the "field.html.twig" from the templates directory
+ * to your theme's directory and customize it, just like customizing other
+ * Drupal templates such as page.html.twig or node.html.twig.
+ *
+ * Instead of overriding the theming for all fields, you can also just override
+ * theming for a subset of fields using
+ * @link themeable Theme hook suggestions. @endlink For example,
+ * here are some theme hook suggestions that can be used for a field_foo field
+ * on an article node type:
+ * - field--node--field-foo--article.html.twig
+ * - field--node--field-foo.html.twig
+ * - field--node--article.html.twig
+ * - field--field-foo.html.twig
+ * - field--text-with-summary.html.twig
+ * - field.html.twig
+ *
+ * Available variables:
+ * - attributes: HTML attributes for the containing element.
+ * - label_hidden: Whether to show the field label or not.
+ * - title_attributes: HTML attributes for the title.
+ * - label: The label for the field.
+ * - multiple: TRUE if a field can contain multiple items.
+ * - items: List of all the field items. Each item contains:
+ *   - attributes: List of HTML attributes for each item.
+ *   - content: The field item's content.
+ * - entity_type: The entity type to which the field belongs.
+ * - field_name: The name of the field.
+ * - field_type: The type of the field.
+ * - label_display: The display settings for the label.
+ *
+ * @see template_preprocess_field()
+ *
+ * @ingroup uikit_themeable
+ */
+#}
+{# <div class="aside_slider_area_feature"> #}
+{#  <div class="slider organization"> #}
+{#    <h2>Funding Agencies</h2> #}
+{#    <div class="slides"> #}
+{#      {% if funding_agencies is not empty %} #}
+{#        {% for funding_agency in funding_agencies %} #}
+{#          {% if funding_agency.logo %} #}
+{#            <div class="slide active"> #}
+{#              <img src="{{ funding_agency.logo }}" alt="{{ funding_agency.title }}"> #}
+{#              <h3 class="text">{{ funding_agency.title }} ({{ funding_agency.shortname }})</h3> #}
+{#            </div> #}
+{#          {% else %} #}
+{#            <div class="slide"> #}
+{#              <div class="text-content"> #}
+{#                <h3>{{ funding_agency.title }} ({{ funding_agency.shortname }})</h3> #}
+{#              </div> #}
+{#            </div> #}
+{#          {% endif %} #}
+{#        {% endfor %} #}
+{#      {% else %} #}
+{#        <p>No Funding Agencies found.</p> #}
+{#      {% endif %} #}
+{#    </div> #}
+{#  </div> #}
+{# </div> #}
+<div class="aside_slider_area_feature">
+    <div class="slider organization">
+        <h2>Funding Agencies</h2>
+        <div class="slides-container">
+            <button class="prev-slide" aria-label="Previous"></button> <!-- Left Arrow -->
+            <div class="slides">
+                {% if funding_agencies is not empty %}
+                    {% for funding_agency in funding_agencies %}
+                        {% if funding_agency.logo %}
+                            <div class="slide">
+                                <img src="{{ funding_agency.logo }}" alt="{{ funding_agency.title }}">
+                                <h3 class="text">{{ funding_agency.title }} ({{ funding_agency.shortname }})</h3>
+                            </div>
+                        {% else %}
+                            <div class="slide">
+                                <div class="text-content">
+                                    <h3 class="organization-text">{{ funding_agency.title }}
+                                        ({{ funding_agency.shortname }})</h3>
+                                </div>
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+                {% else %}
+                    <p>No Funding Agencies found.</p>
+                {% endif %}
+            </div>
+            <button class="next-slide" aria-label="Next"></button> <!-- Right Arrow -->
+        </div>
+    </div>
+</div>
+
+{% do attach_library('STARTERKIT/organization-slider') %}
+
+
+
+

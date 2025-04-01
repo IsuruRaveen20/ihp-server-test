@@ -1,0 +1,21 @@
+uuid: 4d77e00e-2b1e-4ab7-8bf5-eb61afa7010e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_news_and_media_type
+    - node.type.news_and_media
+  module:
+    - options
+id: node.news_and_media.field_news_and_media_type
+field_name: field_news_and_media_type
+entity_type: node
+bundle: news_and_media
+label: 'News and Media Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

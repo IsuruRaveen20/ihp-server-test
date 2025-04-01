@@ -341,7 +341,7 @@ body {
   }
 
   .publication-view-category {
-
+    
     //margin-top: 20px !important;
     margin-bottom: 0px !important;
   }
@@ -584,7 +584,7 @@ body {
 .publication-search-view-col {
     margin: 0;
     h2{
-
+        
         font-weight:600;
         float: left;
         clear: left;
@@ -606,11 +606,12 @@ body {
         clear: left;
         margin-bottom: 1.5em;
         margin-top: 0.4em;
+        color: $primary-color;
     }
     .publication-viewdate{
         margin-bottom: 0.5em;
     }
-
+   
 
 
 }
@@ -624,7 +625,6 @@ body {
     margin-top: 12px;
     width: 202px;
 }
-
 //These styles for the RESET ALL for the facets in Publication Search
 /* Style for the card container */
 .facet-reset-card {
@@ -637,13 +637,15 @@ body {
   text-align: left;
   display: none; /* Hidden by default */
 }
+
 /* Show the card when facets are selected */
 .facet-reset-card.active {
   display: block; /* Visible only when 'active' class is added */
 }
+
 /* Reset All Button Styling */
 .btn-reset-all {
-  background-color: $discover-light-red;
+  background-color: $secondary-color;
   color: $inverse-color;
   padding: 10px 20px;
   font-size: 16px;
@@ -652,19 +654,32 @@ body {
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
+
 /* Hover and Focus Effects */
 .btn-reset-all:hover,
 .btn-reset-all:focus {
-  background-color: $discover-light-red;
+  background-color: $secondary-color;
 }
+
 /* Disabled Button State */
 .btn-reset-all:disabled {
   background-color: $inverse-color;
   color: $inverse-color;
   cursor: not-allowed;
 }
-
-//Added this to fix the Publication Individual Page Publication Order and Related Publication Alignment issue
 .layout--twocol-section.layout--twocol-section--33-67>.layout__region--second, .layout--twocol-section.layout--twocol-section--67-33>.layout__region--first{
-  flex-basis: 65%;
+    flex-basis: 65%;
+}
+
+/**
+  Individual publication sidebar search form reset button alignment fix
+ */
+#edit-actions #edit-reset-publications-individual-page-search-sidebar {
+  margin-left: 0;
+}
+
+@media (max-width: 1281px) {
+  #edit-actions #edit-reset-publications-individual-page-search-sidebar {
+    margin-left: 0; margin-top: 4px;
+  }
 }

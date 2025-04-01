@@ -1,0 +1,570 @@
+/* carousal css */
+
+.project_detail_area {
+
+  display: flex;
+  justify-content: start;
+
+}
+
+.our_projects_maintitles {
+
+  margin: 0;
+}
+
+.our_projects_maintitles h2 {
+
+  margin-top: 1em;
+}
+
+/* Slideshow container */
+.slideshow-container {
+  text-align: center;
+  position: relative;
+  margin: 0;
+
+}
+
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+  border: 1px solid $primary-color; /*$primary-color*/
+  width: 960px;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: auto;
+
+  padding: 16px;
+  color: $taxonomy-text-color; /*$taxonomy-text-color*/
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+
+}
+
+.slide_title {
+  margin-bottom: 40px;
+}
+
+.prev {
+
+  left: -12px;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: -12px;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: $highlights_links; /*$highlights_links*/
+  color: #f2f2f2;
+}
+
+///* Caption text */
+//.text {
+//  margin-top: 0px;
+//}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.slider_control .dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: $primary-color; /*$primary-color*/
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.slider_control .active, .dot:hover {
+  background-color: $secondary-color; /*$secondary-color:$blue-50;*/
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {
+    opacity: .4
+  }
+  to {
+    opacity: 1
+  }
+}
+
+/* end of carousal css */
+/* featured projects content */
+.featured_projects {
+  //width: 27%;
+  margin-left: 2em;
+}
+
+.featured_projects h1 {
+
+  font-weight: 800;
+}
+
+.slider_control {
+
+  margin-top: 1em;
+  text-align: center;
+}
+
+.display_results {
+
+  padding: 2em;
+  padding-bottom: 0.8em;
+  margin: 0;
+  font-style: italic;
+  border-top: 1px solid $primary-color; /*$primary-color*/
+  border-bottom: 1px solid $primary-color; /*$primary-color*/
+}
+
+.add_padding {
+  padding-bottom: 3em;
+  width: 100%; //Newly added to maintain the hr width to 100%
+}
+.all_projects{
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+  font-size: 1.5rem !important;
+}
+.all_projects_section {
+  display: flex;
+  gap: 1.5em;
+  flex-direction: row;
+}
+
+.all_projects_section img {
+  width: 260px;
+  height: 180px;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+@media(max-width: 960px) {
+  .project_detail_area {
+
+    flex-direction: column;
+  }
+  .featured_projects {
+
+    width: 100%;
+  }
+
+}
+
+.detail_section {
+
+  flex-direction: column;
+}
+
+/* projects single page */
+.project_details {
+
+  margin: 0;
+  border-top: 1px solid $primary-color; /*$primary-color*/
+  //border-bottom: 1px solid $primary-color; /*$primary-color*/
+}
+
+.project_details_sub {
+  margin-top: 5em;
+  margin-bottom: 1em;
+  border-bottom: 1px solid $primary-color; /*$primary-color*/
+  width:98%;
+}
+
+.project_details_sub h2 {
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+}
+
+.project_detail_area h1 {
+
+  font-weight: 900;
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+  margin: 0;
+}
+
+.project_detail_area h2 {
+
+  font-weight: 900;
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  max-width: 1600px;
+}
+
+.info-list li {
+  display: flex;
+}
+
+.info-list li strong {
+  min-width: 150px;
+  display: inline-block;
+
+}
+
+.rm_padding {
+  padding-right: 0;
+}
+
+.our_projects {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.our_projects p {
+
+  float: left;
+  clear: left;
+  color: $primary-color; /*$primary-color*/
+}
+
+.aside_slider_area_feature{
+  border-bottom: 1px solid $highlights-bg-color; /*$primary-color*/
+  margin-top: 1em;
+  //height: 483px;
+
+}
+
+.aside_slider_area h2 {
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+}
+.remove_aside_border {
+  border-bottom: none;
+}
+
+/* new slide css */
+.slider {
+  position: relative;
+  max-width: 600px;
+  margin-top: 21px;
+  overflow: hidden;
+  text-align: center;
+
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+//
+//.slider.organization .slide.active{
+//  display:flex !important;
+//  flex-direction:column;
+//}
+//.slide {
+//  min-width: 100%;
+//  height: 300px;
+//  display: flex;
+//  justify-content: center;
+//  align-items: center;
+//  position: relative;
+//  top: -47px;
+//
+//}
+//
+//.slide img {
+//  width: 100%;
+//  height: auto;
+//  display: block;
+//}
+//
+//.slide h3.text {
+//  //position: absolute;
+//  color: #232323; /*$primary-color*/
+//  //top:267px;
+//  border-radius: 5px;
+//  font-size: 21px;
+//  margin-top: 1.5em;
+//}
+
+
+/* Centering text slide */
+.text-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.text-content h2 {
+  font-size: 24px;
+  color: $primary-color; /*$primary-color*/
+}
+
+/* Navigation Buttons */
+.prev, .next {
+  position: absolute;
+  top: 43%;
+  transform: translateY(-50%);
+
+  color: $ash-50; /*$ash-50*/
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.prev {
+  left: -7px;
+}
+
+.next {
+  right: -8px;
+}
+
+.prev:hover, .next:hover {
+  background: $primary-color; /*$primary-color*/
+}
+
+.our_projects-padding-adjustment {
+  padding-right: 2em;
+}
+
+.top-wrapper {
+
+  flex-direction: row;
+  justify-content: start;
+  gap: 10px;
+  background: $block-subtitle-color;
+}
+
+.top-wrapper .region-content-top {
+  display: flex;
+}
+
+.project-second-wrapper {
+  display: flex;
+}
+
+.carousal_section {
+  display: flex;
+}
+
+.project_aside_adjustment {
+  margin-left: 2em;
+}
+
+/**
+  Media queries for the All project section image
+ */
+@media (max-width: 480px) {
+  .all_projects_section {
+    flex-direction: column;
+  }
+  .all_projects_section img {
+    width: 100%;
+  }
+
+  .project-second-wrapper {
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .all_projects_section {
+    flex-direction: column;
+  }
+  .all_projects_section img {
+    width: 100%;
+  }
+  .project-second-wrapper {
+    flex-direction: column;
+  }
+  #page--sidebar-second {
+    border-left: 0px !important;
+  }
+}
+
+@media (max-width: 959px) {
+  .project-second-wrapper {
+    flex-direction: column;
+  }
+  #page--sidebar-second {
+    border-left: 0px !important;
+  }
+}
+
+
+/* header */
+.our_projects_header {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  background: url(/sites/default/files/inline-images/projects_banner.jpg);
+  margin-top: 0;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+}
+
+.our_projects_header h1 {
+  background: $headerbg_color; /*$secondary-color*/
+  padding-top: 0.2em;
+  padding-bottom: 0.2em;
+  margin-top: 20%;
+  font-size: 3.75rem !important;
+  padding-right: 1em;
+  color: #fff;
+  font-weight: 600;
+  text-transform: none;
+  width: 45%;
+  padding-left: 2.4em;
+  position: relative;
+  left: 0em;
+}
+.project-content-wrapper {
+  display: flex;
+  gap: 20px; /* Space between the image and the text */
+  align-items: flex-start;
+}
+
+.project-search-view-col {
+  margin: 0;
+
+  h2 {
+
+    font-weight: 600;
+    float: left;
+    clear: left;
+    margin-bottom: 0.125em;
+    margin-top: 0.125em;
+
+    a {
+      color: $primary-color;
+
+      &:hover {
+
+        color: $secondary-color;
+      }
+    }
+
+  }
+
+  p {
+    float: left;
+    clear: left;
+    margin-bottom: 1.5em;
+    margin-top: 0.4em;
+  }
+
+  .publication-viewdate {
+    margin-bottom: 0.5em;
+  }
+}
+
+.project-search-date {
+  float: left;
+  text-transform: uppercase;
+  font-size: 0.8331rem !important;
+}
+@media(max-width:1280px){
+
+  .our_projects_header h1{
+
+    width: 100%;
+  }
+
+}
+
+/**
+  Organization Slider
+ */
+
+/* Ensure the slider container is properly styled */
+.slides-container {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+
+  /* Style each slide */
+  .slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+
+    .slide {
+      flex: 0 0 100%;
+      text-align: center;
+
+      img {
+        max-width: 75%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+      }
+    }
+  }
+  /* Left Arrow */
+  .prev-slide {
+    left: -1px; /* Adjust position */
+    background-image: url('/sites/default/files/inline-images/rs_left.png') !important;
+  }
+
+  /* Right Arrow */
+  .next-slide {
+    right: -1px; /* Adjust position */
+    background-image: url('/sites/default/files/inline-images/rs_right.png') !important;
+  }
+  /* Navigation Buttons */
+  .prev-slide, .next-slide {
+    position: absolute;
+    top: 30%;
+    transform: translateY(-50%);
+    width: 40px; /* Adjust width */
+    height: 40px; /* Adjust height */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent; /* Ensure no background color */
+    border: none;
+    cursor: pointer;
+    z-index: 100;
+    padding: 0;
+    display: block; /* Ensure it's displayed */
+  }
+
+
+
+  /* Remove default focus outline */
+  .prev-slide:focus,
+  .next-slide:focus {
+    outline: none;
+  }
+}
+
+.organization-text{
+  font-size: 1.7rem;
+}

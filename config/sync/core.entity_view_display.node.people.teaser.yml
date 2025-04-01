@@ -5,7 +5,6 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.people.field_bio
-    - field.field.node.people.field_category
     - field.field.node.people.field_department
     - field.field.node.people.field_email
     - field.field.node.people.field_media
@@ -16,12 +15,10 @@ dependencies:
     - field.field.node.people.field_position
     - field.field.node.people.field_publications
     - field.field.node.people.field_qualifications
-    - field.field.node.people.field_social_media_blogs
     - field.field.node.people.field_title
     - node.type.people
   module:
     - blazy
-    - link
     - taxonomy
     - user
 id: node.people.teaser
@@ -47,12 +44,9 @@ content:
       overlay: ''
       title: ''
       vanilla: false
-      by_delta: -1
       layout: ''
       view_mode: ''
       cache: 0
-      admin_uri: ''
-      use_lb: false
       background: false
       box_caption: ''
       box_caption_custom: ''
@@ -76,6 +70,9 @@ content:
       svg_sanitize_remote: false
       svg_hide_caption: false
       svg_attributes: ''
+      by_delta: -1
+      admin_uri: ''
+      use_lb: false
     third_party_settings: {  }
     weight: 6
     region: content
@@ -124,29 +121,19 @@ content:
     third_party_settings: {  }
     weight: 3
     region: content
-  field_social_media_blogs:
-    type: link_separate
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 11
-    region: content
   links:
     settings: {  }
     third_party_settings: {  }
     weight: 0
     region: content
 hidden:
+  field__social_media_blogs: true
   field_bio: true
   field_category: true
   field_email: true
   field_media_links: true
   field_orcid: true
   field_organization: true
+  field_social_media_blogs: true
   field_title: true
   search_api_excerpt: true
