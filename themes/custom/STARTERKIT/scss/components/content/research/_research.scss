@@ -146,27 +146,14 @@
 }
 
 /*** Research Update Landing Page ***/
-
-#research-update-header {
-  display: flex;
-  width: 100%;
+/* header - Banner area*/
+.research_updates_banner{
   background: url(/sites/default/files/inline-images/RU_header.jpg);
-  margin-top: 0px;
-  background-size: cover;
-  min-height: 480px;
-  background-position: center;
 }
-
-#research-update-title {
+.research_updates_highlight_color{
   background: $esearch-update-title-color;
-  position: absolute;
-  padding: 0 2%;
-  margin-top: 20%;
-  font-size: 3.5rem;
-  color: $white;
-  font-family: $main-titles;
-  font-weight: 600;
 }
+/* Closing header */
 
 /*** Research Update Single Post ***/
 

@@ -1,32 +1,19 @@
 /** News Landing Page**/
-
-
 .recent-news-view-row {
   padding: 5% 0;
   border-bottom: 2px solid $taxonomy-text-color;
 }
 
-/* header */
-#news_media_header {
-  display: flex;
-  width: 100%;
+/* header - Banner area*/
+.news_and_media_banner {
   background: url(/sites/default/files/inline-images/news_media_header.jpg);
-  margin-top: 0px;
-  background-size: cover;
-  min-height: 480px;
-  background-position: center;
 }
 
-#news_banner_title {
-  background: $secondary-color; /*$secondary-color*/
-  position: absolute;
-  padding: 0 2%;
-  margin-top: 20%;
-  font-size: 3.5rem;
-  color: $white;
-  font-family: $main-titles;
-  font-weight: 600;
+.news_and_media_highlight_color {
+  background: $secondary-color;
 }
+
+/* Closing header */
 
 #news-title {
   background: $secondary-color;

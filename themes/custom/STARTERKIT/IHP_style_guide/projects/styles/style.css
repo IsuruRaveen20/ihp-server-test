@@ -16,7 +16,7 @@
   position: absolute;
   bottom: 30px;
 }
-.title_header h1 {
+.title_header p {
   padding-top: 0.2em;
   padding-bottom: 0.2em;
   /* margin-top: 20%; */
@@ -26,7 +26,7 @@
   font-weight: 600;
   text-transform: none;
   margin: 0;
-
+  font-family: Montserrat, sans-serif;
   padding-left: 2.4em;
   /* position: relative; */
   left: 0em;

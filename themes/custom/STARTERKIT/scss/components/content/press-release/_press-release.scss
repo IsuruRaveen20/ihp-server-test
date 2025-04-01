@@ -1,25 +1,13 @@
 /** Press Release Landing Page**/
 
-#press-release-header {
-  display: flex;
-  width: 100%;
+/* header */
+.press_release_banner{
   background: url(/sites/default/files/inline-images/PressRelease_header.jpg);
-  margin-top: 0px;
-  background-size: cover;
-  min-height: 480px;
-  background-position: center;
 }
-
-#press-release-title {
+.press_release_highlight_color{
   background: $press-release-title-color;
-  position: absolute;
-  padding: 0 2%;
-  margin-top: 20%;
-  font-size: 3.5rem;
-  color: $white;
-  font-family: $main-titles;
-  font-weight: 600;
 }
+/* Closing header */
 
 .press-release-view-col {
   border-bottom: 2px solid;
