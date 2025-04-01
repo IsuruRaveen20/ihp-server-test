@@ -57,7 +57,7 @@ function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, arra
  * makes the current page non-clickable, and styles it grey for consistency.
  *
  * Truncate the last item's text if it's longer than 40 characters.
- * 
+ *
  * Why: Default Drupal breadcrumb lacks custom parent pages (e.g., /our-projects for Project nodes).
  * This improves navigation and aligns with site design (e.g., matching "Research Updates").
  */
