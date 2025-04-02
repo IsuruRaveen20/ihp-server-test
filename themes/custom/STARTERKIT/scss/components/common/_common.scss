@@ -1,0 +1,50 @@
+/* header */
+/**
+  These are the common class for the Page banners
+  Each classes will override on the respective scss file
+  For ex:
+    Our projects related banner changes can be found on the our_projects.scss
+ */
+.title_header {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  margin-top: 0;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+  position: relative;
+}
+.title_header_highlight {
+  position: absolute;
+  bottom: 30px;
+}
+
+.title_header p {
+  padding-top: 0.2em;
+  padding-bottom: 0.2em;
+  font-size: 3.75rem !important;
+  padding-right: 2em;
+  color: #fff;
+  font-weight: 600;
+  text-transform: none;
+  margin: 0;
+  font-family: $main-titles;
+  padding-left: 2.4em;
+  left: 0em;
+}
+
+.content-type-date{
+  position: relative;
+  top: 5px;
+  font-size: 0.7rem;
+}
+
+.side-menu-heading {
+  color:$secondary-color;
+}
+
+.side-menu-list {
+  font-size: 1rem;
+  color: $highlights_links;
+}

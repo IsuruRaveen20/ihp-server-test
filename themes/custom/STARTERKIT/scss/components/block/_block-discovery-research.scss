@@ -39,7 +39,7 @@ div#home-discoverourresearch h1 {
 }
 
 .slide--0 .discover-research-view-body .views-more-link {
-  color: $discover-light-red;
+  color: $discover-bg-color;
   font-size: 1rem;
 }
 .slide--0 .discover-research-view-body .views-more-link::after {
@@ -56,7 +56,7 @@ div#home-discoverourresearch h1 {
 }
 
 .slide--1 .discover-research-view-body .views-more-link {
-  color: $discover-bg-color;
+  color: $discover-green;
   font-size: 1rem;
 }
 
@@ -75,7 +75,7 @@ div#home-discoverourresearch h1 {
 }
 
 .slide--2 .discover-research-view-body .views-more-link {
-  color: $discover-green;
+  color: $discover-yellow;
   font-size: 1rem;
 }
 
@@ -94,7 +94,7 @@ div#home-discoverourresearch h1 {
 }
 
 .slide--3 .discover-research-view-body .views-more-link {
-  color: $discover-yellow;
+  color: $secondary-color;
   font-size: 1rem;
 }
 

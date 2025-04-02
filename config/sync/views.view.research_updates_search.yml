@@ -370,7 +370,7 @@ display:
           group_type: group
           admin_label: ''
           plugin_id: search_api_fulltext
-          operator: and
+          operator: or
           value: ''
           group: 1
           exposed: true
@@ -397,6 +397,8 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
             expose_fields: false
             placeholder: 'Search by Keyword'
             searched_fields_id: search_api_fulltext_searched_fields
@@ -599,7 +601,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: h2
+          element_type: h3
           element_class: research-update-view-title
           element_label_type: ''
           element_label_class: ''
