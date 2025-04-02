@@ -1,0 +1,29 @@
+uuid: 7d96928d-8e26-4a72-b915-69c6371848ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_authors_content
+    - node.type.people
+    - node.type.research_updates
+id: node.research_updates.field_authors_content
+field_name: field_authors_content
+entity_type: node
+bundle: research_updates
+label: Authors
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      people: people
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

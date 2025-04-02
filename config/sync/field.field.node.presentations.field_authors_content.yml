@@ -1,4 +1,4 @@
-uuid: 6f897266-ba24-46c6-8a80-76de1ca841fc
+uuid: 1c7dd1cc-01ef-4c99-819d-41ba92b608a9
 langcode: en
 status: true
 dependencies:
@@ -13,7 +13,7 @@ bundle: presentations
 label: Authors
 description: ''
 required: false
-translatable: false
+translatable: true
 default_value: {  }
 default_value_callback: ''
 settings:

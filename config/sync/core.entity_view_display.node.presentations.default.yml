@@ -235,8 +235,8 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 12
             additional: {  }
-          550399c5-6227-4a84-a62d-93f47503e7cd:
-            uuid: 550399c5-6227-4a84-a62d-93f47503e7cd
+          86e14d30-93a4-4868-8b3c-919977301b7b:
+            uuid: 86e14d30-93a4-4868-8b3c-919977301b7b
             region: content
             configuration:
               id: 'field_block:node:presentations:field_authors_content'
