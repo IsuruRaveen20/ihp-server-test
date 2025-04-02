@@ -161,6 +161,8 @@
   color: $highlights_links;
   font-size: 0.7rem;
   text-transform: uppercase;
+  position: relative;
+  top: 5px;
 }
 
 #research-update-section .block-inline-blockbasic {
@@ -422,7 +424,7 @@
   line-height: 2;
 }
 
-.ru_technical_title{
+.ru_technical_notes_title{
   font-size: 1.5rem;
   color: $secondary-color;
   font-weight: bold;
@@ -432,3 +434,4 @@
   font-size: 1rem;
   color: $highlights_links;
 }
+

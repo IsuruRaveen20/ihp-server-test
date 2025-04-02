@@ -175,7 +175,7 @@ ul.social-icons {
 
   p {
     margin-bottom: 0.5em;
-    color: $primary-color;
+    color: $highlights_links;
     font-size: 1rem;
   }
 
@@ -234,6 +234,9 @@ ul.social-icons {
 
 .n_media_related_title {
   font-size: 1rem;
-  color: $black;
+
+  p {
+    color: $black;
+  }
 }
 

@@ -22,6 +22,11 @@
   width: 95%;
   overflow-wrap: break-word;
   display: block;
+  color: $primary-color;
+
+  &:hover {
+    color: $secondary-color;
+  }
 }
 
 .block-field-blocknodepress-releasefield-category {
@@ -47,6 +52,8 @@
   color: $highlights_links;
   font-size: 0.7rem;
   text-transform: uppercase;
+  position: relative;
+  bottom: 5px;
 }
 
 .block-field-blocknodepress-releasetitle {
