@@ -283,7 +283,18 @@
   margin: 0px !important;
   font-weight: 600;
 }
+.block-field-blocknoderesearch-updatesfield-related-links {
+  p {
+    color:$primary-color;
+  }
+  a {
+    color: $primary-color;
 
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+}
 .block-field-blocknoderesearch-updatesfield-report p, .block-field-blocknoderesearch-updatesfield-related-links p,
 .block-field-blocknoderesearch-updatesfield-tags p, .block-field-blocknoderesearch-updatesfield-related-materials p,
 .block-field-blocknoderesearch-updatesfield-content p,
