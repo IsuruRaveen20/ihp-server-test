@@ -34,7 +34,7 @@ div#views-block__home-news-block-1 {
 
 .news-view-body .field-content p {
   font-size: 1rem;
-  color: $primary-color;
+  color: $highlights_links;
   font-family: $font-family-base !important;
 }
 
@@ -61,7 +61,6 @@ div#views-block__home-news-block-1 {
   font-size: 1rem;
   color: $highlights_links;
   font-family: $font-family-base !important;
-  font-weight: 900;
 }
 
 .news-view-body .views-more-link::after{

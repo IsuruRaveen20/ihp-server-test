@@ -116,7 +116,7 @@ body {
 
 .facets-soft-limit-link {
   color: $highlights_links;
-  font-weight: 800;
+  font-weight: 700;
   margin: 10px 0px;
   display: block;
 
@@ -171,7 +171,7 @@ body {
     list-style: none;
     padding: 0;
     margin: 0;
-    font-size: 0.8331rem;
+    font-size: 0.875rem;
     color: $menubar_color;
 
     li {
@@ -325,7 +325,7 @@ body {
 }
 
 .publication-view-short-desc p {
-  font-size: 1.0831rem !important;
+  font-size: 1rem !important;
 }
 
 .publication-view-authors::before {
@@ -486,6 +486,10 @@ body {
   border-bottom: 3px solid $off-white-150;
   margin-bottom: 10px !important;
   width: 95%;
+
+  h4 {
+    color:$secondary-color;
+  }
 }
 
 .publication-content .block-inline-blockbasic .uk-margin {
@@ -528,7 +532,7 @@ body {
 .publication-search-view-date {
   float: left;
   text-transform: uppercase;
-  font-size: 0.71rem !important;
+  font-size: 0.7rem !important;
 }
 
 .publication-search-view-date::after {
@@ -553,7 +557,6 @@ body {
 }
 
 span.results-count {
-  font-weight: 600;
   font-size: 0.8rem;
 }
 
