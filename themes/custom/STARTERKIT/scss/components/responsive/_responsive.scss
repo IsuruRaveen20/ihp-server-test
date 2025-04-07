@@ -397,7 +397,7 @@
 
   .block-views h1 {
     color: $secondary-color;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     clear: both;
   }
@@ -624,7 +624,7 @@
 
   .highlights-view-body .field-content p {
     font-size: 12pt !important;
-    color: $primary-color;
+    color: $highlights_links;
     font-family: $font-family-base !important;
   }
 
