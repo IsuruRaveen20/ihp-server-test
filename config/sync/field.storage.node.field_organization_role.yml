@@ -1,15 +1,16 @@
-uuid: b2244483-87ad-42f5-8fd2-f978e7084f2a
+uuid: 5152ad0a-e80e-446a-8480-0e9018287e20
 langcode: en
 status: true
 dependencies:
   module:
     - node
+    - taxonomy
 id: node.field_organization_role
 field_name: field_organization_role
 entity_type: node
 type: entity_reference
 settings:
-  target_type: node
+  target_type: taxonomy_term
 module: core
 locked: false
 cardinality: 1

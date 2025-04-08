@@ -1,0 +1,29 @@
+uuid: 4debaaf2-6bd6-464a-8012-098460ec9aae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tags
+    - node.type.news_and_media
+    - taxonomy.vocabulary.tags
+id: node.news_and_media.field_tags
+field_name: field_tags
+entity_type: node
+bundle: news_and_media
+label: Tags
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tags: tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

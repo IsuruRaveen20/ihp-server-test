@@ -1,0 +1,164 @@
+uuid: ce2c4488-3993-4ba9-be7f-f343cee03803
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_country_list
+    - field.storage.node.field_description
+    - field.storage.node.field_end_date
+    - field.storage.node.field_featured_project
+    - field.storage.node.field_language_list
+    - field.storage.node.field_project_documents
+    - field.storage.paragraph.field_project_document_type
+    - field.storage.node.field_region_project
+    - field.storage.node.field_role
+    - field.storage.node.field_start_date
+    - field.storage.node.field_status
+    - field.storage.node.field_topics
+    - search_api.server.ihp_server
+  module:
+    - taxonomy
+    - paragraphs
+    - node
+    - search_api
+id: project_index
+name: 'Project Index'
+description: 'This index for Project Content Type'
+read_only: false
+field_settings:
+  country_list:
+    label: Country
+    datasource_id: 'entity:node'
+    property_path: field_country_list
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_country_list
+  description:
+    label: Description
+    datasource_id: 'entity:node'
+    property_path: field_description
+    type: text
+    boost: !!float 2
+    dependencies:
+      config:
+        - field.storage.node.field_description
+  field_end_date:
+    label: 'End Date'
+    datasource_id: 'entity:node'
+    property_path: field_end_date
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_end_date
+  field_featured_project:
+    label: 'Featured project'
+    datasource_id: 'entity:node'
+    property_path: field_featured_project
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.node.field_featured_project
+  field_start_date:
+    label: 'Start Date'
+    datasource_id: 'entity:node'
+    property_path: field_start_date
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_start_date
+  language:
+    label: 'Language » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_language_list:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_language_list
+      module:
+        - taxonomy
+  project_document_type:
+    label: 'Project Documents » Paragraph » Project Document Type » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_project_documents:entity:field_project_document_type:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_project_documents
+        - field.storage.paragraph.field_project_document_type
+      module:
+        - paragraphs
+        - taxonomy
+  region:
+    label: 'Region » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_region_project:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_region_project
+      module:
+        - taxonomy
+  role:
+    label: 'Role » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_role:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_role
+      module:
+        - taxonomy
+  status:
+    label: Status
+    datasource_id: 'entity:node'
+    property_path: 'field_status:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_status
+      module:
+        - taxonomy
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    boost: !!float 3
+    dependencies:
+      module:
+        - node
+  topic:
+    label: 'Topics » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_topics:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_topics
+      module:
+        - taxonomy
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - project
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  custom_value: {  }
+  entity_type: {  }
+  language_with_fallback: {  }
+  rendered_item: {  }
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 50
+  index_directly: true
+  track_changes_in_references: true
+server: ihp_server

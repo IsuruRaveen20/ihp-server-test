@@ -1,4 +1,4 @@
-uuid: 56f357c0-96d3-4d46-a843-216c043dd02e
+uuid: 8f00f902-7b59-4ae0-a3c6-b8f5e7f58631
 langcode: en
 status: true
 dependencies:
@@ -9,7 +9,7 @@ dependencies:
 id: breadcrumbs
 theme: STARTERKIT
 region: header
-weight: 0
+weight: -30
 provider: null
 plugin: system_breadcrumb_block
 settings:

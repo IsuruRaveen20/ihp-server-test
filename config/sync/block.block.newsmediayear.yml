@@ -1,0 +1,29 @@
+uuid: 5a8dfe34-6620-4f9b-b71c-c59fe23a7e53
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.news_media_year
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: newsmediayear
+theme: STARTERKIT
+region: sidebar_second
+weight: 0
+provider: null
+plugin: 'facet_block:news_media_year'
+settings:
+  id: 'facet_block:news_media_year'
+  label: 'News Media Year'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: newsmediayear
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /news-and-media

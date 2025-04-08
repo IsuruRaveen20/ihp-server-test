@@ -13,7 +13,6 @@ dependencies:
     - field.field.node.people.field_organization
     - field.field.node.people.field_phone
     - field.field.node.people.field_position
-    - field.field.node.people.field_publications
     - field.field.node.people.field_qualifications
     - field.field.node.people.field_social_media_blogs
     - field.field.node.people.field_title
@@ -35,19 +34,13 @@ content:
     third_party_settings: {  }
   field_bio:
     type: text_textarea_with_summary
-    weight: 7
+    weight: 6
     region: content
     settings:
       rows: 9
       summary_rows: 3
       placeholder: ''
       show_summary: false
-    third_party_settings: {  }
-  field_category:
-    type: options_select
-    weight: 6
-    region: content
-    settings: {  }
     third_party_settings: {  }
   field_department:
     type: options_select
@@ -57,7 +50,7 @@ content:
     third_party_settings: {  }
   field_email:
     type: email_default
-    weight: 10
+    weight: 9
     region: content
     settings:
       placeholder: ''
@@ -65,14 +58,14 @@ content:
     third_party_settings: {  }
   field_media:
     type: media_library_widget
-    weight: 8
+    weight: 7
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_media_links:
     type: string_textfield
-    weight: 11
+    weight: 10
     region: content
     settings:
       size: 60
@@ -88,13 +81,13 @@ content:
     third_party_settings: {  }
   field_organization:
     type: options_select
-    weight: 12
+    weight: 11
     region: content
     settings: {  }
     third_party_settings: {  }
   field_phone:
     type: string_textfield
-    weight: 9
+    weight: 8
     region: content
     settings:
       size: 60
@@ -173,5 +166,6 @@ content:
     settings: {  }
     third_party_settings: {  }
 hidden:
-  field_publications: true
+  field__social_media_blogs: true
+  field_category: true
   field_social_media_blogs: true

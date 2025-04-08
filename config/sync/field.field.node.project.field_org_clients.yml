@@ -1,0 +1,25 @@
+uuid: 759cc5af-81d9-4b90-9e55-729fed2abcc9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_org_clients
+    - node.type.project
+id: node.project.field_org_clients
+field_name: field_org_clients
+entity_type: node
+bundle: project
+label: Clients
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: views
+  handler_settings:
+    view:
+      view_name: organization
+      display_name: entity_reference_4
+      arguments: {  }
+field_type: entity_reference

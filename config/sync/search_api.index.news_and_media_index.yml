@@ -1,0 +1,76 @@
+uuid: aef1c6e2-ac5c-47fd-bf20-bc7ac3b2236f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - field.storage.node.field_link
+    - field.storage.node.field_tags
+    - search_api.server.ihp_server
+  module:
+    - taxonomy
+    - node
+    - search_api
+id: news_and_media_index
+name: 'News and Media Index'
+description: ''
+read_only: false
+field_settings:
+  field_date:
+    label: Date
+    datasource_id: 'entity:node'
+    property_path: field_date
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_date
+  link_text:
+    label: 'Link » Link text'
+    datasource_id: 'entity:node'
+    property_path: 'field_link:title'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_link
+  tag:
+    label: 'Tags » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_tags:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_tags
+      module:
+        - taxonomy
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: string
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - news_and_media
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  custom_value: {  }
+  entity_type: {  }
+  language_with_fallback: {  }
+  rendered_item: {  }
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 50
+  index_directly: true
+  track_changes_in_references: true
+server: ihp_server
