@@ -29,3 +29,11 @@ project-featured-slider:
     js/slideshow.js: {}
 
 
+
+custom_search:
+  version: 1.x
+  js:
+    js/publication_search_individual.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery

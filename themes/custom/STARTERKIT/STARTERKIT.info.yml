@@ -17,3 +17,5 @@ regions:
 
 libraries:
   - STARTERKIT/global-style
+  - STARTERKIT/custom_search  #js for the publication individual page form integration to main publication search
+

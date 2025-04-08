@@ -1,0 +1,7 @@
+ihp_search.get_term_name:
+  path: '/ihp_search/get_term_name/{tid}'
+  defaults:
+    _controller: '\Drupal\ihp_search\Controller\TaxonomyController::getTermName'
+    _format: 'json'
+  requirements:
+    _permission: 'access content'
