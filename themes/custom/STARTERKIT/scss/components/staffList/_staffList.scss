@@ -1,92 +1,89 @@
 // staff list
 .grid-content {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(250px, 1fr));
-  gap: 20px;
-  padding: 20px;
-  justify-content: start;
-}
-
-.grid-item {
-  list-style: none;
-  padding: 0;
-  border: 1px solid $inverse-color;
-  border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  overflow: hidden;
-  transition: transform 0.3s, box-shadow 0.3s;
-  background: $inverse-color;
-  max-width: 400px;
-  width: 100%;
-  margin-top: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 16px;
-
-  img {
-
-    max-width: 100%;
-    border-radius: 50%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(250px, 1fr));
+    gap: 20px ;
+    padding: 20px;
+    justify-content: start;
   }
+  .grid-item {
+    list-style: none;
+    padding: 0;
+    border: 1px solid $inverse-color;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: $inverse-color;
+    max-width: 400px;
+    width: 100%;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
 
-  h4 {
+        img{
 
-    margin: 12px 0 8px;
-    font-size: 1.2rem;
-    color: $primary-color;
-    text-align: center;
-  }
+            max-width: 100%;
+            border: 1px solid $light-ash;
 
-  p {
+        }
+        h4{
 
-    font-size: 1rem;
-    color: $menubar_color;
-    text-align: center;
-    margin-top: 0.8em;
-  }
+            margin: 12px 0 8px;
+            font-size: 1.2rem;
+            color:$primary-color;
+            text-align: center;
+        }
+        p{
 
-  &:hover {
+            font-size: 1rem;
+            color: $menubar_color;
+            text-align: center;
+            margin-top: 0.8em;
+        }
+
+&:hover{
     transform: translateY(-5px);
     box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
-  }
-
 }
 
-.view-profile {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  a {
-    margin: 10px 8px;
-    color: $secondary-color;
-  }
-
-  a::after {
-    content: "›"; /* Unicode for single chevron */
-    font-size: 16px;
-    margin-left: 5px;
-    transition: transform 0.3s ease;
-  }
-
-  a:hover::after {
-    transform: translateX(5px); /* Move arrow on hover */
-  }
-
-  img {
-
-    width: 27px;
-  }
-
-  span {
-    font-size: 0.9rem;
-    color: $secondary-color;
-    cursor: pointer;
-    text-decoration: underline;
-  }
-
 }
+    .view-profile {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        a{
+            margin: 10px 8px;
+            color:$secondary-color;
+        }
+
+        a::after {
+          content: "›"; /* Unicode for single chevron */
+          font-size: 16px;
+          margin-left: 5px;
+          transition: transform 0.3s ease;
+        }
+
+        a:hover::after {
+          transform: translateX(5px); /* Move arrow on hover */
+        }
+
+        img{
+
+            width: 27px;
+        }
+
+        span {
+            font-size: 0.9rem;
+            color:$secondary-color;
+            cursor: pointer;
+            text-decoration: underline;
+          }
+
+      }
 
 /* Staff Listing Page Department Left Side bar menu */
 .staff-list {
@@ -95,63 +92,61 @@
   margin: 0;
 }
 
+.staff-list li{
+  margin-left: 10px;
+}
+
 .staff-list .top-level {
   font-weight: bold;
 }
-
-/* Responsive adjustments */
-@media (min-width: 790px) and (max-width: 890px) {
-  .grid-content {
-    max-width: 100%; /* Allow full width on smaller screens */
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  }
-}
-
-@media (max-width: 600px) {
-  .grid-content {
-    font-size: 0.9rem;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ /* Responsive adjustments */
+ @media (min-width: 790px) and (max-width: 890px){
+    .grid-content {
+      max-width: 100%; /* Allow full width on smaller screens */
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
   }
 
-}
-
-/* individual listing  page*/
-
-.profile {
-  max-width: 900px;
-  margin: 0;
-  padding: 1em;
-}
-
-.article-header {
-  color: $secondary-color;
-  font-size: 1.8rem;
-  margin-bottom: 0.5rem;
-
-  .qualifications {
-    font-size: 0.9rem;
-    color: $menubar_color;
-    margin-bottom: 0.125em;
-
-    h2 {
-      color: $secondary-color;
-      display: inline;
+  @media (max-width: 600px) {
+    .grid-content {
+      font-size: 0.9rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     }
 
   }
 
-  h3 {
-    margin-top: 0;
-    font-size: 1rem;
-    color: $menubar_color;
+  /* individual listing  page*/
+
+  .profile{
+    max-width: 900px;
+    margin: 0;
+    padding: 1em;
   }
-}
+  .article-header {
+    color:$secondary-color;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    .qualifications {
+      font-size: 0.9rem;
+      color: $menubar_color;
+      margin-bottom: 0.125em;
 
-.profile-content {
+        h2{
+            color: $secondary-color;
+            display: inline;
+        }
 
-  margin-top: 2em;
+    }
+    h3{
+        margin-top: 0;
+       font-size: 1rem;
+       color:$menubar_color;
+    }
+  }
+  .profile-content {
 
-  img {
+    margin-top: 2em;
+    img{
 
     float: left;
     width: 240px;
@@ -159,243 +154,249 @@
     border: 1px solid $highlights-bg-color;
     margin-right: 1em;
     margin-bottom: 1em;
+    }
+    p{
+        text-align: left;
+        color: $menubar_color;
+    }
+
   }
+  .review-date{
 
-  p {
-    text-align: left;
-    color: $menubar_color;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    align-items: flex-end;
+
+    p{
+        margin-top: 0.4em;
+         font-size: 0.9rem;
+         margin-bottom:0;
+     }
   }
+  .other-details {
+    h4 {
+      font-size: 1.1em;
+      color: $primary-color;
+      margin-bottom: 0.25em;
+      margin-top: 2em;
+    }
 
-}
+    p {
+      margin-bottom: 0;
+      margin-top: 0.12em;
+    }
 
-.review-date {
+    ul {
+      list-style: disc;
+      padding-left: 1em;
+      margin-left: 0;
 
-  display: flex;
-  justify-content: end;
-  flex-direction: column;
-  align-items: flex-end;
-
-  p {
-    margin-top: 0.4em;
-    font-size: 0.9rem;
-    margin-bottom: 0;
-  }
-}
-
-.other-details {
-  h4 {
-    font-size: 1.1em;
-    color: $primary-color;
-    margin-bottom: 0.25em;
-    margin-top: 2em;
-  }
-
-  p {
-    margin-bottom: 0;
-    margin-top: 0.12em;
-  }
-
-  ul {
-    list-style: disc;
-    padding-left: 1em;
-    margin-left: 0;
-
-    li {
-      a {
-        font-family: monteserrat;
-        color: $secondary-color;
-        font-size: 1.2rem;
-        font-weight: 700;
+      li {
+        a {
+          font-family: monteserrat;
+          color: $secondary-color;
+          font-size: 1.2rem;
+          font-weight: 700;
+        }
       }
     }
   }
-}
-
-/* Responsive Design */
+  /* Responsive Design */
 @media (max-width: 768px) {
-  .profile-content {
+    .profile-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      img {
+        margin-bottom: 10px;
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .profile {
+      padding: 15px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    header {
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+
+    .profile-content {
+      p {
+        text-align: left;
+      }
+    }
+  }
+
+  /* New Research staff single IHP-92 */
+.new_profile {
+    max-width: 1500px;
+    margin: 0;
+    padding: 1em;
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    flex-direction: row;
+    padding-left: 0;
 
     img {
-      margin-bottom: 10px;
-      width: 100%;
-      height: auto;
-    }
-  }
-
-  .profile {
-    padding: 15px;
-  }
-}
-
-@media (max-width: 480px) {
-  header {
-    h2 {
-      font-size: 1.5rem;
-    }
-  }
-
-  .profile-content {
-    p {
-      text-align: left;
-    }
-  }
-}
-
-/* New Research staff single IHP-92 */
-.new_profile {
-  max-width: 1500px;
-  margin: 0;
-  padding: 1em;
-  display: flex;
-  flex-direction: row;
-  padding-left: 0;
-
-  img {
-    width: 265px;
-    height: 265px;
-    order: 0;
-    border: 1px solid $primary-color;
-  }
-
-  .profile-content {
-    display: flex;
-    margin-left: 1em;
-    order: 1;
-    flex-direction: column;
-    justify-content: end;
-
-    .title_row {
-      align-items: center;
+        width: 265px;
+        height: 265px;
+        order: 0;
+        border: 1px solid $primary-color;
     }
 
-    h1 {
-      color: $secondary-color;
-      display: inline;
+    .profile-content {
+        display: flex;
+        margin-left: 1em;
+        order: 1;
+        flex-direction: column;
+        justify-content: end;
+
+        .title_row {
+            align-items: center;
+        }
+
+        h1 {
+          font-size: 1.8rem !important;
+          font-weight: 900;
+          display: inline;
+        }
+
+        h3 {
+          margin: 0;
+          font-weight: 900;
+          font-family: $font-family-base !important ; /*$font-family-base*/
+          font-size: 1.4rem;
+        }
+
+        h3, h4 {
+            margin: 0;
+        }
+
+        h3 {
+            font-weight: 900;
+        }
+
+        h4 {
+            font-size: 1.2rem;
+            font-family: $font-family-base !important ; /*$font-family-base*/
+            font-size: 1.2rem;
+        }
+
+        .orcid {
+            margin-bottom: 0;
+
+            .label {
+                margin-right: 0.75em;
+            }
+
+            .value {
+                color: $secondary-color;
+            }
+        }
+
+        p {
+            display: inline;
+        }
     }
-
-    h3, h4 {
-      margin: 0;
-    }
-
-    h3 {
-      font-weight: 900;
-    }
-
-    h4 {
-      font-size: 1.2rem;
-    }
-
-    .orcid {
-      margin-bottom: 0;
-
-      .label {
-        margin-right: 0.75em;
-      }
-
-      .value {
-        color: $secondary-color;
-      }
-    }
-
-    p {
-      display: inline;
-    }
-  }
 }
 
 .profile_contact_details {
-  h3 {
-    font-weight: 900;
-  }
+    h3 {
+        font-weight: 900;
+    }
 
-  .tel {
-    margin-right: 1.2em;
-  }
+    .tel {
+        margin-right: 1.2em;
+    }
 
-  .contacts {
-    margin: 0;
-  }
+    .contacts {
+        margin: 0;
+    }
 }
 
 .profile_contact_detail a {
-  margin: 0;
+    margin: 0;
 }
 
 /* Tabs */
 .tabs {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
 
 .tab {
-  padding: 15px 20px;
-  cursor: pointer;
-  border: 1px solid #ddd;
-  background: #a09f9f;
-  color: #fff;
-  width: 273px;
-  text-align: center;
-  text-transform: uppercase;
+    padding: 15px 20px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    background: #a09f9f;
+    color: #fff;
+    width: 273px;
+    text-align: center;
+    text-transform: uppercase;
 
-  &.active {
-    color: white;
-    font-weight: bold;
-    background: $secondary-color;
-  }
+    &.active {
+        color: white;
+        font-weight: bold;
+        background: $secondary-color;
+    }
 }
 
 .content {
-  display: none;
-  padding: 20px 0;
+    display: none;
+    padding: 20px 0;
 
-  &.active {
-    display: block;
-  }
+    &.active {
+        display: block;
+    }
 }
 
 /* Publications and Projects */
 .publication_year {
-  margin-bottom: 3em;
+    margin-bottom: 3em;
 }
 
 .click_more {
-  text-align: center;
+    text-align: center;
 }
 
 .all_projects_section {
-  display: flex;
-  gap: 1.5em;
-  flex-direction: row;
-  border-bottom: 1px solid $primary-color;
+    display: flex;
+    gap: 1.5em;
+    flex-direction: row;
+    border-bottom: 1px solid $primary-color;
 
-  img {
-    height: 145px;
-    margin: 1em 0;
-  }
+    img {
+        height: 145px;
+        margin: 1em 0;
+    }
 }
 
 .full-width-grid-row {
-  width: 100%;
+    width: 100%;
 }
 
 .research_staff {
-  margin: 0;
-  display: flex;
-  flex-direction: column;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
 
-  h2 a {
-    color: $primary-color;
-  }
+    h2 a {
+        color: $primary-color;
+    }
 
-  p {
-    float: left;
-    clear: left;
-    margin: .4em 0 1.5em;
-  }
+    p {
+        float: left;
+        clear: left;
+        margin: .4em 0 1.5em;
+    }
 }
 
 .media p {
@@ -404,43 +405,43 @@
 
 /* Responsive */
 @media (max-width: 768px) {
-  .new_profile {
-    flex-direction: column;
+    .new_profile {
+        flex-direction: column;
 
-    img {
-      width: 100%;
-      height: 100%;
+        img {
+            width: 100%;
+            height: 100%;
+        }
     }
-  }
 
-  .title_row span {
-    display: block;
-  }
+    .title_row span {
+        display: block;
+    }
 
-  .tabs {
-    flex-direction: column;
-  }
+    .tabs {
+        flex-direction: column;
+    }
 
-  .tab {
-    width: 100%;
-  }
+    .tab {
+        width: 100%;
+    }
 }
 
 /* Research Staff */
 .research_staff_section {
-  display: flex;
-  justify-content: center;
-  width: 94%;
+    display: flex;
+    justify-content: center;
+    width: 94%;
 }
 
 .research_staff_list {
-  width: 90%;
-  gap: 8em;
+    width: 90%;
+    gap: 8em;
 
-  .grid-item h4 {
-    font-size: 1.5em;
-    font-weight: 900;
-  }
+    .grid-item h4 {
+        font-size: 1.5em;
+        font-weight: 900;
+    }
 }
 
 /* header */
@@ -448,14 +449,14 @@
   display: flex;
   flex-direction: column-reverse;
   width: 100%;
-  background: url(/sites/default/files/inline-images/our_staff.jpg);
+  background: url(/sites/default/files/inline-images/our_staff.png);
   margin-top: 0;
   background-size: cover;
   min-height: 480px;
   background-position: center;
 }
 
-.our-staff-blocks {
+.our-staff-blocks{
   margin-left: 2em;
 }
 
@@ -469,7 +470,21 @@
   color: $secondary-color; /*$secondary-color:$blue-50;*/
   margin: 0;
   text-transform: uppercase;
-  font-family: $font-family-base;
+  font-family:$font-family-base;
+}
+
+.staff-media{
+  align-items: center;
+  display: flex;
+  justify-content: center;
+
+  img{
+    max-width: 80%;
+    border: 1px solid $presentation-bg-color; /* $presentation-bg-color */
+  }
+}
+.views-field-title{
+  margin-top: 10px;
 }
 
 .publication_media_staff {
