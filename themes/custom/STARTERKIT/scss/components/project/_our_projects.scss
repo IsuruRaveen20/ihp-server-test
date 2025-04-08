@@ -30,7 +30,7 @@
 .mySlides {
   display: none;
   border: 1px solid $primary-color; /*$primary-color*/
-  width: 100%;
+  width: 960px;
 }
 
 /* Next & previous buttons */
@@ -212,7 +212,6 @@
 
   font-weight: 900;
   color: $secondary-color; /*$secondary-color:$blue-50;*/
- 
 
 }
 
@@ -426,17 +425,17 @@
 }
 
 .our_projects_header h1 {
-  background: $headerbg_color; /*$secondary-color*/
+  background: $secondary-color; /*$secondary-color*/
   padding-top: 0.2em;
-  
+  padding-right: 6em;
   padding-bottom: 0.2em;
   margin-top: 20%;
   font-size: 3.75rem;
   color: #fff;
- 
+  font-family: GTAmerica;
   font-weight: 600;
   text-transform: none;
-  width: 55%;
+  width: 60%;
   padding-left: 2.4em;
   position: relative;
   left: 0em;
@@ -447,4 +446,44 @@
   display: flex;
   gap: 20px; /* Space between the image and the text */
   align-items: flex-start;
+}
+
+.project-search-view-col {
+  margin: 0;
+
+  h2 {
+
+    font-weight: 600;
+    float: left;
+    clear: left;
+    margin-bottom: 0.125em;
+    margin-top: 0.125em;
+
+    a {
+      color: $primary-color;
+
+      &:hover {
+
+        color: $secondary-color;
+      }
+    }
+
+  }
+
+  p {
+    float: left;
+    clear: left;
+    margin-bottom: 1.5em;
+    margin-top: 0.4em;
+  }
+
+  .publication-viewdate {
+    margin-bottom: 0.5em;
+  }
+}
+
+.project-search-view-date {
+  float: left;
+  text-transform: uppercase;
+  font-size: 0.8331rem !important;
 }
