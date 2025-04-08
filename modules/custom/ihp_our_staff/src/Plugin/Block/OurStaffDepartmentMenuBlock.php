@@ -32,7 +32,7 @@ class OurStaffDepartmentMenuBlock extends BlockBase {
         // Top-level item (e.g., "Our Staff").
         $items[] = [
           'title' => $term->name,
-          'url' => Url::fromUri('internal:/staff/#' . strtolower(str_replace(' ', '_', $term->name))),
+          'url' => Url::fromUri('internal:/people/#' . strtolower(str_replace(' ', '_', $term->name))),
           'children' => [], // Prepare for children.
         ];
       } else {
@@ -41,7 +41,7 @@ class OurStaffDepartmentMenuBlock extends BlockBase {
         if ($parent_index !== null) {
           $items[$parent_index]['children'][] = [
             'title' => $term->name,
-            'url' => Url::fromUri('internal:/staff/#' . strtolower(str_replace(' ', '_', $term->name))),
+            'url' => Url::fromUri('internal:/people/#' . strtolower(str_replace(' ', '_', $term->name))),
           ];
         }
       }
