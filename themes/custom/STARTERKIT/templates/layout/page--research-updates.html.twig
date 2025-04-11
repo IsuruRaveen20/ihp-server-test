@@ -53,28 +53,30 @@ Title of the blog-post can be accessed with " {{ node.title }} "
 But it seems like field items of the content (field_author, field_topics etc.) cannot be accessed...
 #}
 
-<div id="page-wrapper"{% if page.offcanvas %} class="uk-offcanvas-content"{% endif %}>
+<div
+  id="page-wrapper"{% if page.offcanvas %} class="uk-offcanvas-content"{% endif %}>
   <header{{ header_attributes }} >
     {% if page.navbar %}
-        {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
-        {% if is_front %}
-            <nav{{ navbar_attributes.addClass('front') }}>
-        {% else %}
-            <nav{{ navbar_attributes.addClass('inner') }}>
+    {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
+    {% if is_front %}
+    <nav{{ navbar_attributes.addClass('front') }}>
+      {% else %}
+      <nav{{ navbar_attributes.addClass('inner') }}>
         {% endif %}
 
         {% if page.offcanvas %}
-          <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle uk-navbar-toggle-icon></a>
+          <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle
+             uk-navbar-toggle-icon></a>
         {% endif %}
 
         <div class="main-menu">{{ page.navbar }}</div>
       </nav>
-    {% endif %}
-    <div id="research-update-header">
-      <p id="research-update-title">Research Updates</p>
-    </div>
-{# Default breadcrumb removed and used custom bredcrumb #}
-{#    <div class="header-breadcrumb">{{ drupal_block('system_breadcrumb_block') }}</div>#}
+      {% endif %}
+      <div class="title_header research_updates_banner">
+        <div class="title_header_highlight research_updates_highlight_color">
+          <p>Research Updates</p>
+        </div>
+      </div>
   </header>
 
   <div{{ page_attributes }}>
@@ -97,7 +99,8 @@ But it seems like field items of the content (field_author, field_topics etc.) c
       {% endif %}
 
       {% if page.sidebar_second %}
-        <aside id ="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m research-updates-padding-adjustments">
+        <aside id="page--sidebar-second"
+               class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m research-updates-padding-adjustments">
           <div class="box-refine-results">
             <h3>Refine your results</h3>
           </div>

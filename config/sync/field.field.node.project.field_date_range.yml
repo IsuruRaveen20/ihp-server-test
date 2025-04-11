@@ -1,0 +1,26 @@
+uuid: f04e3643-d4ed-47db-8197-0a334c1f279a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date_range
+    - node.type.project
+  module:
+    - datetime_range
+id: node.project.field_date_range
+field_name: field_date_range
+entity_type: node
+bundle: project
+label: Date
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    default_date_type: ''
+    default_date: ''
+    default_end_date_type: relative
+    default_end_date: '+1 days'
+default_value_callback: ''
+settings: {  }
+field_type: daterange

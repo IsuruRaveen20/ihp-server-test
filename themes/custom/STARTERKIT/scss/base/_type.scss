@@ -8,39 +8,59 @@
 
 h1 {
   font-family: $main-titles;
-  font-size: 2.3125rem !important;
-
+  //font-size: 2.3125rem;
+  font-size: 2.0625rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: $secondary-color;
 }
 
 h2 {
-  font-family: $main-titles ;
-  font-size: 1.6875rem !important;
-  font-weight: 600;
+  // font-family: $main-titles;
+  font-family: $font-family-base;
+  // font-size: 1.6875rem;
+  font-size: 1.7rem;
+  font-weight: bold;
+  // font-weight: 600;
+  color: $secondary-color;
 }
 
 h3 {
-  font-family: $font-family-sub-base ;
+  // font-family: $main-titles;
+  font-family: $font-family-base;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: $block-field-main-color;
 }
 
 h4 {
-  font-family: $main-titles ;
-  font-size: 1rem;
+  // font-family: $main-titles;
+  font-family: $font-family-base;
+  //font-size: 1rem;
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: $block-field-main-color;
 }
 
 h5 {
   font-family: $main-titles;
-  font-size: 0.875rem !important;
+  // font-size: 0.875rem;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 h6 {
   font-family: $main-titles;
-  font-size: 0.625rem !important;
+  // font-size: 0.625rem;
+  font-size: 10px;
+  font-weight: 600;
 }
 
 p {
-  font-family: $font-family-base ;
+  font-family: $font-family-base;
   font-weight: 400;
-  font-size: 1.1rem;
+  font-size: 1rem;
+  color: $highlights_links;
 }
 
 p1 {
@@ -67,11 +87,14 @@ p2 {
   color: $block-fied-research-text;
 }
 
-.additional-heading:hover, .additional-heading:focus {
+.additional-heading:hover,
+.additional-heading:focus {
   color: $block-fied-research-text;
 }
 
-.layout__region--first h1, .layout__region--first h2, .layout__region--first h3{
+.layout__region--first h1,
+.layout__region--first h2,
+.layout__region--first h3 {
   margin-top: 1.5em;
 }
 

@@ -39,30 +39,34 @@
  */
 #}
 
-<div class="aside_slider_area">
-  <div class="slider">
-    <h2>Partners</h2>
-    <div class="slides">
-      {% if partners is not empty %}
-        {% for partner in partners %}
-          {% if partner.logo %}
-          <div class="slide active">
-            <img src="{{ partner.logo }}" alt="{{ partner.title }}">
-            <h3>{{ partner.title }} ({{ partner.shortname }})</h3>
-          </div>
-          {% else %}
-            <div class="slide">
-              <div class="text-content">
-                <h3>{{ partner.title }} ({{ partner.shortname }})</h3>
-              </div>
+<div class="aside_slider_area_feature">
+    <div class="slider organization">
+        <h4>Partners</h4>
+        <div class="slides-container">
+            <button class="prev-slide" aria-label="Previous"></button> <!-- Left Arrow -->
+            <div class="slides">
+                {% if partners is not empty %}
+                    {% for partner in partners %}
+                        {% if partner.logo %}
+                            <div class="slide active">
+                                <img src="{{ partner.logo }}" alt="{{ partner.title }}">
+                                <h3>{{ partner.title }} ({{ partner.shortname }})</h3>
+                            </div>
+                        {% else %}
+                            <div class="slide">
+                                <div class="text-content">
+                                    <h3 class="organization-text">{{ partner.title }} ({{ partner.shortname }})</h3>
+                                </div>
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+                {% else %}
+                    <p>No Partners found.</p>
+                {% endif %}
             </div>
-          {% endif %}
-        {% endfor %}
-      {% else %}
-        <p>No Partners found.</p>
-      {% endif %}
+            <button class="next-slide" aria-label="Next"></button> <!-- Right Arrow -->
+        </div>
     </div>
-  </div>
 </div>
 
 {% do attach_library('STARTERKIT/organization-slider') %}

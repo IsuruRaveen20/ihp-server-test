@@ -1,17 +1,16 @@
-uuid: 64bdd067-729f-4ce7-acf2-194c2ea8a863
+uuid: 84d41386-fa04-4d2a-a58a-5aa9a3a1ce30
 langcode: en
 status: true
 dependencies:
   module:
-    - datetime
     - node
-id: node.field_end_date
-field_name: field_end_date
+    - text
+id: node.field_job_description
+field_name: field_job_description
 entity_type: node
-type: datetime
-settings:
-  datetime_type: datetime
-module: datetime
+type: text_long
+settings: {  }
+module: text
 locked: false
 cardinality: 1
 translatable: true

@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.publications.field_abstract
     - field.field.node.publications.field_areas
     - field.field.node.publications.field_authors
-    - field.field.node.publications.field_authors_
+    - field.field.node.publications.field_authors_content
     - field.field.node.publications.field_category
     - field.field.node.publications.field_country
     - field.field.node.publications.field_date
@@ -71,7 +71,7 @@ hidden:
   field_abstract: true
   field_areas: true
   field_authors: true
-  field_authors_: true
+  field_authors_content: true
   field_category: true
   field_country: true
   field_date: true

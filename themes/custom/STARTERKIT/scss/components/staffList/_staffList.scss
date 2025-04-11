@@ -95,7 +95,6 @@
 .staff-list li{
   margin-left: 10px;
 }
-
 .staff-list .top-level {
   font-weight: bold;
 }
@@ -245,8 +244,8 @@
     padding-left: 0;
 
     img {
-        width: 265px;
-        height: 265px;
+        width: 212px;
+        height: 212px;
         order: 0;
         border: 1px solid $primary-color;
     }
@@ -269,14 +268,10 @@
         }
 
         h3 {
-          margin: 0;
-          font-weight: 900;
-          font-family: $font-family-base !important ; /*$font-family-base*/
-          font-size: 1.4rem;
-        }
-
-        h3, h4 {
             margin: 0;
+            font-weight: 900;
+            font-family: $font-family-base !important ; /*$font-family-base*/
+            font-size: 1.4rem;
         }
 
         h3 {
@@ -400,7 +395,7 @@
 }
 
 .media p {
-  color: $secondary-color;
+    color: $secondary-color;
 }
 
 /* Responsive */
@@ -523,36 +518,4 @@
 
 .h2-color {
   color: $primary-color;
-}
-
-
-/**
-  Our Staff page banner
- */
-.our_staff_header{
-  display: flex;
-  flex-direction: column-reverse;
-  width: 100%;
-  background: url(/sites/default/files/inline-images/our_staff.png);
-  margin-top: 0;
-  background-size: cover;
-  min-height: 480px;
-  background-position: center;
-}
-
-.our_staff_header h1{
-  background: #0079c1; /*$secondary-color*/
-  padding-top: 0.2em;
-  padding-right: 6em;
-  padding-bottom: 0.2em;
-  margin-top: 20%;
-  font-size: 3.75rem;
-  color: #fff;
-  font-family: GTAmerica;
-  font-weight: 600;
-  text-transform: none;
-  width: 49%;
-  padding-left: 2.4em;
-  position: relative;
-  left: 0em;
 }

@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.presentations.body
     - field.field.node.presentations.field_areas
     - field.field.node.presentations.field_authors
+    - field.field.node.presentations.field_authors_content
     - field.field.node.presentations.field_date
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
@@ -475,6 +476,7 @@ content:
     weight: 100
     region: content
 hidden:
+  field_authors_content: true
   field_id: true
   field_legacy_id: true
   search_api_excerpt: true

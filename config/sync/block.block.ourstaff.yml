@@ -2,10 +2,7 @@ uuid: eac80990-35d3-40f8-9a8b-6b51bf9cd011
 langcode: en
 status: true
 dependencies:
-  content:
-    - 'block_content:basic:495dc191-47e7-4b0e-af70-ce87446b7840'
   module:
-    - block_content
     - system
   theme:
     - STARTERKIT

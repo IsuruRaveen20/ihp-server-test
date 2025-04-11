@@ -3,9 +3,10 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.project.field_category
     - field.field.node.project.field_country_list
+    - field.field.node.project.field_date_range
     - field.field.node.project.field_description
-    - field.field.node.project.field_end_date
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
@@ -20,17 +21,15 @@ dependencies:
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
-    - field.field.node.project.field_start_date
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
     - country
-    - datetime
+    - datetime_range
     - entity_reference_revisions
     - layout_builder
-    - layout_discovery
     - user
 third_party_settings:
   layout_builder:
@@ -41,6 +40,14 @@ targetEntityType: node
 bundle: project
 mode: default
 content:
+  field_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 24
+    region: content
   field_country_list:
     type: country_default
     label: above
@@ -48,21 +55,22 @@ content:
     third_party_settings: {  }
     weight: 12
     region: content
+  field_date_range:
+    type: daterange_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+      separator: '-'
+    third_party_settings: {  }
+    weight: 24
+    region: content
   field_description:
     type: basic_string
     label: above
     settings: {  }
     third_party_settings: {  }
     weight: 6
-    region: content
-  field_end_date:
-    type: datetime_default
-    label: above
-    settings:
-      timezone_override: ''
-      format_type: medium
-    third_party_settings: {  }
-    weight: 20
     region: content
   field_featured_project:
     type: boolean
@@ -178,15 +186,6 @@ content:
       link: true
     third_party_settings: {  }
     weight: 11
-    region: content
-  field_start_date:
-    type: datetime_default
-    label: above
-    settings:
-      timezone_override: ''
-      format_type: medium
-    third_party_settings: {  }
-    weight: 19
     region: content
   field_status:
     type: entity_reference_label

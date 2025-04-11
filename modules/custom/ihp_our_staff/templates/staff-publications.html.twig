@@ -14,6 +14,7 @@
         <a href="{{ base_profile_url }}/media" class="tab{% if current_path starts with profile_path ~ '/media' %} active{% endif %}" data-tab="#media">Media</a>
     </div>
 </div>
+
 {% if publications %}
     <div class="full-width-grid-row">
         {% for publication in publications %}
@@ -36,4 +37,5 @@
 {% else %}
     <p>No publications available for this staff member.</p>
 {% endif %}
+
 

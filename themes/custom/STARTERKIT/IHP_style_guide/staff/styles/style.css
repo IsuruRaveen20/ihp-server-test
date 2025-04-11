@@ -279,13 +279,13 @@ new_profile .profile-content .title_row {
 .new_profile .profile-content h3 {
   margin: 0;
   font-weight: 900;
-  font-family: GTAmerica !important ; /*$font-family-base*/
+  font-family: Montserrat !important ; /*$font-family-base*/
   font-size: 1.4rem;
 }
 
 .new_profile .profile-content h4 {
   margin: 0;
-  font-family: GTAmerica !important ; /*$font-family-base*/
+  font-family: Montserrat !important ; /*$font-family-base*/
   font-size: 1.2rem;
 }
 

@@ -4,8 +4,8 @@ status: true
 dependencies:
   config:
     - field.field.node.project.field_country_list
+    - field.field.node.project.field_date_range
     - field.field.node.project.field_description
-    - field.field.node.project.field_end_date
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
@@ -20,14 +20,13 @@ dependencies:
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
-    - field.field.node.project.field_start_date
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
     - country
-    - datetime
+    - datetime_range
     - media_library
     - paragraphs
     - path
@@ -38,13 +37,19 @@ mode: default
 content:
   created:
     type: datetime_timestamp
-    weight: 18
+    weight: 17
     region: content
     settings: {  }
     third_party_settings: {  }
   field_country_list:
     type: country_default
     weight: 13
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_date_range:
+    type: daterange_default
+    weight: 24
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -55,12 +60,6 @@ content:
     settings:
       rows: 5
       placeholder: ''
-    third_party_settings: {  }
-  field_end_date:
-    type: datetime_default
-    weight: 28
-    region: content
-    settings: {  }
     third_party_settings: {  }
   field_featured_project:
     type: boolean_checkbox
@@ -77,32 +76,32 @@ content:
     third_party_settings: {  }
   field_language_list:
     type: options_select
-    weight: 16
+    weight: 15
     region: content
     settings: {  }
     third_party_settings: {  }
   field_media:
     type: media_library_widget
-    weight: 26
+    weight: 23
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_org_clients:
     type: options_select
-    weight: 29
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }
   field_org_funding_agencies:
     type: options_select
-    weight: 30
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }
   field_org_partners:
     type: options_select
-    weight: 31
+    weight: 27
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -144,7 +143,7 @@ content:
     third_party_settings: {  }
   field_related_projects:
     type: options_select
-    weight: 15
+    weight: 14
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -157,12 +156,6 @@ content:
   field_role:
     type: options_select
     weight: 11
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_start_date:
-    type: datetime_default
-    weight: 27
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -186,27 +179,27 @@ content:
     third_party_settings: {  }
   path:
     type: path
-    weight: 21
+    weight: 20
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 19
+    weight: 18
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 23
+    weight: 22
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 20
+    weight: 19
     region: content
     settings:
       display_label: true
@@ -221,7 +214,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 17
+    weight: 16
     region: content
     settings:
       match_operator: CONTAINS
@@ -230,7 +223,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 22
+    weight: 21
     region: content
     settings: {  }
     third_party_settings: {  }

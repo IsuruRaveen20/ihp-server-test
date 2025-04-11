@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.presentations.body
     - field.field.node.presentations.field_areas
     - field.field.node.presentations.field_authors
+    - field.field.node.presentations.field_authors_content
     - field.field.node.presentations.field_date
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
@@ -41,6 +42,7 @@ content:
 hidden:
   field_areas: true
   field_authors: true
+  field_authors_content: true
   field_date: true
   field_file: true
   field_id: true

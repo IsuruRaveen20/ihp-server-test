@@ -4,10 +4,10 @@
 $primary-color: $light-black;
 
 // h2
-$secondary-color:$blue-50;
+$secondary-color: $blue-50;
 $menubar_color: $ash-80;
 $headerbg_color: $blue-400;
-
+$research-header-color3:$blue-500;
 
 //other colors
 $discover-bg-color: $light-blue-50;
@@ -19,7 +19,7 @@ $card3-text-color: $blue-250;
 // card 2 text color
 $card2-text-color: $green-150;
 /* Navbar links in primary menu at top of blog color */
-$blog-navbar-links-color:$green-350;
+$blog-navbar-links-color: $green-350;
 //research title color
 $research-title-color: $green-400;
 //views-block__home-discoverourresearch-block-1
@@ -41,7 +41,7 @@ $block-subtitle-color: $red;
 //block field text h2, h4, a titles
 $block-field-main-color: $black;
 //form text
-$inverse-color:$white;
+$inverse-color: $white;
 //black field research text
 $block-fied-research-text: $black-50;
 $research-block-text-color: $black-100;
@@ -57,7 +57,7 @@ $border-color-main: $off-white-150;
 $blog-background-color: $off-white-200;
 // a more text
 $link-text-color: $off-white-250;
-$home-link-text-color:$blue-50;
+$home-link-text-color: $blue-50;
 // presentation  rhs background color
 $presentation-bg-color: $light-ash;
 //logo background color
@@ -66,11 +66,16 @@ $logo-bg-color: $ash-50;
 $highlights_links: $ash-100;
 //taxonomy text color
 $taxonomy-text-color: $ash;
-
+$research-title-color2:$violet-90;
 $discover-yellow: $yellow-80;
 $discover-light-red: $red-80;
 $discover-green: $green-80;
-$alert-bg-color:$ash-70;
+$alert-bg-color: $ash-70;
+
+//Table colors - vacancy
+$table-head: $white-10;
+$table-th-hover: $white-20;
+$table-tr-hover: $white-30;
 
 // font base
 $font-family-base: "GTAmerica";
@@ -78,4 +83,3 @@ $main-titles: "Montserrat";
 $font-weight-normal: 400;
 $font-weight-bold: 800;
 $font-family-sub-base: "Montserrat-bold";
-

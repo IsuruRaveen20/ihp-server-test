@@ -1,20 +1,14 @@
 <?php
 
 use Drupal\Core\Path\PathAliasManagerInterface;
+use Drupal\Core\Url;
+use Drupal\node\NodeInterface;
 
 /**
  * @file
  * Conditional logic and data processing for STARTERKIT.
  */
 
-/**
- * Implements hook_theme_suggestions_page_alter().
- */
-/*function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $variables) {
-    if ($node = \Drupal::routeMatch()->getParameter('node')){
-        $suggetions[] = 'page__' . $node->bundle();
-    }
-}*/
 
 include "includes/node.php";
 
@@ -24,8 +18,12 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
     $suggestions[] = 'page__' . $node->bundle();
   }
 
-  $route_match = \Drupal::routeMatch();
-  $node = $route_match->getParameter('node');
+  $current_route_name = \Drupal::routeMatch()->getRouteName();
+
+  // Check for specific route and add your custom template suggestion.
+  if ($current_route_name == 'view.news_and_media.page_1') {
+    $suggestions[] = 'page__news_and_media__full';
+  }
 
   // If it's an individual node (like /people/senior-staff-7), do nothing
   if ($node instanceof \Drupal\node\NodeInterface) {
@@ -45,15 +43,89 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
 /**
  * Implements hook_theme_suggestions_breadcrumb_alter().
  */
-function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, array $variables) {
+function STARTERKIT_theme_suggestions_breadcrumb_alter(array &$suggestions, array $variables)
+{
   // Add a global breadcrumb template suggestion for every page.
   $suggestions[] = 'breadcrumb__global';
 }
 
 /**
+ * Implements hook_preprocess_breadcrumb().
+ *
+ * Customizes the breadcrumb for node pages to ensure a consistent navigation hierarchy.
+ * Adds parent links for specific content types (e.g., "OUR PROJECTS" for Project nodes),
+ * makes the current page non-clickable, and styles it grey for consistency.
+ *
+ * Truncate the last item's text if it's longer than 40 characters.
+ *
+ * Why: Default Drupal breadcrumb lacks custom parent pages (e.g., /our-projects for Project nodes).
+ * This improves navigation and aligns with site design (e.g., matching "Research Updates").
+ */
+function STARTERKIT_preprocess_breadcrumb(&$variables) {
+  // Get the current breadcrumb.
+  $breadcrumb = isset($variables['breadcrumb']) ? $variables['breadcrumb'] : [];
+
+  // Initialize a new breadcrumb array.
+  $new_breadcrumb = [];
+
+  // Add the "Home" link if available.
+  if (!empty($breadcrumb)) {
+    $new_breadcrumb[] = $breadcrumb[0]; // Assuming the first item is "Home".
+  }
+
+  // Check if the current page is a node view page.
+  $node = \Drupal::routeMatch()->getParameter('node');
+  if ($node && $node instanceof \Drupal\node\NodeInterface) {
+    // For 'project' nodes, add "OUR PROJECTS" as a parent link.
+    if ($node->getType() === 'project') {
+      $parent_url = \Drupal\Core\Url::fromUri('internal:/our-projects');
+      $parent_link = [
+        'text' => t('OUR PROJECTS'),
+        'url' => $parent_url,
+        'attributes' => [],
+      ];
+      $new_breadcrumb[] = $parent_link;
+
+      // Append the current node title as a non-clickable item.
+      $new_breadcrumb[] = [
+        'text' => $node->getTitle(),
+        'attributes' => ['class' => ['breadcrumb-current']],
+      ];
+    }
+    else {
+      // If needed, you can add additional node-based breadcrumb logic here.
+      $new_breadcrumb = $breadcrumb;
+    }
+  }
+  else {
+    // If not a node, simply work with the existing breadcrumb.
+    $new_breadcrumb = $breadcrumb;
+  }
+
+  // Additional logic: Filter out any breadcrumb with text 'Publications'.
+  $new_breadcrumb = array_filter($new_breadcrumb, function ($item) {
+    return isset($item['text']) && $item['text'] !== 'Publications';
+  });
+  $new_breadcrumb = array_values($new_breadcrumb); // Reindex array.
+
+  // Truncate the last item's text if it's longer than 40 characters.
+  if (!empty($new_breadcrumb)) {
+    $last_key = array_key_last($new_breadcrumb);
+    if (isset($new_breadcrumb[$last_key]['text']) && mb_strlen($new_breadcrumb[$last_key]['text']) > 40) {
+      $new_breadcrumb[$last_key]['text'] = mb_substr($new_breadcrumb[$last_key]['text'], 0, 40) . '...';
+    }
+  }
+
+  // Set the modified breadcrumb array back to the variables.
+  $variables['breadcrumb'] = $new_breadcrumb;
+}
+
+
+/**
  * Implements hook_theme_suggestions_form_element().
  */
-function STARTERKIT_theme_suggestions_form_element(array &$suggestions, array $variables) {
+function STARTERKIT_theme_suggestions_form_element(array &$suggestions, array $variables)
+{
   // Add a input field only for the  publication search
   $suggestions[] = 'form_element_search_publications';
 }
@@ -61,7 +133,8 @@ function STARTERKIT_theme_suggestions_form_element(array &$suggestions, array $v
 /**
  * Implements hook_theme_suggestions_input_alter().
  */
-function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $variables) {
+function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $variables)
+{
   // Check if the input element has the specific ID `edit-submit`.
   if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit')) {
     // Add a custom suggestion for the login form submit button.
@@ -89,22 +162,25 @@ function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $va
   if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-projects')) {
     $suggestions[] = 'input__submit__project__search_button';
   }
-}
 
-//function STARTERKIT_views_pre_view(&$view, &$display_id, &$args) {
-//  if ($view->name == 'projects_by_person' && !empty($args[0])) {
-//    $alias = 'people/' . $args[0];
-//    $path = \Drupal::service('path_alias.manager')->getPathByAlias('/' . $alias);
-//    if (preg_match('/node\/(\d+)/', $path, $matches)) {
-//      $args[0] = $matches[1]; // Replace alias with node ID.
-//    }
-//  }
-//}
+  // Check if the input element is the submit button for the Vacancy search form (based on ID containing 'edit-submit-vacancy').
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-vacancy')) {
+    // Provide a custom theme suggestion specifically for the Vacancy search button.
+    $suggestions[] = 'input__submit__vacancy__search_button';
+  }
+
+  // Check if the input element belongs to a search field used in Vacancy searches (input ID contains 'edit-keyword').
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-keyword')) {
+    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
+    $suggestions[] = 'input__submit__vacancy__search';
+  }
+}
 
 /**
  * Implements hook_preprocess_block().
  */
-function STARTERKIT_preprocess_block(&$variables) {
+function STARTERKIT_preprocess_block(&$variables)
+{
   // Get the current system path.
   $current_path = \Drupal::service('path.current')->getPath();
 
@@ -121,18 +197,30 @@ function STARTERKIT_preprocess_block(&$variables) {
  * Implements hook_theme_suggestions_HOOK_alter() for views_view_fields
  * templates.
  */
-function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestions, array $variables) {
+function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestions, array $variables)
+{
   // Check the view ID and display ID to target this specific view and display.
   if ($variables['view']->id() === 'our_publications_search' && $variables['view']->current_display === 'page_1') {
-    // Add a custom template suggestion.
+    // Add a custom template suggestion - to display facet tags under the search bar in search results.
     $suggestions[] = 'views_view_fields__our_publications_search_page_1';
+  }
+
+  if ($variables['view']->id() === 'press_release_search' && $variables['view']->current_display === 'page_1') {
+    // Add a custom template suggestion - to display facet tags under the search bar in search results.
+    $suggestions[] = 'views_view_fields__press_release_search_page_1';
+  }
+
+  if ($variables['view']->id() === 'research_updates_search' && $variables['view']->current_display === 'page_1') {
+    // Add a custom template suggestion - to display facet tags under the search bar in search results.
+    $suggestions[] = 'views_view_fields__research_updates_search_page_1';
   }
 }
 
 /**
  * Implements hook_theme_suggestions_views_view_alter().
  */
-function STARTERKIT_theme_suggestions_views_view_alter(array &$suggestions, array $variables) {
+function STARTERKIT_theme_suggestions_views_view_alter(array &$suggestions, array $variables)
+{
   // Target the 'events' View and the 'page_1' display.
   if ($variables['view']->id() === 'events' && $variables['display_id'] === 'page_1') {
     $suggestions[] = 'views_view_fields__events__page_1';
@@ -143,14 +231,14 @@ function STARTERKIT_theme_suggestions_views_view_alter(array &$suggestions, arra
  * Implements hook_preprocess_views_view__our_projects__fp_slider().
  */
 
-function STARTERKIT_preprocess_views_view__our_projects__fp_slider(&$variables) {
+function STARTERKIT_preprocess_views_view__our_projects__fp_slider(&$variables)
+{
   // Attach the custom slider library defined in your libraries.yml file.
   if ($variables['view']->id() === 'our_projects' && $variables['display_id'] === 'fp_slider') {
     // Attach the custom slider library defined in your libraries.yml file.
     $variables['#attached']['library'][] = 'STARTERKIT/project-featured-slider';
   }
 }
-
 
 /***function STARTERKIT_form_search_block_form_alter(&$form, &$form_state, $form_id) {
  * $form['search_block_form']['#title'] = t('Search'); // Change the text on

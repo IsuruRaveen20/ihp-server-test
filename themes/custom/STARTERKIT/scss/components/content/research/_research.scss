@@ -99,8 +99,7 @@
 }
 
 .research-update-view-title a {
-  color: $primary-color ;
-  font-size: 2rem;
+  color: $black ;
   font-weight: bold;
 }
 
@@ -131,8 +130,8 @@
 }
 
 .research-update-view-date {
-  font-size: 1.125rem;
-  color: $primary-color;
+  font-size: 0.7rem;
+  color: $highlights_links;
   text-transform: uppercase;
 }
 
@@ -147,34 +146,23 @@
 }
 
 /*** Research Update Landing Page ***/
-
-#research-update-header {
-  display: flex;
-  width: 100%;
+/* header - Banner area*/
+.research_updates_banner{
   background: url(/sites/default/files/inline-images/RU_header.jpg);
-  margin-top: 0px;
-  background-size: cover;
-  min-height: 480px;
-  background-position: center;
 }
-
-#research-update-title {
+.research_updates_highlight_color{
   background: $esearch-update-title-color;
-  position: absolute;
-  padding: 0 2%;
-  margin-top: 20%;
-  font-size: 3.75rem;
-  color: $white;
-  font-family: $main-titles;
-  font-weight: 600;
 }
+/* Closing header */
 
 /*** Research Update Single Post ***/
 
 #research-update-section .block-inline-blockbasic p {
-  color: $taxonomy-text-color;
-  font-size: 1rem;
+  color: $highlights_links;
+  font-size: 0.7rem;
   text-transform: uppercase;
+  position: relative;
+  top: 5px;
 }
 
 #research-update-section .block-inline-blockbasic {
@@ -192,8 +180,8 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-date div time {
-  color: $taxonomy-text-color;
-  font-size: 1rem;
+  color: $highlights_links;
+  font-size: 0.7rem;
   text-transform: uppercase;
 }
 
@@ -295,14 +283,25 @@
   margin: 0px !important;
   font-weight: 600;
 }
+.block-field-blocknoderesearch-updatesfield-related-links {
+  p {
+    color:$primary-color;
+  }
+  a {
+    color: $primary-color;
 
-.block-field-blocknoderesearch-updatesfield-report h2, .block-field-blocknoderesearch-updatesfield-related-links h2,
-.block-field-blocknoderesearch-updatesfield-tags h2, .block-field-blocknoderesearch-updatesfield-related-materials h2,
-.block-field-blocknoderesearch-updatesfield-content h2,
-.block-field-blocknoderesearch-updatesfield-ref-content h2,
-.block-field-blocknoderesearch-updatesfield-related-content h2,
-.block-field-blocknoderesearch-updatesfield-topics h2,
-.block-field-blocknoderesearch-updatesfield-file h2 {
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+}
+.block-field-blocknoderesearch-updatesfield-report p, .block-field-blocknoderesearch-updatesfield-related-links p,
+.block-field-blocknoderesearch-updatesfield-tags p, .block-field-blocknoderesearch-updatesfield-related-materials p,
+.block-field-blocknoderesearch-updatesfield-content p,
+.block-field-blocknoderesearch-updatesfield-ref-content p,
+.block-field-blocknoderesearch-updatesfield-related-content p,
+.block-field-blocknoderesearch-updatesfield-topics p,
+.block-field-blocknoderesearch-updatesfield-file p {
   background: $primary-color;
   padding-left: 5%;
   color: $white;
@@ -435,3 +434,15 @@
   margin: 5px;
   line-height: 2;
 }
+
+.ru_technical_notes_title{
+  font-size: 1.5rem;
+  color: $secondary-color;
+  font-weight: bold;
+}
+
+.ru_technical_body {
+  font-size: 1rem;
+  color: $highlights_links;
+}
+

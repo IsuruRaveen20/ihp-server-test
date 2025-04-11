@@ -113,7 +113,7 @@ class IhpOurStaffController extends ControllerBase {
       return NULL;
     }
 
-    // Extract profile data
+    // Extract profile data.
     $profile_data = [
       'profile_picture_url' => NULL,
       'title' => $node->getTitle(),
@@ -194,7 +194,7 @@ class IhpOurStaffController extends ControllerBase {
   public function projectsPage($person) {
     $node = $this->getPersonNode($person);
 
-    // Fetch projects related to the staff member.
+    // Fetch projects related to the staff member
     $projects = $this->entityTypeManager->getStorage('node')
       ->loadByProperties([
         'type' => 'project',

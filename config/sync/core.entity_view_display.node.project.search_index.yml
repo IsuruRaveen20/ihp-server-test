@@ -5,8 +5,8 @@ dependencies:
   config:
     - core.entity_view_mode.node.search_index
     - field.field.node.project.field_country_list
+    - field.field.node.project.field_date_range
     - field.field.node.project.field_description
-    - field.field.node.project.field_end_date
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
@@ -21,14 +21,12 @@ dependencies:
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
-    - field.field.node.project.field_start_date
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
     - node.type.project
   module:
     - country
-    - datetime
     - entity_reference_revisions
     - layout_builder
     - user
@@ -54,15 +52,6 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 6
-    region: content
-  field_end_date:
-    type: datetime_default
-    label: above
-    settings:
-      timezone_override: ''
-      format_type: medium
-    third_party_settings: {  }
-    weight: 20
     region: content
   field_featured_project:
     type: boolean
@@ -179,15 +168,6 @@ content:
     third_party_settings: {  }
     weight: 11
     region: content
-  field_start_date:
-    type: datetime_default
-    label: above
-    settings:
-      timezone_override: ''
-      format_type: medium
-    third_party_settings: {  }
-    weight: 19
-    region: content
   field_status:
     type: entity_reference_label
     label: above
@@ -218,4 +198,6 @@ content:
     weight: 0
     region: content
 hidden:
+  field_category: true
+  field_date_range: true
   search_api_excerpt: true

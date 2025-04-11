@@ -22,7 +22,7 @@ div#views-block__home-highlights-block-1 {
   text-transform: uppercase;
   color: $secondary-color;
   font-weight: bold;
-  font-size: 2.0625rem;
+  font-size: 2.0625rem !important;
   border: 0px;
 }
 
@@ -35,13 +35,12 @@ div#views-block__home-highlights-block-1 {
 
 .highlights-view-body .field-content p {
   font-size: 1rem;
-  color: $primary-color;
+  color: $highlights_links;
   font-family: $font-family-base;
 }
 
-
 .highlights-view-authored-on time {
-  font-size: 1rem;
+  font-size: 0.7rem;
   color: $primary-color;
   font-family: $font-family-base;
 }
@@ -61,21 +60,26 @@ div#views-block__home-highlights-block-1 {
   font-weight: 900;
 }
 
-.highlights-view-body .views-more-link::after{
-content: "›"; /* Unicode for single chevron */
-font-size: 23px;
-margin-left: 5px;
-transition: transform 0.3s ease;
-position:relative;
-top: 2px;
+.highlights-view-body .views-more-link::after {
+  content: "›"; /* Unicode for single chevron */
+  font-size: 23px;
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+  position: relative;
+  top: 2px;
 }
 
 .highlights-view-body .views-more-link:hover::after {
-    transform: translateX(5px); /* Move arrow on hover */
-  }
+  transform: translateX(5px); /* Move arrow on hover */
+}
 
 /*.highlights-view-body .views-more-link::before {
   content: url('/sites/default/files/inline-images/arrow-right-gray-circle.png');
   vertical-align: middle;
   display: inline-block;
 }*/
+.highlights-subhead {
+  a {
+    color: $block-field-main-color !important;
+  }
+}
