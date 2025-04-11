@@ -1,0 +1,45 @@
+{#
+/**
+ * @file
+ * Theme override to display a breadcrumb trail.
+ *
+ * Available variables:
+ * - breadcrumb: Breadcrumb trail items.
+ *
+ * @see uikit_preprocess_breadcrumb()
+ *
+ * @ingroup uikit_themeable
+ */
+#}
+{% if breadcrumb and display_breadcrumbs %}
+    <div class="breadcrumb-container">
+        <nav role="navigation" aria-labelledby="system-breadcrumb">
+            <h2 id="system-breadcrumb" class="visually-hidden">{{ 'Breadcrumb'|t }}</h2>
+            <ul class="breadcrumb">
+                {% set seen = [] %}
+                {% for item in breadcrumb %}
+
+                    {# Insert "Publications" before "Our Publications" if missing #}
+                    {% if item.text == "Our Publications" and "Publications" not in seen %}
+                        <li><a href="/publications">Publications</a></li>
+                        {% set seen = seen|merge(["Publications"]) %}
+                    {% endif %}
+
+                    {# Prevent duplicate items #}
+                    {% if item.text not in seen %}
+                        {% set seen = seen|merge([item.text]) %}
+
+                        {# If this is "Our Publications", make it a plain <li> with no <a> #}
+                        {% if item.text == "Our Publications" %}
+                            <li>{{ item.text }}</li>
+                        {% else %}
+                            <li><a href="{{ item.url }}">{{ item.text }}</a></li>
+                        {% endif %}
+
+                    {% endif %}
+
+                {% endfor %}
+            </ul>
+        </nav>
+    </div>
+{% endif %}
