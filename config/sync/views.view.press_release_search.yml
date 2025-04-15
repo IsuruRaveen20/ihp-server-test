@@ -398,7 +398,20 @@ display:
     display_plugin: page
     position: 1
     display_options:
-      exposed_block: false
+      defaults:
+        header: false
+      header:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: '<span class="results-count"> Results @start to @end of @total</span>'
+      exposed_block: true
       display_extenders: {  }
       path: press-releases
     cache_metadata:

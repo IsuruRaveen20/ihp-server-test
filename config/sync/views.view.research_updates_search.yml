@@ -601,7 +601,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: h2
+          element_type: h3
           element_class: research-update-view-title
           element_label_type: ''
           element_label_class: ''
@@ -779,6 +779,18 @@ display:
           multi_separator: ', '
       defaults:
         fields: false
+        header: false
+      header:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: '<span class="results-count"> Results @start to @end of @total</span>'
       exposed_block: true
       display_extenders: {  }
       path: research-updates
