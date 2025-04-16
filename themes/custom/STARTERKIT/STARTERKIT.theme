@@ -111,8 +111,10 @@ function STARTERKIT_preprocess_breadcrumb(&$variables) {
   // Truncate the last item's text if it's longer than 40 characters.
   if (!empty($new_breadcrumb)) {
     $last_key = array_key_last($new_breadcrumb);
-    if (isset($new_breadcrumb[$last_key]['text']) && mb_strlen($new_breadcrumb[$last_key]['text']) > 40) {
-      $new_breadcrumb[$last_key]['text'] = mb_substr($new_breadcrumb[$last_key]['text'], 0, 40) . '...';
+    $last_item = $new_breadcrumb[$last_key] ?? [];
+
+    if (isset($last_item['text']) && is_string($last_item['text']) && mb_strlen($last_item['text']) > 40) {
+      $new_breadcrumb[$last_key]['text'] = mb_substr($last_item['text'], 0, 40) . '...';
     }
   }
 
