@@ -102,11 +102,12 @@ div#home-ihp {
   padding-right: 0;
 }
 
-div#home-ihp p {
+div#home-ihp p.about {
   color: $white;
   font-weight: $font-weight-bold;
   padding: 20px 0px;
   font-size: $home-about-text-size;
+  font-family: $main-titles;
 }
 
 div#home-ihp p {
