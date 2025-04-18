@@ -40,7 +40,7 @@ div#home-discoverourresearch h1 {
 
 .slide--0 .discover-research-view-body .views-more-link {
   color: $discover-bg-color;
-  font-size: 1rem;
+  font-size: $read-more-size;
 }
 .slide--0 .discover-research-view-body .views-more-link::after {
   content: "›"; /* Unicode for single chevron */
@@ -57,7 +57,7 @@ div#home-discoverourresearch h1 {
 
 .slide--1 .discover-research-view-body .views-more-link {
   color: $discover-green;
-  font-size: 1rem;
+  font-size: $read-more-size;
 }
 
 .slide--1 .discover-research-view-body .views-more-link::after {
@@ -76,7 +76,7 @@ div#home-discoverourresearch h1 {
 
 .slide--2 .discover-research-view-body .views-more-link {
   color: $discover-yellow;
-  font-size: 1rem;
+  font-size: $read-more-size;
 }
 
 .slide--2 .discover-research-view-body .views-more-link::after {
@@ -95,7 +95,7 @@ div#home-discoverourresearch h1 {
 
 .slide--3 .discover-research-view-body .views-more-link {
   color: $secondary-color;
-  font-size: 1rem;
+  font-size: $read-more-size;
 }
 
 .slide--3 .discover-research-view-body .views-more-link::after {
@@ -120,7 +120,7 @@ div#home-discoverourresearch h1 {
 }
 
 .discover-research-view-body .field-content p {
-  font-size: 1rem;
+  font-size: $body-text-size;
   color: $inverse-color;
 }
 

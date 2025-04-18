@@ -36,7 +36,6 @@ body {
 
   .filters {
     display: inline;
-
   }
 
   .filter-tag {
@@ -46,7 +45,6 @@ body {
     display: inline-block;
     margin-top: 10px;
     margin-right: 5px;
-
 
     .close-btn {
       cursor: pointer;
@@ -119,14 +117,13 @@ body {
   font-weight: 700;
   margin: 10px 0px;
   display: block;
-
 }
 
 // Title
 .refine-title {
   border-bottom: 1px solid $highlights-bg-color;
   padding: 0 15px;
-  font-size: 1rem;
+  font-size: $tag-text-size;
 }
 
 .refine-title {
@@ -142,17 +139,14 @@ body {
     min-width: auto;
     width: 90%;
     margin: 0 auto;
-
   }
 }
-
 
 @media (max-width: 680px) {
   .refine-box {
     width: 100%;
     max-height: none;
     overflow: visible;
-
   }
 }
 
@@ -249,11 +243,8 @@ body {
 }
 
 .results-filters {
-
   .filters {
     display: inline;
-
-
   }
 
   .filter-tag {
@@ -270,9 +261,7 @@ body {
       margin-left: 5px;
     }
   }
-
 }
-
 
 /* SCSS For styling views of content type "Publications" */
 
@@ -308,9 +297,9 @@ body {
 }
 
 .publication-view-title {
-  font-size: 1.25rem;
+  font-size: $h3-font-size;
   display: block;
-  font-weight: bold;
+  font-weight: $font-weight-bold;
   margin-top: 0px !important;
   clear: left;
   color: $black;
@@ -325,7 +314,7 @@ body {
 }
 
 .publication-view-short-desc p {
-  font-size: 1rem !important;
+  font-size: $body-text-size !important;
 }
 
 .publication-view-authors::before {
@@ -348,7 +337,6 @@ body {
 }
 
 .publication-view-category {
-
   //margin-top: 20px !important;
   margin-bottom: 0px !important;
 }
@@ -364,7 +352,7 @@ body {
 }
 
 .publication-view-online-link:before {
-  content: url('/sites/default/files/inline-images/read-icon.PNG');
+  content: url("/sites/default/files/inline-images/read-icon.PNG");
   vertical-align: middle;
   margin: 0 1% 0 0;
 }
@@ -377,11 +365,10 @@ body {
 }
 
 .publication-view-file:before {
-  content: url('/sites/default/files/inline-images/down-pdf-icon.PNG');
+  content: url("/sites/default/files/inline-images/down-pdf-icon.PNG");
   vertical-align: middle;
   margin: 0 1% 0 0;
 }
-
 
 .publication-view-file-wrapper {
   float: left;
@@ -391,7 +378,7 @@ body {
 }
 
 .publication-view-buy-book-url:before {
-  content: url('/sites/default/files/inline-images/buy-icon.PNG');
+  content: url("/sites/default/files/inline-images/buy-icon.PNG");
   vertical-align: middle;
   margin: 0 1% 0 0;
 }
@@ -404,7 +391,7 @@ body {
 }
 
 .publication-view-citation-details:before {
-  content: url('/sites/default/files/inline-images/citation-icon.PNG');
+  content: url("/sites/default/files/inline-images/citation-icon.PNG");
   vertical-align: middle;
   margin: 0 1% 0 0;
 }
@@ -415,7 +402,6 @@ body {
   background: $white;
   width: 18%;
 }
-
 
 .views-field.views-field-field-publication-taxonomy {
   clear: both;
@@ -488,7 +474,7 @@ body {
   width: 95%;
 
   h4 {
-    color:$secondary-color;
+    color: $secondary-color;
   }
 }
 
@@ -508,8 +494,18 @@ body {
   border: 0px !important;
 }
 
-.publication-content .ckeditor-accordion-container > dl dt > a > .ckeditor-accordion-toggle:before,
-.publication-content .ckeditor-accordion-container > dl dt > a > .ckeditor-accordion-toggle:after {
+.publication-content
+  .ckeditor-accordion-container
+  > dl
+  dt
+  > a
+  > .ckeditor-accordion-toggle:before,
+.publication-content
+  .ckeditor-accordion-container
+  > dl
+  dt
+  > a
+  > .ckeditor-accordion-toggle:after {
   background: $blue-50 !important;
 }
 
@@ -532,7 +528,7 @@ body {
 .publication-search-view-date {
   float: left;
   text-transform: uppercase;
-  font-size: 0.7rem !important;
+  font-size: $date-font-size !important;
 }
 
 .publication-search-view-date::after {
@@ -543,7 +539,7 @@ body {
 .publication-search-view-ownership {
   float: left;
   text-transform: uppercase;
-  font-size: 0.7rem !important;
+  font-size: $date-font-size !important;
 }
 
 .publication-search-view-title-wrap {
@@ -557,7 +553,7 @@ body {
 }
 
 span.results-count {
-  font-size: 0.8rem;
+  font-size: $results-text-size;
 }
 
 /* CSS Search Publication Page */
@@ -590,7 +586,6 @@ span.results-count {
   margin: 0;
 
   h2 {
-
     font-weight: 600;
     float: left;
     clear: left;
@@ -692,7 +687,6 @@ span.results-count {
   }
 }
 
-
 /**
   Our Publication Landing Page blocks content - Titles
   Key publications
@@ -715,7 +709,6 @@ span.results-count {
   }
 }
 
-
 .our-publication-view-short-desc p {
   font-size: 1rem !important;
 }
@@ -724,7 +717,7 @@ span.results-count {
   a {
     color: $highlights_links;
     text-transform: uppercase;
-    font-size: 0.7rem !important;
+    font-size: $date-font-size !important;
   }
 }
 
@@ -732,17 +725,16 @@ span.results-count {
   float: left;
   color: $highlights_links;
   text-transform: uppercase;
-  font-size: 0.7rem !important;
+  font-size: $date-font-size !important;
   margin-top: 0px !important;
 }
-
 
 /**
   Single Publication Page
  */
 .our-publication-content-type {
   color: $highlights_links;
-  font-size: 0.7rem;
+  font-size: $date-font-size;
 }
 
 .pub_content_title {
@@ -751,7 +743,7 @@ span.results-count {
 
 .content-type-date {
   time {
-    font-size: 1rem;
+    font-size: $date-font-size;
     color: $highlights_links;
   }
 }
@@ -759,4 +751,12 @@ span.results-count {
 .publication-date-of-title:first-of-type {
   color: $highlights_links;
   font-size: 1rem;
+}
+@media (max-width: 480px) {
+  .publication-view-col {
+    width: 100% !important;
+  }
+  .publication-view-col.views-col.col-2 {
+    margin-left: 0;
+  }
 }

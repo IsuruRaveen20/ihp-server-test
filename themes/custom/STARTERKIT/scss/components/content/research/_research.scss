@@ -86,7 +86,6 @@
   line-height: 2.5;
 }
 
-
 /*** Research Update View ***/
 
 .research-update-view-col {
@@ -99,7 +98,7 @@
 }
 
 .research-update-view-title a {
-  color: $black ;
+  color: $black;
   font-weight: bold;
 }
 
@@ -130,7 +129,7 @@
 }
 
 .research-update-view-date {
-  font-size: 0.7rem;
+  font-size: $date-font-size;
   color: $highlights_links;
   text-transform: uppercase;
 }
@@ -147,10 +146,10 @@
 
 /*** Research Update Landing Page ***/
 /* header - Banner area*/
-.research_updates_banner{
+.research_updates_banner {
   background: url(/sites/default/files/inline-images/RU_header.jpg);
 }
-.research_updates_highlight_color{
+.research_updates_highlight_color {
   background: $esearch-update-title-color;
 }
 /* Closing header */
@@ -159,7 +158,7 @@
 
 #research-update-section .block-inline-blockbasic p {
   color: $highlights_links;
-  font-size: 0.7rem;
+  font-size: $content-type-size;
   text-transform: uppercase;
   position: relative;
   top: 5px;
@@ -181,7 +180,7 @@
 
 .block-field-blocknoderesearch-updatesfield-date div time {
   color: $highlights_links;
-  font-size: 0.7rem;
+  font-size: $date-font-size;
   text-transform: uppercase;
 }
 
@@ -203,7 +202,6 @@
 .block-field-blocknoderesearch-updatescreated {
   padding-bottom: 20px;
 }
-
 
 .block-field-blocknoderesearch-updatescreated span {
   text-transform: uppercase;
@@ -227,14 +225,14 @@
 .block-field-blocknoderesearch-updatesfield-subtitle div {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #231F20;
+  color: #231f20;
   line-height: 1.2;
   font-family: $font-family-base;
   display: block;
   clear: both;
 }
 
-.block-field-blocknoderesearch-updatesbody img{
+.block-field-blocknoderesearch-updatesbody img {
   max-width: 80% !important;
 }
 
@@ -245,14 +243,14 @@
   color: $highlights_links;
   font-family: $font-family-base !important;
   font-weight: 400;
-  font-size: 0.8rem;
+  font-size: $results-text-size;
   margin-top: 4px;
 }
 
-.block-field-blocknoderesearch-updatesfield-authors div div a{
+.block-field-blocknoderesearch-updatesfield-authors div div a {
   font-family: $font-family-base !important;
   font-weight: 400;
-  font-size: 0.8rem;
+  font-size: $results-text-size;
   color: $highlights_links;
 }
 
@@ -260,7 +258,7 @@
   content: ", ";
   font-family: $font-family-base !important;
   font-weight: 400;
-  font-size: 0.8rem;
+  font-size: $results-text-size;
   color: $highlights_links;
 }
 
@@ -285,7 +283,7 @@
 }
 .block-field-blocknoderesearch-updatesfield-related-links {
   p {
-    color:$primary-color;
+    color: $primary-color;
   }
   a {
     color: $primary-color;
@@ -295,8 +293,10 @@
     }
   }
 }
-.block-field-blocknoderesearch-updatesfield-report p, .block-field-blocknoderesearch-updatesfield-related-links p,
-.block-field-blocknoderesearch-updatesfield-tags p, .block-field-blocknoderesearch-updatesfield-related-materials p,
+.block-field-blocknoderesearch-updatesfield-report p,
+.block-field-blocknoderesearch-updatesfield-related-links p,
+.block-field-blocknoderesearch-updatesfield-tags p,
+.block-field-blocknoderesearch-updatesfield-related-materials p,
 .block-field-blocknoderesearch-updatesfield-content p,
 .block-field-blocknoderesearch-updatesfield-ref-content p,
 .block-field-blocknoderesearch-updatesfield-related-content p,
@@ -305,7 +305,7 @@
   background: $primary-color;
   padding-left: 5%;
   color: $white;
-  font-size: 1rem;
+  font-size: $rhs-content-size;
   font-weight: normal;
   padding-top: 1%;
   padding-bottom: 1%;
@@ -318,7 +318,7 @@
 .block-field-blocknoderesearch-updatesfield-related-content div div a {
   color: $primary-color !important;
   font-family: $font-family-base !important;
-  font-size: 1rem;
+  font-size: $rhs-content-size;
 }
 
 .block-field-blocknoderesearch-updatesfield-related-links div div {
@@ -332,10 +332,10 @@
 .block-field-blocknoderesearch-updatesfield-content div div a {
   color: $primary-color !important;
   font-family: $font-family-base !important;
-  font-size: 1rem;
+  font-size: $rhs-content-size;
 }
 
-.block-field-blocknoderesearch-updatesfield-content div div a:hover{
+.block-field-blocknoderesearch-updatesfield-content div div a:hover {
   font-weight: 600 !important;
 }
 
@@ -352,7 +352,7 @@
 .block-field-blocknoderesearch-updatesfield-tags ul li a {
   color: $primary-color !important;
   font-family: $font-family-base !important;
-  font-size: 1rem !important;
+  font-size: $rhs-content-size !important;
   text-transform: none !important;
   display: inline-block !important;
 }
@@ -365,25 +365,25 @@
   display: inline-block;
 }
 
-.block-field-blocknoderesearch-updatesfield-report-materials .file--application-pdf:before,
+.block-field-blocknoderesearch-updatesfield-report-materials
+  .file--application-pdf:before,
 .research-area-view-report-materials .file--application-pdf:before {
-  content: url('/sites/default/files/inline-images/PDF_file_icon.png');
+  content: url("/sites/default/files/inline-images/PDF_file_icon.png");
   zoom: 25%;
   padding: 0 3% 0 0;
   vertical-align: middle;
-
 }
 
 .file--application-pdf a {
   color: $primary-color !important;
   font-family: $font-family-base !important;
-  font-size: 1rem;
+  font-size: $rhs-content-size;
 }
 
-.file--x-office-spreadsheet a{
+.file--x-office-spreadsheet a {
   color: $primary-color !important;
   font-family: $font-family-base !important;
-  font-size: 1rem;
+  font-size: $rhs-content-size;
 }
 
 .block-field-blocknoderesearch-updatesfield-report-materials div div span {
@@ -410,32 +410,31 @@
   color: $block-fied-research-text;
 }
 
-
-.block-inline-blockbasic .copytext{
+.block-inline-blockbasic .copytext {
   font-family: $font-family-base !important;
   font-weight: 400 !important;
-  font-size: 0.7rem !important;
+  font-size: $date-font-size !important;
   color: $highlights_links !important;
   text-transform: none !important;
 }
 
 /*** Research Area Individual Page ***/
 
-.research-area-term-name li:before{
-  display:none;
+.research-area-term-name li:before {
+  display: none;
 }
 
-#views-block__research-areas-terms-block-1 h3{
+#views-block__research-areas-terms-block-1 h3 {
   color: $secondary-color;
 }
 
-#views-block__research-areas-terms-block-1 .field-content a{
+#views-block__research-areas-terms-block-1 .field-content a {
   color: $research-block-text-color;
   margin: 5px;
   line-height: 2;
 }
 
-.ru_technical_notes_title{
+.ru_technical_notes_title {
   font-size: 1.5rem;
   color: $secondary-color;
   font-weight: bold;
@@ -445,4 +444,3 @@
   font-size: 1rem;
   color: $highlights_links;
 }
-

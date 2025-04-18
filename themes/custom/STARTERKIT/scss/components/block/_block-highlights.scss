@@ -22,7 +22,7 @@ div#views-block__home-highlights-block-1 {
   text-transform: uppercase;
   color: $secondary-color;
   font-weight: bold;
-  font-size: 2.0625rem !important;
+  font-size: $h1-font-size;
   border: 0px;
 }
 
@@ -34,13 +34,13 @@ div#views-block__home-highlights-block-1 {
 }
 
 .highlights-view-body .field-content p {
-  font-size: 1rem;
+  font-size: $body-text-size;
   color: $highlights_links;
   font-family: $font-family-base;
 }
 
 .highlights-view-authored-on time {
-  font-size: 0.7rem;
+  font-size: $date-font-size;
   color: $primary-color;
   font-family: $font-family-base;
 }
@@ -54,7 +54,7 @@ div#views-block__home-highlights-block-1 {
 .highlights-view-body .views-more-link {
   display: block;
   margin-top: 2%;
-  font-size: 1rem;
+  font-size: $read-more-size;
   color: $highlights_links;
   font-family: $font-family-base !important;
 }
@@ -80,5 +80,13 @@ div#views-block__home-highlights-block-1 {
 .highlights-subhead {
   a {
     color: $block-field-main-color !important;
+  }
+}
+@media (max-width: 480px) {
+  #views-block__home-highlights-block-1 .uk-margin {
+    width: 80%;
+  }
+  .highlights-view-image {
+    width: 100%;
   }
 }
