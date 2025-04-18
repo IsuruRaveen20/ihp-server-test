@@ -102,11 +102,11 @@ div#home-ihp {
   padding-right: 0;
 }
 
-div#home-ihp h1 {
+div#home-ihp p {
   color: $white;
   font-weight: $font-weight-bold;
   padding: 20px 0px;
-  font-size: 2.3125rem;
+  font-size: $home-about-text-size;
 }
 
 div#home-ihp p {
@@ -120,7 +120,7 @@ a.more-text {
   align-items: center;
   color: $secondary-color; /* Link color */
   text-decoration: none;
-  font-size: 1rem;
+  font-size: $read-more-size;
 }
 a.more-text::after {
   content: "›"; /* Unicode for single chevron */
