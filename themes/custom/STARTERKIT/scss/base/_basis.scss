@@ -89,6 +89,7 @@ div#home-ihp {
   background-color: $primary-color;
   padding-top: 2%;
   padding-bottom: 2%;
+  font-size: 2.3125rem;
 }
 
 div#home-ihp,
@@ -101,10 +102,12 @@ div#home-ihp {
   padding-right: 0;
 }
 
-div#home-ihp h1 {
+div#home-ihp p.about {
   color: $white;
   font-weight: $font-weight-bold;
   padding: 20px 0px;
+  font-size: $home-about-text-size;
+  font-family: $main-titles;
 }
 
 div#home-ihp p {
@@ -114,12 +117,11 @@ div#home-ihp p {
 
 a.more-text {
   color: $home-link-text-color;
-  font-weight: 900;
   display: inline-flex;
   align-items: center;
   color: $secondary-color; /* Link color */
   text-decoration: none;
-  font-size: 16px;
+  font-size: $read-more-size;
 }
 a.more-text::after {
   content: "›"; /* Unicode for single chevron */

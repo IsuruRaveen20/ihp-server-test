@@ -1,6 +1,5 @@
 /* Extra small devices (phones, 600px and down) */
 @media only screen and (max-width: 600px) {
-
   .front {
     height: 60vh !important;
   }
@@ -50,7 +49,6 @@
     float: none !important;
     text-align: center;
     display: block;
-
   }
 
   /**** Home Page Responsive ***/
@@ -64,11 +62,11 @@
   }
 
   .slick-prev::before {
-    content: url('/sites/default/files/inline-images/arrow_left-02-small.png') !important;
+    content: url("/sites/default/files/inline-images/arrow_left-02-small.png") !important;
   }
 
   .slick-next::before {
-    content: url('/sites/default/files/inline-images/arrow_right-01-small.png') !important;
+    content: url("/sites/default/files/inline-images/arrow_right-01-small.png") !important;
   }
 
   .unslick .slick__slide,
@@ -119,7 +117,7 @@
   }
 
   .feature-description {
-   // bottom: -60px !important;
+    // bottom: -60px !important;
 
     background-color: transparent !important;
     padding: 5px 0px !important;
@@ -147,7 +145,7 @@
   /** Press Release Responsive **/
 
   .press-release-view-date time {
-    font-size: 1.0rem !important;
+    font-size: 1rem !important;
   }
 
   .press-release-view-title a {
@@ -170,8 +168,10 @@
     font-size: 1.25rem !important;
   }
 
-  .layout--twocol-section.layout--twocol-section--33-67>.layout__region--second,
-  .layout--twocol-section.layout--twocol-section--67-33>.layout__region--first {
+  .layout--twocol-section.layout--twocol-section--33-67
+    > .layout__region--second,
+  .layout--twocol-section.layout--twocol-section--67-33
+    > .layout__region--first {
     flex: 0 1 100%;
     padding: 0 2% 0 0%;
     border-bottom: 1px solid $primary-color;
@@ -261,7 +261,6 @@
 
 /* Small devices (portrait tablets and large phones, 600px and up) */
 @media only screen and (min-width: 600px) {
-
   .gallery-text {
     width: 25%;
     margin-bottom: 35% !important;
@@ -270,7 +269,6 @@
   .gallery-img {
     min-height: auto;
   }
-
 }
 
 /* Medium devices (landscape tablets, 768px and up) */
@@ -287,13 +285,14 @@
   .gallery-img {
     min-height: 345px;
   }
-
 }
 
-@media only screen and (max-width: 1200px) {}
+@media only screen and (max-width: 1200px) {
+}
 
 /* Large devices (laptops/desktops, 992px and up) */
-@media only screen and (min-width: 992px) {}
+@media only screen and (min-width: 992px) {
+}
 
 /* Extra large devices (large laptops and desktops, 1200px and up) */
 @media only screen and (min-width: 1200px) {
@@ -301,7 +300,7 @@
     padding: 0 20px;
   }
 
- /* .events-card .feature-description {
+  /* .events-card .feature-description {
     padding-bottom: 70px;
   }*/
 
@@ -320,32 +319,26 @@
   .feature-text {
     /*margin-bottom: 65% !important;*/
   }
-
-
 }
 
 /* Extra large devices (large laptops and desktops, 1600px and up) */
 @media only screen and (min-width: 1600px) {
-
   div#home-slider {
     /**padding: 15vh 0 0 0 !important;**/
   }
-
 }
 
 /* Extra large devices (large laptops and desktops, 1900px and up) */
 @media only screen and (min-width: 1900px) {
-
   .front #searchform {
     padding-top: 0px !important;
   }
 
-
-  .front #STARTERKIT-main-menu>ul {
+  .front #STARTERKIT-main-menu > ul {
     /**right: 5% !important;**/
   }
 
-  .inner #STARTERKIT-main-menu>ul {
+  .inner #STARTERKIT-main-menu > ul {
     /**right: 5% !important;**/
   }
 
@@ -397,7 +390,7 @@
 
   .block-views h1 {
     color: $secondary-color;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     clear: both;
   }
@@ -412,7 +405,8 @@
 
   #research-update-title,
   #news-title,
-  #press-release-title, #research-area-title {
+  #press-release-title,
+  #research-area-title {
     margin-top: 15% !important;
   }
 
@@ -420,13 +414,11 @@
     background-color: $block-field-main-color;
     padding: 0.01em 7.6em !important;
   }
-
 }
 
 /** for Safari Browser **/
-@media not all and (min-resolution:.001dpcm) {
-  @supports (-webkit-appearance:none) {
-
+@media not all and (min-resolution: 0.001dpcm) {
+  @supports (-webkit-appearance: none) {
     div#home-slider {
       /**padding: 110px 0 0 0 !important; **/
     }
@@ -437,15 +429,12 @@
 
     .front #searchform {
       margin-top: -8px !important;
-
     }
-
   }
 }
 
-@media not all and (min-resolution:755.9055dpcm) {
-  @supports (-webkit-appearance:none) {
-
+@media not all and (min-resolution: 755.9055dpcm) {
+  @supports (-webkit-appearance: none) {
     div#home-slider {
       width: calc(100vw - 10px);
       margin-left: calc(-50.3vw + 50% + 11px);
@@ -457,9 +446,7 @@
 
     .front #searchform {
       margin-top: 0px !important;
-
     }
-
   }
 }
 
@@ -469,10 +456,9 @@
     display: none !important;
   }
 
-
   .uk-navbar-item,
-  .uk-navbar-nav>li>a,
-  .uk-navbar-nav>li>span,
+  .uk-navbar-nav > li > a,
+  .uk-navbar-nav > li > span,
   .uk-navbar-toggle {
     justify-content: flex-end;
   }
@@ -507,21 +493,21 @@
     right: -270px;
   }
 
-  .uk-open>.uk-offcanvas-bar {
+  .uk-open > .uk-offcanvas-bar {
     left: unset;
     right: 0px;
   }
 
   .uk-offcanvas-bar-animation {
-    transition: right .3s ease-out;
+    transition: right 0.3s ease-out;
   }
-
 }
 
 /*Macro arrangement of a web page, including any grid systems. */
 @media only screen and (max-width: 812px) and (orientation: portrait) {
-
-  .uk-navbar-item, .uk-navbar-nav>li>a, .uk-navbar-toggle {
+  .uk-navbar-item,
+  .uk-navbar-nav > li > a,
+  .uk-navbar-toggle {
     padding: 0 0px;
   }
 
@@ -547,10 +533,9 @@
     /*padding: 5vh 0 0 0 !important;*/
   }
 
-  #page--navbar  {
+  #page--navbar {
     background-color: #262324 !important;
     height: 30% !important;
-
   }
 
   div#instituteforhealthpolicy {
@@ -580,8 +565,6 @@
     color: $inverse-color;
     font-size: 14pt !important;
   }
-
-
 
   .quick-links.uk-card {
     margin-top: -50px !important;
@@ -634,8 +617,6 @@
     font-family: $font-family-base !important;
   }
 
-
-
   .inner {
     padding: 70px !important;
     margin-bottom: 0px !important;
@@ -660,7 +641,8 @@
     margin-left: 0px;
   }
 
-  .feature-text-head h2, .feature-heading a {
+  .feature-text-head h2,
+  .feature-heading a {
     margin: 0px !important;
     color: $inverse-color;
     font-size: 20pt !important;
@@ -714,7 +696,9 @@
     padding-left: 0px;
   }
 
-  #edit-field-topics-target-id-collapsible, #edit-field-category-target-id-collapsible, #edit-field-authors-target-id-collapsible {
+  #edit-field-topics-target-id-collapsible,
+  #edit-field-category-target-id-collapsible,
+  #edit-field-authors-target-id-collapsible {
     margin-right: 1% !important;
     width: 31% !important;
     float: left;
@@ -736,7 +720,8 @@
     margin: 45px 0px 0px 0px !important;
   }
 
-  .uk-heading-line, header h2 {
+  .uk-heading-line,
+  header h2 {
     font-size: 1.7rem;
     line-height: 1.3;
   }
@@ -744,7 +729,6 @@
   .uk-navbar-container:not(.uk-navbar-transparent) {
     z-index: 1;
     padding: -1px !important;
-
   }
 
   #press-release-title {
@@ -778,8 +762,6 @@
     color: $inverse-color;
   }
 
-
-
   .form-search {
     max-width: 75% !important;
     background: $inverse-color;
@@ -812,7 +794,6 @@
     font-size: 21px !important;
   }
 
-
   .blog-view-title a {
     font-size: 22px !important;
   }
@@ -835,7 +816,6 @@
 
   #views-block__discover-our-research-block-1 h2 {
     padding: 0% !important;
-
   }
 
   #views-block__discover-our-research-block-1 {
@@ -893,11 +873,13 @@
     width: 8% !important;
   }
 
-  .highlights-view-main-title, .block-views-blockhighlights-block-1 h2 {
+  .highlights-view-main-title,
+  .block-views-blockhighlights-block-1 h2 {
     font-size: 35pt !important;
   }
 
-  .news-view-main-title, .block-views-blocknews-block-1 h2 {
+  .news-view-main-title,
+  .block-views-blocknews-block-1 h2 {
     font-size: 35pt !important;
   }
 
@@ -909,16 +891,26 @@
     font-size: 22pt !important;
   }
 
-
   div#instituteforhealthpolicy,
   div#views-block__highlights-block-1,
   #discoverourresearch,
   #views-block__discover-our-research-block-1 {
     width: calc(100vw);
   }
+}
+@media (max-width: 480px) {
+  @supports (-webkit-appearance: none) {
+    div#home-slider {
+      width: calc(100vw - 10px);
+      margin-left: calc(-51.3vw + 50% + 11px);
+    }
 
+    .front #STARTERKIT-main-menu {
+      margin-top: 0px !important;
+    }
 
-
-
-
+    .front #searchform {
+      margin-top: 0px !important;
+    }
+  }
 }

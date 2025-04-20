@@ -9,8 +9,8 @@
 h1 {
   font-family: $main-titles;
   //font-size: 2.3125rem;
-  font-size: 2.0625rem;
-  font-weight: bold;
+  font-size: $h1-font-size;
+  font-weight: $font-weight-bold;
   text-transform: uppercase;
   color: $secondary-color;
 }
@@ -19,8 +19,8 @@ h2 {
   // font-family: $main-titles;
   font-family: $font-family-base;
   // font-size: 1.6875rem;
-  font-size: 1.7rem;
-  font-weight: bold;
+  font-size: $h2-font-size;
+  font-weight: $font-weight-bold;
   // font-weight: 600;
   color: $secondary-color;
 }
@@ -28,8 +28,8 @@ h2 {
 h3 {
   // font-family: $main-titles;
   font-family: $font-family-base;
-  font-size: 1.25rem;
-  font-weight: bold;
+  font-size: $h3-font-size;
+  font-weight: $font-weight-bold;
   color: $block-field-main-color;
 }
 
@@ -37,46 +37,46 @@ h4 {
   // font-family: $main-titles;
   font-family: $font-family-base;
   //font-size: 1rem;
-  font-size: 1.15rem;
-  font-weight: bold;
+  font-size: $h4-font-size;
+  font-weight: $font-weight-bold;
   color: $block-field-main-color;
 }
 
 h5 {
   font-family: $main-titles;
   // font-size: 0.875rem;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: $h5-font-size;
+  font-weight: $font-weight-semibold;
 }
 
 h6 {
   font-family: $main-titles;
   // font-size: 0.625rem;
-  font-size: 10px;
-  font-weight: 600;
+  font-size: $h6-font-size;
+  font-weight: $font-weight-semibold;
 }
 
 p {
   font-family: $font-family-base;
-  font-weight: 400;
-  font-size: 1rem;
+  font-weight: $font-weight-normal;
+  font-size: $body-text-size;
   color: $highlights_links;
 }
 
 p1 {
   font-family: $font-family-base;
-  font-weight: 400;
+  font-weight: $font-weight-normal;
   font-size: 0.8rem;
 }
 
 p2 {
   font-family: $font-family-base;
-  font-weight: 400;
+  font-weight: $font-weight-normal;
   font-size: 0.7rem;
 }
 
 .field-content p {
-  font-size: 1rem;
+  font-size: $body-text-size;
   color: $primary-color;
   font-family: $font-family-base;
 }
@@ -166,7 +166,7 @@ p2 {
 }
 
 .feature-description {
-  font-size: 1rem;
+  font-size: $body-text-size;
   color: $inverse-color;
   //padding-bottom: 60px;
   margin-bottom: 50px !important;

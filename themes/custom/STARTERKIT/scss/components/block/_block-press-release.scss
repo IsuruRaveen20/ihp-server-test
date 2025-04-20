@@ -3,11 +3,12 @@
 
 .block-field-blocknodepress-releasefield-file p,
 .block-field-blocknodepress-releasefield-related-materials p,
-.block-field-blocknodepress-releasefield-related-links p, .block-field-blocknodepress-releasefield-tags p {
+.block-field-blocknodepress-releasefield-related-links p,
+.block-field-blocknodepress-releasefield-tags p {
   background: $primary-color;
   padding-left: 5%;
   color: $white;
-  font-size: 1rem;
+  font-size: $rhs-title-size;
   font-weight: normal;
   padding-top: 1%;
   padding-bottom: 1%;
@@ -50,7 +51,7 @@
 
 .block-field-blocknodepress-releasefield-date div time {
   color: $highlights_links;
-  font-size: 0.7rem;
+  font-size: $date-font-size;
   text-transform: uppercase;
   position: relative;
   bottom: 5px;
@@ -63,7 +64,7 @@
 
 .block-field-blocknodepress-releasetitle span {
   font-size: 2rem;
-  color:$secondary-color;
+  color: $secondary-color;
   line-height: 1.2;
   font-family: $main-titles;
   display: block;
@@ -91,7 +92,7 @@
 }
 
 .block-field-blocknodepress-releasefield-tags ul li a {
-  color: #231F20 !important;
+  color: #231f20 !important;
   font-family: $font-family-base;
   font-size: 1rem !important;
   text-transform: none !important;
@@ -115,7 +116,7 @@
 .block-field-blocknodepress-releasetype div a,
 #press-release-section .block-inline-blockbasic p {
   color: $highlights_links;
-  font-size: 0.7rem;
+  font-size: $content-type-size;
   text-transform: uppercase;
 }
 
@@ -125,7 +126,7 @@
   margin: 0 10px;
 }
 
-.block-field-blocknodepress-releasebody img{
+.block-field-blocknodepress-releasebody img {
   max-width: 80% !important;
 }
 
@@ -133,7 +134,7 @@
   margin-top: 80px;
 }
 
-.press-release-downloads{
+.press-release-downloads {
   margin-left: 1rem;
   font-size: 1rem;
 }
@@ -143,18 +144,18 @@
   font-size: 1rem;
 }
 
-.press-related-title{
+.press-related-title {
   margin-left: 1rem;
   font-size: 1rem;
 }
 
-.press-related-links{
+.press-related-links {
   margin-left: 1rem;
 
-  a{
-    color:$primary-color;
+  a {
+    color: $primary-color;
 
-    &:hover{
+    &:hover {
       color: $secondary-color;
     }
   }
