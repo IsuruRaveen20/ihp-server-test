@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.people.field_organization
     - field.field.node.people.field_phone
     - field.field.node.people.field_position
+    - field.field.node.people.field_publications
     - field.field.node.people.field_qualifications
     - field.field.node.people.field_social_media_blogs
     - field.field.node.people.field_title
@@ -143,4 +144,5 @@ content:
     weight: 0
     region: content
 hidden:
+  field_publications: true
   search_api_excerpt: true

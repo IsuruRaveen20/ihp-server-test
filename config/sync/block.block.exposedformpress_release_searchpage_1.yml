@@ -1,0 +1,28 @@
+uuid: e5698a8d-624e-475e-9370-5b72c54204c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.press_release_search
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: exposedformpress_release_searchpage_1
+theme: STARTERKIT
+region: content
+weight: -29
+provider: null
+plugin: 'views_exposed_filter_block:press_release_search-page_1'
+settings:
+  id: 'views_exposed_filter_block:press_release_search-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /press-releases

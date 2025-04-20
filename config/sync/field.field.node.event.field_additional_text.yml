@@ -1,0 +1,26 @@
+uuid: 0783609e-b1ce-426a-a1de-14488c6207b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_additional_text
+    - node.type.event
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.event.field_additional_text
+field_name: field_additional_text
+entity_type: node
+bundle: event
+label: 'Additional Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

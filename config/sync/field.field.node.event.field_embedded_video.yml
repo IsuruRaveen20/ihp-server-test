@@ -1,0 +1,29 @@
+uuid: 263d638b-6543-4814-83a2-cb559f529ea4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_embedded_video
+    - media.type.remote_video
+    - node.type.event
+id: node.event.field_embedded_video
+field_name: field_embedded_video
+entity_type: node
+bundle: event
+label: 'Embedded Video'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      remote_video: remote_video
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

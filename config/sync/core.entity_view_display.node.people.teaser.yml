@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.people.field_organization
     - field.field.node.people.field_phone
     - field.field.node.people.field_position
+    - field.field.node.people.field_publications
     - field.field.node.people.field_qualifications
     - field.field.node.people.field_social_media_blogs
     - field.field.node.people.field_title
@@ -99,6 +100,18 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 4
+    region: content
+  field_publications:
+    type: blazy_entity
+    label: above
+    settings:
+      view_mode: ''
+      grid: ''
+      grid_medium: ''
+      grid_small: ''
+      style: ''
+    third_party_settings: {  }
+    weight: 12
     region: content
   field_qualifications:
     type: blazy_title

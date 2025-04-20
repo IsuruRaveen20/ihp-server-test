@@ -8,26 +8,26 @@ definitions:
     expanded: false
     enabled: true
   standard__front_page:
+    weight: -50
     menu_name: main
     parent: ''
-    weight: -50
-    expanded: false
     enabled: false
+    expanded: false
   user__page:
+    enabled: false
     menu_name: account
     parent: ''
-    weight: -10
     expanded: false
-    enabled: false
+    weight: -10
   user__logout:
+    enabled: false
     menu_name: account
     parent: ''
     weight: 10
     expanded: false
-    enabled: false
   'taxonomy_menu__menu_link:taxonomy_menu__menu_link__staff_department_menu__327':
-    menu_name: staff-menu
     parent: ''
     weight: 0
     expanded: true
     enabled: true
+    menu_name: staff-menu
