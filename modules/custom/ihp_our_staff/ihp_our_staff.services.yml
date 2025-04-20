@@ -1,0 +1,6 @@
+services:
+  ihp_our_staff.controller:
+    class: 'Drupal\ihp_our_staff\Controller\IhpOurStaffController'
+    arguments: ['@entity_type.manager', '@file_url_generator','@path_alias.manager', '@date.formatter']
+    tags:
+      - { name: controller.service_arguments }

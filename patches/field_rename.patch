@@ -1,0 +1,121 @@
+diff --git a/field_tools.admin.inc b/field_tools.admin.inc
+index c61b291..d10db52 100644
+--- a/field_tools.admin.inc
++++ b/field_tools.admin.inc
+@@ -878,6 +878,95 @@ function field_tools_field_export_form($form, $form_state, $instance) {
+ }
+
+ /**
++ * Form to rename a field.
++ *
++ * @param $instance
++ *  A field instance info array.
++ */
++function field_tools_field_rename_form($form, &$form_state, $instance) {
++  $field_name = $instance['field_name'];
++  $field = field_info_field($field_name);
++
++  // Sanity check.
++  if (!isset($field['storage']['details']['sql'])) {
++    throw new Exception(t("No SQL details available for this field."));
++  }
++
++  drupal_set_message(t("Warning! This has not been extensively tested! Use at own risk!"), 'warning');
++
++  $form['new_name'] = array(
++    '#type' => 'machine_name',
++    '#title' => t("New machine name"),
++    '#description' => t("The 'field_' prefix is not included."),
++    '#machine_name' => array(
++      'exists' => 'field_info_field',
++    ),
++    '#default_value' => $field_name,
++  );
++
++  $form['submit'] = array(
++    '#type' => 'submit',
++    '#value' => t('Rename field'),
++  );
++
++  return $form;
++}
++
++/**
++ * Submit handler for renaming a field.
++ */
++function field_tools_field_rename_form_submit($form, &$form_state) {
++  // Get the instance from the form builder's function parameters.
++  $instance = $form_state['build_info']['args'][0];
++  $field_name = $instance['field_name'];
++  $field = field_info_field($field_name);
++
++  $new_field_name = $form_state['values']['new_name'];
++
++  // Hack the database, then clear the cache.
++  // Rename the field in configuration tables.
++  db_update('field_config')
++    ->fields(array(
++      'field_name' => $new_field_name,
++    ))
++    ->condition('field_name', $field_name)
++    ->execute();
++
++  $num_instances_updated = db_update('field_config_instance')
++    ->fields(array(
++      'field_name' => $new_field_name,
++    ))
++    ->condition('field_name', $field_name)
++    ->execute();
++
++  // Rename the data tables.
++  $table = _field_sql_storage_tablename($field);
++  $revision_table = _field_sql_storage_revision_tablename($field);
++
++  $field['field_name'] = $new_field_name;
++  $new_table = _field_sql_storage_tablename($field);
++  $revision_new_table = _field_sql_storage_revision_tablename($field);
++
++  db_rename_table($table, $new_table);
++  db_rename_table($revision_table, $revision_new_table);
++
++  /// TODO!!!!! need to db_change_field()
++  // look at field_sql_storage_field_storage_update_field
++
++  drupal_get_schema(NULL, TRUE);
++  field_cache_clear();
++
++  drupal_set_message(t("The field and !count instances have been renamed.", array(
++    '!count' => $num_instances_updated,
++  )));
++
++  // We can't return to where we were, as it's gone, so go to the field list.
++  $entity_info = entity_get_info($instance['entity_type']);
++  $bundle_admin_path = $entity_info['bundles'][$instance['bundle']]['admin']['real path'] . '/fields';
++  $form_state['redirect'] = $bundle_admin_path;
++}
++
++/**
+  * Form to export a single group.
+  */
+ function field_tools_group_export_form($form, $form_state, $group) {
+diff --git a/field_tools.module b/field_tools.module
+index 22d6ad9..044e135 100644
+--- a/field_tools.module
++++ b/field_tools.module
+@@ -166,6 +166,16 @@ function field_tools_menu() {
+             'weight' => 1,
+           ) + $access;
+
++          $items["$path/fields/%field_ui_menu/rename"] = array(
++            'load arguments' => array($entity_type, $bundle_arg, $bundle_pos, '%map'),
++            'title' => 'Rename',
++            'page callback' => 'drupal_get_form',
++            'page arguments' => array('field_tools_field_rename_form', $field_position),
++            'type' => MENU_LOCAL_TASK,
++            'file' => 'field_tools.admin.inc',
++            'weight' => 1,
++          ) + $access;
++
+           if (module_exists('field_group')) {
+             $items["$path/groups/%field_group_menu/export"] = array(
+               'load arguments' => array($entity_type, $bundle_arg, $bundle_pos, '%map'),

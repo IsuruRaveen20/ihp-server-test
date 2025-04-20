@@ -6,6 +6,8 @@ dependencies:
     - field.storage.node.field_media
     - media.type.image
     - node.type.people
+  content:
+    - 'media:image:f346ff99-9827-4c6a-873b-b31125de0a1a'
 id: node.people.field_media
 field_name: field_media
 entity_type: node
@@ -14,7 +16,10 @@ label: 'Profile Picture'
 description: ''
 required: false
 translatable: true
-default_value: {  }
+default_value:
+  -
+    target_uuid: f346ff99-9827-4c6a-873b-b31125de0a1a
+    weight: 0
 default_value_callback: ''
 settings:
   handler: 'default:media'

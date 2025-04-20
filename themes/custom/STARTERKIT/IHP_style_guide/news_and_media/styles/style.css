@@ -1,0 +1,123 @@
+/* header */
+.news_media_header {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  background: url(../images/newsmedia_banner.jpg);
+  margin-top: 0;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+}
+.news_media_header h1 {
+  background: #0079c1; /*$secondary-color*/
+  padding-top: 0.2em;
+  padding-right: 0;
+  padding-bottom: 0.2em;
+  margin-top: 20%;
+  font-size: 3.75rem;
+  color: #fff;
+  font-family: GTAmerica;
+  font-weight: 600;
+  text-transform: none;
+  width: 54%;
+  padding-left: 1.8em;
+  position: relative;
+  left: 0em;
+}
+
+.news_media {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.first_row {
+  border-top: 1px solid #231f20; /*$primary-color*/
+  margin-top: 1.8em;
+}
+.news_media h2 {
+  font-family: Montserrat;
+  font-weight: 800;
+  float: left;
+  clear: left;
+  margin-bottom: 0.125em;
+  margin-top: 0.125em;
+  float: left;
+}
+.news_media h3 {
+  float: left;
+  clear: left;
+}
+
+.news_media p {
+  float: left;
+  clear: left;
+  margin-bottom: 1.5em;
+  margin-top: 1.4em;
+  color: #0079c1; /* $card-4-text-color*/
+}
+.h2-color {
+  color: #0079c1; /* $card-4-text-color*/
+}
+ul.social-icons {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  flex-direction: row;
+  gap: 5px;
+}
+ul.social-icons li {
+  list-style: none;
+  padding: 0;
+}
+.media-space {
+  margin-top: 1em;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1em;
+}
+.media-space iframe {
+  width: 100%;
+  height: 100vh;
+}
+.news-related-links {
+  float: left;
+}
+
+.news-related-links P {
+  margin-bottom: 0.5em;
+  color: #231f20; /*$primary-color*/
+}
+.news-related-links h3 {
+  margin-top: 0em;
+  margin-bottom: 0.3em;
+}
+
+.news-related-links a {
+  color: #0079c1; /* $card-4-text-color*/
+  text-decoration: none;
+  margin-right: 10px;
+}
+.filters {
+  display: inline;
+}
+@media (max-width: 768) {
+  .news_media_header h1 {
+    width: 80%;
+  }
+}
+
+@media(max-width:1280px){
+
+  .news_media_header h1{
+
+    width: 100%;
+    padding-left: 1.5em;
+  }
+
+}
+.media-source{
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 1.4rem;
+}

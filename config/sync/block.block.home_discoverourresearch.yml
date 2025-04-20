@@ -12,7 +12,7 @@ dependencies:
 id: home_discoverourresearch
 theme: STARTERKIT
 region: content
-weight: -22
+weight: -25
 provider: null
 plugin: 'block_content:ea23f0dc-a837-47b3-830f-665e8a72f1ce'
 settings:

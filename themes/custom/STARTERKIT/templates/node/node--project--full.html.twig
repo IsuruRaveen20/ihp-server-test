@@ -1,0 +1,220 @@
+{#
+/**
+ * @file
+ * Theme override to display a node.
+ *
+ * Available variables:
+ * - node: The node entity with limited access to object properties and methods.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - node.getCreatedTime() will return the node creation timestamp.
+ *   - node.hasField('field_example') returns TRUE if the node bundle includes
+ *     field_example. (This does not indicate the presence of a value in this
+ *     field.)
+ *   - node.isPublished() will return whether the node is published or not.
+ *   Calling other methods, such as node.delete(), will result in an exception.
+ *   See \Drupal\node\Entity\Node for a full list of public properties and
+ *   methods for the node object.
+ * - label: The title of the node.
+ * - content: All node items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - author_picture: The node author user entity, rendered using the "compact"
+ *   view mode.
+ * - metadata: Metadata for this node.
+ * - date: Themed creation date field.
+ * - author_name: Themed author name field.
+ * - url: Direct URL of the current node.
+ * - display_submitted: Whether submission information should be displayed.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - node: The current template type (also known as a "theming hook").
+ *   - node--type-[type]: The current node type. For example, if the node is an
+ *     "Article" it would result in "node--type-article". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - node--view-mode-[view_mode]: The View Mode of the node; for example, a
+ *     teaser would result in: "node--view-mode-teaser", and
+ *     full: "node--view-mode-full".
+ *   The following are controlled through the node publishing options.
+ *   - node--promoted: Appears on nodes promoted to the front page.
+ *   - node--sticky: Appears on nodes ordered above other non-sticky nodes in
+ *     teaser listings.
+ *   - node--unpublished: Appears on unpublished nodes visible only to site
+ *     admins.
+ * - title_attributes: Same as attributes, except applied to the main title
+ *   tag that appears in the template.
+ * - content_attributes: Same as attributes, except applied to the main
+ *   content tag that appears in the template.
+ * - author_attributes: Same as attributes, except applied to the author of
+ *   the node tag that appears in the template.
+ * - title_prefix: Additional output populated by modules, intended to be
+ *   displayed in front of the main title tag that appears in the template.
+ * - title_suffix: Additional output populated by modules, intended to be
+ *   displayed after the main title tag that appears in the template.
+ * - view_mode: View mode; for example, "teaser" or "full".
+ * - teaser: Flag for the teaser state. Will be true if view_mode is 'teaser'.
+ * - page: Flag for the full page state. Will be true if view_mode is 'full'.
+ * - readmore: Flag for more state. Will be true if the teaser content of the
+ *   node cannot hold the main body content.
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_node()
+ *
+ * @ingroup uikit_themeable
+ */
+#}
+<div class="project_detail_area detail_section">
+<div class="our_projects_maintitles">
+  <h2>{{ title }}</h2>
+  <h4>About the project</h4>
+</div>
+<div class="project_details">
+  <ul class="info-list">
+    <li><strong>Status</strong>: {{ status }}</li>
+    <li><strong>Research Areas</strong>:
+      {% for area in research_area %}
+        {{ area }}{% if not loop.last %}, {% endif %}
+      {% endfor %}
+    </li>
+    <li><strong>Topics</strong>:
+      {% for topic in topics %}
+        {{ topic }}{% if not loop.last %}, {% endif %}
+      {% endfor %}
+    </li>
+    <li><strong>Tags</strong>:
+      {% for tag in tags %}
+        {{ tag }}{% if not loop.last %}, {% endif %}
+      {% endfor %}
+    </li>
+  </ul>
+  <p>{{ description }}</p>
+
+  {% if related_projects %}
+  <p><strong>Related Projects:</strong>
+    {% for project in related_projects %}
+    <a href="{{ project.url }}">{{ project.title }}
+      ({{ project.year }} / {{ project.status }})</a>,
+    {% endfor %}
+    {% else %}
+  <p>No related projects found.</p>
+  {% endif %}
+  </p>
+  <h4>Project documents</h4>
+</div>
+
+<!-- All project section -->
+
+<div class="all_projects_section">
+
+</div>
+</div>
+<div id="page--wrapper" class="uk-grid " uk-grid>
+  <main id="page--content"
+    class="uk-width-3-4@l rm_padding uk-push-pull-@l uk-width-3-4@m uk-push-pull-@m"
+  >
+    <a id="main-content" tabindex="-1"></a>
+    <div id="region--content" class="region region-content">
+      <div data-drupal-messages-fallback class="hidden"></div>
+      <div
+        id="breadcrumbs-2"
+        class="block block-system block-system-breadcrumb-block"
+      >
+      </div>
+      <div id="mainpagecontent" class="block block-system block-system-main-block">
+        <div class="latest-news-view-row views-row clearfix row-1">
+          <div class="our_projects publication-search-view-row views-row clearfix row-1">
+            {% if project_documents %}
+            {% for project_document in project_documents %}
+            <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 98%">
+              <div class="views-field views-field-field-date">
+                <p class="publication-viewdate">
+                  <span class="field-content project-search-date">
+                    <time datetime="2021-04-01T12:00:00Z">{{ project_document.date }}</time>
+                  </span>
+                </p>
+              </div>
+
+              <div
+                class="views-field views-field-title publication-search-view-title-wrap">
+                <h3>
+                  {{ project_document.document_type }}
+                </h3>
+                <p>{{ project_document.description }}</p>
+              </div>
+            </div>
+            {% endfor %}
+            {% else %}
+              <p>No project documents available.</p>
+            {% endif %}
+          </div>
+
+          <div class="project_details_sub">
+            <h4>Publications</h4>
+          </div>
+          {% if project_publications %}
+          {% for project_publication in project_publications %}
+          <div
+            class="our_projects publication-search-view-row views-row clearfix row-4">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
+              <div
+                class="views-field views-field-title publication-search-view-title-wrap">
+                <p>{{ project_publication.title }}, {{ project_publication.short_description }}</p>
+                {# <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.#}
+                {# Increased intensity of PCR testing reduced COVID-19#}
+                {# transmission within countries during the first pandemic#}
+                {# wave. Health Affairs. 2020;40.</p>#}
+                {# <p>Institute for Health Policy, December 2022, “Sri Lanka#}
+                {# Consumer Confidence: November sees significant gains in#}
+                {# consumer confidence, driven by future expectations”,#}
+                {# LOTS Report #2022-16.</p>#}
+              </div>
+            </div>
+            {% endfor %}
+            {% else %}
+              <p>No Publications available.</p>
+            {% endif %}
+          </div>
+
+          <div class="project_details_sub">
+            <h4>Presentations</h4>
+          </div>
+          {% if project_presentations %}
+          {% for project_presentation in project_presentations %}
+          <div
+            class="our_projects publication-search-view-row views-row clearfix row-5">
+            <div class="our_projects-padding-adjustment views-col col-1"
+                 style="width: 100%">
+              <div class="views-field views-field-title publication-search-view-title-wrap">
+                <p>{{ project_presentation.title }}, {{ project_presentation.short_description }}</p>
+                {# <p>Presentation at 27th Asian Parliamentarians's Meeting#}
+                {# on Population and Development, 18 Nov 2011, “The#}
+                {# Demographic Transition: Opportunities and Challenges -#}
+                {# The Case of Sri Lanka”.</p>#}
+                {# <p>Presentation at iHEA Eighth World Congress, Jul 2011,#}
+                {# “Assessment of disparities in utilization of medicines#}
+                {# in Sri Lanka and the cost of raising coverage to#}
+                {# developed country levels”.</p>#}
+              </div>
+            </div>
+            {% endfor %}
+            {% else %}
+              <p>No Presentations available.</p>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <aside id="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
+    {{ funding_agency }}
+    {{ clients }}
+    {{ partners }}
+    {{ ihp_team }}
+  </aside>
+</div>
+</div>

@@ -1,49 +1,42 @@
 /**Network Page**/
 
-#networks-header {
-  display: flex;
-  width: 100%;
+/**Network Page Landing Page**/
+/* header - banner */
+.resources_network_banner {
   background: url(/sites/default/files/inline-images/research-area_header.jpg);
-  margin-top: 0px;
-  background-size: cover;
-  min-height: 480px;
-  background-position: center;
 }
 
-#networks-title {
+.resources_network_highlight_color {
   background: $research-title-color;
-  position: absolute;
-  padding: 0 2%;
-  margin-top: 15%;
-  font-size: 3.75rem;
-  color: $inverse-color;
-  font-family: $main-titles;
-  font-weight: 600;
 }
 
-#networksmenu .uk-active a{
-  color:$primary-color;
-  font-family: $font-family-base;
-}
+/* Closting header */
 
-#networksmenu a{
+
+#networksmenu .uk-active a {
   color: $primary-color;
   font-family: $font-family-base;
 }
 
-#networksmenu .uk-list>*>ul, #networksmenu .uk-list>:nth-child(n+2) {
+#networksmenu a {
+  color: $primary-color;
+  font-family: $font-family-base;
+}
+
+#networksmenu .uk-list > * > ul, #networksmenu .uk-list > :nth-child(n+2) {
   margin-top: 5px;
 }
 
-.block-field-blocknodepagebody h3 a{
+.block-field-blocknodepagebody h3 a {
   color: $primary-color;
 }
+
 /* Blurb text CSS */
-.blurb-style{
-color: $block-fied-research-text;
-border-top: 1px solid $highlights-bg-color;
-border-bottom: 1px solid $highlights-bg-color;
-margin: 26px 0px;
-padding: 16px;
-font-style: italic;
+.blurb-style {
+  color: $block-fied-research-text;
+  border-top: 1px solid $highlights-bg-color;
+  border-bottom: 1px solid $highlights-bg-color;
+  margin: 26px 0px;
+  padding: 16px;
+  font-style: italic;
 }

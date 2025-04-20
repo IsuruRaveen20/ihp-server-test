@@ -1,0 +1,264 @@
+uuid: ce2c4488-3993-4ba9-be7f-f343cee03803
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_country_list
+    - field.storage.node.field_description
+    - field.storage.node.field_date_range
+    - field.storage.node.field_featured_project
+    - field.storage.node.field_language_list
+    - field.storage.node.field_project_documents
+    - field.storage.paragraph.field_project_document_type
+    - field.storage.node.field_region_project
+    - field.storage.node.field_role
+    - field.storage.node.field_status
+    - field.storage.node.field_topics
+    - search_api.server.ihp_server
+  module:
+    - taxonomy
+    - paragraphs
+    - node
+    - search_api
+id: project_index
+name: 'Project Index'
+description: 'This index for Project Content Type'
+read_only: false
+field_settings:
+  country_list:
+    label: Country
+    datasource_id: 'entity:node'
+    property_path: field_country_list
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_country_list
+  description:
+    label: Description
+    datasource_id: 'entity:node'
+    property_path: field_description
+    type: text
+    boost: !!float 2
+    dependencies:
+      config:
+        - field.storage.node.field_description
+  end_date_value:
+    label: 'Date » End date value'
+    datasource_id: 'entity:node'
+    property_path: 'field_date_range:end_value'
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_date_range
+  field_date_range:
+    label: 'Date Range'
+    datasource_id: 'entity:node'
+    property_path: field_date_range
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_date_range
+  field_featured_project:
+    label: 'Featured project'
+    datasource_id: 'entity:node'
+    property_path: field_featured_project
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.node.field_featured_project
+  language:
+    label: 'Language » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_language_list:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_language_list
+      module:
+        - taxonomy
+  node_grants:
+    label: 'Node access information'
+    property_path: search_api_node_grants
+    type: string
+    indexed_locked: true
+    type_locked: true
+    hidden: true
+  project_document_type:
+    label: 'Project Documents » Paragraph » Project Document Type » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_project_documents:entity:field_project_document_type:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_project_documents
+        - field.storage.paragraph.field_project_document_type
+      module:
+        - paragraphs
+        - taxonomy
+  region:
+    label: 'Region » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_region_project:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_region_project
+      module:
+        - taxonomy
+  role:
+    label: 'Role » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_role:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_role
+      module:
+        - taxonomy
+  status:
+    label: Status
+    datasource_id: 'entity:node'
+    property_path: 'field_status:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_status
+      module:
+        - taxonomy
+  status_1:
+    label: null
+    datasource_id: 'entity:node'
+    property_path: status
+    type: boolean
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    boost: !!float 3
+    dependencies:
+      module:
+        - node
+  topic:
+    label: 'Topics » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_topics:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_topics
+      module:
+        - taxonomy
+  uid:
+    label: null
+    datasource_id: 'entity:node'
+    property_path: uid
+    type: integer
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - project
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  content_access:
+    weights:
+      preprocess_query: -30
+  custom_value: {  }
+  entity_type: {  }
+  ignorecase:
+    weights:
+      preprocess_index: -20
+      preprocess_query: -20
+    all_fields: false
+    fields:
+      - country_list
+      - description
+      - language
+      - project_document_type
+      - region
+      - role
+      - status
+      - title
+      - topic
+  language_with_fallback: {  }
+  rendered_item: {  }
+  stopwords:
+    weights:
+      preprocess_index: -5
+      preprocess_query: -2
+    all_fields: false
+    fields:
+      - description
+      - title
+    stopwords:
+      - a
+      - an
+      - and
+      - are
+      - as
+      - at
+      - be
+      - but
+      - by
+      - for
+      - if
+      - in
+      - into
+      - is
+      - it
+      - 'no'
+      - not
+      - of
+      - 'on'
+      - or
+      - s
+      - such
+      - t
+      - that
+      - the
+      - their
+      - then
+      - there
+      - these
+      - they
+      - this
+      - to
+      - was
+      - will
+      - with
+  tokenizer:
+    weights:
+      preprocess_index: -6
+      preprocess_query: -6
+    all_fields: false
+    fields:
+      - description
+      - title
+    spaces: ''
+    ignored: ._-
+    overlap_cjk: 1
+    minimum_word_size: '3'
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 50
+  index_directly: true
+  track_changes_in_references: true
+server: ihp_server

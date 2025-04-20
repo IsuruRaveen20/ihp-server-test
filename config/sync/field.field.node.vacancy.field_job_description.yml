@@ -1,0 +1,26 @@
+uuid: 21164d02-ea7e-41ed-96c3-0826d59cfd75
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_job_description
+    - node.type.vacancy
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.vacancy.field_job_description
+field_name: field_job_description
+entity_type: node
+bundle: vacancy
+label: 'Job Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

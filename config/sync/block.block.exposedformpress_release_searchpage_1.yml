@@ -1,4 +1,4 @@
-uuid: e5698a8d-624e-475e-9370-5b72c54204c1
+uuid: 5c4c8ee9-3af2-40e6-b531-3b0ce42a7096
 langcode: en
 status: true
 dependencies:
@@ -12,7 +12,7 @@ dependencies:
 id: exposedformpress_release_searchpage_1
 theme: STARTERKIT
 region: content
-weight: -29
+weight: -32
 provider: null
 plugin: 'views_exposed_filter_block:press_release_search-page_1'
 settings:

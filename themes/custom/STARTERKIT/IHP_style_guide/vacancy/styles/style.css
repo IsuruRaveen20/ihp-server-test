@@ -1,0 +1,128 @@
+/* vacancy page css */
+.vacancy_content {
+  background: #fff; /*$inverse-color*/
+  padding: 20px;
+}
+
+
+.available_possitions {
+  height: 380px;
+  overflow-y: auto;
+  padding-right: 1.1em;
+}
+.vacancies {
+  padding-right: 20px;
+}
+
+.vacancy_row{
+  float: left;
+}
+
+.vacancies h4{ margin-top: 0;}
+.vacancy_summary{
+
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border-top: 1px solid #231f20; /*$primary-color*/
+    padding-top: 1em;
+
+}
+.vacancy_summary li{
+  margin-bottom: 0.5em;
+}
+.vacancy_summary li p{
+  margin: 0;
+}
+.vacancy_summary li strong{
+  display: inline-block;
+  width: 14%;
+}
+.vacancy-card {
+  background: #fff; /*$inverse-color*/
+  border: 1px solid #939598; /*$highlights_links*/
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.vacancy-card h3 {
+  color: #0079c1; /*$secondary-color*/
+  margin-bottom: 5px;
+}
+.vacancy-card p {
+  font-size: 14px;
+  color: #231f20; /*$primary-color*/
+  margin-bottom: 0;
+  margin-top: 0.7em;
+}
+.vacancy-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+  padding: 0 15px;
+}
+.vacancy-card.active .vacancy-details {
+  max-height: 200px;
+  padding: 10px 15px;
+}
+.apply-form {
+  padding-top: 1.5em;
+  width: 50%;
+}
+.vacancies h2,
+.apply-form h2 {
+  margin-bottom: 15px;
+}
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  padding: 10px;  
+  margin-top: 5px;
+  border: 1px solid #939598; /*$highlights_links*/
+  border-radius: 5px;
+  font-size: 16px;
+}
+button {
+  background-color: #0079c1; /*$secondary-color*/
+  color: white; /*$inverse-color*/
+  cursor: pointer;
+  margin-top: 15px;
+  border: none;
+  width: 25%;
+}
+button:hover {
+  background-color: #0079c1; /*$secondary-color*/
+}
+@media (max-width: 768px) {
+  .vacancy_content {
+    flex-direction: column;
+  }
+  .apply-form {
+    border-left: none;
+    padding-left: 0;
+  }
+  .apply-form h2 {
+    margin-top: 15px;
+  }
+  .vacancies {
+    padding-right: 0;
+  }
+  button{
+    width: 100%;
+  }
+}
+@media (max-width: 1366px){
+  button{
+    width: 100%;
+  }
+
+}

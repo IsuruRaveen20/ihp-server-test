@@ -1,0 +1,14 @@
+uuid: ce35170e-1986-4800-a98d-9321aacc61c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.assistant
+  module:
+    - user
+id: user_remove_role_action.assistant
+label: 'Remove the Assistant role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: assistant

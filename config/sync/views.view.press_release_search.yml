@@ -133,14 +133,14 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: h2
+          element_type: h3
           element_class: press-release-view-title
           element_label_type: ''
           element_label_class: ''
           element_label_colon: false
           element_wrapper_type: ''
           element_wrapper_class: ''
-          element_default_classes: true
+          element_default_classes: false
           empty: ''
           hide_empty: false
           empty_zero: false
@@ -278,7 +278,7 @@ display:
           group_type: group
           admin_label: ''
           plugin_id: search_api_fulltext
-          operator: and
+          operator: or
           value: ''
           group: 1
           exposed: true
@@ -305,6 +305,8 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
             expose_fields: false
             placeholder: 'Search by Keyword'
             searched_fields_id: search_api_fulltext_searched_fields
@@ -396,6 +398,19 @@ display:
     display_plugin: page
     position: 1
     display_options:
+      defaults:
+        header: false
+      header:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: '<span class="results-count"> Results @start to @end of @total</span>'
       exposed_block: true
       display_extenders: {  }
       path: press-releases

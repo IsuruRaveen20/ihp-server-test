@@ -1,0 +1,25 @@
+uuid: b8176521-9316-4a12-8f55-f3696b295f71
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_org_funding_agencies
+    - node.type.project
+id: node.project.field_org_funding_agencies
+field_name: field_org_funding_agencies
+entity_type: node
+bundle: project
+label: 'Funding Agencies'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: views
+  handler_settings:
+    view:
+      view_name: organization
+      display_name: entity_reference_1
+      arguments: {  }
+field_type: entity_reference

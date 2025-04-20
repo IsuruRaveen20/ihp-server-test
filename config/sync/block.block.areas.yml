@@ -12,7 +12,7 @@ dependencies:
 id: areas
 theme: STARTERKIT
 region: sidebar_second
-weight: -19
+weight: -15
 provider: null
 plugin: 'facet_block:areas'
 settings:

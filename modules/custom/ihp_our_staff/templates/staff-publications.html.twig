@@ -1,0 +1,41 @@
+{# Paths to check the current path #}
+{% set profile_path = path('<current>') %}
+{% set profile_segments = profile_path|split('/') %}
+{% set base_profile_url = profile_segments|slice(0, profile_segments|length - 1)|join('/') %}
+
+{# Display Profile Common Data #}
+  {{ profile_data }}
+{# End of Display Profile Common Data #}
+<div class="uk-margin">
+    <div class="tabs">
+        <a href="{{ base_profile_url }}" class="tab{% if current_path == profile_path %} active{% endif %}" data-tab="#profile">Profile</a>
+        <a href="{{ base_profile_url }}/publications" class="tab{% if profile_path ~ '/publications' %} active{% endif %}" data-tab="#publications">Publications</a>
+        <a href="{{ base_profile_url }}/projects" class="tab{% if current_path starts with profile_path ~ '/projects' %} active{% endif %}" data-tab="#projects">Projects</a>
+        <a href="{{ base_profile_url }}/media" class="tab{% if current_path starts with profile_path ~ '/media' %} active{% endif %}" data-tab="#media">Media</a>
+    </div>
+</div>
+
+{% if publications %}
+    <div class="full-width-grid-row">
+        {% for publication in publications %}
+            <div class="publication_media_staff">
+                <div class="publication-search-view-col" style="width: 100%">
+                    <div class="views-field views-field-field-date">
+                        <p class="publication-viewdate">
+                <span class="field-content publication-search-view-date">
+                  <time datetime="2021-04-01T12:00:00Z">{{ publication.year }}</time>
+                </span> <span class="field-content publication-search-view-ownership">IHP Publication</span>
+                        </p>
+                    </div>
+                    <h2>
+                        <a href="{{ publication.url }}" hreflang="en">{{ publication.title }}</a></h2>
+                    <p>{{ publication.short_description }}</p>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+{% else %}
+    <p>No publications available for this staff member.</p>
+{% endif %}
+
+

@@ -26,7 +26,8 @@
         img{
 
             max-width: 100%;
-            border-radius: 50%;
+            border: 1px solid $light-ash;
+
         }
         h4{
 
@@ -91,6 +92,9 @@
   margin: 0;
 }
 
+.staff-list li{
+  margin-left: 10px;
+}
 .staff-list .top-level {
   font-weight: bold;
 }
@@ -229,3 +233,289 @@
       }
     }
   }
+
+  /* New Research staff single IHP-92 */
+.new_profile {
+    max-width: 1500px;
+    margin: 0;
+    padding: 1em;
+    display: flex;
+    flex-direction: row;
+    padding-left: 0;
+
+    img {
+        width: 212px;
+        height: 212px;
+        order: 0;
+        border: 1px solid $primary-color;
+    }
+
+    .profile-content {
+        display: flex;
+        margin-left: 1em;
+        order: 1;
+        flex-direction: column;
+        justify-content: end;
+
+        .title_row {
+            align-items: center;
+        }
+
+        h1 {
+          font-size: 1.8rem !important;
+          font-weight: 900;
+          display: inline;
+        }
+
+        h3 {
+            margin: 0;
+            font-weight: 900;
+            font-family: $font-family-base !important ; /*$font-family-base*/
+            font-size: 1.4rem;
+        }
+
+        h3 {
+            font-weight: 900;
+        }
+
+        h4 {
+            font-size: 1.2rem;
+            font-family: $font-family-base !important ; /*$font-family-base*/
+            font-size: 1.2rem;
+        }
+
+        .orcid {
+            margin-bottom: 0;
+
+            .label {
+                margin-right: 0.75em;
+            }
+
+            .value {
+                color: $secondary-color;
+            }
+        }
+
+        p {
+            display: inline;
+        }
+    }
+}
+
+.profile_contact_details {
+    h3 {
+        font-weight: 900;
+    }
+
+    .tel {
+        margin-right: 1.2em;
+    }
+
+    .contacts {
+        margin: 0;
+    }
+}
+
+.profile_contact_detail a {
+    margin: 0;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.tab {
+    padding: 15px 20px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    background: #a09f9f;
+    color: #fff;
+    width: 273px;
+    text-align: center;
+    text-transform: uppercase;
+
+    &.active {
+        color: white;
+        font-weight: bold;
+        background: $secondary-color;
+    }
+}
+
+.content {
+    display: none;
+    padding: 20px 0;
+
+    &.active {
+        display: block;
+    }
+}
+
+/* Publications and Projects */
+.publication_year {
+    margin-bottom: 3em;
+}
+
+.click_more {
+    text-align: center;
+}
+
+.all_projects_section {
+    display: flex;
+    gap: 1.5em;
+    flex-direction: row;
+    border-bottom: 1px solid $primary-color;
+
+    img {
+        height: 145px;
+        margin: 1em 0;
+    }
+}
+
+.full-width-grid-row {
+    width: 100%;
+}
+
+.research_staff {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+
+    h2 a {
+        color: $primary-color;
+    }
+
+    p {
+        float: left;
+        clear: left;
+        margin: .4em 0 1.5em;
+    }
+}
+
+.media p {
+    color: $secondary-color;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .new_profile {
+        flex-direction: column;
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    .title_row span {
+        display: block;
+    }
+
+    .tabs {
+        flex-direction: column;
+    }
+
+    .tab {
+        width: 100%;
+    }
+}
+
+/* Research Staff */
+.research_staff_section {
+    display: flex;
+    justify-content: center;
+    width: 94%;
+}
+
+.research_staff_list {
+    width: 90%;
+    gap: 8em;
+
+    .grid-item h4 {
+        font-size: 1.5em;
+        font-weight: 900;
+    }
+}
+
+/* header */
+.our_staff_header {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  background: url(/sites/default/files/inline-images/our_staff.png);
+  margin-top: 0;
+  background-size: cover;
+  min-height: 480px;
+  background-position: center;
+}
+
+.our-staff-blocks{
+  margin-left: 2em;
+}
+
+.staff_custom_text_area {
+  justify-content: start;
+
+}
+
+.staff_custom_text_area h2 {
+  font-weight: $font-weight-bold;
+  color: $secondary-color; /*$secondary-color:$blue-50;*/
+  margin: 0;
+  text-transform: uppercase;
+  font-family:$font-family-base;
+}
+
+.staff-media{
+  align-items: center;
+  display: flex;
+  justify-content: center;
+
+  img{
+    max-width: 80%;
+    border: 1px solid $presentation-bg-color; /* $presentation-bg-color */
+  }
+}
+.views-field-title{
+  margin-top: 10px;
+}
+
+.publication_media_staff {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.publication_media_staff {
+
+  h2 {
+    font-family: $font-family-base;
+    font-weight: 800;
+    float: left;
+    clear: left;
+    margin-bottom: 0.125em;
+    margin-top: 0.125em;
+    float: left;
+  }
+
+  h3 {
+    float: left;
+    clear: left;
+  }
+
+  p {
+    float: left;
+    clear: left;
+    margin-bottom: 1.5em;
+    margin-top: 0.4em;
+    color: $primary-color;
+
+  }
+
+}
+
+.h2-color {
+  color: $primary-color;
+}

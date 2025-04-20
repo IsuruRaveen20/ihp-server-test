@@ -120,7 +120,7 @@
 
   .feature-description {
    // bottom: -60px !important;
-  
+
     background-color: transparent !important;
     padding: 5px 0px !important;
   }
@@ -448,7 +448,7 @@
 
     div#home-slider {
       width: calc(100vw - 10px);
-      margin-left: calc(-50vw + 50% + 12px);
+      margin-left: calc(-50.3vw + 50% + 11px);
     }
 
     .front #STARTERKIT-main-menu {
@@ -624,7 +624,7 @@
 
   .highlights-view-body .field-content p {
     font-size: 12pt !important;
-    color: $primary-color;
+    color: $highlights_links;
     font-family: $font-family-base !important;
   }
 

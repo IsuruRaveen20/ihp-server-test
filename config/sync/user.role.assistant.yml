@@ -1,0 +1,15 @@
+uuid: 6bb30dbd-0ca0-4ca3-8fee-f0417821fa8a
+langcode: en
+status: true
+dependencies:
+  module:
+    - webform
+    - webform_node
+id: assistant
+label: Assistant
+weight: 10
+is_admin: null
+permissions:
+  - 'edit any webform submission'
+  - 'edit webform submissions any node'
+  - 'view webform submissions any node'

@@ -21,7 +21,7 @@ CHANGED 2nd AUG */
 }
 
 /* CHANGED 2nd AUG */
-.front #STARTERKIT-main-menu>ul {
+.front #STARTERKIT-main-menu > ul {
   float: right;
   position: relative;
   /**right: 100px;**/
@@ -41,14 +41,14 @@ CHANGED 2nd AUG */
 }
 
 /* For individual items of "Login, Register etc." links. To try and make them seem centered vertically within the black background. Default value set for min-height is 80px. */
-.front #useraccountmenu>ul>li>a {
+.front #useraccountmenu > ul > li > a {
   min-height: 70px;
   font-weight: 600;
 }
 
 /* The background color for the navbar on inner pages */
 .inner {
-  background-color: $primary-color  !important;
+  background-color: $primary-color !important;
   /* CHANGED 1st AUG */
   padding: 60px;
   margin-bottom: 35px;
@@ -63,12 +63,12 @@ CHANGED 2nd AUG */
 }
 
 /* ADDED 1st AUG */
-.inner #useraccountmenu>ul>li>a {
+.inner #useraccountmenu > ul > li > a {
   color: $white;
 }
 
-.inner .uk-navbar-nav>li>a,
-.inner .uk-navbar-nav>li>span {
+.inner .uk-navbar-nav > li > a,
+.inner .uk-navbar-nav > li > span {
   color: $inverse-color;
   /* CHANGED 1st AUG */
 }
@@ -93,14 +93,15 @@ CHANGED 2nd AUG */
 }
 
 /* ADDED 1st AUG */
-.inner #STARTERKIT-main-menu>ul {
+.inner #STARTERKIT-main-menu > ul {
   float: right;
   /**right: 8%;**/
   position: relative;
 }
 
 /* CSS for text in navbar */
-.navbar-text-large {}
+.navbar-text-large {
+}
 
 .navbar-text-small {
   width: 40%;
@@ -111,7 +112,7 @@ CHANGED 2nd AUG */
   position: absolute;
   bottom: 0;
   right: 0;
-  background: rgba($alert-bg-color,0.5);
+  background: rgba($alert-bg-color, 0.5);
   padding: 2%;
   color: $inverse-color;
   width: 42%;
@@ -121,25 +122,28 @@ CHANGED 2nd AUG */
 }
 
 .navbar-text p {
-  font-size: 1.25rem;
+  font-size: 1rem;
+  color: $inverse-color;
 }
 
 /* ADDED 1st AUG */
 .uk-navbar-dropdown-nav {
-  font-family: $font-family-base;
+  font-family: $main-titles;
+  text-transform: uppercase;
+  font-size: 0.8331rem;
 }
 
 #STARTERKIT-account-menu .uk-navbar-nav {
   float: right;
 }
 
-#STARTERKIT-account-menu .uk-navbar-nav>li>a {
+#STARTERKIT-account-menu .uk-navbar-nav > li > a {
   min-height: 45px;
 }
 
 .uk-navbar-item,
-.uk-navbar-nav>li>span,
-.uk-navbar-nav>li>a,
+.uk-navbar-nav > li > span,
+.uk-navbar-nav > li > a,
 .uk-navbar-toggle {
   min-height: 30px !important;
 }
