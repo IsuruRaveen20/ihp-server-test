@@ -29,9 +29,11 @@
                     {% if item.text not in seen %}
                         {% set seen = seen|merge([item.text]) %}
 
-                        {# If this is "Our Publications", make it a plain <li> with no <a> #}
-                        {% if item.text == "Our Publications" %}
-                            <li>{{ item.text }}</li>
+                        {# Last item: plain text #}
+                        {% if loop.last %}
+                            <li class="breadcrumb__item breadcrumb__item--current">
+                                <span class="breadcrumb__link is-disabled">{{ item.text }}</span>
+                            </li>
                         {% else %}
                             <li><a href="{{ item.url }}">{{ item.text }}</a></li>
                         {% endif %}
