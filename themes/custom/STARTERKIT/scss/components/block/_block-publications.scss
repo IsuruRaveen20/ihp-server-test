@@ -4,6 +4,7 @@
   border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
+  color: $highlights_links;
 }
 
 .block-field-blocknodepublicationsfield-authors div div:first-child {
@@ -53,6 +54,7 @@
   float: left;
   display: inline-block;
   width: 30%;
+  clear: left;
 }
 
 .block-views-blockpublications-search-rhs-block-1 .uk-margin {
@@ -147,6 +149,7 @@
   width: 95%;
   margin-bottom: 10px !important;
   display: table;
+  color: $highlights_links;
 }
 
 .block-field-blocknodepublicationsfield-country {
@@ -154,6 +157,7 @@
   border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
+  color: $highlights_links;
 }
 
 .block-field-blocknodepublicationsfield-country div div:first-child {
@@ -489,6 +493,7 @@ h2.sub-heading {
   border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
+  color: $highlights_links;
 }
 
 .block-field-blocknodepublicationsfield-keywords div div {

@@ -9,6 +9,7 @@ dependencies:
     - field.storage.node.field_media
     - field.storage.node.field_short_description
     - image.style.new_publicstion_image_style
+    - image.style.publication_image_style
     - node.type.publications
   module:
     - datetime
@@ -633,7 +634,7 @@ display:
           type: media_thumbnail
           settings:
             image_link: content
-            image_style: new_publicstion_image_style
+            image_style: publication_image_style
             image_loading:
               attribute: lazy
           group_column: target_id
@@ -690,7 +691,7 @@ display:
           element_label_colon: false
           element_wrapper_type: ''
           element_wrapper_class: ''
-          element_default_classes: true
+          element_default_classes: false
           empty: ''
           hide_empty: false
           empty_zero: false
@@ -753,7 +754,7 @@ display:
           element_label_colon: false
           element_wrapper_type: ''
           element_wrapper_class: ''
-          element_default_classes: true
+          element_default_classes: false
           empty: ''
           hide_empty: false
           empty_zero: false
