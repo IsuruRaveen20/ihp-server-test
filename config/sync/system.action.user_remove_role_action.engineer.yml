@@ -1,0 +1,14 @@
+uuid: 3e1dce44-05f1-4527-9e83-2937b84acbec
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.engineer
+  module:
+    - user
+id: user_remove_role_action.engineer
+label: 'Remove the Engineer role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: engineer

@@ -1,0 +1,86 @@
+<?php
+
+use Drupal\Core\Form\FormStateInterface;
+
+/**
+ * @file
+ * Custom module to hide specific content types (event, vacancy, webform).
+ * from various admin pages for all users except those with the 'engineer' role.
+ *
+ * Applies to:
+ *   - /admin/structure/types (via list builder override).
+ *   - /admin/content (Content type dropdown filters' event, vacancy, webform hide).
+ *   - /node/add (fallback JS for stubborn themes).
+ *   - /node/add (via route override).
+ */
+
+/**
+ * Implements hook_entity_type_alter().
+ * Swap in our custom list builder for 'node_type' entity.
+ *
+ * Replaces the default node type list builder with a custom class that
+ * filters out restricted content types for non-engineer users on `/admin/structure/types`.
+ *
+ *  Affects:
+ *   - /admin/structure/types
+ */
+function ihp_admin_hide_entity_type_alter(array &$entity_types) {
+  if (isset($entity_types['node_type'])) {
+    $entity_types['node_type']
+      ->setListBuilderClass(\Drupal\ihp_admin_hide\Node\NodeTypeListBuilderAlter::class);
+  }
+}
+
+
+/**
+ * Implements hook_form_FORM_ID_alter() for Views-exposed form.
+ * Removes the options from the Content filter on /admin/content.
+ *
+ * Alters the View exposed filter from on the admin content page
+ * (/admin/content), removing certain content types from the dropdown
+ * for users who do not have the 'engineer' role
+ *
+ * Affects:
+ *  - Content listing content type dropdown filter
+ */
+function ihp_admin_hide_form_views_exposed_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+  // Target the Content view’s exposed form.
+  if ($form['#id'] === 'views-exposed-form-content-page-1') {
+    $current_user = \Drupal::currentUser();
+    if (!in_array('engineer', $current_user->getRoles(), TRUE)) {
+      foreach (['event', 'vacancy', 'webform'] as $type) {
+        unset($form['type']['#options'][$type]);
+      }
+    }
+  }
+}
+
+/**
+ * Implements hook_page_attachments().
+ *
+ * Adds fallback JavaScript to hide content type links on /node/add
+ * for non-engineer users. This is used when theme-based rendering
+ * bypasses PHP-based list alterations
+ *
+ * Affects:
+ *  - /node/add
+ */
+function ihp_admin_hide_page_attachments(array &$attachments) {
+  $current_user = \Drupal::currentUser();
+
+  // Only apply for non-engineer users
+  if (!in_array('engineer', $current_user->getRoles(), TRUE)) {
+    $route_name = \Drupal::routeMatch()->getRouteName();
+
+    // Attach JS only on '/node/add'
+    if ($route_name === 'node.add_page') {
+      $attachments['#attached']['library'][] = 'ihp_admin_hide/hide_content_types';
+      $attachments['#attached']['drupalSettings']['ihpAdminHide']['hideContentTypes'] = [
+        'event',
+        'vacancy',
+        'webform',
+      ];
+    }
+  }
+}
+
