@@ -1,93 +1,102 @@
 @import "colors";
-/*----------------VARS------------------------*/
-//main colors
+
+/*--------------------------------
+  COLORS
+---------------------------------*/
+
+/* Main colors */
 $primary-color: $light-black;
-
-// h2
 $secondary-color: $blue-50;
-$menubar_color: $ash-80;
-$headerbg_color: $blue-400;
-$research-header-color3: $blue-500;
 
-//other colors
-$discover-bg-color: $light-blue-50;
-
-// inner main-menu color
+/* Header & Menu */
+$menubar-color: $ash-80;
+$headerbg-color: $blue-400;
 $inner-menu-color: $ash-80;
-// card 3 text color
-$card3-text-color: $blue-250;
-// card 2 text color
-$card2-text-color: $green-150;
-/* Navbar links in primary menu at top of blog color */
-$blog-navbar-links-color: $green-350;
-//research title color
+
+/* Research Section */
+$research-header-color3: $blue-500;
 $research-title-color: $green-400;
-//views-block__home-discoverourresearch-block-1
-$views-block-bg-color: $blue-300;
-//banner text green
-$baner-text-color: $green-50;
-//press-release title, article, event color yellow
-$press-release-title-color: $yellow-50;
-//block field media color yellow
-$block-fieldmedia-color: $bright-yellow;
-// card 1 text color
-$card1-text-color: $orange-50;
-//research update title color
-$esearch-update-title-color: $orange-100;
-// card 4 text color
-$card-4-text-color: $red-250;
-//block subtitle color red
-$block-subtitle-color: $red;
-//block field text h2, h4, a titles
-$block-field-main-color: $black;
-//form text
-$inverse-color: $white;
-//black field research text
-$block-fied-research-text: $black-50;
-$research-block-text-color: $black-100;
-//white colors
-$presentation-text-color-1: $off-white;
-
-//$secondary-gray
-$highlights-bg-color: $off-white-100;
-
-//border color
-$border-color-main: $off-white-150;
-//blog background color
-$blog-background-color: $off-white-200;
-// a more text
-$link-text-color: $off-white-250;
-$home-link-text-color: $blue-50;
-// presentation  rhs background color
-$presentation-bg-color: $light-ash;
-//logo background color
-$logo-bg-color: $ash-50;
-//block and news text $presentation-color-2
-$highlights_links: $ash-100;
-//taxonomy text color
-$taxonomy-text-color: $ash;
 $research-title-color2: $violet-90;
+$research-block-text-color: $black-100;
+$block-fied-research-text: $black-50;
+
+/* Discover Section */
+$discover-bg-color: $light-blue-50;
 $discover-yellow: $yellow-80;
 $discover-light-red: $red-80;
 $discover-green: $green-80;
+
+/* Cards Text Colors */
+$card1-text-color: $orange-50;
+$card2-text-color: $green-150;
+$card3-text-color: $blue-250;
+$card4-text-color: $red-250;
+
+/* Blog */
+$blog-navbar-links-color: $green-350;
+$blog-background-color: $off-white-200;
+
+/* Views Block */
+$views-block-bg-color: $blue-300;
+
+/* Banner */
+$baner-text-color: $green-50;
+
+/* Press Releases, Events, Articles */
+$press-release-title-color: $yellow-50;
+$block-fieldmedia-color: $bright-yellow;
+
+/* Block Fields */
+$block-field-main-color: $black;
+$block-subtitle-color: $red;
+$highlights-links: $ash-100;
+
+/* General Links */
+$link-text-color: $off-white-250;
+$home-link-text-color: $blue-50;
+
+/* Presentation */
+$presentation-text-color-1: $off-white;
+$presentation-bg-color: $light-ash;
+
+/* Logo */
+$logo-bg-color: $ash-50;
+
+/* Taxonomy */
+$taxonomy-text-color: $ash;
+
+/* Form Elements */
+$inverse-color: $white;
+
+/* Highlights */
+$highlights-bg-color: $off-white-100;
+
+/* Borders */
+$border-color-main: $off-white-150;
+
+/* Alerts */
 $alert-bg-color: $ash-70;
 
-//Table colors - vacancy
+/* Table Colors - Vacancy */
 $table-head: $white-10;
 $table-th-hover: $white-20;
 $table-tr-hover: $white-30;
 
-// font base
+/*--------------------------------
+  TYPOGRAPHY
+---------------------------------*/
+
+/* Font Families */
 $font-family-base: "GTAmerica";
 $main-titles: "Montserrat";
 $font-family-sub-base: "Montserrat-bold";
 
-// font weight
+/* Font Weights */
 $font-weight-normal: 400;
 $font-weight-bold: 700;
 $font-weight-semibold: 600;
 
-// font sizes
+/* Font Sizes */
 $title-header-fontsize: 3.5rem;
 $h1-font-size: 2.0625rem;
 $h2-font-size: 1.7rem;
@@ -95,6 +104,7 @@ $h3-font-size: 1.25rem;
 $h4-font-size: 1.15rem;
 $h5-font-size: 14px;
 $h6-font-size: 10px;
+
 $date-font-size: 0.7rem;
 $content-type-size: 0.7rem;
 $body-text-size: 1rem;
