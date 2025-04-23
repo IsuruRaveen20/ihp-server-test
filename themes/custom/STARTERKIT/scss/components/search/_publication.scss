@@ -315,6 +315,7 @@ body {
 
 .publication-view-short-desc p {
   font-size: $body-text-size !important;
+  color: $highlights_links;
 }
 
 .publication-view-authors::before {
@@ -620,7 +621,7 @@ span.results-count {
 /* Our puplications CSS changes*/
 .top-gap-adjustment {
   display: block;
-  margin-top: 12px;
+  margin-top: 15px;
   width: 202px;
 }
 
@@ -727,6 +728,7 @@ span.results-count {
   text-transform: uppercase;
   font-size: $date-font-size !important;
   margin-top: 0px !important;
+  margin-bottom: 10px;
 }
 
 /**
@@ -741,13 +743,6 @@ span.results-count {
   color: $secondary-color;
 }
 
-.content-type-date {
-  time {
-    font-size: $date-font-size;
-    color: $highlights_links;
-  }
-}
-
 .publication-date-of-title:first-of-type {
   color: $highlights_links;
   font-size: 1rem;
@@ -760,3 +755,13 @@ span.results-count {
     margin-left: 0;
   }
 }
+.uk-margin .content-type-date time {
+  font-size:$rhs-title-size !important;
+}
+
+//.content-type-date {
+//  time {
+//    font-size: $date-font-size;
+//    color: $highlights_links;
+//  }
+//}
