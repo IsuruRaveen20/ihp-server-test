@@ -303,6 +303,7 @@ body {
   margin-top: 0px !important;
   clear: left;
   color: $black;
+  margin-bottom: 0px;
 
   a {
     color: $primary-color;
@@ -522,7 +523,7 @@ body {
 
 .publication-search-view-col {
   border-bottom: 1px solid $primary-color !important;
-  padding: 1% 0px;
+  padding: 0.25% 0px;
 }
 
 .publication-search-view-date {
@@ -604,12 +605,12 @@ span.results-count {
   p {
     float: left;
     clear: left;
-    margin-bottom: 1.5em;
+    margin-bottom: 0.75em;
     margin-top: 0.4em;
   }
 
   .publication-viewdate {
-    margin-bottom: 0.5em;
+    margin-bottom: -4px;
   }
 }
 
@@ -629,7 +630,7 @@ span.results-count {
 .facet-reset-card {
   border: 1px solid $inverse-color;
   border-radius: 8px;
-  padding: 15px;
+  // padding: 15px;
   margin-bottom: 10px;
   background-color: $inverse-color;
   //box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
@@ -644,20 +645,22 @@ span.results-count {
 
 /* Reset All Button Styling */
 .btn-reset-all {
-  background-color: $secondary-color;
-  color: $inverse-color;
+  background-color: $highlights-bg-color;
+  color: $black;
   padding: 10px 20px;
-  font-size: 16px;
+  font-size: $rhs-content-size;
   border: none;
-  border-radius: 5px;
+  border-radius: 0px;
   cursor: pointer;
   transition: background-color 0.3s ease;
+  text-transform: uppercase;
+  width: 100%;
 }
 
 /* Hover and Focus Effects */
 .btn-reset-all:hover,
 .btn-reset-all:focus {
-  background-color: $secondary-color;
+  background-color: $ash-80;
 }
 
 /* Disabled Button State */
@@ -683,7 +686,7 @@ span.results-count {
 @media (max-width: 1281px) {
   #edit-actions #edit-reset-publications-individual-page-search-sidebar {
     margin-left: 0;
-    margin-top: 4px;
+    margin-top: 0px;
   }
 }
 
@@ -758,5 +761,10 @@ span.results-count {
   }
   .publication-view-col.views-col.col-2 {
     margin-left: 0;
+  }
+}
+@media (max-width: 799px) {
+  .publication-content-header {
+    flex-grow: 1 !important;
   }
 }
