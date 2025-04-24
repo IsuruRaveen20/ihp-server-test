@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.publications.field_abstract
     - field.field.node.publications.field_areas
     - field.field.node.publications.field_authors
+    - field.field.node.publications.field_authors_
     - field.field.node.publications.field_authors_content
     - field.field.node.publications.field_category
     - field.field.node.publications.field_country
@@ -327,25 +328,6 @@ third_party_settings:
               block_serialized: null
             weight: 2
             additional: {  }
-          50c39cdf-3dff-4f34-9817-33a0e19ff015:
-            uuid: 50c39cdf-3dff-4f34-9817-33a0e19ff015
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_authors'
-              label: Authors
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_label
-                label: inline
-                settings:
-                  link: true
-                third_party_settings: {  }
-            weight: 3
-            additional: {  }
           a498dc2d-c62b-422e-a493-688f191fd7b9:
             uuid: a498dc2d-c62b-422e-a493-688f191fd7b9
             region: first
@@ -363,7 +345,7 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 4
+            weight: 7
             additional: {  }
           43bbb7d7-08a4-4569-a94c-531a5dfc3e7f:
             uuid: 43bbb7d7-08a4-4569-a94c-531a5dfc3e7f
@@ -382,7 +364,7 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 5
+            weight: 8
             additional: {  }
           2fff673c-6c3d-41fc-88c0-fe9831b505d0:
             uuid: 2fff673c-6c3d-41fc-88c0-fe9831b505d0
@@ -401,7 +383,117 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
+            weight: 9
+            additional: {  }
+          c6c40db8-1516-4137-9d40-9a2034cc9a2b:
+            uuid: c6c40db8-1516-4137-9d40-9a2034cc9a2b
+            region: second
+            configuration:
+              id: 'field_block:node:publications:field_publications'
+              label: Related
+              label_display: visible
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          105abbfa-c042-48d0-977e-e2daa47472b5:
+            uuid: 105abbfa-c042-48d0-977e-e2daa47472b5
+            region: second
+            configuration:
+              id: 'block_content:51f1ee95-968c-4985-ab2c-245a46118c09'
+              label: 'Publication Order'
+              label_display: '0'
+              provider: block_content
+              status: true
+              info: ''
+              view_mode: full
+              context_mapping: {  }
+            weight: 2
+            additional: {  }
+          0519897b-faa7-4695-a295-17de63386b51:
+            uuid: 0519897b-faa7-4695-a295-17de63386b51
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_keywords'
+              label: Keywords
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: inline
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 15
+            additional: {  }
+          c729982e-2467-48c2-b068-68516e8a755e:
+            uuid: c729982e-2467-48c2-b068-68516e8a755e
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_authors_content'
+              label: 'Authors content'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          4c76b996-2852-4baa-8e55-2d00f305b349:
+            uuid: 4c76b996-2852-4baa-8e55-2d00f305b349
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_date'
+              label: 'Year of publication'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_default
+                label: inline
+                settings:
+                  timezone_override: ''
+                  format_type: html_year
+                third_party_settings: {  }
             weight: 6
+            additional: {  }
+          5fe2aaaa-664d-4713-ada6-18f978142099:
+            uuid: 5fe2aaaa-664d-4713-ada6-18f978142099
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_country'
+              label: Country
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: inline
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 10
             additional: {  }
           1f689489-dc33-40df-b3ca-a0f0c1137cd8:
             uuid: 1f689489-dc33-40df-b3ca-a0f0c1137cd8
@@ -460,77 +552,6 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 13
             additional: {  }
-          c6c40db8-1516-4137-9d40-9a2034cc9a2b:
-            uuid: c6c40db8-1516-4137-9d40-9a2034cc9a2b
-            region: second
-            configuration:
-              id: 'field_block:node:publications:field_publications'
-              label: Related
-              label_display: visible
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_label
-                label: hidden
-                settings:
-                  link: true
-                third_party_settings: {  }
-            weight: 0
-            additional: {  }
-          105abbfa-c042-48d0-977e-e2daa47472b5:
-            uuid: 105abbfa-c042-48d0-977e-e2daa47472b5
-            region: second
-            configuration:
-              id: 'block_content:51f1ee95-968c-4985-ab2c-245a46118c09'
-              label: 'Publication Order'
-              label_display: '0'
-              provider: block_content
-              status: true
-              info: ''
-              view_mode: full
-              context_mapping: {  }
-            weight: 2
-            additional: {  }
-          0519897b-faa7-4695-a295-17de63386b51:
-            uuid: 0519897b-faa7-4695-a295-17de63386b51
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_keywords'
-              label: Keywords
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_label
-                label: inline
-                settings:
-                  link: true
-                third_party_settings: {  }
-            weight: 9
-            additional: {  }
-          5fe2aaaa-664d-4713-ada6-18f978142099:
-            uuid: 5fe2aaaa-664d-4713-ada6-18f978142099
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_country'
-              label: Country
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_label
-                label: inline
-                settings:
-                  link: true
-                third_party_settings: {  }
-            weight: 10
-            additional: {  }
           0028a6d0-9630-4b5f-a67e-4a5871515308:
             uuid: 0028a6d0-9630-4b5f-a67e-4a5871515308
             region: first
@@ -548,27 +569,7 @@ third_party_settings:
                 settings:
                   link_to_entity: false
                 third_party_settings: {  }
-            weight: 15
-            additional: {  }
-          4c76b996-2852-4baa-8e55-2d00f305b349:
-            uuid: 4c76b996-2852-4baa-8e55-2d00f305b349
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_date'
-              label: 'Year of publication'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: datetime_default
-                label: inline
-                settings:
-                  timezone_override: ''
-                  format_type: html_year
-                third_party_settings: {  }
-            weight: 17
+            weight: 14
             additional: {  }
         third_party_settings: {  }
       -
@@ -888,6 +889,7 @@ content:
     region: content
 hidden:
   field_areas: true
+  field_authors_: true
   field_authors_content: true
   field_country: true
   field_date: true
