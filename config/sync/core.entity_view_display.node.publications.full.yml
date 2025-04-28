@@ -344,7 +344,7 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 7
+            weight: 5
             additional: {  }
           43bbb7d7-08a4-4569-a94c-531a5dfc3e7f:
             uuid: 43bbb7d7-08a4-4569-a94c-531a5dfc3e7f
@@ -363,7 +363,7 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 8
+            weight: 6
             additional: {  }
           2fff673c-6c3d-41fc-88c0-fe9831b505d0:
             uuid: 2fff673c-6c3d-41fc-88c0-fe9831b505d0
@@ -382,7 +382,64 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 9
+            weight: 7
+            additional: {  }
+          1f689489-dc33-40df-b3ca-a0f0c1137cd8:
+            uuid: 1f689489-dc33-40df-b3ca-a0f0c1137cd8
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_pages'
+              label: Pages
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: inline
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 10
+            additional: {  }
+          af98c36a-d69f-4a13-882b-e0d1e98c4659:
+            uuid: af98c36a-d69f-4a13-882b-e0d1e98c4659
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_dimensions'
+              label: Dimensions
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: inline
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 11
+            additional: {  }
+          7e420e04-d1f6-4af7-b6f0-6b94af3de4e0:
+            uuid: 7e420e04-d1f6-4af7-b6f0-6b94af3de4e0
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_isbn_no'
+              label: 'ISBN No'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: inline
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 12
             additional: {  }
           c6c40db8-1516-4137-9d40-9a2034cc9a2b:
             uuid: c6c40db8-1516-4137-9d40-9a2034cc9a2b
@@ -434,14 +491,14 @@ third_party_settings:
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 15
+            weight: 8
             additional: {  }
-          c729982e-2467-48c2-b068-68516e8a755e:
-            uuid: c729982e-2467-48c2-b068-68516e8a755e
+          5fe2aaaa-664d-4713-ada6-18f978142099:
+            uuid: 5fe2aaaa-664d-4713-ada6-18f978142099
             region: first
             configuration:
-              id: 'field_block:node:publications:field_authors_content'
-              label: 'Authors content'
+              id: 'field_block:node:publications:field_country'
+              label: Country
               label_display: '0'
               provider: layout_builder
               context_mapping:
@@ -449,11 +506,30 @@ third_party_settings:
                 view_mode: view_mode
               formatter:
                 type: entity_reference_label
-                label: above
+                label: inline
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 3
+            weight: 9
+            additional: {  }
+          0028a6d0-9630-4b5f-a67e-4a5871515308:
+            uuid: 0028a6d0-9630-4b5f-a67e-4a5871515308
+            region: first
+            configuration:
+              id: 'field_block:node:publications:field_isbn_no_e_version'
+              label: 'ISBN No e-version'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: inline
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 13
             additional: {  }
           4c76b996-2852-4baa-8e55-2d00f305b349:
             uuid: 4c76b996-2852-4baa-8e55-2d00f305b349
@@ -473,14 +549,14 @@ third_party_settings:
                   timezone_override: ''
                   format_type: html_year
                 third_party_settings: {  }
-            weight: 6
+            weight: 14
             additional: {  }
-          5fe2aaaa-664d-4713-ada6-18f978142099:
-            uuid: 5fe2aaaa-664d-4713-ada6-18f978142099
+          c729982e-2467-48c2-b068-68516e8a755e:
+            uuid: c729982e-2467-48c2-b068-68516e8a755e
             region: first
             configuration:
-              id: 'field_block:node:publications:field_country'
-              label: Country
+              id: 'field_block:node:publications:field_authors_content'
+              label: 'Authors content'
               label_display: '0'
               provider: layout_builder
               context_mapping:
@@ -488,87 +564,11 @@ third_party_settings:
                 view_mode: view_mode
               formatter:
                 type: entity_reference_label
-                label: inline
+                label: above
                 settings:
                   link: true
                 third_party_settings: {  }
-            weight: 10
-            additional: {  }
-          1f689489-dc33-40df-b3ca-a0f0c1137cd8:
-            uuid: 1f689489-dc33-40df-b3ca-a0f0c1137cd8
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_pages'
-              label: Pages
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: string
-                label: inline
-                settings:
-                  link_to_entity: false
-                third_party_settings: {  }
-            weight: 11
-            additional: {  }
-          af98c36a-d69f-4a13-882b-e0d1e98c4659:
-            uuid: af98c36a-d69f-4a13-882b-e0d1e98c4659
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_dimensions'
-              label: Dimensions
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: string
-                label: inline
-                settings:
-                  link_to_entity: false
-                third_party_settings: {  }
-            weight: 12
-            additional: {  }
-          7e420e04-d1f6-4af7-b6f0-6b94af3de4e0:
-            uuid: 7e420e04-d1f6-4af7-b6f0-6b94af3de4e0
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_isbn_no'
-              label: 'ISBN No'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: string
-                label: inline
-                settings:
-                  link_to_entity: false
-                third_party_settings: {  }
-            weight: 13
-            additional: {  }
-          0028a6d0-9630-4b5f-a67e-4a5871515308:
-            uuid: 0028a6d0-9630-4b5f-a67e-4a5871515308
-            region: first
-            configuration:
-              id: 'field_block:node:publications:field_isbn_no_e_version'
-              label: 'ISBN No e-version'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: string
-                label: inline
-                settings:
-                  link_to_entity: false
-                third_party_settings: {  }
-            weight: 14
+            weight: 3
             additional: {  }
         third_party_settings: {  }
       -
@@ -888,6 +888,7 @@ content:
     region: content
 hidden:
   field_areas: true
+  field_authors_: true
   field_authors_content: true
   field_country: true
   field_date: true

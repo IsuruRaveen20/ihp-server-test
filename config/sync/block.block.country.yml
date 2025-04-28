@@ -12,7 +12,7 @@ dependencies:
 id: country
 theme: STARTERKIT
 region: sidebar_second
-weight: 0
+weight: -25
 provider: null
 plugin: 'facet_block:country'
 settings:

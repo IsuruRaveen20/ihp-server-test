@@ -70,7 +70,7 @@ content:
     third_party_settings: {  }
   created:
     type: datetime_timestamp
-    weight: 43
+    weight: 42
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -84,23 +84,13 @@ content:
     third_party_settings: {  }
   field_areas:
     type: options_select
-    weight: 34
+    weight: 33
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_authors:
-    type: entity_reference_autocomplete
-    weight: 32
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_authors_content:
     type: entity_reference_autocomplete
-    weight: 33
+    weight: 32
     region: content
     settings:
       match_operator: CONTAINS
@@ -193,7 +183,7 @@ content:
     third_party_settings: {  }
   field_keywords:
     type: entity_reference_autocomplete
-    weight: 36
+    weight: 35
     region: content
     settings:
       match_operator: CONTAINS
@@ -245,7 +235,7 @@ content:
     third_party_settings: {  }
   field_projects:
     type: entity_reference_autocomplete
-    weight: 40
+    weight: 39
     region: content
     settings:
       match_operator: CONTAINS
@@ -255,7 +245,7 @@ content:
     third_party_settings: {  }
   field_publication_buy_book_url:
     type: link_default
-    weight: 38
+    weight: 37
     region: content
     settings:
       placeholder_url: ''
@@ -271,7 +261,7 @@ content:
     third_party_settings: {  }
   field_publications:
     type: entity_reference_autocomplete
-    weight: 39
+    weight: 38
     region: content
     settings:
       match_operator: CONTAINS
@@ -287,7 +277,7 @@ content:
     third_party_settings: {  }
   field_related_links:
     type: link_default
-    weight: 41
+    weight: 40
     region: content
     settings:
       placeholder_url: ''
@@ -346,7 +336,7 @@ content:
     third_party_settings: {  }
   field_tags:
     type: entity_reference_autocomplete
-    weight: 37
+    weight: 36
     region: content
     settings:
       match_operator: CONTAINS
@@ -356,7 +346,7 @@ content:
     third_party_settings: {  }
   field_topics:
     type: options_select
-    weight: 35
+    weight: 34
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -375,27 +365,27 @@ content:
     third_party_settings: {  }
   path:
     type: path
-    weight: 46
+    weight: 45
     region: content
     settings: {  }
     third_party_settings: {  }
   promote:
     type: boolean_checkbox
-    weight: 44
+    weight: 43
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 47
+    weight: 46
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   sticky:
     type: boolean_checkbox
-    weight: 45
+    weight: 44
     region: content
     settings:
       display_label: true
@@ -410,7 +400,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 42
+    weight: 41
     region: content
     settings:
       match_operator: CONTAINS
@@ -419,9 +409,9 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 48
+    weight: 47
     region: content
     settings: {  }
     third_party_settings: {  }
 hidden:
-  field_authors_: true
+  field_authors: true
