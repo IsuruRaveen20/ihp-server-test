@@ -1,6 +1,6 @@
 uuid: 5c4c8ee9-3af2-40e6-b531-3b0ce42a7096
 langcode: en
-status: false
+status: true
 dependencies:
   config:
     - views.view.press_release_search

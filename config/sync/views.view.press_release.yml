@@ -1,6 +1,6 @@
 uuid: 70af612c-24dc-4e0b-ad1b-514fe76f68f3
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - field.storage.node.field_date
@@ -604,7 +604,7 @@ display:
       defaults:
         fields: false
       display_extenders: {  }
-      path: press-releases
+      path: press-releases-old
     cache_metadata:
       max-age: -1
       contexts:

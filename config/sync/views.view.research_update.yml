@@ -725,7 +725,7 @@ display:
       defaults:
         fields: false
       display_extenders: {  }
-      path: research-updates
+      path: research-updates-old
     cache_metadata:
       max-age: -1
       contexts:
