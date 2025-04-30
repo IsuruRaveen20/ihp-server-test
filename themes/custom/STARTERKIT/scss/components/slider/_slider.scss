@@ -20,6 +20,8 @@ div#home-slider {
 
 .uk-container {
   max-width: 85%;
+  // max-width: 85%;
+  max-width: 93%;
 }
 
 /* This is to set a margin for sections which we do not need to be full-width. Due to the above CSS, any content will be full width by default. If required, we can add "@s, @m etc." breakpoints specified in the UIkit docs to apply these to specific viewport widths only. */

@@ -2,9 +2,12 @@
 
 .views-exposed-form {
   padding: 2% 0;
+  padding-top: 0;
 }
 
-.uk-form-controls .uk-input, .uk-form-controls .uk-select, .uk-form-controls .uk-textarea{
+.uk-form-controls .uk-input,
+.uk-form-controls .uk-select,
+.uk-form-controls .uk-textarea {
   font-size: 0.875rem;
 }
 
@@ -40,8 +43,15 @@
 }
 
 div#edit-actions {
-  display: block;
+  display: flex;
   clear: both;
+  justify-content: space-between;
+  gap: 15px;
+}
+@media (max-width: 812px) {
+  div#edit-actions {
+    justify-content: flex-start;
+  }
 }
 
 /* "#edit-actions" is the ID of the parent element of the "SEARCH" button. */
@@ -55,17 +65,17 @@ div#edit-actions {
   font-family: $font-family-base;
 }
 
-#search-block-form #edit-actions>input:hover,
+#search-block-form #edit-actions > input:hover,
 .uk-button-default {
   color: $secondary-color;
 }
 
 .user-login-form #edit-submit {
-  color: $secondary-color ;
+  color: $secondary-color;
 }
 
 /* NOTE this and above CSS is same for both inner and front pages */
-#edit-actions>input:hover {
+#edit-actions > input:hover {
   /*color: black;*/
 }
 
@@ -114,7 +124,6 @@ div#edit-actions {
   display: block;
 }
 
-
 /* Styles to be applied to block when hovering. Position needs to be adjusted or else textfield appears above the level of the navbar items. */
 #STARTERKIT-search:hover {
   transition: all 0.5s ease-in-out;
@@ -157,4 +166,3 @@ div#edit-actions--2 {
   border: 1px solid $border-color-main;
   margin-right: 15.2%;
 }
-

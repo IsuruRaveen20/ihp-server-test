@@ -6,7 +6,8 @@ em {
 
 //Adjust container width
 .uk-container {
-  max-width: 85%;
+  // max-width: 85%;
+  max-width: 93%;
 }
 
 .layout--twocol-section {
@@ -26,22 +27,24 @@ em {
   display: inline-block;
 }
 
-.layout--twocol-section.layout--twocol-section--67-33>.layout__region--second {
+.layout--twocol-section.layout--twocol-section--67-33
+  > .layout__region--second {
   flex: 0 1 30%;
 }
 
-.layout--twocol-section.layout--twocol-section--33-67>.layout__region--first {
+.layout--twocol-section.layout--twocol-section--33-67 > .layout__region--first {
   flex: 0 1 30%;
 }
 
-.layout--twocol-section.layout--twocol-section--33-67>.layout__region--second,
-.layout--twocol-section.layout--twocol-section--67-33>.layout__region--first {
+.layout--twocol-section.layout--twocol-section--33-67 > .layout__region--second,
+.layout--twocol-section.layout--twocol-section--67-33 > .layout__region--first {
   flex: 0 1 67%;
   padding: 0 2% 0 0%;
   border-right: 1px solid $primary-color;
 }
 
-.field--name-field-featured, .field--name-field-key{
+.field--name-field-featured,
+.field--name-field-key {
   float: left !important;
   margin-right: 20px !important;
 }
@@ -49,7 +52,6 @@ em {
 .pager__item.is-active.uk-active {
   padding-top: 10px;
 }
-
 
 span.fieldset-legend {
   color: $primary-color;
@@ -62,12 +64,12 @@ span.fieldset-legend {
   margin: 0 !important;
 }
 
-.js-form-type-checkbox span{
+.js-form-type-checkbox span {
   color: $taxonomy-text-color;
   font-size: 1rem;
 }
 
-.js-form-type-checkbox label{
+.js-form-type-checkbox label {
   padding-left: 0px;
 }
 
@@ -77,11 +79,39 @@ fieldset.form-wrapper {
   overflow: auto !important;
 }
 
-.uk-button-default{
-  width:160px;
+.uk-button-default {
+  width: $button-width;
 }
 
 a.feed-icon {
   display: none;
 }
 
+@media (min-width: 728px) and (max-width: 919px) {
+  .uk-button-default {
+    width: 114px;
+  }
+}
+
+@media (min-width: 920px) and (max-width: 1057px) {
+  .uk-button-default {
+    width: 135px;
+  }
+}
+
+@media (min-width: 1058px) and (max-width: 1227px) {
+  .uk-button-default {
+    width: 159px;
+  }
+}
+
+@media (min-width: 1228px) and (max-width: 1424px) {
+  .uk-button-default {
+    width: 188px;
+  }
+}
+@media (min-width: 1425px) {
+  .uk-button-default {
+    width: $button-width;
+  }
+}
