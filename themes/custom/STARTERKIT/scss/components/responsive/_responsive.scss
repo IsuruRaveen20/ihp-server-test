@@ -913,4 +913,13 @@
       margin-top: 0px !important;
     }
   }
+  .feature-description {
+    bottom: -72px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+  #home-discoverourresearch.slick__slide {
+    width: 643px !important;
+  }
 }
