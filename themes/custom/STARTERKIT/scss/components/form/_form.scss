@@ -59,7 +59,7 @@ div#edit-actions {
 /* NOTE this CSS is the same for both inner and front pages */
 #search-block-form .form-actions .uk-button-default {
   transition: all 0.3s ease;
-  background-color: transparent;
+  background-color: $highlights-bg-color;
   border: none;
   color: $white;
   font-family: $font-family-base;

@@ -460,9 +460,10 @@ body {
 }
 
 #publication-content-rhs .block-block-content {
-  background-color: $light-ash;
+  background-color: $highlights-bg-color;
   width: 100%;
   display: inline-block;
+  border: 1px solid $border-color-main;
 }
 
 .publication-content .layout__region--second,

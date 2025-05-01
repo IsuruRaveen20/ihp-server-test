@@ -75,7 +75,8 @@
       margin-right: 5px;**/
 }
 
-.block-field-blocknodepublicationsfield-authors-content div.uk-margin:last-child:after {
+.block-field-blocknodepublicationsfield-authors-content
+  div.uk-margin:last-child:after {
   /**content: "";**/
 }
 
@@ -138,7 +139,7 @@
 }
 
 .block-field-blocknodepublicationsfield-types div .uk-margin {
-  margin-bottom: 5px;
+  margin-bottom: 7px;
   margin-top: 5px !important;
 }
 
@@ -210,7 +211,7 @@
 }
 
 .block-field-blocknodepublicationsfield-country div .uk-margin {
-  margin-bottom: 5px;
+  margin-bottom: 7px;
   margin-top: 5px !important;
 }
 
@@ -241,7 +242,7 @@
 }
 
 .block-field-blocknodepublicationsfield-pages div .uk-margin {
-  margin-bottom: 5px;
+  margin-bottom: 7px;
   margin-top: 5px !important;
 }
 
@@ -277,15 +278,20 @@
   color: $highlights_links;
 }
 
+#publication-layout-section-1 .block-field-blocknodepublicationsfield-date {
+  border: none;
+}
+
 .block-field-blocknodepublicationsfield-date div .uk-margin {
-  margin-bottom: 5px;
-  margin-top: 5px !important;
+  margin-bottom: 12px;
+  margin-top: -5px !important;
 }
 
 .block-field-blocknodepublicationsfield-date div div:first-child {
   float: left;
   display: inline-block;
   width: 30%;
+  margin-top: 5px;
 }
 .block-field-blocknodepublicationsfield-isbn-no-e-version {
   border-bottom: 1px solid $border-color-main;
@@ -488,7 +494,7 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationsfield-topics div .uk-margin {
-  margin-bottom: 5px !important;
+  margin-bottom: 7px !important;
   margin-top: 0px !important;
 }
 
@@ -527,7 +533,7 @@ h2.sub-heading {
 }
 
 .block-field-blocknodepublicationsfield-keywords div .uk-margin {
-  margin-bottom: 5px !important;
+  margin-bottom: 7px !important;
   margin-top: 0px !important;
 }
 
@@ -742,4 +748,7 @@ div#edit-actions--2 {
   #edit-field-types-target-id-collapsible {
   border: 1px solid $highlights-bg-color;
   margin-right: 15.2%;
+}
+.block-field-blocknodepublicationsbody ol {
+  padding-left: 19px;
 }
