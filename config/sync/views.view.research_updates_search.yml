@@ -811,7 +811,22 @@ display:
             offset: false
             offset_label: Offset
           quantity: 4
+      empty:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: "<h1>No results found!</h1>\r\n"
+            format: basic_html
+          tokenize: false
       defaults:
+        empty: false
         pager: false
         fields: false
         header: false

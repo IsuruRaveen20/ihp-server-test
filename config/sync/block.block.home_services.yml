@@ -12,7 +12,7 @@ dependencies:
 id: home_services
 theme: STARTERKIT
 region: content
-weight: -23
+weight: -22
 provider: null
 plugin: 'block_content:a881f14d-15cb-4ca0-8128-bde5dd217dc2'
 settings:
