@@ -71,6 +71,7 @@ body {
           .text_deco {
             text-decoration: none;
             color: $highlights_links;
+            text-transform: capitalize;
 
             &:hover {
               color: $secondary-color;
