@@ -38,7 +38,6 @@
  * @ingroup uikit_themeable
  */
 #}
-
 {% if label_hidden %}
   {% if multiple %}
     <div{{ attributes }}>
@@ -48,7 +47,7 @@
     </div>
   {% else %}
     {% for item in items %}
-      <div{{ attributes.addClass('uk-margin') }}>{{ item.content }}</div>
+      <div{{ attributes.addClass('uk-margin', 'nav-logo') }}>{{ item.content }}</div>
     {% endfor %}
   {% endif %}
 {% else %}

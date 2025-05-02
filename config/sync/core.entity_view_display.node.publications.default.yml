@@ -743,6 +743,25 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 47
             additional: {  }
+          1ccd81d9-53fc-45d6-bf72-3232324438a0:
+            uuid: 1ccd81d9-53fc-45d6-bf72-3232324438a0
+            region: content
+            configuration:
+              id: 'field_block:node:publications:field_authors_content'
+              label: 'Authors content'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 48
+            additional: {  }
         third_party_settings: {  }
 id: node.publications.default
 targetEntityType: node
@@ -1095,4 +1114,5 @@ content:
     weight: 100
     region: content
 hidden:
+  field_authors_: true
   search_api_excerpt: true

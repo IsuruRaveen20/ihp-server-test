@@ -71,6 +71,7 @@ body {
           .text_deco {
             text-decoration: none;
             color: $highlights_links;
+            text-transform: capitalize;
 
             &:hover {
               color: $secondary-color;
@@ -229,7 +230,7 @@ body {
     cursor: pointer;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: end;
 
     img {
       width: 20px;
@@ -303,6 +304,7 @@ body {
   margin-top: 0px !important;
   clear: left;
   color: $black;
+  margin-bottom: 0px;
 
   a {
     color: $primary-color;
@@ -315,6 +317,7 @@ body {
 
 .publication-view-short-desc p {
   font-size: $body-text-size !important;
+  color: $highlights_links;
 }
 
 .publication-view-authors::before {
@@ -458,9 +461,10 @@ body {
 }
 
 #publication-content-rhs .block-block-content {
-  background-color: $light-ash;
+  background-color: $highlights-bg-color;
   width: 100%;
   display: inline-block;
+  border: 1px solid $border-color-main;
 }
 
 .publication-content .layout__region--second,
@@ -522,7 +526,7 @@ body {
 
 .publication-search-view-col {
   border-bottom: 1px solid $primary-color !important;
-  padding: 1% 0px;
+  padding: 0.25% 0px;
 }
 
 .publication-search-view-date {
@@ -604,12 +608,12 @@ span.results-count {
   p {
     float: left;
     clear: left;
-    margin-bottom: 1.5em;
+    margin-bottom: 0.75em;
     margin-top: 0.4em;
   }
 
   .publication-viewdate {
-    margin-bottom: 0.5em;
+    margin-bottom: -4px;
   }
 }
 
@@ -629,7 +633,7 @@ span.results-count {
 .facet-reset-card {
   border: 1px solid $inverse-color;
   border-radius: 8px;
-  padding: 15px;
+  // padding: 15px;
   margin-bottom: 10px;
   background-color: $inverse-color;
   //box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
@@ -644,20 +648,22 @@ span.results-count {
 
 /* Reset All Button Styling */
 .btn-reset-all {
-  background-color: $secondary-color;
-  color: $inverse-color;
+  background-color: $highlights-bg-color;
+  color: $black;
   padding: 10px 20px;
-  font-size: 16px;
+  font-size: $rhs-content-size;
   border: none;
-  border-radius: 5px;
+  border-radius: 0px;
   cursor: pointer;
   transition: background-color 0.3s ease;
+  text-transform: uppercase;
+  width: 100%;
 }
 
 /* Hover and Focus Effects */
 .btn-reset-all:hover,
 .btn-reset-all:focus {
-  background-color: $secondary-color;
+  background-color: $ash-80;
 }
 
 /* Disabled Button State */
@@ -683,7 +689,7 @@ span.results-count {
 @media (max-width: 1281px) {
   #edit-actions #edit-reset-publications-individual-page-search-sidebar {
     margin-left: 0;
-    margin-top: 4px;
+    margin-top: 0px;
   }
 }
 
@@ -758,5 +764,29 @@ span.results-count {
   }
   .publication-view-col.views-col.col-2 {
     margin-left: 0;
+  }
+}
+.uk-margin .content-type-date time {
+  font-size: $rhs-title-size !important;
+}
+
+//.content-type-date {
+//  time {
+//    font-size: $date-font-size;
+//    color: $highlights_links;
+//  }
+//}
+@media (min-width: 481px) and (max-width: 768px) {
+  /* Mobile landscape & tablets */
+  .publication-view-col {
+    width: 100% !important;
+  }
+  .publication-view-col.views-col.col-2 {
+    margin-left: 0;
+  }
+}
+@media (max-width: 799px) {
+  .publication-content-header {
+    flex-grow: 1 !important;
   }
 }

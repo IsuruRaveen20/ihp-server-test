@@ -1,0 +1,28 @@
+uuid: 9daa7d3c-da37-419c-ada1-b25004aecc97
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.our_projects
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: exposedformour_projectspage_1
+theme: STARTERKIT
+region: content
+weight: -31
+provider: null
+plugin: 'views_exposed_filter_block:our_projects-page_1'
+settings:
+  id: 'views_exposed_filter_block:our_projects-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

@@ -323,7 +323,8 @@
 }
 
 .project_aside_adjustment {
-  margin-left: 2em;
+  // margin-left: 2em;
+  margin-left: 1.45em;
 }
 
 /**
@@ -506,4 +507,8 @@
 
 .organization-text {
   font-size: 1.7rem;
+}
+
+.block-views-exposed-filter-blockour-projects-page-1 {
+  margin-right: 40px;
 }

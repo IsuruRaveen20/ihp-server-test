@@ -675,7 +675,7 @@
 
   #ourpublications h2 {
     font-family: $main-titles;
-    font-weight: 600;
+    font-weight: $font-weight-bold;
     font-size: 10pt !important;
     color: $secondary-color;
   }
@@ -912,5 +912,14 @@
     .front #searchform {
       margin-top: 0px !important;
     }
+  }
+  .feature-description {
+    bottom: -72px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+  #home-discoverourresearch.slick__slide {
+    width: 643px !important;
   }
 }

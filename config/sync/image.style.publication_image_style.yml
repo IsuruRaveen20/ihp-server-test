@@ -1,0 +1,14 @@
+uuid: c5719a8a-b516-4d95-8247-5f1405f8baf0
+langcode: en
+status: true
+dependencies: {  }
+name: publication_image_style
+label: 'Publication Image Style'
+effects:
+  f530f57e-02c6-4261-9296-8236decffe7c:
+    uuid: f530f57e-02c6-4261-9296-8236decffe7c
+    id: image_resize
+    weight: 1
+    data:
+      width: 300
+      height: 450

@@ -52,17 +52,17 @@
     {% if page.navbar %}
         {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
         {% if is_front %}
-            <nav{{ navbar_attributes.addClass('front') }}> 
+            <nav{{ navbar_attributes.addClass('front') }}>
         {% else %}
             <nav{{ navbar_attributes.addClass('inner') }}>
         {% endif %}
-        
+
         {% if page.offcanvas %}
           <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle uk-navbar-toggle-icon></a>
         {% endif %}
 
         <div class="main-menu">{{ page.navbar }}</div>
-        
+
       </nav>
     {% endif %}
   </header>
@@ -84,7 +84,7 @@
       </main>
 
       {% if page.sidebar_first %}
-        <aside{{ sidebar_first_attributes }}>
+          <aside{{ sidebar_first_attributes.addClass('sidebar-width') }}>
           {{ page.sidebar_first }}
         </aside>
       {% endif %}

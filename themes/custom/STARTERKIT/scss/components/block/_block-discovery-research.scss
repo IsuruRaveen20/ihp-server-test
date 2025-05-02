@@ -185,3 +185,12 @@ div#home-discoverourresearch h1 {
   width: 80%;
   min-height: 120px;
 }
+@media (max-width: 575.98px) {
+  #views-block__home-discoverourresearch-block-1 .uk-margin {
+    margin: auto;
+    width: 94%;
+  }
+  .uk-scrollspy-inview {
+    margin-left: 15px !important;
+  }
+}

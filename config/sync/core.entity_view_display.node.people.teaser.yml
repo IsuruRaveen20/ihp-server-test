@@ -45,12 +45,9 @@ content:
       overlay: ''
       title: ''
       vanilla: false
-      by_delta: -1
       layout: ''
       view_mode: ''
       cache: 0
-      admin_uri: ''
-      use_lb: false
       background: false
       box_caption: ''
       box_caption_custom: ''
@@ -74,6 +71,9 @@ content:
       svg_sanitize_remote: false
       svg_hide_caption: false
       svg_attributes: ''
+      by_delta: -1
+      admin_uri: ''
+      use_lb: false
     third_party_settings: {  }
     weight: 6
     region: content

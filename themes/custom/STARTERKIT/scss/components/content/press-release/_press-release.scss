@@ -14,16 +14,89 @@
   padding: 1% 0px;
 }
 
+.press-release-search-view-title {
+  font-size: 1.1669rem;
+  display: inline-block;
+  font-weight: 600;
+}
+
 .press-release-view-title a {
   color: $primary-color;
 }
 
-.press-release-view-date {
-  margin-bottom: 20px;
+.press-release-search-view-col {
+  border-bottom: 2px solid $primary-color !important;
+  padding: 1% 0px;
 }
 
-.press-release-view-date time {
-  color: $highlights_links;
+.press-release-viewdate {
+  float: left;
+  color: $taxonomy-text-color !important;
   text-transform: uppercase;
   font-size: $date-font-size !important;
+  margin-top: 0px !important;
 }
+
+.press-release-search-view-title {
+
+  font-size: $h3-font-size;
+  display: block;
+  font-weight: $font-weight-bold;
+  margin-top: 0px !important;
+  clear: left;
+  color: $black;
+
+  a {
+    color: $primary-color;
+
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+}
+
+.press-release-short-description {
+  font-size: 16px;
+  color: #444;
+  text-align: left; /* <-- Important */
+}
+
+//Commented codes
+
+//.press-release-search-view-col {
+//  margin: 0;
+//
+//  h2 {
+//    font-weight: 600;
+//    float: left;
+//    clear: left;
+//    margin-bottom: 0.125em;
+//    margin-top: 0.125em;
+//
+//    a {
+//      color: $primary-color;
+//
+//      &:hover {
+//        color: $secondary-color;
+//      }
+//    }
+//  }
+//
+//  p {
+//    float: left;
+//    clear: left;
+//    margin-bottom: 1.5em;
+//    margin-top: 0.4em;
+//  }
+//
+//  .press-release-viewdate {
+//    font-size: 12px;
+//    color: #666;
+//    text-transform: uppercase;
+//    margin-bottom: 8px;
+//  }
+//
+//  .press-release-view-ownership {
+//    visibility: hidden; /* Hide ownership text but keep space */
+//  }
+//}

@@ -1,0 +1,20 @@
+uuid: 68c68772-1ea5-4a4c-8428-254a782e4ede
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - STARTERKIT
+id: messages
+theme: STARTERKIT
+region: header
+weight: -28
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Messages
+  label_display: '0'
+  provider: system
+visibility: {  }

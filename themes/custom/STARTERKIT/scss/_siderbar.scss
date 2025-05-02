@@ -1,10 +1,15 @@
 //Variables for colors
 $sidebar-color: $primary-color;
 
-#page--sidebar-first{
+#page--sidebar-first {
   border-right: 1px solid $sidebar-color !important;
 }
 
-#page--sidebar-second{
+#page--sidebar-second {
   border-left: 1px solid $sidebar-color !important;
+  padding-left: 2px;
+}
+
+.sidebar-width{
+  width: 22%;
 }

@@ -142,6 +142,13 @@
 .uk-form-label {
   color: $primary-color;
   font-size: 0.875rem;
+  margin-top: -6px;
+}
+@media (max-width: 812px) {
+  .uk-accordion-title,
+  .uk-form-label {
+    margin-top: 10px;
+  }
 }
 
 /*** Research Update Landing Page ***/
