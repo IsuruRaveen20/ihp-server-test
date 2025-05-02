@@ -66,3 +66,8 @@ footer[role="contentinfo"] {
   font-family: $main-titles;
   font-size: 10pt;
 }
+@media (max-width: 575.98px) {
+  .footer-logo img {
+    display: inline-block !important;
+  }
+}
