@@ -117,9 +117,11 @@
         const urlParams = new URLSearchParams(window.location.search);
         const activeFacets = [];
         urlParams.forEach((value, key) => {
-          if (key !== 'keyword') {
-            activeFacets.push({ id: key, name: value });
+          // Skip only the pagination parameter
+          if (key === 'page' || key === 'keyword') {
+            return;
           }
+          activeFacets.push({ id: key, name: value });
         });
         showPreloader();
         saveFacets(activeFacets);
