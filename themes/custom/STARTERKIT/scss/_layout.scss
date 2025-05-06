@@ -87,6 +87,10 @@ a.feed-icon {
   display: none;
 }
 
+.js-form-type-textfield {
+  margin-bottom: -18px;
+}
+
 @media (min-width: 728px) and (max-width: 919px) {
   .uk-button-default {
     width: 114px;
@@ -117,4 +121,7 @@ a.feed-icon {
 }
 .uk-button-default {
   background-color: $highlights-bg-color !important;
+}
+.publication-layout-section-1 {
+  margin-bottom: 6px !important;
 }
