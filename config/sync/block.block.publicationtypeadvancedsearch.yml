@@ -1,0 +1,29 @@
+uuid: 36a84b01-ef9b-495b-87bd-c5dc3888bf7f
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.publication_type_advanced_search
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: publicationtypeadvancedsearch
+theme: STARTERKIT
+region: sidebar_second
+weight: -22
+provider: null
+plugin: 'facet_block:publication_type_advanced_search'
+settings:
+  id: 'facet_block:publication_type_advanced_search'
+  label: 'Publication Type Advanced Search'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: publicationtypeadvancedsearch
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /advanced-search

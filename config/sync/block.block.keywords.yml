@@ -12,7 +12,7 @@ dependencies:
 id: keywords
 theme: STARTERKIT
 region: sidebar_second
-weight: -33
+weight: -37
 provider: null
 plugin: 'facet_block:keywords'
 settings:

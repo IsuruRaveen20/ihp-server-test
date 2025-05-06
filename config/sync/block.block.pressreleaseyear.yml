@@ -12,7 +12,7 @@ dependencies:
 id: pressreleaseyear
 theme: STARTERKIT
 region: sidebar_second
-weight: -30
+weight: -34
 provider: null
 plugin: 'facet_block:pre'
 settings:

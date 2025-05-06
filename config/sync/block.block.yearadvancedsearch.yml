@@ -1,0 +1,29 @@
+uuid: 9a1cb0c2-f35a-4a29-9e8d-20e31122c06a
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.year_advanced_search
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: yearadvancedsearch
+theme: STARTERKIT
+region: sidebar_second
+weight: -25
+provider: null
+plugin: 'facet_block:year_advanced_search'
+settings:
+  id: 'facet_block:year_advanced_search'
+  label: 'Year Advanced Search'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: yearadvancedsearch
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /advanced-search

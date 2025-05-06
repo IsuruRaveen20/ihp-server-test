@@ -1,0 +1,210 @@
+uuid: 68b78c53-c778-456e-9d28-dbea888102a7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_abstract
+    - field.storage.node.field_authors_content
+    - field.storage.node.body
+    - field.storage.node.field_date
+    - field.storage.node.field_keywords
+    - field.storage.node.field_language
+    - field.storage.node.field_ownership
+    - field.storage.node.field_category
+    - field.storage.node.field_types
+    - field.storage.node.field_publisher
+    - field.storage.node.field_short_description
+    - field.storage.node.field_short_name
+    - field.storage.node.field_subtitle
+    - field.storage.node.field_tags
+    - field.storage.node.field_topics
+    - search_api.server.ihp_server
+  module:
+    - node
+    - taxonomy
+    - search_api
+id: ihp_advanced_search
+name: 'IHP Advanced Search'
+description: 'This index is for advanced Search for the IHP site'
+read_only: false
+field_settings:
+  abstract_processed:
+    label: 'Abstract » Processed text'
+    datasource_id: 'entity:node'
+    property_path: 'field_abstract:processed'
+    type: text
+    boost: !!float 2
+    dependencies:
+      config:
+        - field.storage.node.field_abstract
+  author_name:
+    label: 'Authors » Content » Title'
+    datasource_id: 'entity:node'
+    property_path: 'field_authors_content:entity:title'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_authors_content
+      module:
+        - node
+  body_processed:
+    label: 'Body » Processed text'
+    datasource_id: 'entity:node'
+    property_path: 'body:processed'
+    type: text
+    boost: !!float 2
+    dependencies:
+      config:
+        - field.storage.node.body
+  content_type:
+    label: 'Content type'
+    datasource_id: 'entity:node'
+    property_path: type
+    type: string
+    dependencies:
+      module:
+        - node
+  field_date:
+    label: Date
+    datasource_id: 'entity:node'
+    property_path: field_date
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_date
+  field_language:
+    label: Language
+    datasource_id: 'entity:node'
+    property_path: field_language
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_language
+  field_ownership:
+    label: Ownership
+    datasource_id: 'entity:node'
+    property_path: field_ownership
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.node.field_ownership
+  field_short_name:
+    label: 'Short Name'
+    datasource_id: 'entity:node'
+    property_path: field_short_name
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_short_name
+  field_subtitle:
+    label: Subtitle
+    datasource_id: 'entity:node'
+    property_path: field_subtitle
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_subtitle
+  keyword:
+    label: 'Keywords » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_keywords:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_keywords
+      module:
+        - taxonomy
+  publication_category:
+    label: 'Publication Category » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_category:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_category
+      module:
+        - taxonomy
+  publication_type:
+    label: 'Publication Type » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_types:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_types
+      module:
+        - taxonomy
+  publisher_name:
+    label: 'Publisher » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_publisher:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_publisher
+      module:
+        - taxonomy
+  short_description:
+    label: 'Short Description » Processed text'
+    datasource_id: 'entity:node'
+    property_path: 'field_short_description:processed'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_short_description
+  tag_name:
+    label: 'Tags » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_tags:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_tags
+      module:
+        - taxonomy
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    boost: !!float 3
+    dependencies:
+      module:
+        - node
+  topic_name:
+    label: 'Topics » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_topics:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_topics
+      module:
+        - taxonomy
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - presentations
+        - project
+        - publications
+        - research_updates
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  custom_value: {  }
+  entity_type: {  }
+  language_with_fallback: {  }
+  rendered_item: {  }
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 50
+  index_directly: true
+  track_changes_in_references: true
+server: ihp_server

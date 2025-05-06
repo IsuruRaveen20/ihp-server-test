@@ -12,7 +12,7 @@ dependencies:
 id: exposedformnews_and_mediapage_1
 theme: STARTERKIT
 region: content
-weight: -30
+weight: -33
 provider: null
 plugin: 'views_exposed_filter_block:news_and_media-page_1'
 settings:
