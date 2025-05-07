@@ -184,7 +184,7 @@ function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $va
   }
 
   // Check if the input element belongs to a search field used in Vacancy searches (input ID contains 'edit-keyword').
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-advanced-search')) {
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-advanced-search--2')) {
     // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
     $suggestions[] = 'input__submit__advanced__search_button';
   }

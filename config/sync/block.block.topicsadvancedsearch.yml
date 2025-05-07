@@ -17,7 +17,7 @@ provider: null
 plugin: 'facet_block:topics_advanced_search'
 settings:
   id: 'facet_block:topics_advanced_search'
-  label: 'Topics Advanced Search'
+  label: 'Refine by Topics'
   label_display: visible
   provider: facets
   context_mapping: {  }

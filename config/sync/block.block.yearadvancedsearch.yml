@@ -17,7 +17,7 @@ provider: null
 plugin: 'facet_block:year_advanced_search'
 settings:
   id: 'facet_block:year_advanced_search'
-  label: 'Year Advanced Search'
+  label: 'Refine by Year'
   label_display: visible
   provider: facets
   context_mapping: {  }

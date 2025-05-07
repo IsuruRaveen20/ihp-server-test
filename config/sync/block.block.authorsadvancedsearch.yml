@@ -17,7 +17,7 @@ provider: null
 plugin: 'facet_block:authors_advanced_search'
 settings:
   id: 'facet_block:authors_advanced_search'
-  label: 'Authors Advanced Search'
+  label: 'Refine by Authors'
   label_display: visible
   provider: facets
   context_mapping: {  }

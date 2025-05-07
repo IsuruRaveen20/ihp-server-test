@@ -17,7 +17,7 @@ provider: null
 plugin: 'facet_block:publication_type_advanced_search'
 settings:
   id: 'facet_block:publication_type_advanced_search'
-  label: 'Publication Type Advanced Search'
+  label: 'Refine by Publication Type'
   label_display: visible
   provider: facets
   context_mapping: {  }
