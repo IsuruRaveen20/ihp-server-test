@@ -12,7 +12,7 @@ dependencies:
 id: researchupdatestopic
 theme: STARTERKIT
 region: sidebar_second
-weight: -27
+weight: -29
 provider: null
 plugin: 'facet_block:research_updates_topic'
 settings:
