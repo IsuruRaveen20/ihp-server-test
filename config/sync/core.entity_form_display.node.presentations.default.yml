@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
     - field.field.node.presentations.field_legacy_id
+    - field.field.node.presentations.field_projects
     - field.field.node.presentations.field_publications
     - field.field.node.presentations.field_short_description
     - field.field.node.presentations.field_subtitle
@@ -46,23 +47,13 @@ content:
     third_party_settings: {  }
   field_areas:
     type: options_select
-    weight: 11
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_authors:
-    type: entity_reference_autocomplete
-    weight: 8
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_authors_content:
     type: entity_reference_autocomplete
-    weight: 9
+    weight: 8
     region: content
     settings:
       match_operator: CONTAINS
@@ -97,9 +88,19 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_publications:
+  field_projects:
     type: entity_reference_autocomplete
     weight: 13
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_publications:
+    type: entity_reference_autocomplete
+    weight: 12
     region: content
     settings:
       match_operator: CONTAINS
@@ -125,7 +126,7 @@ content:
     third_party_settings: {  }
   field_tags:
     type: entity_reference_autocomplete
-    weight: 12
+    weight: 11
     region: content
     settings:
       match_operator: CONTAINS
@@ -135,7 +136,7 @@ content:
     third_party_settings: {  }
   field_topics:
     type: options_select
-    weight: 10
+    weight: 9
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -189,4 +190,5 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  field_authors: true

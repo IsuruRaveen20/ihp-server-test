@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
     - field.field.node.presentations.field_legacy_id
+    - field.field.node.presentations.field_projects
     - field.field.node.presentations.field_publications
     - field.field.node.presentations.field_short_description
     - field.field.node.presentations.field_subtitle
@@ -251,6 +252,22 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 13
             additional: {  }
+          d5416b22-6e7b-43e6-939f-449981cabb5c:
+            uuid: d5416b22-6e7b-43e6-939f-449981cabb5c
+            region: content
+            configuration:
+              id: 'field_block:node:presentations:field_projects'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 14
+            additional: {  }
         third_party_settings: {  }
 id: node.presentations.default
 targetEntityType: node
@@ -319,6 +336,14 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 111
+    region: content
+  field_projects:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 114
     region: content
   field_publications:
     type: entity_reference_label

@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.project.field_category
     - field.field.node.project.field_country_list
     - field.field.node.project.field_date_range
     - field.field.node.project.field_description
@@ -13,9 +14,7 @@ dependencies:
     - field.field.node.project.field_org_clients
     - field.field.node.project.field_org_funding_agencies
     - field.field.node.project.field_org_partners
-    - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
-    - field.field.node.project.field_publications
     - field.field.node.project.field_region_project
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
@@ -105,12 +104,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_presentations:
-    type: options_select
-    weight: 10
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_project_documents:
     type: paragraphs
     weight: 7
@@ -128,12 +121,6 @@ content:
       features:
         collapse_edit_all: collapse_edit_all
         duplicate: duplicate
-    third_party_settings: {  }
-  field_publications:
-    type: options_select
-    weight: 9
-    region: content
-    settings: {  }
     third_party_settings: {  }
   field_region_project:
     type: options_select
@@ -227,4 +214,5 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  field_category: true

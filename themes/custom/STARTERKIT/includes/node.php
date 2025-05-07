@@ -5,6 +5,7 @@ use Drupal\Core\Url;
 use Drupal\file\Entity\File;
 use Drupal\Core\Datetime\DrupalDateTime;
 use Drupal\Core\Render\Markup;
+use Drupal\node\NodeInterface;
 
 /**
  * Helper function to process referenced entities for a field.
@@ -239,46 +240,50 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
 
   $variables['field_publications'] = [];
 
-  //Get Publications
-  if ($node->hasField('field_publications') && !$node->get('field_publications')->isEmpty()) {
 
-    $variables['project_publications'] = []; // Initialize array
+  /** @var \Drupal\node\NodeInterface $node */
+  $node = $variables['node'];
+  $nid = $node->id();
+  $storage = \Drupal::entityTypeManager()->getStorage('node');
 
-    // Loop through each referenced publication
-    foreach ($node->get('field_publications')->referencedEntities() as $publication) {
+  // Get Publications
+  $pub_ids = \Drupal::entityQuery('node')
+    ->condition('type', 'publications')
+    ->condition('status', 1)  // only published
+    ->condition('field_projects.target_id', $nid)  // the backlink field
+    ->execute();
 
-      // Extract the publication title
-      $title = $publication->getTitle();
-
-      // Extract description and remove HTML tags
-      $short_description = $publication->hasField('field_short_description') && !$publication->get('field_short_description')->isEmpty()
-        ? strip_tags($publication->get('field_short_description')->value) // Remove HTML tags
-        : 'N/A';
-
-      // Store the extracted values
+  $variables['project_publications'] = [];
+  if (!empty($pub_ids)) {
+    $pubs = $storage->loadMultiple($pub_ids);
+    foreach ($pubs as $pub) {
       $variables['project_publications'][] = [
-        'title' => $title,
-        'short_description' => $short_description,
+        'title' => $pub->getTitle(),
+        'short_description' => $pub->hasField('field_short_description') && !$pub->get('field_short_description')->isEmpty()
+          ? strip_tags($pub->get('field_short_description')->value)
+          : '',
+        'url' => $pub->toUrl()->toString(),
       ];
     }
   }
 
-  //Get Presentations
-  if ($node->hasField('field_presentations') && !$node->get('field_presentations')->isEmpty()) {
-    $variables['project_presentations'] = [];
-    foreach ($node->get('field_presentations')->referencedEntities() as $presentation) {
+  // Get Presentations
+  $pres_ids = \Drupal::entityQuery('node')
+    ->condition('type', 'presentations')
+    ->condition('status', 1) // only published
+    ->condition('field_projects.target_id', $nid) // the backlink field
+    ->execute();
 
-      //Extract the presentation title
-      $title = $presentation->getTitle();
-
-      //Extract description and remove HTML tags
-      $short_description = $presentation->hasField('field_short_description') && !$presentation->get('field_short_description')->isEmpty()
-        ? strip_tags($presentation->get('field_short_description')->value) // Remove HTML tags
-        : 'N/A';
-
+  $variables['project_presentations'] = [];
+  if (!empty($pres_ids)) {
+    $pres = $storage->loadMultiple($pres_ids);
+    foreach ($pres as $p) {
       $variables['project_presentations'][] = [
-        'title' => $title,
-        'short_description' => $short_description,
+        'title' => $p->getTitle(),
+        'short_description' => $p->hasField('field_short_description') && !$p->get('field_short_description')->isEmpty()
+          ? strip_tags($p->get('field_short_description')->value)
+          : '',
+        'url' => $p->toUrl()->toString(),
       ];
     }
   }

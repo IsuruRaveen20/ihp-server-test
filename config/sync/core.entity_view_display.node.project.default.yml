@@ -14,9 +14,7 @@ dependencies:
     - field.field.node.project.field_org_clients
     - field.field.node.project.field_org_funding_agencies
     - field.field.node.project.field_org_partners
-    - field.field.node.project.field_presentations
     - field.field.node.project.field_project_documents
-    - field.field.node.project.field_publications
     - field.field.node.project.field_region_project
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
@@ -130,14 +128,6 @@ content:
     third_party_settings: {  }
     weight: 23
     region: content
-  field_presentations:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 10
-    region: content
   field_project_documents:
     type: entity_reference_revisions_entity_view
     label: above
@@ -146,14 +136,6 @@ content:
       link: ''
     third_party_settings: {  }
     weight: 7
-    region: content
-  field_publications:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 9
     region: content
   field_region_project:
     type: entity_reference_label

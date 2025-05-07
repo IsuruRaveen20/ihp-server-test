@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
     - field.field.node.presentations.field_legacy_id
+    - field.field.node.presentations.field_projects
     - field.field.node.presentations.field_publications
     - field.field.node.presentations.field_short_description
     - field.field.node.presentations.field_subtitle
@@ -479,4 +480,5 @@ hidden:
   field_authors_content: true
   field_id: true
   field_legacy_id: true
+  field_projects: true
   search_api_excerpt: true
