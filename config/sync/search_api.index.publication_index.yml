@@ -300,6 +300,16 @@ field_settings:
         - field.storage.node.field_types
       module:
         - taxonomy
+  publication_type_name:
+    label: 'Publication Type » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_types:entity:name'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_types
+      module:
+        - taxonomy
   publisher:
     label: 'Publisher » Taxonomy term » Name'
     datasource_id: 'entity:node'

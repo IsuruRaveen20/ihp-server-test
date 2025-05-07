@@ -12,7 +12,7 @@ dependencies:
 id: researchupdateyear
 theme: STARTERKIT
 region: sidebar_second
-weight: -29
+weight: -30
 provider: null
 plugin: 'facet_block:research_update_year'
 settings:

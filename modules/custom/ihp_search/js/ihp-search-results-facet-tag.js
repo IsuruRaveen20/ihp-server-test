@@ -84,16 +84,36 @@
       }
 
       // Create a facet tag element with a close button.
+      // function createFacetTag(facet) {
+      //   showPreloader();
+      //   const tag = document.createElement('span');
+      //   tag.className = 'filter-tag';
+      //   // Capitalize first letter of the facet value.
+      //   const displayText = facet.name.charAt(0).toUpperCase() + facet.name.slice(1);
+      //   tag.innerHTML = `${displayText} <span class="close-btn">x</span>`;
+      //   tag.querySelector('.close-btn').addEventListener('click', () => {
+      //     removeFacet(facet);
+      //   });
+      //   return tag;
+      // }
+
       function createFacetTag(facet) {
         showPreloader();
+
+        // 1) Build the displayText by stripping underscores and title-casing.
+        const rawText = facet.name.replace(/_/g, ' ');
+        const displayText = rawText.replace(/\b\w/g, l => l.toUpperCase());
+
+        // 2) Render the tag
         const tag = document.createElement('span');
         tag.className = 'filter-tag';
-        // Capitalize first letter of the facet value.
-        const displayText = facet.name.charAt(0).toUpperCase() + facet.name.slice(1);
         tag.innerHTML = `${displayText} <span class="close-btn">x</span>`;
+
+        // 3) Wire up the “remove” button
         tag.querySelector('.close-btn').addEventListener('click', () => {
           removeFacet(facet);
         });
+
         return tag;
       }
 

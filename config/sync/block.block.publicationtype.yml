@@ -1,27 +1,27 @@
-uuid: 508a25da-9f17-4233-a565-4abda78d5979
+uuid: 4a49331f-bc2d-4f30-bdfd-edd30238225f
 langcode: en
 status: true
 dependencies:
   config:
-    - facets.facet.keywords
+    - facets.facet.publication_type
   module:
     - facets
     - system
   theme:
     - STARTERKIT
-id: keywords
+id: publicationtype
 theme: STARTERKIT
 region: sidebar_second
-weight: -33
+weight: -34
 provider: null
-plugin: 'facet_block:keywords'
+plugin: 'facet_block:publication_type'
 settings:
-  id: 'facet_block:keywords'
-  label: 'Refine by Keywords'
+  id: 'facet_block:publication_type'
+  label: 'Refine by Publication Type'
   label_display: visible
   provider: facets
   context_mapping: {  }
-  block_id: keywords
+  block_id: publicationtype
 visibility:
   request_path:
     id: request_path

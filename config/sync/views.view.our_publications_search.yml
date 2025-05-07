@@ -1059,8 +1059,89 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: false
+      filters:
+        search_api_fulltext:
+          id: search_api_fulltext
+          table: search_api_index_publication_index
+          field: search_api_fulltext
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api_fulltext
+          operator: or
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: search_api_fulltext_op
+            label: ''
+            description: ''
+            use_operator: false
+            operator: search_api_fulltext_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keyword
+            required: false
+            remember: false
+            multiple: true
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              content_editor: '0'
+              administrator: '0'
+              research_content_editor: '0'
+              media_content_editor: '0'
+              content_manager: '0'
+              research_content_manager: '0'
+              media_content_manager: '0'
+              content_owner: '0'
+              assistant: '0'
+              secretary: '0'
+              engineer: '0'
+            expose_fields: false
+            placeholder: ''
+            searched_fields_id: search_api_fulltext_searched_fields
+          is_grouped: false
+          group_info:
+            label: 'Fulltext search'
+            description: null
+            identifier: search_api_fulltext
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items:
+              1: {  }
+              2: {  }
+              3: {  }
+          parse_mode: terms
+          min_length: null
+          fields:
+            - abstract_processed
+            - area_name
+            - content_processed
+            - field_authors_content_name_full_text
+            - field_short_name
+            - field_subtitle
+            - keyword
+            - name
+            - projects_content
+            - publication_category
+            - publication_name
+            - short_description_processed
+            - tags_name
+            - title
+            - topic_name
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
       defaults:
         fields: false
+        filters: false
+        filter_groups: false
       exposed_block: true
       display_extenders: {  }
       path: publications/search
