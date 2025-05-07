@@ -1,16 +1,16 @@
-uuid: bb058a63-b478-4cc7-b5cb-802399baa91e
+uuid: 2826dc07-ac1f-4fd0-b452-73963227a47c
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_publications
+    - field.storage.node.field_projects
+    - node.type.presentations
     - node.type.project
-    - node.type.publications
-id: node.project.field_publications
-field_name: field_publications
+id: node.presentations.field_projects
+field_name: field_projects
 entity_type: node
-bundle: project
-label: Publications
+bundle: presentations
+label: Projects
 description: ''
 required: false
 translatable: true
@@ -20,7 +20,7 @@ settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      publications: publications
+      project: project
     sort:
       field: _none
       direction: ASC

@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.presentations.field_file
     - field.field.node.presentations.field_id
     - field.field.node.presentations.field_legacy_id
+    - field.field.node.presentations.field_projects
     - field.field.node.presentations.field_publications
     - field.field.node.presentations.field_short_description
     - field.field.node.presentations.field_subtitle
@@ -84,6 +85,16 @@ content:
     weight: 1
     region: content
     settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_projects:
+    type: entity_reference_autocomplete
+    weight: 12
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
       size: 60
       placeholder: ''
     third_party_settings: {  }
