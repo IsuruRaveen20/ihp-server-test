@@ -25,26 +25,27 @@
 }
 
 .press-release-search-view-col {
-  border-bottom: 2px solid $primary-color !important;
+  border-bottom: 1px solid $highlights_links !important;
   padding: 1% 0px;
 }
 
 .press-release-viewdate {
   float: left;
-  color: $taxonomy-text-color !important;
+  color: $highlights_links !important;
   text-transform: uppercase;
   font-size: $date-font-size !important;
-  margin-top: 0px !important;
+  margin-top: 11px !important;
+  margin-bottom: 0px;
 }
 
 .press-release-search-view-title {
-
   font-size: $h3-font-size;
   display: block;
   font-weight: $font-weight-bold;
   margin-top: 0px !important;
   clear: left;
   color: $black;
+  margin-bottom: 11px;
 
   a {
     color: $primary-color;
