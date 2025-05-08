@@ -301,10 +301,10 @@ body {
   font-size: $h3-font-size;
   display: block;
   font-weight: $font-weight-bold;
-  margin-top: 0px !important;
+  margin-top: 24px !important;
   clear: left;
   color: $black;
-  margin-bottom: 0px;
+  margin-bottom: 10px;
 
   a {
     color: $primary-color;
@@ -705,6 +705,8 @@ span.results-count {
   color: $black;
   display: block;
   clear: left;
+  margin-top: 24px;
+  margin-bottom: 10px;
 
   a {
     color: $primary-color;
