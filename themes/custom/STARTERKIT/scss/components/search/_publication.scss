@@ -25,6 +25,7 @@ body {
   margin-left: 0px;
   background-color: $inverse-color;
   transition: max-height 0.3s ease;
+  margin-top: 0px !important;
 
   &.expanded {
     max-height: none; // Remove the height limit
@@ -158,7 +159,8 @@ body {
   max-width: 800px;
   margin: 0;
   padding: 0px;
-  margin-bottom: 1.25em;
+  margin-bottom: 2.75em;
+  margin-top: -1.8em;
 
   .breadcrumb {
     font-family: $main-titles;

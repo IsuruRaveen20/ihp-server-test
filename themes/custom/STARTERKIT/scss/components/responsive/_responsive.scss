@@ -926,3 +926,31 @@
     width: 643px !important;
   }
 }
+.ru_area {
+  img {
+    width: 264px !important;
+    height: 165px !important;
+    object-fit: cover;
+  }
+  p {
+    color: $primary-color;
+  }
+
+  .project-search-view-col p {
+    margin-bottom: 0.4em;
+  }
+  h3 {
+    margin: 0px;
+    a {
+      color: $block-field-main-color;
+      font-weight: bold;
+    }
+  }
+}
+@media (max-width: 575.98px) {
+  .ru_area {
+    img {
+      width: 100% !important;
+    }
+  }
+}

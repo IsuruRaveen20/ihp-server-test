@@ -29,12 +29,7 @@
  * @see template_preprocess_views_view_fields()
  */
 #}
-{{ attach_library('ihp_search/ihp_search_results_facet_tag') }}
-<div class="results-filters">
-  <div class="filters">
-    <!-- JavaScript will populate this container with selected facet tags -->
-  </div>
-</div>
+
 {% for field in fields -%}
   {{ field.separator }}
   {%- if field.wrapper_element -%}
