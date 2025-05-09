@@ -17,7 +17,7 @@ provider: null
 plugin: 'facet_block:research_updates_topic'
 settings:
   id: 'facet_block:research_updates_topic'
-  label: Topic
+  label: 'Refine by Topics'
   label_display: visible
   provider: facets
   context_mapping: {  }
