@@ -12,12 +12,12 @@ dependencies:
 id: pressreleaseyear
 theme: STARTERKIT
 region: sidebar_second
-weight: -31
+weight: -28
 provider: null
 plugin: 'facet_block:pre'
 settings:
   id: 'facet_block:pre'
-  label: Year
+  label: 'Refine by Year'
   label_display: visible
   provider: facets
   context_mapping: {  }
