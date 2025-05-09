@@ -12,12 +12,12 @@ dependencies:
 id: researchupdatestags
 theme: STARTERKIT
 region: sidebar_second
-weight: -28
+weight: -29
 provider: null
 plugin: 'facet_block:research_updates_tags'
 settings:
   id: 'facet_block:research_updates_tags'
-  label: Tags
+  label: 'Refine by Tags'
   label_display: visible
   provider: facets
   context_mapping: {  }

@@ -12,12 +12,12 @@ dependencies:
 id: researchupdateyear
 theme: STARTERKIT
 region: sidebar_second
-weight: -30
+weight: -31
 provider: null
 plugin: 'facet_block:research_update_year'
 settings:
   id: 'facet_block:research_update_year'
-  label: Year
+  label: 'Refine by Year'
   label_display: visible
   provider: facets
   context_mapping: {  }
