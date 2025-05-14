@@ -245,128 +245,48 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
   $nid = $node->id();
   $storage = \Drupal::entityTypeManager()->getStorage('node');
 
-  // Get Publications.
-  $publication_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'publications')
-    ->condition('status', 1)  // only published
-    ->condition('field_projects.target_id', $nid)  // the backlink field
-    ->execute();
+  // fetch referencing publications, presentations, events,
+  // news and medias, press releases, research updates to the selected Project Node.
 
-  $variables['project_publications'] = [];
-  if (!empty($publication_ids)) {
-    $publications = $storage->loadMultiple($publication_ids);
-    foreach ($publications as $publication) {
-      $variables['project_publications'][] = [
-        'title' => $publication->getTitle(),
-        'short_description' => $publication->hasField('field_short_description') && !$publication->get('field_short_description')->isEmpty()
-          ? strip_tags($publication->get('field_short_description')->value)
-          : '',
-        'url' => $publication->toUrl()->toString(),
-      ];
+  // map of node‐type => variable name.
+  $related = [
+    'publications'      => 'project_publications',
+    'presentations'     => 'project_presentations',
+    'event'             => 'project_events',
+    'news_and_media'    => 'project_news_and_medias',
+    'press_release'     => 'project_press_releases',
+    'research_updates'  => 'project_research_updates',
+  ];
+
+  foreach ($related as $type => $var_name) {
+    // always initialize—even if empty
+    $variables[$var_name] = [];
+
+    // find all published nodes of this type that reference our projects content type.
+    $ids = \Drupal::entityQuery('node')
+      ->condition('type',   $type)
+      ->condition('status', 1)
+      ->condition('field_projects.target_id', $nid)
+      ->execute();
+
+    if (empty($ids)) {
+      continue;
     }
-  }
 
-  // Get Presentations.
-  $pressentation_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'presentations')
-    ->condition('status', 1) // only published
-    ->condition('field_projects.target_id', $nid) // the backlink field
-    ->execute();
+    // load and build our uniform render array.
+    $entities = $storage->loadMultiple($ids);
+    foreach ($entities as $entity) {
+      // pull out short description if it exists.
+      $short = '';
+      if ($entity->hasField('field_short_description')
+        && !$entity->get('field_short_description')->isEmpty()) {
+        $short = strip_tags($entity->get('field_short_description')->value);
+      }
 
-  $variables['project_presentations'] = [];
-  if (!empty($pressentation_ids)) {
-    $pressentations = $storage->loadMultiple($pressentation_ids);
-    foreach ($pressentations as $presentation) {
-      $variables['project_presentations'][] = [
-        'title' => $presentation->getTitle(),
-        'short_description' => $presentation->hasField('field_short_description') && !$presentation->get('field_short_description')->isEmpty()
-          ? strip_tags($presentation->get('field_short_description')->value)
-          : '',
-        'url' => $presentation->toUrl()->toString(),
-      ];
-    }
-  }
-
-  // Get Events.
-  $events_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'event')
-    ->condition('status', 1) // only published
-    ->condition('field_projects.target_id', $nid) // the backlink field
-    ->execute();
-
-  $variables['project_events'] = [];
-  if (!empty($events_ids)) {
-    $events = $storage->loadMultiple($events_ids);
-    foreach ($events as $event) {
-      $variables['project_events'][] = [
-        'title' => $event->getTitle(),
-        'short_description' => $event->hasField('field_short_description') && !$event->get('field_short_description')->isEmpty()
-          ? strip_tags($event->get('field_short_description')->value)
-          : '',
-        'url' => $event->toUrl()->toString(),
-      ];
-    }
-  }
-
-  // Get News and Medias.
-  $news_and_media_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'news_and_media')
-    ->condition('status', 1) // only published
-    ->condition('field_projects.target_id', $nid) // the backlink field
-    ->execute();
-
-  $variables['project_news_and_medias'] = [];
-  if (!empty($news_and_media_ids)) {
-    $news_and_medias = $storage->loadMultiple($news_and_media_ids);
-    foreach ($news_and_medias as $news_and_media) {
-      $variables['project_news_and_medias'][] = [
-        'title' => $news_and_media->getTitle(),
-        'short_description' => $news_and_media->hasField('field_short_description') && !$news_and_media->get('field_short_description')->isEmpty()
-          ? strip_tags($news_and_media->get('field_short_description')->value)
-          : '',
-        'url' => $news_and_media->toUrl()->toString(),
-      ];
-    }
-  }
-
-  //Get Press Releases.
-  $press_releases_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'press_release')
-    ->condition('status', 1) // only published
-    ->condition('field_projects.target_id', $nid) // the backlink field
-    ->execute();
-
-  $variables['project_press_releases'] = [];
-  if (!empty($press_releases_ids)) {
-    $press_releases = $storage->loadMultiple($press_releases_ids);
-    foreach ($press_releases as $press_release) {
-      $variables['project_press_releases'][] = [
-        'title' => $press_release->getTitle(),
-        'short_description' => $press_release->hasField('field_short_description') && !$press_release->get('field_short_description')->isEmpty()
-          ? strip_tags($press_release->get('field_short_description')->value)
-          : '',
-        'url' => $press_release->toUrl()->toString(),
-      ];
-    }
-  }
-
-  //Get Research Updates.
-  $research_updates_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'research_updates')
-    ->condition('status', 1) // only published
-    ->condition('field_projects.target_id', $nid) // the backlink field
-    ->execute();
-
-  $variables['project_research_updates'] = [];
-  if (!empty($research_updates_ids)) {
-    $research_updates = $storage->loadMultiple($research_updates_ids);
-    foreach ($research_updates as $research_update) {
-      $variables['project_research_updates'][] = [
-        'title' => $research_update->getTitle(),
-        'short_description' => $research_update->hasField('field_short_description') && !$research_update->get('field_short_description')->isEmpty()
-          ? strip_tags($research_update->get('field_short_description')->value)
-          : '',
-        'url' => $research_update->toUrl()->toString(),
+      $variables[$var_name][] = [
+        'title'             => $entity->getTitle(),
+        'short_description' => $short,
+        'url'               => $entity->toUrl()->toString(),
       ];
     }
   }
