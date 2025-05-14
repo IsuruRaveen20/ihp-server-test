@@ -1,4 +1,4 @@
-uuid: d646969c-2885-487d-a35c-194cbf13f666
+uuid: 3cf9fb8a-751f-49de-9343-d80834d0d994
 langcode: en
 status: true
 dependencies:
@@ -12,12 +12,12 @@ dependencies:
 id: country
 theme: STARTERKIT
 region: sidebar_second
-weight: -26
+weight: -25
 provider: null
 plugin: 'facet_block:country'
 settings:
   id: 'facet_block:country'
-  label: Country
+  label: 'Refine by regions and countries'
   label_display: visible
   provider: facets
   context_mapping: {  }

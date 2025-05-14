@@ -1,4 +1,4 @@
-uuid: 0bc95a53-e4b2-4280-a175-7a552dca2052
+uuid: 119b9992-f65a-4173-9141-4f6838733d58
 langcode: en
 status: true
 dependencies:
@@ -8,12 +8,12 @@ dependencies:
   module:
     - search_api
 id: project_topics
-name: Topics
+name: 'Project Topics'
 weight: 0
 min_count: 1
 missing: false
 missing_label: others
-url_alias: project_topics
+url_alias: topics
 facet_source_id: 'search_api:views_page__our_projects__page_1'
 field_identifier: topic
 query_operator: or
@@ -30,7 +30,7 @@ widget:
   type: links
   config:
     show_numbers: true
-    soft_limit: 3
+    soft_limit: 5
     show_reset_link: false
     reset_text: 'Show all'
     hide_reset_when_no_selection: false

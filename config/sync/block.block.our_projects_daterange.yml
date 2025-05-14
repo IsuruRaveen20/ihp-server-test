@@ -1,0 +1,29 @@
+uuid: 36d5cc8b-7e08-4f66-a604-39686388641b
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.date_range
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: our_projects_daterange
+theme: STARTERKIT
+region: sidebar_second
+weight: -26
+provider: null
+plugin: 'facet_block:date_range'
+settings:
+  id: 'facet_block:date_range'
+  label: 'Refine by Year'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: our_projects_daterange
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

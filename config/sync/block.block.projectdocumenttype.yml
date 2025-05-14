@@ -1,6 +1,6 @@
 uuid: ba64027f-6a8b-4abc-abd8-0088a25c0de5
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.project_document_type
@@ -12,7 +12,7 @@ dependencies:
 id: projectdocumenttype
 theme: STARTERKIT
 region: sidebar_second
-weight: -23
+weight: -22
 provider: null
 plugin: 'facet_block:project_document_type'
 settings:

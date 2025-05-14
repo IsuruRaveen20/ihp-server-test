@@ -1,0 +1,29 @@
+uuid: cc5fc6ba-d035-482e-bd7d-7088e94bbe4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.funding_agencies_names
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: fundingagenciesnames
+theme: STARTERKIT
+region: sidebar_second
+weight: -23
+provider: null
+plugin: 'facet_block:funding_agencies_names'
+settings:
+  id: 'facet_block:funding_agencies_names'
+  label: 'Refine by Funding Agency'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: fundingagenciesnames
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

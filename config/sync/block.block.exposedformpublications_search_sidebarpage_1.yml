@@ -12,7 +12,7 @@ dependencies:
 id: exposedformpublications_search_sidebarpage_1
 theme: STARTERKIT
 region: sidebar_second
-weight: -32
+weight: -34
 provider: null
 plugin: 'views_exposed_filter_block:publications_search_sidebar-page_1'
 settings:

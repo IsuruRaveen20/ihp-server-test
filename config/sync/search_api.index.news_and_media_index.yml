@@ -8,8 +8,8 @@ dependencies:
     - field.storage.node.field_tags
     - search_api.server.ihp_server
   module:
-    - taxonomy
     - node
+    - taxonomy
     - search_api
 id: news_and_media_index
 name: 'News and Media Index'
@@ -40,7 +40,7 @@ field_settings:
     type_locked: true
     hidden: true
   status:
-    label: null
+    label: status
     datasource_id: 'entity:node'
     property_path: status
     type: boolean
@@ -53,7 +53,7 @@ field_settings:
     label: 'Tags » Taxonomy term » Name'
     datasource_id: 'entity:node'
     property_path: 'field_tags:entity:name'
-    type: string
+    type: text
     dependencies:
       config:
         - field.storage.node.field_tags
@@ -63,12 +63,13 @@ field_settings:
     label: Title
     datasource_id: 'entity:node'
     property_path: title
-    type: string
+    type: text
+    boost: !!float 3
     dependencies:
       module:
         - node
   uid:
-    label: null
+    label: uid
     datasource_id: 'entity:node'
     property_path: uid
     type: integer
