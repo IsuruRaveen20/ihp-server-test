@@ -5,11 +5,6 @@ dependencies:
   config:
     - field.storage.node.field_logo
     - node.type.organization
-    - taxonomy.vocabulary.organization_role
-  content:
-    - 'taxonomy_term:organization_role:02d57623-66a6-4f4e-adac-39447b7a288d'
-    - 'taxonomy_term:organization_role:3b62a29d-23e2-4b02-be86-de3a962d9214'
-    - 'taxonomy_term:organization_role:e93649ca-c7de-454f-a979-eb2d824eed8f'
   module:
     - media
     - node
@@ -245,7 +240,16 @@ display:
           distinct: false
           replica: false
           query_tags: {  }
-      relationships: {  }
+      relationships:
+        field_organization_role:
+          id: field_organization_role
+          table: node__field_organization_role
+          field: field_organization_role
+          relationship: none
+          group_type: group
+          admin_label: 'Organization Role Term'
+          plugin_id: standard
+          required: true
       header: {  }
       footer: {  }
       display_extenders: {  }
@@ -291,17 +295,18 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_organization_role_target_id:
-          id: field_organization_role_target_id
-          table: node__field_organization_role
-          field: field_organization_role_target_id
-          relationship: none
+        name:
+          id: name
+          table: taxonomy_term_field_data
+          field: name
+          relationship: field_organization_role
           group_type: group
           admin_label: ''
-          plugin_id: taxonomy_index_tid
-          operator: or
-          value:
-            - 758
+          entity_type: taxonomy_term
+          entity_field: name
+          plugin_id: string
+          operator: '='
+          value: 'Funding Agency'
           group: 1
           exposed: false
           expose:
@@ -318,7 +323,7 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-            reduce: false
+            placeholder: ''
           is_grouped: false
           group_info:
             label: ''
@@ -331,12 +336,6 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-          reduce_duplicates: false
-          vid: organization_role
-          type: textfield
-          hierarchy: false
-          limit: true
-          error_message: true
       filter_groups:
         operator: AND
         groups:
@@ -357,7 +356,6 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -394,17 +392,18 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_organization_role_target_id:
-          id: field_organization_role_target_id
-          table: node__field_organization_role
-          field: field_organization_role_target_id
-          relationship: none
+        name:
+          id: name
+          table: taxonomy_term_field_data
+          field: name
+          relationship: field_organization_role
           group_type: group
           admin_label: ''
-          plugin_id: taxonomy_index_tid
-          operator: or
-          value:
-            - 760
+          entity_type: taxonomy_term
+          entity_field: name
+          plugin_id: string
+          operator: '='
+          value: Partner
           group: 1
           exposed: false
           expose:
@@ -421,7 +420,7 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-            reduce: false
+            placeholder: ''
           is_grouped: false
           group_info:
             label: ''
@@ -434,12 +433,6 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-          reduce_duplicates: false
-          vid: organization_role
-          type: textfield
-          hierarchy: false
-          limit: true
-          error_message: true
       filter_groups:
         operator: AND
         groups:
@@ -453,7 +446,16 @@ display:
         relationships: false
         filters: false
         filter_groups: false
-      relationships: {  }
+      relationships:
+        field_organization_role:
+          id: field_organization_role
+          table: node__field_organization_role
+          field: field_organization_role
+          relationship: none
+          group_type: group
+          admin_label: 'Organization Role Term'
+          plugin_id: standard
+          required: true
       display_description: ''
       display_extenders: {  }
     cache_metadata:
@@ -461,7 +463,6 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -498,17 +499,18 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_organization_role_target_id:
-          id: field_organization_role_target_id
-          table: node__field_organization_role
-          field: field_organization_role_target_id
-          relationship: none
+        name:
+          id: name
+          table: taxonomy_term_field_data
+          field: name
+          relationship: field_organization_role
           group_type: group
           admin_label: ''
-          plugin_id: taxonomy_index_tid
-          operator: or
-          value:
-            - 759
+          entity_type: taxonomy_term
+          entity_field: name
+          plugin_id: string
+          operator: '='
+          value: Client
           group: 1
           exposed: false
           expose:
@@ -525,7 +527,7 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-            reduce: false
+            placeholder: ''
           is_grouped: false
           group_info:
             label: ''
@@ -538,12 +540,6 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-          reduce_duplicates: false
-          vid: organization_role
-          type: textfield
-          hierarchy: false
-          limit: true
-          error_message: true
       filter_groups:
         operator: AND
         groups:
@@ -574,7 +570,6 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
