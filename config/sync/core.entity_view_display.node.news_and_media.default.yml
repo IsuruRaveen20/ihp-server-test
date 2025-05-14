@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.news_and_media.field_news_and_media_type
     - field.field.node.news_and_media.field_news_medias
     - field.field.node.news_and_media.field_press_release
+    - field.field.node.news_and_media.field_projects
     - field.field.node.news_and_media.field_source_location
     - field.field.node.news_and_media.field_tags
     - node.type.news_and_media
@@ -189,6 +190,22 @@ third_party_settings:
                 third_party_settings: {  }
             weight: 9
             additional: {  }
+          bc391373-137b-49cb-b4b9-fccdea9bbbb2:
+            uuid: bc391373-137b-49cb-b4b9-fccdea9bbbb2
+            region: content
+            configuration:
+              id: 'field_block:node:news_and_media:field_projects'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 10
+            additional: {  }
         third_party_settings: {  }
 id: node.news_and_media.default
 targetEntityType: node
@@ -254,6 +271,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 6
+    region: content
+  field_projects:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 10
     region: content
   field_source_location:
     type: string
