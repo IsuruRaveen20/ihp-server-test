@@ -12,12 +12,12 @@ dependencies:
 id: newsandmediatags
 theme: STARTERKIT
 region: sidebar_second
-weight: -24
+weight: -27
 provider: null
 plugin: 'facet_block:news_and_media_tags'
 settings:
   id: 'facet_block:news_and_media_tags'
-  label: 'News and Media Tags'
+  label: 'Refine by Tags'
   label_display: visible
   provider: facets
   context_mapping: {  }

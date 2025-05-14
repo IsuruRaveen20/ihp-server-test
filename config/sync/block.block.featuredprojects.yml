@@ -1,8 +1,11 @@
-uuid: f2b6462d-dbcd-4ef4-86e3-e24010fb763d
+uuid: 8a3b61bf-43e6-466f-bfb7-c4f14aea8131
 langcode: en
 status: true
 dependencies:
+  content:
+    - 'block_content:basic:8884f464-7e5c-4468-97a4-720b5927a3f1'
   module:
+    - block_content
     - system
   theme:
     - STARTERKIT
@@ -11,9 +14,9 @@ theme: STARTERKIT
 region: content_top
 weight: 0
 provider: null
-plugin: 'block_content:0f928a29-9c1e-4dec-9e77-65451bf9e55e'
+plugin: 'block_content:8884f464-7e5c-4468-97a4-720b5927a3f1'
 settings:
-  id: 'block_content:0f928a29-9c1e-4dec-9e77-65451bf9e55e'
+  id: 'block_content:8884f464-7e5c-4468-97a4-720b5927a3f1'
   label: 'Featured projects'
   label_display: visible
   provider: block_content

@@ -1,0 +1,29 @@
+uuid: 349069ea-5370-4e63-a3f8-ac7b03755133
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.project_topics
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: projecttopics
+theme: STARTERKIT
+region: sidebar_second
+weight: -24
+provider: null
+plugin: 'facet_block:project_topics'
+settings:
+  id: 'facet_block:project_topics'
+  label: 'Refine by Topics'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: projecttopics
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

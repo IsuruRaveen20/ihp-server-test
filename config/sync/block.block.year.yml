@@ -12,7 +12,7 @@ dependencies:
 id: year
 theme: STARTERKIT
 region: sidebar_second
-weight: -36
+weight: -38
 provider: null
 plugin: 'facet_block:year'
 settings:
