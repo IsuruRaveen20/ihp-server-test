@@ -7,10 +7,11 @@
 
 .our_projects_maintitles {
   margin: 0;
+  margin-top: -22px;
 }
 
 .our_projects_maintitles h2 {
-  margin-top: 1em;
+  margin-top: 0.5em;
 }
 
 /* Slideshow container */
@@ -24,7 +25,7 @@
 .mySlides {
   display: none;
   border: 1px solid $primary-color; /*$primary-color*/
-  width: 830px;
+  width: 460px;
 }
 
 /* Next & previous buttons */
@@ -111,7 +112,7 @@
 .featured_projects {
   //width: 27%;
   margin-left: 2em;
-  margin-top: 0.8em;
+  // margin-top: 0.8em;
 }
 
 .featured_projects h1 {
@@ -151,8 +152,10 @@
 }
 
 .all_projects_section img {
-  width: 260px;
-  height: 180px;
+  // width: 260px;
+  // height: 180px;
+  width: 136px;
+  height: 100px;
   margin-top: 1em;
   margin-bottom: 1em;
 }
@@ -176,12 +179,22 @@
   border-top: 1px solid $primary-color; /*$primary-color*/
   //border-bottom: 1px solid $primary-color; /*$primary-color*/
 }
+.project_details h4 {
+  margin-bottom: -4px !important;
+}
+
+.project_detail_area.detail_section h4 {
+  margin-bottom: 8px;
+}
 
 .project_details_sub {
-  margin-top: 5em;
+  margin-top: 1.5em;
   margin-bottom: 1em;
-  border-bottom: 1px solid $primary-color; /*$primary-color*/
-  width: 98%;
+  border-bottom: 1px solid $highlights-links; /*$primary-color*/
+  width: 100%;
+}
+.project_details_sub h4 {
+  margin-bottom: 8px;
 }
 
 .project_details_sub h2 {
@@ -192,6 +205,7 @@
   font-weight: 900;
   color: $secondary-color; /*$secondary-color:$blue-50;*/
   margin: 0;
+  line-height: 0.8em;
 }
 
 .project_detail_area h2 {
@@ -203,10 +217,13 @@
   list-style: none;
   padding: 0;
   max-width: 1600px;
+  margin-top: 4px;
 }
 
 .info-list li {
   display: flex;
+  padding-bottom: 6px;
+  padding-top: 8px;
 }
 
 .info-list li strong {
@@ -231,7 +248,7 @@
 }
 
 .aside_slider_area_feature {
-  border-bottom: 1px solid $highlights-bg-color; /*$primary-color*/
+  // border-bottom: 1px solid $highlights-bg-color;   /*$primary-color*/
   margin-top: 1em;
   //height: 483px;
 }
@@ -302,6 +319,12 @@
 .our_projects-padding-adjustment {
   padding-right: 2em;
 }
+.our_projects-padding-adjustment h4 {
+  margin-bottom: 0px;
+}
+.our_projects-padding-adjustment {
+  border-bottom: none !important;
+}
 
 .top-wrapper {
   flex-direction: row;
@@ -320,6 +343,7 @@
 
 .carousal_section {
   display: flex;
+  margin-bottom: 50px;
 }
 
 .project_aside_adjustment {
@@ -415,12 +439,12 @@
   p {
     float: left;
     clear: left;
-    margin-bottom: 1.5em;
+    margin-bottom: 0em;
     margin-top: 0.4em;
   }
 
   .publication-viewdate {
-    margin-bottom: 0.5em;
+    margin-bottom: 0em;
   }
 }
 
@@ -461,7 +485,7 @@
       text-align: center;
 
       img {
-        max-width: 75%;
+        max-width: 45%;
         height: auto;
         display: block;
         margin: 0 auto;
@@ -484,9 +508,9 @@
   .next-slide {
     position: absolute;
     top: 30%;
-    transform: translateY(-50%);
-    width: 40px; /* Adjust width */
-    height: 40px; /* Adjust height */
+    // transform: translateY(-50%);
+    width: 18px; /* Adjust width */
+    height: 18px; /* Adjust height */
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -511,4 +535,40 @@
 
 .block-views-exposed-filter-blockour-projects-page-1 {
   margin-right: 40px;
+}
+
+.project-search-view-col {
+  .publication-viewdate {
+    span.field-content {
+      margin-top: 0 em;
+      margin-bottom: 0.3em;
+    }
+  }
+  h3 {
+    margin-bottom: 0;
+  }
+  p {
+    color: $primary-color;
+  }
+}
+.slides-container .slides .slide img.snr-staff {
+  max-width: 30%;
+}
+.our_projects > div {
+}
+
+.our_projects.publication-search-view-row
+  > .publication-search-view-col:first-child {
+  margin-top: 32px;
+}
+
+@media (max-width: 575.98px) {
+  .our_projects_maintitles h2 {
+    margin-top: 2.5em;
+  }
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .our_projects_maintitles h2 {
+    margin-top: 2.5em;
+  }
 }

@@ -48,13 +48,13 @@
                     {% for team in ihp_team %}
                         {% if team.profile_picture %}
                             <div class="slide active">
-                                <img src="{{ team.profile_picture }}" alt="{{ team.name }}">
-                                <h3>{{ team.name }} ({{ team.position }})</h3>
+                                <img class="snr-staff" src="{{ team.profile_picture }}" alt="{{ team.name }}">
+                               
                             </div>
                         {% else %}
                             <div class="slide">
                                 <div class="text-content">
-                                    <h3 class="organization-text">{{ team.name }} ({{ team.position }})</h3>
+                                   
                                 </div>
                             </div>
                         {% endif %}

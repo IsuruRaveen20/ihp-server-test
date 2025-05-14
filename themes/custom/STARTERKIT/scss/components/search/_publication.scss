@@ -124,7 +124,7 @@ body {
 // Title
 .refine-title {
   border-bottom: 1px solid $highlights-bg-color;
-  padding: 0 15px;
+  padding: 10px 15px;
   font-size: $tag-text-size;
 }
 
@@ -133,6 +133,7 @@ body {
     margin-top: 10px;
     font-weight: bold;
     text-transform: uppercase;
+    margin-bottom: 0.2em;
   }
 }
 
@@ -160,7 +161,7 @@ body {
   margin: 0;
   padding: 0px;
   margin-bottom: 2.75em;
-  margin-top: -1.8em;
+  margin-top: 1em;
 
   .breadcrumb {
     font-family: $main-titles;
@@ -528,7 +529,7 @@ body {
 /* CSS Search Publication Page */
 
 .publication-search-view-col {
-  border-bottom: 1px solid $primary-color !important;
+  border-bottom: 1px solid $highlights-links !important;
   padding: 0.25% 0px;
 }
 
