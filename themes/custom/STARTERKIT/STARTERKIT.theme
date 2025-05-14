@@ -182,6 +182,12 @@ function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $va
     // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
     $suggestions[] = 'input__submit__our_projects__search__button';
   }
+
+  // Check if the input element belongs to a search field used in Vacancy searches (input ID contains 'edit-keyword').
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-advanced-search')) {
+    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
+    $suggestions[] = 'input__submit__advanced__search_button';
+  }
 }
 
 /**
@@ -221,6 +227,11 @@ function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestion
   if ($variables['view']->id() === 'research_updates_search' && $variables['view']->current_display === 'page_1') {
     // Add a custom template suggestion - to display facet tags under the search bar in search results.
     $suggestions[] = 'views_view_fields__research_updates_search_page_1';
+  }
+
+  if ($variables['view']->id() === 'advanced_search' && $variables['view']->current_display === 'page_1') {
+    // Add a custom template suggestion - to display facet tags under the search bar in search results.
+    $suggestions[] = 'views_view_fields__advanced_search_page_1';
   }
 }
 

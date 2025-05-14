@@ -158,3 +158,39 @@ header h1 {
 a:hover {
   text-decoration: none !important;
 }
+
+/*
+  Navbar search bar related scss
+ */
+.main-search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 20px;
+  font-size: 0.8331rem;
+}
+
+.main-search-input {
+  width: 91px;
+  padding: 8px;
+  border: none;
+  border-radius: 20px;
+  transition: width 0.3s ease-in-out;
+  outline: none;
+  height: 30px;
+}
+
+.main-search-container:focus-within .main-search-input {
+  width: 200px;
+  padding-left: 35px;
+  background-color: white;
+}
+
+.main-search-icon {
+  position: absolute;
+  right: 7px;
+  pointer-events: none;
+  color: #333;
+  cursor: pointer;
+}

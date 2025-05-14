@@ -1,0 +1,29 @@
+uuid: 94f09624-a667-4025-8878-810dee471b2f
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.topics_advanced_search
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: topicsadvancedsearch
+theme: STARTERKIT
+region: sidebar_second
+weight: -23
+provider: null
+plugin: 'facet_block:topics_advanced_search'
+settings:
+  id: 'facet_block:topics_advanced_search'
+  label: 'Refine by Topics'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: topicsadvancedsearch
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search

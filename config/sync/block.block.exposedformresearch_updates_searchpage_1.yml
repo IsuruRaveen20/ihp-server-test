@@ -12,7 +12,7 @@ dependencies:
 id: exposedformresearch_updates_searchpage_1
 theme: STARTERKIT
 region: content
-weight: -32
+weight: -35
 provider: null
 plugin: 'views_exposed_filter_block:research_updates_search-page_1'
 settings:

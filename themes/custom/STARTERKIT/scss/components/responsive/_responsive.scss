@@ -15,8 +15,8 @@
   }
 
   .inner .uk-navbar-toggle {
-    /**margin-left: 22em;**/
-    background: transparent !important;
+    /**margin-left: 22em;
+    background: transparent !important;**/
   }
 
   #footerwidgets .footer-logo {
@@ -466,9 +466,9 @@
     justify-content: flex-end;
   }
 
-  .uk-navbar-toggle {
-    background: $menubar_color;
-  }
+  // .uk-navbar-toggle {
+  //   background: $menubar_color;
+  // }
 
   .front-logo {
     width: 500px;

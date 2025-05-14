@@ -1,0 +1,29 @@
+uuid: 1ceb99e3-0b53-444c-bf78-fc15d963602b
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.content_type
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: contenttype
+theme: STARTERKIT
+region: sidebar_second
+weight: -24
+provider: null
+plugin: 'facet_block:content_type'
+settings:
+  id: 'facet_block:content_type'
+  label: 'Refine by Content type'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: contenttype
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search
