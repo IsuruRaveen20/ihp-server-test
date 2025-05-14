@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.news_and_media.field_news_and_media_type
     - field.field.node.news_and_media.field_news_medias
     - field.field.node.news_and_media.field_press_release
+    - field.field.node.news_and_media.field_projects
     - field.field.node.news_and_media.field_source_location
     - field.field.node.news_and_media.field_tags
     - node.type.news_and_media
@@ -42,6 +43,7 @@ hidden:
   field_news_and_media_type: true
   field_news_medias: true
   field_press_release: true
+  field_projects: true
   field_source_location: true
   field_tags: true
   search_api_excerpt: true

@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.research_updates.field_language
     - field.field.node.research_updates.field_media
     - field.field.node.research_updates.field_ownership
+    - field.field.node.research_updates.field_projects
     - field.field.node.research_updates.field_region
     - field.field.node.research_updates.field_related_links
     - field.field.node.research_updates.field_short_description
@@ -153,6 +154,14 @@ content:
       format_custom_true: ''
     third_party_settings: {  }
     weight: 15
+    region: content
+  field_projects:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 25
     region: content
   field_region:
     type: string

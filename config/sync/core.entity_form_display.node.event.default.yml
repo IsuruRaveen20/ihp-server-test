@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.event.field_end_date_and_time
     - field.field.node.event.field_event_media
     - field.field.node.event.field_event_type
+    - field.field.node.event.field_projects
     - field.field.node.event.field_registration_link
     - field.field.node.event.field_start_date_and_time
     - field.field.node.event.field_tags
@@ -79,6 +80,16 @@ content:
     weight: 8
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_projects:
+    type: entity_reference_autocomplete
+    weight: 17
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_registration_link:
     type: link_default
