@@ -9,7 +9,7 @@ dependencies:
 id: pagetitle
 theme: STARTERKIT
 region: content
-weight: -36
+weight: -39
 provider: null
 plugin: page_title_block
 settings:

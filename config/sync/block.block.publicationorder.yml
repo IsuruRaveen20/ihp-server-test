@@ -12,7 +12,7 @@ dependencies:
 id: publicationorder
 theme: STARTERKIT
 region: sidebar_second
-weight: -11
+weight: -10
 provider: null
 plugin: 'block_content:51f1ee95-968c-4985-ab2c-245a46118c09'
 settings:

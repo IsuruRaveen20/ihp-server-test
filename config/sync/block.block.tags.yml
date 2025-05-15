@@ -12,7 +12,7 @@ dependencies:
 id: tags
 theme: STARTERKIT
 region: sidebar_second
-weight: -17
+weight: -16
 provider: null
 plugin: 'facet_block:tags'
 settings:

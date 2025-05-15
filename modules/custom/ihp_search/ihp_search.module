@@ -8,6 +8,12 @@ function ihp_search_preprocess_page(&$variables) {
   $variables['#attached']['library'][] = 'ihp_search/ihp_search_reset_all_facets';
 }
 
+/**
+ * Implements hook_page_attachments().
+ */
+function ihp_search_page_attachments(array &$attachments) {
+  $attachments['#attached']['library'][] = 'ihp_search/ihp_search_navbar_submit';
+}
 
 /**
  * Implements hook_form_alter() to modify the publication search form.

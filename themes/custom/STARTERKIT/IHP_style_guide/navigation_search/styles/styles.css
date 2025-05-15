@@ -1,0 +1,31 @@
+.main-search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 20px;
+  font-size: 0.8331rem;
+}
+
+.main-search-input {
+  width: 95px;
+  padding: 8px;
+  border: none;
+  border-radius: 12px;
+  transition: width 0.3s ease-in-out;
+  outline: none;
+  height: 29px;
+}
+
+.main-search-container:focus-within .main-search-input {
+  width: 200px;
+  padding-left: 35px;
+  background-color: white;
+}
+
+.main-search-icon {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+  color: #333;
+}
