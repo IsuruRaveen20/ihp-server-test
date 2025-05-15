@@ -8,13 +8,13 @@
 }
 
 .main-search-input {
-  width: 91px;
+  width: 95px;
   padding: 8px;
   border: none;
-  border-radius: 20px;
+  border-radius: 12px;
   transition: width 0.3s ease-in-out;
   outline: none;
-  height: 30px;
+  height: 29px;
 }
 
 .main-search-container:focus-within .main-search-input {
@@ -25,7 +25,7 @@
 
 .main-search-icon {
   position: absolute;
-  right: 7px;
+  right: 10px;
   pointer-events: none;
   color: #333;
 }
