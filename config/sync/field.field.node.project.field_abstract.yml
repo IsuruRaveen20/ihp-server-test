@@ -1,0 +1,26 @@
+uuid: d0967424-b067-44b0-916b-e84c185e2ecd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_abstract
+    - node.type.project
+  module:
+    - table_of_contents
+    - text
+third_party_settings:
+  table_of_contents:
+    toc_block: 0
+    toc_selector: h2
+id: node.project.field_abstract
+field_name: field_abstract
+entity_type: node
+bundle: project
+label: Abstract
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

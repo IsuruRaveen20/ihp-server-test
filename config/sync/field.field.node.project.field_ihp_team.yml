@@ -4,13 +4,13 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_ihp_team
-    - node.type.project
     - node.type.people
+    - node.type.project
 id: node.project.field_ihp_team
 field_name: field_ihp_team
 entity_type: node
 bundle: project
-label: 'IHP Team'
+label: Team
 description: ''
 required: false
 translatable: false
