@@ -12,7 +12,7 @@ dependencies:
 id: authors
 theme: STARTERKIT
 region: sidebar_second
-weight: -35
+weight: -39
 provider: null
 plugin: 'facet_block:authors'
 settings:

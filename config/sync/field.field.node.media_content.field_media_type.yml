@@ -1,0 +1,21 @@
+uuid: 5047180a-8dce-4f0c-9663-9f6436db08e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_media_type
+    - node.type.media_content
+  module:
+    - options
+id: node.media_content.field_media_type
+field_name: field_media_type
+entity_type: node
+bundle: media_content
+label: 'Media Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

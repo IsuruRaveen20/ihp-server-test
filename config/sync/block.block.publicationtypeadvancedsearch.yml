@@ -12,7 +12,7 @@ dependencies:
 id: publicationtypeadvancedsearch
 theme: STARTERKIT
 region: sidebar_second
-weight: -22
+weight: -23
 provider: null
 plugin: 'facet_block:publication_type_advanced_search'
 settings:
