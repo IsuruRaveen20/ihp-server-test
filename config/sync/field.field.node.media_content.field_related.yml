@@ -1,0 +1,28 @@
+uuid: 071cf3a5-d4ab-47bd-a2d5-8d95fbf5e1ae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related
+    - node.type.media_content
+id: node.media_content.field_related
+field_name: field_related
+entity_type: node
+bundle: media_content
+label: Related
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      media_content: media_content
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

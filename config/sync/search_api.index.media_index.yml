@@ -1,19 +1,20 @@
-uuid: 887894f3-4c17-4ce8-9cb5-123a15bd8af6
+uuid: 6e82665b-bb62-4a8e-8fee-56b5d81d5043
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_date
-    - field.storage.node.field_source_location
+    - field.storage.node.field_media_type
+    - field.storage.node.field_source
     - field.storage.node.field_tags
     - search_api.server.ihp_server
   module:
-    - taxonomy
     - node
+    - taxonomy
     - search_api
 id: media_index
 name: 'Media Index'
-description: 'This index is for Medias Search for the IHP site'
+description: 'This index is for Media Search for the IHP site'
 read_only: false
 field_settings:
   field_date:
@@ -24,19 +25,27 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_date
-  field_source_location:
-    label: 'Source / Location'
+  field_media_type:
+    label: 'Media Type'
     datasource_id: 'entity:node'
-    property_path: field_source_location
+    property_path: field_media_type
     type: string
     dependencies:
       config:
-        - field.storage.node.field_source_location
+        - field.storage.node.field_media_type
+  field_source:
+    label: Source
+    datasource_id: 'entity:node'
+    property_path: field_source
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_source
   name:
     label: 'Tags » Taxonomy term » Name'
     datasource_id: 'entity:node'
     property_path: 'field_tags:entity:name'
-    type: text
+    type: string
     dependencies:
       config:
         - field.storage.node.field_tags
@@ -101,7 +110,8 @@ processor_settings:
       preprocess_query: -20
     all_fields: false
     fields:
-      - name
+      - field_media_type
+      - field_source
       - title
   language_with_fallback: {  }
   rendered_item: {  }
@@ -111,7 +121,7 @@ processor_settings:
       preprocess_query: -2
     all_fields: false
     fields:
-      - name
+      - field_source
       - title
     stopwords:
       - a
@@ -155,7 +165,7 @@ processor_settings:
       preprocess_query: -6
     all_fields: false
     fields:
-      - name
+      - field_source
       - title
     spaces: ''
     ignored: ._-

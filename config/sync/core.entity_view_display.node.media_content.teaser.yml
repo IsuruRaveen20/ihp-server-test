@@ -1,4 +1,4 @@
-uuid: 79716b60-9e72-4a5f-990a-79aa15fd6956
+uuid: e03e678f-1c1c-4980-a2d7-32737397730a
 langcode: en
 status: true
 dependencies:
@@ -9,7 +9,8 @@ dependencies:
     - field.field.node.media_content.field_date
     - field.field.node.media_content.field_media
     - field.field.node.media_content.field_media_type
-    - field.field.node.media_content.field_source_location
+    - field.field.node.media_content.field_related
+    - field.field.node.media_content.field_source
     - field.field.node.media_content.field_tags
     - node.type.media_content
   module:
@@ -38,6 +39,7 @@ hidden:
   field_date: true
   field_media: true
   field_media_type: true
-  field_source_location: true
+  field_related: true
+  field_source: true
   field_tags: true
   search_api_excerpt: true

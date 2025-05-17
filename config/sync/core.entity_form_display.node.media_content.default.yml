@@ -1,4 +1,4 @@
-uuid: 2a597ded-c7ab-4b65-bcb5-c563cd844a7d
+uuid: aa199e08-2c0f-4deb-b2a6-3202198b5da8
 langcode: en
 status: true
 dependencies:
@@ -8,7 +8,8 @@ dependencies:
     - field.field.node.media_content.field_date
     - field.field.node.media_content.field_media
     - field.field.node.media_content.field_media_type
-    - field.field.node.media_content.field_source_location
+    - field.field.node.media_content.field_related
+    - field.field.node.media_content.field_source
     - field.field.node.media_content.field_tags
     - node.type.media_content
   module:
@@ -40,7 +41,7 @@ content:
     third_party_settings: {  }
   field_additional_links:
     type: link_default
-    weight: 127
+    weight: 128
     region: content
     settings:
       placeholder_url: ''
@@ -54,20 +55,30 @@ content:
     third_party_settings: {  }
   field_media:
     type: media_library_widget
-    weight: 123
+    weight: 125
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_media_type:
     type: options_select
-    weight: 124
+    weight: 123
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_source_location:
+  field_related:
+    type: entity_reference_autocomplete
+    weight: 127
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_source:
     type: string_textfield
-    weight: 125
+    weight: 124
     region: content
     settings:
       size: 60

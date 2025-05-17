@@ -1,4 +1,4 @@
-uuid: 9d390f3d-517a-4c65-8a9e-c686fd00b940
+uuid: d0182ed3-5716-4c72-920a-7cea4ab57602
 langcode: en
 status: true
 dependencies:
@@ -12,7 +12,7 @@ dependencies:
 id: mediastag
 theme: STARTERKIT
 region: sidebar_second
-weight: 0
+weight: -20
 provider: null
 plugin: 'facet_block:medias_tag'
 settings:

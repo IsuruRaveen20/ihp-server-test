@@ -1,4 +1,4 @@
-uuid: 053640de-992f-4664-b42e-727cc44ae386
+uuid: 8b20c58e-5d24-45f9-98d9-e182413d9fa8
 langcode: en
 status: true
 dependencies:
@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: media
 type: media_content
-description: 'This is a content type for ''Media'' single posts.'
+description: 'This is a content type for ''Media'''
 help: ''
 new_revision: true
 preview_mode: 1

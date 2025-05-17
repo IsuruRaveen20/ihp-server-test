@@ -240,60 +240,58 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
 
   $variables['field_publications'] = [];
 
+
   /** @var \Drupal\node\NodeInterface $node */
   $node = $variables['node'];
   $nid = $node->id();
   $storage = \Drupal::entityTypeManager()->getStorage('node');
 
-  // fetch referencing publications, presentations, events,
-  // news and medias, press releases, research updates to the selected Project Node.
+  // Get Publications
+  $pub_ids = \Drupal::entityQuery('node')
+    ->condition('type', 'publications')
+    ->condition('status', 1)  // only published
+    ->condition('field_projects.target_id', $nid)  // the backlink field
+    ->execute();
 
-  // map of node‐type => variable name.
-  $related = [
-    'publications'      => 'project_publications',
-    'presentations'     => 'project_presentations',
-    'event'             => 'project_events',
-    'news_and_media'    => 'project_news_and_medias',
-    'press_release'     => 'project_press_releases',
-    'research_updates'  => 'project_research_updates',
-  ];
-
-  foreach ($related as $type => $var_name) {
-    // always initialize—even if empty
-    $variables[$var_name] = [];
-
-    // find all published nodes of this type that reference our projects content type.
-    $ids = \Drupal::entityQuery('node')
-      ->condition('type',   $type)
-      ->condition('status', 1)
-      ->condition('field_projects.target_id', $nid)
-      ->execute();
-
-    if (empty($ids)) {
-      continue;
-    }
-
-    // load and build our uniform render array.
-    $entities = $storage->loadMultiple($ids);
-    foreach ($entities as $entity) {
-      // pull out short description if it exists.
-      $short = '';
-      if ($entity->hasField('field_short_description')
-        && !$entity->get('field_short_description')->isEmpty()) {
-        $short = strip_tags($entity->get('field_short_description')->value);
-      }
-
-      $variables[$var_name][] = [
-        'title'             => $entity->getTitle(),
-        'short_description' => $short,
-        'url'               => $entity->toUrl()->toString(),
+  $variables['project_publications'] = [];
+  if (!empty($pub_ids)) {
+    $pubs = $storage->loadMultiple($pub_ids);
+    foreach ($pubs as $pub) {
+      $variables['project_publications'][] = [
+        'title' => $pub->getTitle(),
+        'short_description' => $pub->hasField('field_short_description') && !$pub->get('field_short_description')->isEmpty()
+          ? strip_tags($pub->get('field_short_description')->value)
+          : '',
+        'url' => $pub->toUrl()->toString(),
       ];
     }
   }
+
+  // Get Presentations
+  $pres_ids = \Drupal::entityQuery('node')
+    ->condition('type', 'presentations')
+    ->condition('status', 1) // only published
+    ->condition('field_projects.target_id', $nid) // the backlink field
+    ->execute();
+
+  $variables['project_presentations'] = [];
+  if (!empty($pres_ids)) {
+    $pres = $storage->loadMultiple($pres_ids);
+    foreach ($pres as $p) {
+      $variables['project_presentations'][] = [
+        'title' => $p->getTitle(),
+        'short_description' => $p->hasField('field_short_description') && !$p->get('field_short_description')->isEmpty()
+          ? strip_tags($p->get('field_short_description')->value)
+          : '',
+        'url' => $p->toUrl()->toString(),
+      ];
+    }
+  }
+
 }
 
 /**
- * Implements hook_preprocess_node__news_and_media__full().
+ * Implements hook_preprocess_node__media__content__full().
  */
 function STARTERKIT_preprocess_node__media_content__full(&$variables)
 {
@@ -304,9 +302,9 @@ function STARTERKIT_preprocess_node__media_content__full(&$variables)
     $variables['title'] = $node->getTitle();
 
     // Source or Location
-    $variables['source'] = $node->hasField('field_source_location') && !$node->get('field_source_location')
+    $variables['source'] = $node->hasField('field_source') && !$node->get('field_source')
       ->isEmpty()
-      ? $node->get('field_source_location')->value
+      ? $node->get('field_source')->value
       : '';
 
     // Get tags (multi-value taxonomy field)
@@ -400,12 +398,12 @@ function STARTERKIT_preprocess_node__media_content__full(&$variables)
   $variables['authored_date'] = $date->format('F Y');  // Format as "Month Year"
 
   // News and Media Type
-  $variables['field_media_type'] = $node->hasField('field_media_type') && !$node->get('field_media_type')
+  $variables['field_media_ype'] = $node->hasField('field_media_ype') && !$node->get('field_media_ype')
     ->isEmpty()
-    ? $node->get('field_media_type')->value
+    ? $node->get('field_media_ype')->value
     : '';
 
-  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media') {
+  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media_content') {
     $block_manager = \Drupal::service('plugin.manager.block');
     $block_plugin = $block_manager->createInstance('social_sharing_block');
     $variables['social_sharing_block'] = $block_plugin->build();

@@ -1,4 +1,4 @@
-uuid: 9cfec851-492c-483a-88e8-5c6c50df7b94
+uuid: 1d61ff91-c73f-4984-8a45-0271322272b3
 langcode: en
 status: true
 dependencies:
@@ -31,5 +31,5 @@ settings:
       field: _none
       direction: ASC
     auto_create: false
-    auto_create_bundle: remote_video
+    auto_create_bundle: document
 field_type: entity_reference

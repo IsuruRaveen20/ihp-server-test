@@ -1,10 +1,10 @@
-uuid: c187078f-0eab-4b6b-b3ea-4307f786b681
+uuid: 410da561-1743-4bfc-86d5-9dc02f2ba2e6
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_date
-    - field.storage.node.field_source_location
+    - field.storage.node.field_source
     - search_api.index.media_index
   module:
     - datetime
@@ -64,14 +64,14 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
+          element_type: '0'
           element_class: ''
           element_label_type: ''
           element_label_class: ''
           element_label_colon: false
-          element_wrapper_type: ''
+          element_wrapper_type: '0'
           element_wrapper_class: ''
-          element_default_classes: true
+          element_default_classes: false
           empty: ''
           hide_empty: false
           empty_zero: false
@@ -80,7 +80,7 @@ display:
           type: datetime_default
           settings:
             timezone_override: ''
-            format_type: medium
+            format_type: olivero_medium
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -168,10 +168,10 @@ display:
             use_highlighting: false
             multi_type: separator
             multi_separator: ', '
-        field_source_location:
-          id: field_source_location
+        field_source:
+          id: field_source
           table: search_api_index_media_index
-          field: field_source_location
+          field: field_source
           relationship: none
           group_type: group
           admin_label: ''
@@ -250,7 +250,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"latest-news-view-row views-row clearfix row\">\r\n    <div class=\"news_media publication-search-view-row views-row clearfix row\">\r\n          <div class=\"publication-search-view-col views-col\" style=\"width: 100%\">\r\n                <div class=\"views-field views-field-field-date\">\r\n                     <p class=\"publication-viewdate\">\r\n                            <span class=\"field-content news-search-view-date\">\r\n                                     <time>{{ field_date }}</time>\r\n                            </span>\r\n                     </p>\r\n                  </div>\r\n                  <div class=\"views-field views-field-title publication-search-view-title-wrap\">\r\n                      <h3>{{ title }}</h3>\r\n                   </div>\r\n                   <div class=\"views-field views-field-short-description-processed\">\r\n                      <p> {{ field_source_location }}  </p>\r\n                   </div>\r\n             </div>\r\n          </div>\r\n</div>"
+            text: "<div class=\"latest-news-view-row views-row clearfix row\">\r\n    <div class=\"news_media publication-search-view-row views-row clearfix row\">\r\n          <div class=\"publication-search-view-col views-col\" style=\"width: 100%\">\r\n                <div class=\"views-field views-field-field-date\">\r\n                     <p class=\"publication-viewdate\">\r\n                            <span class=\"field-content news-search-view-date\">\r\n                                     <time datetime=\"2021-04-01T12:00:00Z\">{{ field_date }}</time>\r\n                            </span>\r\n                     </p>\r\n                  </div>\r\n                  <div class=\"views-field views-field-title publication-search-view-title-wrap\">\r\n                      <h3>{{ title }}</h3>\r\n                   </div>\r\n                   <div class=\"views-field views-field-short-description-processed\">\r\n                      <p> {{ field_source }}  </p>\r\n                   </div>\r\n             </div>\r\n          </div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false
@@ -377,7 +377,7 @@ display:
             identifier: keyword
             required: false
             remember: false
-            multiple: false
+            multiple: true
             remember_roles:
               authenticated: authenticated
               anonymous: '0'
@@ -410,7 +410,7 @@ display:
           parse_mode: terms
           min_length: null
           fields:
-            - name
+            - field_source
             - title
       style:
         type: grid
@@ -456,7 +456,7 @@ display:
         - 'user.node_grants:view'
       tags:
         - 'config:field.storage.node.field_date'
-        - 'config:field.storage.node.field_source_location'
+        - 'config:field.storage.node.field_source'
         - 'config:search_api.index.media_index'
         - 'search_api_list:media_index'
   page_1:
@@ -478,6 +478,6 @@ display:
         - 'user.node_grants:view'
       tags:
         - 'config:field.storage.node.field_date'
-        - 'config:field.storage.node.field_source_location'
+        - 'config:field.storage.node.field_source'
         - 'config:search_api.index.media_index'
         - 'search_api_list:media_index'
