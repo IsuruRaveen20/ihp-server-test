@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.event.field_event_type
     - field.field.node.event.field_projects
     - field.field.node.event.field_registration_link
+    - field.field.node.event.field_related
     - field.field.node.event.field_start_date_and_time
     - field.field.node.event.field_tags
     - node.type.event
@@ -105,6 +106,14 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 5
+    region: content
+  field_related:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 11
     region: content
   field_start_date_and_time:
     type: timestamp

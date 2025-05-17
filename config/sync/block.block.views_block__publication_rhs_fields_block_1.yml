@@ -12,7 +12,7 @@ dependencies:
 id: views_block__publication_rhs_fields_block_1
 theme: STARTERKIT
 region: sidebar_second
-weight: -9
+weight: -8
 provider: null
 plugin: 'views_block:publication_rhs_fields-block_1'
 settings:

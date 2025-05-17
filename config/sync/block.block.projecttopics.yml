@@ -12,7 +12,7 @@ dependencies:
 id: projecttopics
 theme: STARTERKIT
 region: sidebar_second
-weight: -24
+weight: -26
 provider: null
 plugin: 'facet_block:project_topics'
 settings:

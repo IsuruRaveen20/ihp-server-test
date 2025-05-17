@@ -1,0 +1,29 @@
+uuid: b76ddbb4-b9e5-4a92-ac52-4ca82373f548
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tags
+    - node.type.media_content
+    - taxonomy.vocabulary.tags
+id: node.media_content.field_tags
+field_name: field_tags
+entity_type: node
+bundle: media_content
+label: Tags
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tags: tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
