@@ -1,0 +1,29 @@
+uuid: 8431d743-6ede-45ad-8958-6af1b5af7f26
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_projects
+    - node.type.project
+    - node.type.research_updates
+id: node.research_updates.field_projects
+field_name: field_projects
+entity_type: node
+bundle: research_updates
+label: Projects
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      project: project
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

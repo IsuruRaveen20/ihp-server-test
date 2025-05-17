@@ -69,53 +69,53 @@
  */
 #}
 <div class="project_detail_area detail_section">
-<div class="our_projects_maintitles">
-  <h2>{{ title }}</h2>
-  <h4>About the project</h4>
-</div>
-<div class="project_details">
-  <ul class="info-list">
-    <li><strong>Status</strong>: {{ status }}</li>
-    <li><strong>Research Areas</strong>:
-      {% for area in research_area %}
-        {{ area }}{% if not loop.last %}, {% endif %}
-      {% endfor %}
-    </li>
-    <li><strong>Topics</strong>:
-      {% for topic in topics %}
-        {{ topic }}{% if not loop.last %}, {% endif %}
-      {% endfor %}
-    </li>
-    <li><strong>Tags</strong>:
-      {% for tag in tags %}
-        {{ tag }}{% if not loop.last %}, {% endif %}
-      {% endfor %}
-    </li>
-  </ul>
-  <p>{{ description }}</p>
+  <div class="our_projects_maintitles">
+    <h2>{{ title }}</h2>
+    <h4>About the project</h4>
+  </div>
+  <div class="project_details">
+    <ul class="info-list">
+      <li><strong>Status</strong>: {{ status }}</li>
+      <li><strong>Research Areas</strong>:
+        {% for area in research_area %}
+          {{ area }}{% if not loop.last %}, {% endif %}
+        {% endfor %}
+      </li>
+      <li><strong>Topics</strong>:
+        {% for topic in topics %}
+          {{ topic }}{% if not loop.last %}, {% endif %}
+        {% endfor %}
+      </li>
+      <li><strong>Tags</strong>:
+        {% for tag in tags %}
+          {{ tag }}{% if not loop.last %}, {% endif %}
+        {% endfor %}
+      </li>
+    </ul>
+    <p>{{ description }}</p>
 
-  {% if related_projects %}
-  <p><strong>Related Projects:</strong>
-    {% for project in related_projects %}
-    <a href="{{ project.url }}">{{ project.title }}
-      ({{ project.year }} / {{ project.status }})</a>,
-    {% endfor %}
+    {% if related_projects %}
+      <p><strong>Related Projects:</strong>
+      {% for project in related_projects %}
+        <a href="{{ project.url }}">{{ project.title }}
+          ({{ project.year }} / {{ project.status }})</a>,
+      {% endfor %}
     {% else %}
-  <p>No related projects found.</p>
-  {% endif %}
-  </p>
-  <h4>Project documents</h4>
-</div>
+      <p>No related projects found.</p>
+    {% endif %}
+    </p>
+    <h4>Project documents</h4>
+  </div>
 
-<!-- All project section -->
+  <!-- All project section -->
 
-<div class="all_projects_section">
+  <div class="all_projects_section">
 
-</div>
+  </div>
 </div>
 <div id="page--wrapper" class="uk-grid " uk-grid>
   <main id="page--content"
-    class="uk-width-3-4@l rm_padding uk-push-pull-@l uk-width-3-4@m uk-push-pull-@m"
+        class="uk-width-3-4@l rm_padding uk-push-pull-@l uk-width-3-4@m uk-push-pull-@m"
   >
     <a id="main-content" tabindex="-1"></a>
     <div id="region--content" class="region region-content">
@@ -125,34 +125,44 @@
         class="block block-system block-system-breadcrumb-block"
       >
       </div>
-      <div id="mainpagecontent" class="block block-system block-system-main-block">
+      <div id="mainpagecontent"
+           class="block block-system block-system-main-block">
         <div class="latest-news-view-row views-row clearfix row-1">
-          <div class="our_projects publication-search-view-row views-row clearfix row-1">
-            {% if project_documents %}
-            {% for project_document in project_documents %}
-            <div class="publication-search-view-col our_projects-padding-adjustment views-col col-1" style="width: 98%">
-              <div class="views-field views-field-field-date">
-                <p class="publication-viewdate">
-                  <span class="field-content project-search-date">
-                    <time datetime="2021-04-01T12:00:00Z">{{ project_document.date }}</time>
-                  </span>
-                </p>
-              </div>
 
-              <div
-                class="views-field views-field-title publication-search-view-title-wrap">
-                <h4>
-                  {{ project_document.document_type }}
-                </h4>
-                <p>{{ project_document.description }}</p>
-              </div>
-            </div>
-            {% endfor %}
+          {#Project Documents block start#}
+          <div
+            class="our_projects publication-search-view-row views-row clearfix row-1">
+            {% if project_documents %}
+              {% for project_document in project_documents %}
+                <div
+                  class="publication-search-view-col our_projects-padding-adjustment views-col col-1"
+                  style="width: 98%">
+                  <div class="views-field views-field-field-date">
+                    <p class="publication-viewdate">
+                  <span class="field-content project-search-date">
+                    <time
+                      datetime="2021-04-01T12:00:00Z">{{ project_document.date }}</time>
+                  </span>
+                    </p>
+                  </div>
+
+                  <div
+                    class="views-field views-field-title publication-search-view-title-wrap">
+                    <h4>
+                      {{ project_document.document_type }}
+                    </h4>
+                    <p>{{ project_document.description }}</p>
+                  </div>
+                </div>
+              {% endfor %}
             {% else %}
               <p>No project documents available.</p>
             {% endif %}
           </div>
+          {#Project Documents block end#}
 
+
+          {#Publications block start#}
           <div class="project_details_sub">
             <h4>Publications</h4>
           </div>
@@ -160,18 +170,12 @@
           {% for project_publication in project_publications %}
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
-            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
+            <div class=" our_projects-padding-adjustment views-col col-1"
+                 style="width: 100%">
               <div
                 class="views-field views-field-title publication-search-view-title-wrap">
-                <p>{{ project_publication.title }}, {{ project_publication.short_description }}</p>
-                {# <p><strong> Rannan-Eliya R P</strong>, Wijemunige N et al.#}
-                {# Increased intensity of PCR testing reduced COVID-19#}
-                {# transmission within countries during the first pandemic#}
-                {# wave. Health Affairs. 2020;40.</p>#}
-                {# <p>Institute for Health Policy, December 2022, “Sri Lanka#}
-                {# Consumer Confidence: November sees significant gains in#}
-                {# consumer confidence, driven by future expectations”,#}
-                {# LOTS Report #2022-16.</p>#}
+                <p>{{ project_publication.title }}
+                  , {{ project_publication.short_description }}</p>
               </div>
             </div>
             {% endfor %}
@@ -179,7 +183,10 @@
               <p>No Publications available.</p>
             {% endif %}
           </div>
+          {#Publications block end#}
 
+
+          {#Presentations block Start#}
           <div class="project_details_sub">
             <h4>Presentations</h4>
           </div>
@@ -189,16 +196,10 @@
             class="our_projects publication-search-view-row views-row clearfix row-5">
             <div class="our_projects-padding-adjustment views-col col-1"
                  style="width: 100%">
-              <div class="views-field views-field-title publication-search-view-title-wrap">
-                <p>{{ project_presentation.title }}, {{ project_presentation.short_description }}</p>
-                {# <p>Presentation at 27th Asian Parliamentarians's Meeting#}
-                {# on Population and Development, 18 Nov 2011, “The#}
-                {# Demographic Transition: Opportunities and Challenges -#}
-                {# The Case of Sri Lanka”.</p>#}
-                {# <p>Presentation at iHEA Eighth World Congress, Jul 2011,#}
-                {# “Assessment of disparities in utilization of medicines#}
-                {# in Sri Lanka and the cost of raising coverage to#}
-                {# developed country levels”.</p>#}
+              <div
+                class="views-field views-field-title publication-search-view-title-wrap">
+                <p>{{ project_presentation.title }}
+                  , {{ project_presentation.short_description }}</p>
               </div>
             </div>
             {% endfor %}
@@ -206,11 +207,99 @@
               <p>No Presentations available.</p>
             {% endif %}
           </div>
+          {#Presentations block end#}
+
+          {#Events block start#}
+          <div class="project_details_sub">
+            <h4>Events</h4>
+          </div>
+          {% if project_events %}
+          {% for project_event in project_events %}
+          <div
+            class="our_projects publication-search-view-row views-row clearfix row-4">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
+              <div
+                class="views-field views-field-title publication-search-view-title-wrap">
+                <p>{{ project_event.title }}, {{ project_event.short_description }}</p>
+              </div>
+            </div>
+            {% endfor %}
+            {% else %}
+              <p>No Events available.</p>
+            {% endif %}
+          </div>
+          {#Events Updates block end#}
+
+          {#News and Media block Start#}
+          <div class="project_details_sub">
+            <h4>News and Medias</h4>
+          </div>
+          {% if project_news_and_medias %}
+          {% for project_news_and_media in project_news_and_medias %}
+          <div
+            class="our_projects publication-search-view-row views-row clearfix row-4">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
+              <div
+                class="views-field views-field-title publication-search-view-title-wrap">
+                <p>{{ project_news_and_media.title }}, {{ project_news_and_media.short_description }}</p>
+              </div>
+            </div>
+            {% endfor %}
+            {% else %}
+              <p>No News and Medias available.</p>
+            {% endif %}
+          </div>
+          {#News and Media block end#}
+
+          {#Press Releases block start#}
+          <div class="project_details_sub">
+            <h4>Press Releases</h4>
+          </div>
+          {% if project_press_releases %}
+          {% for project_press_release in project_press_releases %}
+          <div
+            class="our_projects publication-search-view-row views-row clearfix row-4">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
+              <div
+                class="views-field views-field-title publication-search-view-title-wrap">
+                <p>{{ project_press_release.title }}, {{ project_press_release.short_description }}</p>
+              </div>
+            </div>
+            {% endfor %}
+            {% else %}
+              <p>No Press Releases available.</p>
+            {% endif %}
+          </div>
+          {#Press Releases block end#}
+
+
+          {#Research Updates block start#}
+          <div class="project_details_sub">
+            <h4>Research Updates</h4>
+          </div>
+          {% if project_research_updates %}
+          {% for project_research_update in project_research_updates %}
+          <div
+            class="our_projects publication-search-view-row views-row clearfix row-4">
+            <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
+              <div
+                class="views-field views-field-title publication-search-view-title-wrap">
+                <p>{{ project_research_update.title }}, {{ project_research_update.short_description }}</p>
+              </div>
+            </div>
+            {% endfor %}
+            {% else %}
+              <p>No Research available.</p>
+            {% endif %}
+          </div>
+          {#Research Updates block end#}
+
         </div>
       </div>
   </main>
 
-  <aside id="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
+  <aside id="page--sidebar-second"
+         class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
     {{ funding_agency }}
     {{ clients }}
     {{ partners }}

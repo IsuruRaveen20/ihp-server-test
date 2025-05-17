@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.event.field_end_date_and_time
     - field.field.node.event.field_event_media
     - field.field.node.event.field_event_type
+    - field.field.node.event.field_projects
     - field.field.node.event.field_registration_link
     - field.field.node.event.field_start_date_and_time
     - field.field.node.event.field_tags
@@ -35,6 +36,7 @@ hidden:
   field_end_date_and_time: true
   field_event_media: true
   field_event_type: true
+  field_projects: true
   field_registration_link: true
   field_start_date_and_time: true
   field_tags: true
