@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.event.field_event_media
     - field.field.node.event.field_event_type
     - field.field.node.event.field_registration_link
+    - field.field.node.event.field_related
     - field.field.node.event.field_start_date_and_time
     - field.field.node.event.field_tags
     - node.type.event
@@ -36,6 +37,7 @@ hidden:
   field_event_media: true
   field_event_type: true
   field_registration_link: true
+  field_related: true
   field_start_date_and_time: true
   field_tags: true
   search_api_excerpt: true
