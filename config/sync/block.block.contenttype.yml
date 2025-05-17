@@ -12,7 +12,7 @@ dependencies:
 id: contenttype
 theme: STARTERKIT
 region: sidebar_second
-weight: -24
+weight: -27
 provider: null
 plugin: 'facet_block:content_type'
 settings:

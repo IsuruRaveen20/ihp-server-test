@@ -12,7 +12,7 @@ dependencies:
 id: exposedformour_projectspage_1
 theme: STARTERKIT
 region: content
-weight: -34
+weight: -37
 provider: null
 plugin: 'views_exposed_filter_block:our_projects-page_1'
 settings:

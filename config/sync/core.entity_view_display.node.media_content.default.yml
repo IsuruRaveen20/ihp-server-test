@@ -1,0 +1,99 @@
+uuid: 11add75e-7bb8-4ec6-a0f4-62ec2fbba7d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.media_content.body
+    - field.field.node.media_content.field_additional_links
+    - field.field.node.media_content.field_date
+    - field.field.node.media_content.field_media
+    - field.field.node.media_content.field_media_type
+    - field.field.node.media_content.field_related
+    - field.field.node.media_content.field_source
+    - field.field.node.media_content.field_tags
+    - node.type.media_content
+  module:
+    - datetime
+    - link
+    - options
+    - text
+    - user
+id: node.media_content.default
+targetEntityType: node
+bundle: media_content
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_additional_links:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_media:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_media_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_related:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_source:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_tags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  search_api_excerpt: true

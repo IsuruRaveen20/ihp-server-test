@@ -291,20 +291,20 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
 }
 
 /**
- * Implements hook_preprocess_node__news_and_media__full().
+ * Implements hook_preprocess_node__media__content__full().
  */
-function STARTERKIT_preprocess_node__news_and_media__full(&$variables)
+function STARTERKIT_preprocess_node__media_content__full(&$variables)
 {
-  if ($variables['node']->bundle() == 'news_and_media') {
+  if ($variables['node']->bundle() == 'media_content') {
     $node = $variables['node'];
 
     // Get title
     $variables['title'] = $node->getTitle();
 
     // Source or Location
-    $variables['source'] = $node->hasField('field_source_location') && !$node->get('field_source_location')
+    $variables['source'] = $node->hasField('field_source') && !$node->get('field_source')
       ->isEmpty()
-      ? $node->get('field_source_location')->value
+      ? $node->get('field_source')->value
       : '';
 
     // Get tags (multi-value taxonomy field)
@@ -319,9 +319,9 @@ function STARTERKIT_preprocess_node__news_and_media__full(&$variables)
     $variables['body'] = $clean_body;
 
     // Handle News Medias field
-    if ($node->hasField('field_news_medias') && !$node->get('field_news_medias')
+    if ($node->hasField('field_media') && !$node->get('field_media')
         ->isEmpty()) {
-      $media_entity = $node->get('field_news_medias')->entity;
+      $media_entity = $node->get('field_media')->entity;
 
       if ($media_entity) {
         $media_type = $media_entity->bundle();
@@ -398,12 +398,12 @@ function STARTERKIT_preprocess_node__news_and_media__full(&$variables)
   $variables['authored_date'] = $date->format('F Y');  // Format as "Month Year"
 
   // News and Media Type
-  $variables['field_news_and_media_type'] = $node->hasField('field_news_and_media_type') && !$node->get('field_news_and_media_type')
+  $variables['field_media_ype'] = $node->hasField('field_media_ype') && !$node->get('field_media_ype')
     ->isEmpty()
-    ? $node->get('field_news_and_media_type')->value
+    ? $node->get('field_media_ype')->value
     : '';
 
-  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'news_and_media') {
+  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media_content') {
     $block_manager = \Drupal::service('plugin.manager.block');
     $block_plugin = $block_manager->createInstance('social_sharing_block');
     $variables['social_sharing_block'] = $block_plugin->build();

@@ -149,24 +149,22 @@ function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $va
     $suggestions[] = 'input__submit__publication__search';
   }
 
-  // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
+  // Check if the input element has the specific ID `edit-submit-our-publications-search` (Publication search button).
   if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-publications-search')) {
     $suggestions[] = 'input__submit__publication__search_button';
   }
 
+  // Check if the input element is the submit button for the PressRelease search form (based on ID containing 'edit-submit-press-release-search').
   if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-press-release-search')) {
     $suggestions[] = 'input__submit__press_release__search_button';
   }
 
+  // Check if the input element is the submit button for the ResearchUpdates search form (based on ID containing 'edit-submit-research-updates-search').
   if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-research-updates-search')) {
     $suggestions[] = 'input__submit__research_updates__search_button';
   }
 
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-projects')) {
-    $suggestions[] = 'input__submit__project__search_button';
-  }
-
-
+  // Check if the input element is the submit button for the Our Projects search form (based on ID containing 'edit-submit-our-projects').
   if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-projects')) {
     $suggestions[] = 'input__submit__project__search_button';
   }
@@ -187,6 +185,12 @@ function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $va
   if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-advanced-search')) {
     // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
     $suggestions[] = 'input__submit__advanced__search_button';
+  }
+
+  // Check if the input element belongs to a search field used in Media searches (input ID contains 'edit-keyword').
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-in-the-media--2')) {
+    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
+    $suggestions[] = 'input__submit__media__search_button';
   }
 }
 

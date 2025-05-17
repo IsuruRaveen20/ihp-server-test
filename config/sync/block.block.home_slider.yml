@@ -10,7 +10,7 @@ dependencies:
 id: home_slider
 theme: STARTERKIT
 region: content
-weight: -30
+weight: -32
 provider: null
 plugin: 'slider_block:1'
 settings:

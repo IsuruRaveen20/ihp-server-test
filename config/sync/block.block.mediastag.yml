@@ -1,0 +1,29 @@
+uuid: d0182ed3-5716-4c72-920a-7cea4ab57602
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.medias_tag
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: mediastag
+theme: STARTERKIT
+region: sidebar_second
+weight: -20
+provider: null
+plugin: 'facet_block:medias_tag'
+settings:
+  id: 'facet_block:medias_tag'
+  label: 'Refine by Tags'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: mediastag
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /in-the-media
