@@ -518,3 +518,56 @@
     margin-left: 0;
   }
 }
+
+/* Interbs section */
+.interns-section {
+  display: flex;
+  justify-content: center;
+}
+
+.intern-profile {
+  width: 75%;
+
+  .new_profile {
+    border-bottom: 1px solid $highlights-links;
+    padding-top: 3em;
+    padding-bottom: 3em;
+    align-items: flex-start;
+
+    .profile-content {
+      justify-content: start;
+      margin-top: 0;
+
+      h1 {
+        line-height: 1.2rem;
+      }
+
+      p,
+      .title_row {
+        @media (max-width: 575.98px),
+          (min-width: 576px) and (max-width: 767.98px) {
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 575.98px),
+        (min-width: 576px) and (max-width: 767.98px) {
+        margin-top: 2em;
+      }
+    }
+
+    @media (max-width: 575.98px), (min-width: 576px) and (max-width: 767.98px) {
+      align-items: center;
+    }
+  }
+
+  .title_row {
+    span {
+      color: $highlights-links;
+    }
+  }
+}
+
+.remove-border-bottom {
+  border-bottom: none !important;
+}
