@@ -11,15 +11,15 @@ use Drupal\node\NodeInterface;
  * Helper function to process referenced entities for a field.
  *
  * @param mixed $field_items
- *   The field items to process, either an array or EntityReferenceFieldItemList.
+ *   The field items to process, either an array or
+ *   EntityReferenceFieldItemList.
  * @param string $entity_type
  *   The type of entity to process (e.g., 'node').
  *
  * @return array
  *   An array of processed entities.
  */
-function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'node')
-{
+function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'node') {
   $entities = [];
 
   // Convert EntityReferenceFieldItemList to a plain array if necessary.
@@ -37,20 +37,23 @@ function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'no
       $logo_url = NULL;
 
       // Check for field_logo.
-      if ($entity->hasField('field_logo') && !$entity->get('field_logo')->isEmpty()) {
+      if ($entity->hasField('field_logo') && !$entity->get('field_logo')
+          ->isEmpty()) {
         $media_entity = $entity->get('field_logo')->entity;
 
         if ($media_entity && $media_entity->hasField('field_media_image')) {
           $file = $media_entity->get('field_media_image')->entity;
           if ($file) {
-            $logo_url = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+            $logo_url = \Drupal::service('file_url_generator')
+              ->generateAbsoluteString($file->getFileUri());
           }
         }
       }
 
       // Check for field_short_name.
       $short_name = NULL;
-      if ($entity->hasField('field_short_name') && !$entity->get('field_short_name')->isEmpty()) {
+      if ($entity->hasField('field_short_name') && !$entity->get('field_short_name')
+          ->isEmpty()) {
         $short_name = $entity->get('field_short_name')->value;
       }
 
@@ -70,59 +73,62 @@ function STARTERKIT_process_referenced_entities($field_items, $entity_type = 'no
 /**
  * Implements hook_preprocess_HOOK() for field_org_clients field.
  */
-function STARTERKIT_preprocess_field__node__field_org_clients__project(array &$variables)
-{
+function STARTERKIT_preprocess_field__node__field_org_clients__project(array &$variables) {
   $variables['clients'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
-  \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['clients'], TRUE) . '</pre>');
+  \Drupal::logger('starterkit')
+    ->info('<pre>' . print_r($variables['clients'], TRUE) . '</pre>');
 }
 
 /**
  * Implements hook_preprocess_HOOK() for field_org_funding_agencies field.
  */
-function STARTERKIT_preprocess_field__node__field_org_funding_agencies__project(array &$variables)
-{
+function STARTERKIT_preprocess_field__node__field_org_funding_agencies__project(array &$variables) {
   $variables['funding_agencies'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
-  \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['funding_agencies'], TRUE) . '</pre>');
+  \Drupal::logger('starterkit')
+    ->info('<pre>' . print_r($variables['funding_agencies'], TRUE) . '</pre>');
 }
 
 /**
  * Implements hook_preprocess_HOOK() for field_org_partners field.
  */
-function STARTERKIT_preprocess_field__node__field_org_partners__project(array &$variables)
-{
+function STARTERKIT_preprocess_field__node__field_org_partners__project(array &$variables) {
   $variables['partners'] = STARTERKIT_process_referenced_entities($variables['element']['#items']);
-  \Drupal::logger('starterkit')->info('<pre>' . print_r($variables['partners'], TRUE) . '</pre>');
+  \Drupal::logger('starterkit')
+    ->info('<pre>' . print_r($variables['partners'], TRUE) . '</pre>');
 }
 
 /**
  * Implements hook_preprocess_HOOK() for field_ihp_team in project content type.
  */
-function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$variables)
-{
+function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$variables) {
   $variables['ihp_team'] = [];
 
   // Get the project node
   $node = $variables['element']['#object'];
 
   // Ensure we are working with the correct field and it has values
-  if ($node->hasField('field_ihp_team') && !$node->get('field_ihp_team')->isEmpty()) {
+  if ($node->hasField('field_ihp_team') && !$node->get('field_ihp_team')
+      ->isEmpty()) {
     foreach ($node->get('field_ihp_team')->referencedEntities() as $person) {
       if ($person) {
         // Extract name and role
         $name = $person->getTitle();
 
-        $position = $person->hasField('field_position') && !$person->get('field_position')->isEmpty()
+        $position = $person->hasField('field_position') && !$person->get('field_position')
+          ->isEmpty()
           ? $person->get('field_position')->value
           : 'N/A';
 
         // Extract profile picture (RAW URL without <img> tag)
         $profile_picture_url = NULL;
-        if ($person->hasField('field_media') && !$person->get('field_media')->isEmpty()) {
+        if ($person->hasField('field_media') && !$person->get('field_media')
+            ->isEmpty()) {
           $media_entity = $person->get('field_media')->entity;
           if ($media_entity && $media_entity->hasField('field_media_image')) {
             $file = $media_entity->get('field_media_image')->entity;
             if ($file) {
-              $profile_picture_url = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+              $profile_picture_url = \Drupal::service('file_url_generator')
+                ->generateAbsoluteString($file->getFileUri());
             }
           }
         }
@@ -131,19 +137,18 @@ function STARTERKIT_preprocess_field__node__field_ihp_team__project(array &$vari
           'name' => $name,
           'position' => $position,
           'url' => $person->toUrl()->toString(),
-          'profile_picture' => $profile_picture_url, // Now contains only the URL
+          'profile_picture' => $profile_picture_url,
+          // Now contains only the URL
         ];
       }
     }
   }
 }
 
-
 /**
  * Implements hook_preprocess_node__project__full().
  */
-function STARTERKIT_preprocess_node__project__full(&$variables)
-{
+function STARTERKIT_preprocess_node__project__full(&$variables) {
   if ($variables['node']->bundle() == 'project') {
     $node = $variables['node'];
 
@@ -155,7 +160,8 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
 
     // Get research areas (multi-value taxonomy field)
     $variables['research_area'] = [];
-    foreach ($node->get('field_research_areas')->referencedEntities() as $term) {
+    foreach ($node->get('field_research_areas')
+      ->referencedEntities() as $term) {
       $variables['research_area'][] = $term->label();
     }
 
@@ -172,18 +178,22 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
     }
 
     //Get description
-    $variables['description'] = $node->hasField('field_description') && !$node->get('field_description')->isEmpty()
+    $variables['description'] = $node->hasField('field_description') && !$node->get('field_description')
+      ->isEmpty()
       ? $node->get('field_description')->value
       : 'N/A';
 
     //Get related projects
     $variables['related_projects'] = [];
-    if ($node->hasField('field_related_projects') && !$node->get('field_related_projects')->isEmpty()) {
-      foreach ($node->get('field_related_projects')->referencedEntities() as $related_project) {
+    if ($node->hasField('field_related_projects') && !$node->get('field_related_projects')
+        ->isEmpty()) {
+      foreach ($node->get('field_related_projects')
+        ->referencedEntities() as $related_project) {
         $variables['related_projects'][] = [
           'title' => $related_project->getTitle(),
           'url' => $related_project->toUrl()->toString(), // Fixed: Added ()
-          'year' => $related_project->hasField('field_start_date') && !$related_project->get('field_start_date')->isEmpty()
+          'year' => $related_project->hasField('field_start_date') && !$related_project->get('field_start_date')
+            ->isEmpty()
             ? date('Y', strtotime($related_project->get('field_start_date')->value))
             : 'N/A',
           'status' => $related_project->hasField('field_status') && $related_project->field_status->entity
@@ -197,22 +207,26 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
   //Get Project Documents
   $variables['project_documents'] = [];
 
-  if ($node->hasField('field_project_documents') && !$node->get('field_project_documents')->isEmpty()) {
-    foreach ($node->get('field_project_documents')->referencedEntities() as $paragraph) {
-
+  if ($node->hasField('field_project_documents') && !$node->get('field_project_documents')
+      ->isEmpty()) {
+    foreach ($node->get('field_project_documents')
+      ->referencedEntities() as $paragraph) {
       // Extract date, formatted as "1 April, 2025"
-      $date = $paragraph->hasField('field_date') && !$paragraph->get('field_date')->isEmpty()
+      $date = $paragraph->hasField('field_date') && !$paragraph->get('field_date')
+        ->isEmpty()
         ? date('j F, Y', strtotime($paragraph->get('field_date')->value))
         : 'N/A';
 
       // Extract description and remove HTML tags
-      $description = $paragraph->hasField('field_description') && !$paragraph->get('field_description')->isEmpty()
+      $description = $paragraph->hasField('field_description') && !$paragraph->get('field_description')
+        ->isEmpty()
         ? strip_tags($paragraph->get('field_description')->value)
         : 'N/A';
 
       // Extract project document type correctly
       $document_type = 'N/A';
-      if ($paragraph->hasField('field_project_document_type') && !$paragraph->get('field_project_document_type')->isEmpty()) {
+      if ($paragraph->hasField('field_project_document_type') && !$paragraph->get('field_project_document_type')
+          ->isEmpty()) {
         $document_type_entity = $paragraph->get('field_project_document_type')->entity; // Load entity
         $document_type = $document_type_entity ? $document_type_entity->label() : 'N/A';
       }
@@ -240,61 +254,62 @@ function STARTERKIT_preprocess_node__project__full(&$variables)
 
   $variables['field_publications'] = [];
 
-
   /** @var \Drupal\node\NodeInterface $node */
   $node = $variables['node'];
   $nid = $node->id();
   $storage = \Drupal::entityTypeManager()->getStorage('node');
 
-  // Get Publications
-  $pub_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'publications')
-    ->condition('status', 1)  // only published
-    ->condition('field_projects.target_id', $nid)  // the backlink field
-    ->execute();
+  // fetch referencing publications, presentations, events,
+  // news and medias, press releases, research updates to the selected Project Node.
 
-  $variables['project_publications'] = [];
-  if (!empty($pub_ids)) {
-    $pubs = $storage->loadMultiple($pub_ids);
-    foreach ($pubs as $pub) {
-      $variables['project_publications'][] = [
-        'title' => $pub->getTitle(),
-        'short_description' => $pub->hasField('field_short_description') && !$pub->get('field_short_description')->isEmpty()
-          ? strip_tags($pub->get('field_short_description')->value)
-          : '',
-        'url' => $pub->toUrl()->toString(),
+  // map of node‐type => variable name.
+  $related = [
+    'publications' => 'project_publications',
+    'presentations' => 'project_presentations',
+    'event' => 'project_events',
+    'media_content' => 'project_medias',
+    'press_release' => 'project_press_releases',
+    'research_updates' => 'project_research_updates',
+  ];
+
+  foreach ($related as $type => $var_name) {
+    // always initialize—even if empty
+    $variables[$var_name] = [];
+
+    // find all published nodes of this type that reference our projects content type.
+    $ids = \Drupal::entityQuery('node')
+      ->condition('type', $type)
+      ->condition('status', 1)
+      ->condition('field_projects.target_id', $nid)
+      ->execute();
+
+    if (empty($ids)) {
+      continue;
+    }
+
+    // load and build our uniform render array.
+    $entities = $storage->loadMultiple($ids);
+    foreach ($entities as $entity) {
+      // pull out short description if it exists.
+      $short = '';
+      if ($entity->hasField('field_short_description')
+        && !$entity->get('field_short_description')->isEmpty()) {
+        $short = strip_tags($entity->get('field_short_description')->value);
+      }
+
+      $variables[$var_name][] = [
+        'title' => $entity->getTitle(),
+        'short_description' => $short,
+        'url' => $entity->toUrl()->toString(),
       ];
     }
   }
-
-  // Get Presentations
-  $pres_ids = \Drupal::entityQuery('node')
-    ->condition('type', 'presentations')
-    ->condition('status', 1) // only published
-    ->condition('field_projects.target_id', $nid) // the backlink field
-    ->execute();
-
-  $variables['project_presentations'] = [];
-  if (!empty($pres_ids)) {
-    $pres = $storage->loadMultiple($pres_ids);
-    foreach ($pres as $p) {
-      $variables['project_presentations'][] = [
-        'title' => $p->getTitle(),
-        'short_description' => $p->hasField('field_short_description') && !$p->get('field_short_description')->isEmpty()
-          ? strip_tags($p->get('field_short_description')->value)
-          : '',
-        'url' => $p->toUrl()->toString(),
-      ];
-    }
-  }
-
 }
 
 /**
  * Implements hook_preprocess_node__media__content__full().
  */
-function STARTERKIT_preprocess_node__media_content__full(&$variables)
-{
+function STARTERKIT_preprocess_node__media_content__full(&$variables) {
   if ($variables['node']->bundle() == 'media_content') {
     $node = $variables['node'];
 
@@ -368,7 +383,8 @@ function STARTERKIT_preprocess_node__media_content__full(&$variables)
                   'is_pdf' => $is_pdf,
                 ];
               }
-            } else {
+            }
+            else {
               \Drupal::logger('custom')
                 ->error('Field field_file not found on the document media type.');
             }
@@ -398,23 +414,30 @@ function STARTERKIT_preprocess_node__media_content__full(&$variables)
   $variables['authored_date'] = $date->format('F Y');  // Format as "Month Year"
 
   // News and Media Type
-  $variables['field_media_ype'] = $node->hasField('field_media_ype') && !$node->get('field_media_ype')
+
+  $variables['field_media_type'] = $node->hasField('field_media_type') && !$node->get('field_media_type')
     ->isEmpty()
-    ? $node->get('field_media_ype')->value
+    ? $node->get('field_media_type')->value
     : '';
 
-  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media_content') {
-    $block_manager = \Drupal::service('plugin.manager.block');
-    $block_plugin = $block_manager->createInstance('social_sharing_block');
-    $variables['social_sharing_block'] = $block_plugin->build();
+  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media') {
+    $variables['field_media_ype'] = $node->hasField('field_media_ype') && !$node->get('field_media_ype')
+      ->isEmpty()
+      ? $node->get('field_media_ype')->value
+      : '';
+
+    if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media_content') {
+      $block_manager = \Drupal::service('plugin.manager.block');
+      $block_plugin = $block_manager->createInstance('social_sharing_block');
+      $variables['social_sharing_block'] = $block_plugin->build();
+    }
   }
 }
 
 /**
  * Implements hook_theme_suggestions_node_alter().
  */
-function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $variables)
-{
+function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $variables) {
   // Get the current node from the route
   $route_match = \Drupal::routeMatch();
   $node = $route_match->getParameter('node');
@@ -442,8 +465,7 @@ function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $var
   }
 }
 
-function STARTERKIT_preprocess_node__people__finance_staff(&$variables)
-{
+function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
   if ($variables['node']->bundle() == 'people') {
     $node = $variables['node'];
     $variables['title'] = $node->getTitle();
@@ -493,8 +515,7 @@ function STARTERKIT_preprocess_node__people__finance_staff(&$variables)
 /**
  * Implements template_preprocess_node__people__senior_staff().
  */
-function STARTERKIT_preprocess_node__people__senior_staff(&$variables)
-{
+function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
   if ($variables['node']->bundle() === 'people') {
     //Profile Tab Data
     $node = $variables['node'];
@@ -540,9 +561,7 @@ function STARTERKIT_preprocess_node__people__senior_staff(&$variables)
   }
 }
 
-
-function STARTERKIT_preprocess_node__vacancy__full(&$variables)
-{
+function STARTERKIT_preprocess_node__vacancy__full(&$variables) {
   if ($variables['node']->bundle() == 'vacancy') {
     $node = $variables['node'];
 
@@ -553,48 +572,59 @@ function STARTERKIT_preprocess_node__vacancy__full(&$variables)
     $created_timestamp = $node->getCreatedTime();
 
     // Format the timestamp into a readable date format
-    $variables['created_date'] = \Drupal::service('date.formatter')->format($created_timestamp, 'custom', 'd M Y h:i A');
+    $variables['created_date'] = \Drupal::service('date.formatter')
+      ->format($created_timestamp, 'custom', 'd M Y h:i A');
 
     // Get the Description
     $job_description_view = $node->get('field_job_description')->view([
       'label' => 'hidden',
-      'type' => 'full_html'
+      'type' => 'full_html',
     ]);
 
-    $variables['job_description'] = \Drupal::service('renderer')->renderPlain($job_description_view);
+    $variables['job_description'] = \Drupal::service('renderer')
+      ->renderPlain($job_description_view);
 
     // Get the Employment type
     $variables['employment_type'] = $node->get('field_employement_type')->value;
 
     // Get the Department
-    if ($node->hasField('field_department') && !$node->get('field_department')->isEmpty()) {
+    if ($node->hasField('field_department') && !$node->get('field_department')
+        ->isEmpty()) {
       $department_entity = $node->get('field_department')->entity;
       if ($department_entity) {
         $variables['department'] = $department_entity->label();
-      } else {
+      }
+      else {
         $variables['department'] = '';
       }
-    } else {
+    }
+    else {
       $variables['department'] = ''; // handle empty field gracefully
     }
 
     $variables['employment_type'] = $node->get('field_employement_type')->value;
 
     // Get the Webform entity from the field
-    if ($node->hasField('field_application_form') && !$node->get('field_application_form')->isEmpty()) {
+    if ($node->hasField('field_application_form') && !$node->get('field_application_form')
+        ->isEmpty()) {
       $webform = $node->get('field_application_form')->entity;
 
       if ($webform) {
         $webform_id = $webform->id();
 
         // Load the Webform entity separately
-        $webform_entity = \Drupal::entityTypeManager()->getStorage('webform')->load($webform_id);
+        $webform_entity = \Drupal::entityTypeManager()
+          ->getStorage('webform')
+          ->load($webform_id);
 
         // Generate the render array
-        $webform_view = \Drupal::entityTypeManager()->getViewBuilder('webform')->view($webform_entity);
+        $webform_view = \Drupal::entityTypeManager()
+          ->getViewBuilder('webform')
+          ->view($webform_entity);
 
         // Render the Webform
-        $variables['application_form'] = \Drupal::service('renderer')->render($webform_view);
+        $variables['application_form'] = \Drupal::service('renderer')
+          ->render($webform_view);
       }
     }
   }
