@@ -263,6 +263,25 @@ function STARTERKIT_preprocess_views_view__our_projects__fp_slider(&$variables)
   }
 }
 
+/**
+ * Implements hook_theme_suggestions_block_alter().
+ */
+function STARTERKIT_theme_suggestions_block_alter(array &$suggestions, array $variables) {
+  // The Staff→Interns page is rendered as a system_main_block.
+  if (!empty($variables['elements']['#base_plugin_id'])
+    && $variables['elements']['#base_plugin_id'] === 'system_main_block') {
+
+    // Grab the current route name: view.staff.interns_list
+    $route = \Drupal::routeMatch()->getRouteName();
+
+    if ($route === 'view.staff.interns_list') {
+      // Suggest our custom template.
+      // This name uses the raw plugin/derivative IDs (underscores),
+      // Drupal will convert underscores to hyphens in the file name.
+      $suggestions[] = 'block__views_block__staff__interns';
+    }
+  }
+}
 /***function STARTERKIT_form_search_block_form_alter(&$form, &$form_state, $form_id) {
  * $form['search_block_form']['#title'] = t('Search'); // Change the text on
  * the label element
