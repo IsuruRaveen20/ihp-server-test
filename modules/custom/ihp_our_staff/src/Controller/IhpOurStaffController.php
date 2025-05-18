@@ -223,7 +223,7 @@ class IhpOurStaffController extends ControllerBase {
       $project_data[] = [
         'title' => $project->label(),
         'url' => $project->toUrl()->toString(),
-        'year' => $project->get('field_start_date')->isEmpty() ? 'N/A' : $this->dateFormatter->format(strtotime($project->get('field_start_date')->value), 'custom', 'Y'),
+        'year' => $project->get('field_date_range')->isEmpty() ? 'N/A' : $this->dateFormatter->format(strtotime($project->get('field_date_range')->value), 'custom', 'Y'),
         'status' => !empty($status) ? implode(', ', $status) : 'N/A',
         'media_url' =>  $media_url,
       ];
@@ -248,7 +248,7 @@ class IhpOurStaffController extends ControllerBase {
     // Fetch media related to the staff member
     $medias = $this->entityTypeManager->getStorage('node')
       ->loadByProperties([
-        'type' => 'news_and_media',
+        'type' => 'media_content',
         'field_ihp_team' => $node->id(),
       ]);
 

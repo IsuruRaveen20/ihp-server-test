@@ -7,10 +7,12 @@ dependencies:
     - field.field.node.media_content.body
     - field.field.node.media_content.field_additional_links
     - field.field.node.media_content.field_date
+    - field.field.node.media_content.field_ihp_team
     - field.field.node.media_content.field_media
     - field.field.node.media_content.field_media_type
     - field.field.node.media_content.field_related
     - field.field.node.media_content.field_source
+    - field.field.node.media_content.field_source_location
     - field.field.node.media_content.field_tags
     - node.type.media_content
   module:
@@ -37,9 +39,11 @@ content:
 hidden:
   field_additional_links: true
   field_date: true
+  field_ihp_team: true
   field_media: true
   field_media_type: true
   field_related: true
   field_source: true
+  field_source_location: true
   field_tags: true
   search_api_excerpt: true

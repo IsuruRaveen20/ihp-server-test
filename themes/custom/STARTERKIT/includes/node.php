@@ -561,6 +561,54 @@ function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
   }
 }
 
+/**
+ * Implements template_preprocess_node__people__research_staff().
+ */
+function STARTERKIT_preprocess_node__people__research_staff(&$variables) {
+  if ($variables['node']->bundle() === 'people') {
+    //Profile Tab Data
+    $node = $variables['node'];
+
+    // Get Profile Picture (Media Field)
+    $variables['profile_picture_url'] = NULL; // Default to NULL
+
+    if (!$node->get('field_media')->isEmpty()) {
+      $media = $node->get('field_media')->entity; // Get media entity
+      if ($media && $media->hasField('field_media_image')) {
+        $file = $media->get('field_media_image')->entity; // Get file entity
+        if ($file instanceof File) {
+          $file_uri = $file->getFileUri();
+          $variables['profile_picture_url'] = \Drupal::service('file_url_generator')
+            ->generateAbsoluteString($file_uri);
+        }
+      }
+    }
+
+    // Retrieve multi-valued field 'field_qualifications'
+    $qualifications = [];
+    if ($node->hasField('field_qualifications') && !$node->get('field_qualifications')
+        ->isEmpty()) {
+      foreach ($node->get('field_qualifications')->getValue() as $item) {
+        $qualifications[] = $item['value'];
+      }
+    }
+
+    // Prepare profile data in a structured array
+    $variables['research_profile_data'] = [
+      'title' => $node->getTitle(),
+      'position' => !$node->get('field_position')
+        ->isEmpty() ? $node->get('field_position')->value : 'N/A',
+      'orcid' => !$node->get('field_orcid')
+        ->isEmpty() ? $node->get('field_orcid')->value : 'N/A',
+      'bio' => $node->hasField('field_bio') ? html_entity_decode(strip_tags($node->get('field_bio')->value)) : '',
+      'phone' => !$node->get('field_phone')
+        ->isEmpty() ? $node->get('field_phone')->value : 'N/A',
+      'email' => !$node->get('field_email')
+        ->isEmpty() ? $node->get('field_email')->value : 'N/A',
+      'qualifications' => $qualifications,
+    ];
+  }
+}
 function STARTERKIT_preprocess_node__vacancy__full(&$variables) {
   if ($variables['node']->bundle() == 'vacancy') {
     $node = $variables['node'];

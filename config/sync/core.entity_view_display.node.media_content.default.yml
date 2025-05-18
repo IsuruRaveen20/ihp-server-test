@@ -6,10 +6,12 @@ dependencies:
     - field.field.node.media_content.body
     - field.field.node.media_content.field_additional_links
     - field.field.node.media_content.field_date
+    - field.field.node.media_content.field_ihp_team
     - field.field.node.media_content.field_media
     - field.field.node.media_content.field_media_type
     - field.field.node.media_content.field_related
     - field.field.node.media_content.field_source
+    - field.field.node.media_content.field_source_location
     - field.field.node.media_content.field_tags
     - node.type.media_content
   module:
@@ -50,6 +52,14 @@ content:
       format_type: medium
     third_party_settings: {  }
     weight: 102
+    region: content
+  field_ihp_team:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 109
     region: content
   field_media:
     type: entity_reference_label
@@ -96,4 +106,5 @@ content:
     weight: 100
     region: content
 hidden:
+  field_source_location: true
   search_api_excerpt: true

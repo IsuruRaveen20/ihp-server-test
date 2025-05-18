@@ -270,6 +270,8 @@
       font-size: 1.2rem;
       font-family: $font-family-base !important ; /*$font-family-base*/
       font-size: 1.2rem;
+      margin-top: 0px !important;
+      color: $highlights-links;
     }
 
     .orcid {
@@ -542,16 +544,19 @@
         line-height: 1.2rem;
       }
 
+      h4{
+        margin-top: 0 !important;
+      }
       p,
       .title_row {
         @media (max-width: 575.98px),
-          (min-width: 576px) and (max-width: 767.98px) {
+        (min-width: 576px) and (max-width: 767.98px) {
           text-align: center;
         }
       }
 
       @media (max-width: 575.98px),
-        (min-width: 576px) and (max-width: 767.98px) {
+      (min-width: 576px) and (max-width: 767.98px) {
         margin-top: 2em;
       }
     }
