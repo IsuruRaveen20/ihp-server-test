@@ -435,6 +435,139 @@ function STARTERKIT_preprocess_node__media_content__full(&$variables) {
 }
 
 /**
+ * Implements hook_preprocess_node__news__full().
+ */
+function STARTERKIT_preprocess_node__news__full(&$variables) {
+  if ($variables['node']->bundle() == 'news') {
+    $node = $variables['node'];
+
+    // Get title
+    $variables['title'] = $node->getTitle();
+
+    // Source or Location
+    $variables['source'] = $node->hasField('field_source') && !$node->get('field_source')
+      ->isEmpty()
+      ? $node->get('field_source')->value
+      : '';
+
+    // Get tags (multi-value taxonomy field)
+    $variables['tags'] = [];
+    foreach ($node->get('field_tags')->referencedEntities() as $term) {
+      $variables['tags'][] = $term->label();
+    }
+
+    // News Category
+    if ($node->hasField('field_news_category') && !$node->get('field_news_category')->isEmpty()) {
+      $term = $node->get('field_news_category')->entity;
+      $variables['news_category'] = $term ? $term->label() : '';
+    } else {
+      $variables['news_category'] = '';
+    }
+
+    // Get body and clean it
+    $variables['body'] = $node->get('body')->view('full');
+
+    // Handle News Medias field
+    if ($node->hasField('field_media') && !$node->get('field_media')
+        ->isEmpty()) {
+      $media_entity = $node->get('field_media')->entity;
+
+      if ($media_entity) {
+        $media_type = $media_entity->bundle();
+        $file_url_generator = \Drupal::service('file_url_generator');
+
+        switch ($media_type) {
+          case 'remote_video':
+            // Render the field value directly without extracting the URL
+            $variables['remote_video'] = $media_entity->get('field_media_oembed_video')
+              ->view('full');
+            break;
+
+          case 'image':
+            $image_file = $media_entity->get('field_media_image')->entity;
+            if ($image_file) {
+              $variables['image'] = $file_url_generator->generateAbsoluteString($image_file->getFileUri());
+            }
+            break;
+
+          case 'video':
+            $video_file = $media_entity->get('field_media_video_file')->entity;
+            if ($video_file) {
+              $variables['video'] = [
+                'url' => $file_url_generator->generateAbsoluteString($video_file->getFileUri()),
+              ];
+            }
+            break;
+
+          case 'document':
+            // Determine the correct field that holds the document file.
+            if ($media_entity->hasField('field_file') && !$media_entity->get('field_file')
+                ->isEmpty()) {
+              $doc_file = $media_entity->get('field_file')->entity;
+              if ($doc_file) {
+                $file_url = \Drupal::service('file_url_generator')
+                  ->generateAbsoluteString($doc_file->getFileUri());
+
+                // Check if the file is a PDF to enable inline preview.
+                $mime_type = $doc_file->getMimeType();
+                $is_pdf = ($mime_type === 'application/pdf');
+
+                $variables['document'] = [
+                  'url' => $file_url,
+                  'is_pdf' => $is_pdf,
+                ];
+              }
+            }
+            else {
+              \Drupal::logger('custom')
+                ->error('Field field_file not found on the document media type.');
+            }
+            break;
+        }
+      }
+    }
+
+    //Additional Links
+    if ($node->hasField('field_additional_links') && !$node->get('field_additional_links')->isEmpty()) {
+      $link_field = $node->get('field_additional_links')->first();
+
+      // Get the URL and title.
+      $link_url = $link_field->getUrl()->toString();
+      $link_title = $link_field->get('title')->getValue();
+
+      // Fallback to the URL if no title is set.
+      $variables['direct_link'] = [
+        'url' => $link_url,
+        'title' => !empty($link_title) ? $link_title : $link_url,
+      ];
+    }
+  }
+
+  // Get the authored date (created date)
+  $created_timestamp = $node->getCreatedTime();
+  $date = DrupalDateTime::createFromTimestamp($created_timestamp);
+  $variables['authored_date'] = $date->format('F Y');  // Format as "Month Year"
+
+  //  // News and Media Type
+  //  $variables['field_media_type'] = $node->hasField('field_media_type') && !$node->get('field_media_type')
+  //    ->isEmpty()
+  //    ? $node->get('field_media_type')->value
+  //    : '';
+
+  //  if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media') {
+  //    $variables['field_media_ype'] = $node->hasField('field_media_ype') && !$node->get('field_media_ype')
+  //      ->isEmpty()
+  //      ? $node->get('field_media_ype')->value
+  //      : '';
+  //
+  //    if ($variables['view_mode'] === 'full' && $variables['node']->bundle() === 'media_content') {
+  //      $block_manager = \Drupal::service('plugin.manager.block');
+  //      $block_plugin = $block_manager->createInstance('social_sharing_block');
+  //      $variables['social_sharing_block'] = $block_plugin->build();
+  //    }
+  //  }
+}
+/**
  * Implements hook_theme_suggestions_node_alter().
  */
 function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $variables) {

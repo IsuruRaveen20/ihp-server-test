@@ -23,6 +23,9 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
   // Check for specific route and add your custom template suggestion.
   if ($current_route_name == 'view.news_and_media.page_1') {
     $suggestions[] = 'page__news_and_media__full';
+
+  }if ($current_route_name == 'view.news.page_1') {
+    $suggestions[] = 'page__news__full';
   }
 
   // If it's an individual node (like /people/senior-staff-7), do nothing
@@ -38,6 +41,7 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
     $suggestions[] = 'page__people_list';
     \Drupal::logger('starterkit')->notice('Applied page template: page--people-listing.html.twig');
   }
+
 }
 
 /**
@@ -192,6 +196,12 @@ function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $va
     // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
     $suggestions[] = 'input__submit__media__search_button';
   }
+
+  // Check if the input element belongs to a search field used in News searches (input ID contains 'edit-keyword').
+  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-news--2')) {
+    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
+    $suggestions[] = 'input__submit__media__search_button';
+  }
 }
 
 /**
@@ -268,17 +278,22 @@ function STARTERKIT_preprocess_views_view__our_projects__fp_slider(&$variables)
  */
 function STARTERKIT_theme_suggestions_block_alter(array &$suggestions, array $variables) {
   // The Staff→Interns page is rendered as a system_main_block.
-  if (!empty($variables['elements']['#base_plugin_id'])
-    && $variables['elements']['#base_plugin_id'] === 'system_main_block') {
+  // Suggest a template for the Staff → Interns view block.
+  if (!empty($variables['elements']['#base_plugin_id']) && $variables['elements']['#base_plugin_id'] === 'system_main_block') {
 
     // Grab the current route name: view.staff.interns_list
     $route = \Drupal::routeMatch()->getRouteName();
 
     if ($route === 'view.staff.interns_list') {
       // Suggest our custom template.
-      // This name uses the raw plugin/derivative IDs (underscores),
-      // Drupal will convert underscores to hyphens in the file name.
       $suggestions[] = 'block__views_block__staff__interns';
+    }
+    // Suggest a template for any block on full news node pages
+    if ($route === 'entity.node.canonical') {
+      $node = \Drupal::routeMatch()->getParameter('node');
+      if ($node instanceof \Drupal\node\NodeInterface && $node->bundle() == 'news') {
+        $suggestions[] = 'block__mainpagecontent__news';
+      }
     }
   }
 }
