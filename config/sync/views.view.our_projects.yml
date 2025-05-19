@@ -776,6 +776,75 @@ display:
             use_highlighting: false
             multi_type: separator
             multi_separator: ', '
+        description:
+          id: description
+          table: search_api_index_project_index
+          field: description
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api_field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 200
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: true
+            preserve_tags: ''
+            html: false
+          element_type: '0'
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: '0'
+          element_wrapper_class: ''
+          element_default_classes: false
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: basic_string
+          settings: {  }
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+          field_rendering: true
+          fallback_handler: search_api
+          fallback_options:
+            link_to_item: false
+            use_highlighting: false
+            multi_type: separator
+            multi_separator: ', '
         nothing:
           id: nothing
           table: views
@@ -788,7 +857,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"news_media all_projects_section publication-search-view-row views-row clearfix\">\r\n    {{ field_media }}\r\n    <div class=\"project-search-view-col add_padding views-col\" style=\"width:100%\">\r\n        <div class=\"views-field views-field-field-date\">\r\n            <p class=\"publication-viewdate\"><span class=\"field-content publication-search-view-date\">\r\n                <time datetime=\"2021-04-01T12:00:00Z\">{{ field_date_range }} </time>\r\n                </span>\r\n                <span class=\"field-content publication-search-view-ownership\"> {{ status }}</span>\r\n            </p>\r\n        </div>\r\n        <div class=\"views-field views-field-title publication-search-view-title-wrap\">\r\n            <h3>\r\n                {{ title }}\r\n            </h3>\r\n        </div>\r\n    </div>\r\n</div>"
+            text: "<div class=\"news_media all_projects_section publication-search-view-row views-row clearfix\">\r\n    {{ field_media }}\r\n    <div class=\"project-search-view-col add_padding views-col\" style=\"width:100%\">\r\n        <div class=\"views-field views-field-field-date\">\r\n            <p class=\"publication-viewdate\"><span class=\"field-content publication-search-view-date\">\r\n                <time datetime=\"2021-04-01T12:00:00Z\">{{ field_date_range }} </time>\r\n                </span>\r\n                <span class=\"field-content publication-search-view-ownership\"> {{ status }}</span>\r\n            </p>\r\n        </div>\r\n        <div class=\"views-field views-field-title publication-search-view-title-wrap\">\r\n            <h3>\r\n                {{ title }}\r\n            </h3>\r\n<p>{{ description }} </p>\r\n        </div>\r\n    </div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false
@@ -990,6 +1059,7 @@ display:
         - 'user.node_grants:view'
       tags:
         - 'config:field.storage.node.field_date_range'
+        - 'config:field.storage.node.field_description'
         - 'config:field.storage.node.field_media'
         - 'config:search_api.index.project_index'
         - 'search_api_list:project_index'

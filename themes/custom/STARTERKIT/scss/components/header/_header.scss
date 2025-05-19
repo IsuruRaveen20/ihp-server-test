@@ -189,9 +189,15 @@ a:hover {
 }
 
 .main-search-icon {
-  position: absolute;
+  position: relative;
   right: 10px;
   pointer-events: none;
   color: #333;
   cursor: pointer;
+}
+
+@media(min-width:570px) and (max-width:1480px) {
+  main-search-icon{
+    right: -25px;
+  }
 }
