@@ -230,3 +230,37 @@ ul.social-icons {
     color: $black;
   }
 }
+
+
+/**
+  New Scss for New News content type - Individual Page
+ */
+.all-news {
+  width: 80%;
+  justify-content: center;
+  margin: 0 auto;
+
+  h1 {
+    clear: left;
+  }
+
+  .media-post {
+    display: flex;
+    justify-content: center;
+
+    img {
+      display: flex;
+      justify-content: center;
+    }
+  }
+
+}
+
+.news-post-row {
+  border-bottom: 1px solid $highlights-links; /* $highlights-links*/
+  padding: 1em 0;
+}
+
+.news-post-video-row {
+  padding: 1em 0;
+}

@@ -12,7 +12,7 @@ dependencies:
 id: our_projects_daterange
 theme: STARTERKIT
 region: sidebar_second
-weight: -26
+weight: -31
 provider: null
 plugin: 'facet_block:date_range'
 settings:

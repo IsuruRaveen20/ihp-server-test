@@ -9,7 +9,7 @@ dependencies:
 id: mainpagecontent
 theme: STARTERKIT
 region: content
-weight: -31
+weight: -33
 provider: null
 plugin: system_main_block
 settings:

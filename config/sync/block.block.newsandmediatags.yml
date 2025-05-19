@@ -12,7 +12,7 @@ dependencies:
 id: newsandmediatags
 theme: STARTERKIT
 region: sidebar_second
-weight: -27
+weight: -32
 provider: null
 plugin: 'facet_block:news_and_media_tags'
 settings:

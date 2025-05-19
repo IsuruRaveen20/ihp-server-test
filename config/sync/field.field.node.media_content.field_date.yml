@@ -1,0 +1,21 @@
+uuid: 59775571-5990-48ae-9c60-b8ff3c31882b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - node.type.media_content
+  module:
+    - datetime
+id: node.media_content.field_date
+field_name: field_date
+entity_type: node
+bundle: media_content
+label: Date
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

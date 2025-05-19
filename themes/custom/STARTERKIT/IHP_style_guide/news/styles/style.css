@@ -1,0 +1,19 @@
+.all-news {
+  width: 80%;
+  justify-content: center;
+  margin: 0 auto;
+}
+.all-news h1 {
+  clear: left;
+}
+.all-news .media-post {
+  display: flex;
+  justify-content: center;
+}
+.all-news .media-post img {
+  width: 450px;
+}
+.news-post-row {
+  border-bottom: 1px solid #939598; /* $highlights-links*/
+  padding: 1em 0;
+}

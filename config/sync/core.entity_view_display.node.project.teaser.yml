@@ -4,6 +4,8 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.project.field_abstract
+    - field.field.node.project.field_budget_id
     - field.field.node.project.field_category
     - field.field.node.project.field_country_list
     - field.field.node.project.field_date_range
@@ -16,13 +18,18 @@ dependencies:
     - field.field.node.project.field_org_funding_agencies
     - field.field.node.project.field_org_partners
     - field.field.node.project.field_project_documents
+    - field.field.node.project.field_project_id
+    - field.field.node.project.field_project_lead
     - field.field.node.project.field_region_project
+    - field.field.node.project.field_related_id
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
+    - field.field.node.project.field_short_description
     - field.field.node.project.field_status
     - field.field.node.project.field_tags
     - field.field.node.project.field_topics
+    - field.field.node.project.field_url
     - node.type.project
   module:
     - user
@@ -37,6 +44,8 @@ content:
     weight: 100
     region: content
 hidden:
+  field_abstract: true
+  field_budget_id: true
   field_category: true
   field_country_list: true
   field_date_range: true
@@ -49,11 +58,16 @@ hidden:
   field_org_funding_agencies: true
   field_org_partners: true
   field_project_documents: true
+  field_project_id: true
+  field_project_lead: true
   field_region_project: true
+  field_related_id: true
   field_related_projects: true
   field_research_areas: true
   field_role: true
+  field_short_description: true
   field_status: true
   field_tags: true
   field_topics: true
+  field_url: true
   search_api_excerpt: true

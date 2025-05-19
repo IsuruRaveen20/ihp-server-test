@@ -102,11 +102,10 @@
   padding: 0;
 }
 
-.our_staff ul{
-list-style: none;
-padding: 0;
+.our_staff ul {
+  list-style: none;
+  padding: 0;
 }
-
 
 .staff_header {
   display: flex;
@@ -450,4 +449,61 @@ new_profile .profile-content .title_row {
 .research_staff_list .grid-item h4 {
   font-size: 1.5em;
   font-weight: 900;
+}
+
+/* Interbs section */
+.interns-section {
+  display: flex;
+  justify-content: center;
+}
+.intern-profile {
+  width: 75%;
+}
+.intern-profile .new_profile .profile-content {
+  justify-content: start;
+  margin-top: 0;
+}
+
+.intern-profile .new_profile .profile-content h1 {
+  line-height: 1.2rem;
+}
+.intern-profile .new_profile {
+  border-bottom: 1px solid #939598; /*$highlights-links*/
+  padding-top: 3em;
+  padding-bottom: 3em;
+}
+.intern-profile .title_row span {
+  color: #939598; /*$highlights-links*/
+}
+.remove-border-bottom {
+  border-bottom: none !important;
+}
+
+@media (max-width: 575.98px) {
+  .intern-profile .new_profile .profile-content p {
+    text-align: center;
+  }
+  .intern-profile .new_profile .profile-content .title_row {
+    text-align: center;
+  }
+  .intern-profile .new_profile {
+    align-items: center;
+  }
+  .intern-profile .new_profile .profile-content {
+    margin-top: 2em;
+  }
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .intern-profile .new_profile .profile-content p {
+    text-align: center;
+  }
+  .intern-profile .new_profile .profile-content .title_row {
+    text-align: center;
+  }
+  .intern-profile .new_profile {
+    align-items: center;
+  }
+  .intern-profile .new_profile .profile-content {
+    margin-top: 2em;
+  }
 }

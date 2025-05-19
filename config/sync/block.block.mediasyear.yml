@@ -1,0 +1,29 @@
+uuid: 73334843-b2db-46b6-bc0e-ea2cd4e71b53
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.medias_year
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: mediasyear
+theme: STARTERKIT
+region: sidebar_second
+weight: -23
+provider: null
+plugin: 'facet_block:medias_year'
+settings:
+  id: 'facet_block:medias_year'
+  label: 'Refine by Year'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: mediasyear
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /in-the-media

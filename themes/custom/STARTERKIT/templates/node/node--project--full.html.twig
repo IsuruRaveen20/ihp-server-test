@@ -230,26 +230,26 @@
           </div>
           {#Events Updates block end#}
 
-          {#News and Media block Start#}
+          {#Media block Start#}
           <div class="project_details_sub">
-            <h4>News and Medias</h4>
+            <h4>Medias</h4>
           </div>
-          {% if project_news_and_medias %}
-          {% for project_news_and_media in project_news_and_medias %}
+          {% if project_medias %}
+          {% for project_media in project_medias %}
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
             <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
               <div
                 class="views-field views-field-title publication-search-view-title-wrap">
-                <p>{{ project_news_and_media.title }}, {{ project_news_and_media.short_description }}</p>
+                <p>{{ project_media.title }}, {{ project_media.short_description }}</p>
               </div>
             </div>
             {% endfor %}
             {% else %}
-              <p>No News and Medias available.</p>
+              <p>No Medias available.</p>
             {% endif %}
           </div>
-          {#News and Media block end#}
+          {#Media block end#}
 
           {#Press Releases block start#}
           <div class="project_details_sub">

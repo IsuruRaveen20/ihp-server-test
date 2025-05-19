@@ -1,0 +1,19 @@
+uuid: dc53d898-e2ed-4658-aa28-f2afe951e2e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_budget_id
+    - node.type.project
+id: node.project.field_budget_id
+field_name: field_budget_id
+entity_type: node
+bundle: project
+label: 'Budget ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
