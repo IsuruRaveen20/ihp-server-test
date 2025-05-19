@@ -1045,8 +1045,8 @@ display:
           admin_label: ''
           plugin_id: result
           empty: true
-          content: "<h4>ALL PROJECTS</h4>\r\n<span class=\"results-count\"> Results @start to @end of @total</span>"
-      exposed_block: true
+          content: "\r\n<span class=\"results-count\"> Results @start to @end of @total</span>"
+      exposed_block: false
       display_extenders: {  }
       path: our-projects
     cache_metadata:
