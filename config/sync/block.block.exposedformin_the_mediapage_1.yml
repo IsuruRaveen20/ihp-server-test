@@ -12,7 +12,7 @@ dependencies:
 id: exposedformin_the_mediapage_1
 theme: STARTERKIT
 region: content
-weight: -34
+weight: -35
 provider: null
 plugin: 'views_exposed_filter_block:in_the_media-page_1'
 settings:

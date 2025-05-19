@@ -12,7 +12,7 @@ dependencies:
 id: exposedformadvanced_searchpage_1
 theme: STARTERKIT
 region: content
-weight: -35
+weight: -36
 provider: null
 plugin: 'views_exposed_filter_block:advanced_search-page_1'
 settings:

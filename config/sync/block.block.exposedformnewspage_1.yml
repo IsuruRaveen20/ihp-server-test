@@ -1,0 +1,28 @@
+uuid: 4432cbf3-dd5f-4c55-b42a-bf4be5ad312f
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.news
+  module:
+    - system
+    - views
+  theme:
+    - STARTERKIT
+id: exposedformnewspage_1
+theme: STARTERKIT
+region: content
+weight: -34
+provider: null
+plugin: 'views_exposed_filter_block:news-page_1'
+settings:
+  id: 'views_exposed_filter_block:news-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /news

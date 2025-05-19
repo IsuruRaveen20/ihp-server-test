@@ -1,0 +1,29 @@
+uuid: 5bb249c8-ab84-43d1-8f30-bb6e564161a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.news_tags
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: newstags
+theme: STARTERKIT
+region: sidebar_second
+weight: -20
+provider: null
+plugin: 'facet_block:news_tags'
+settings:
+  id: 'facet_block:news_tags'
+  label: 'Refine by Tags'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: newstags
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /news
