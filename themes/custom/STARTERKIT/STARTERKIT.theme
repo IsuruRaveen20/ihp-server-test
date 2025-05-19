@@ -9,39 +9,33 @@ use Drupal\node\NodeInterface;
  * Conditional logic and data processing for STARTERKIT.
  */
 
-
 include "includes/node.php";
 
 function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $variables) {
-  $node = \Drupal::routeMatch()->getParameter('node');
+  $route_match = \Drupal::routeMatch();
+  $node = $route_match->getParameter('node');
+  $route_name = $route_match->getRouteName();
+  $current_path = \Drupal::service('path.current')->getPath();
+
+  // If on a node page, suggest a template by content type
   if ($node instanceof \Drupal\node\NodeInterface) {
     $suggestions[] = 'page__' . $node->bundle();
   }
 
-  $current_route_name = \Drupal::routeMatch()->getRouteName();
-
-  // Check for specific route and add your custom template suggestion.
-  if ($current_route_name == 'view.news_and_media.page_1') {
-    $suggestions[] = 'page__news_and_media__full';
-
-  }if ($current_route_name == 'view.news.page_1') {
+  // Suggest template for News view page
+  if ($route_name === 'view.news.page_1') {
     $suggestions[] = 'page__news__full';
   }
 
-  // If it's an individual node (like /people/senior-staff-7), do nothing
-  if ($node instanceof \Drupal\node\NodeInterface) {
-    return;
+  // Suggest template for News and Media view page
+  if ($route_name === 'view.news_and_media.page_1') {
+    $suggestions[] = 'page__news_and_media__full';
   }
 
-  // Get the current path
-  $current_path = \Drupal::service('path.current')->getPath();
-
-  // If it's the people listing page, use a custom template suggestion
+  // Suggest template for /people listing
   if ($current_path === '/people') {
     $suggestions[] = 'page__people_list';
-    \Drupal::logger('starterkit')->notice('Applied page template: page--people-listing.html.twig');
   }
-
 }
 
 /**
@@ -140,68 +134,37 @@ function STARTERKIT_theme_suggestions_form_element(array &$suggestions, array $v
 /**
  * Implements hook_theme_suggestions_input_alter().
  */
-function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $variables)
-{
-  // Check if the input element has the specific ID `edit-submit`.
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit')) {
-    // Add a custom suggestion for the login form submit button.
-    $suggestions[] = 'input__submit__login';
+function STARTERKIT_theme_suggestions_input_alter(array &$suggestions, array $variables) {
+  $element_id = $variables['element']['#id'] ?? '';
+  $common_suggestion = 'input__submit__publication__search_button';
+
+  // Specific button ID checks that share the same template
+  $publication_related_ids = [
+    'edit-submit-our-publications-search',
+    'edit-submit-press-release-search',
+    'edit-submit-research-updates-search',
+    'edit-submit-our-projects',
+    'edit-submit-vacancy',
+    'edit-submit-news-and-media--2',
+    'edit-submit-advanced-search',
+    'edit-submit-in-the-media--2',
+    'edit-submit-news--2',
+  ];
+
+  foreach ($publication_related_ids as $match) {
+    if (strpos($element_id, $match) !== false) {
+      $suggestions[] = $common_suggestion;
+      return;
+    }
   }
 
-  // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-keyword')) {
+  // Generic fallback suggestions
+  if (strpos($element_id, 'edit-keyword') !== false) {
     $suggestions[] = 'input__submit__publication__search';
   }
 
-  // Check if the input element has the specific ID `edit-search-api-fulltext--2` (Publication search button).
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-publications-search')) {
-    $suggestions[] = 'input__submit__publication__search_button';
-  }
-
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-press-release-search')) {
-    $suggestions[] = 'input__submit__press_release__search_button';
-  }
-
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-research-updates-search')) {
-    $suggestions[] = 'input__submit__research_updates__search_button';
-  }
-
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-projects')) {
-    $suggestions[] = 'input__submit__project__search_button';
-  }
-  
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-our-projects')) {
-    $suggestions[] = 'input__submit__project__search_button';
-  }
-
-  // Check if the input element is the submit button for the Vacancy search form (based on ID containing 'edit-submit-vacancy').
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-vacancy')) {
-    // Provide a custom theme suggestion specifically for the Vacancy search button.
-    $suggestions[] = 'input__submit__vacancy__search_button';
-  }
-
-  // Check if the input element belongs to a search field used in Vacancy searches (input ID contains 'edit-keyword').
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-news-and-media--2')) {
-    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
-    $suggestions[] = 'input__submit__our_projects__search__button';
-  }
-
-  // Check if the input element belongs to a search field used in Vacancy searches (input ID contains 'edit-keyword').
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-advanced-search')) {
-    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
-    $suggestions[] = 'input__submit__advanced__search_button';
-  }
-
-  // Check if the input element belongs to a search field used in Media searches (input ID contains 'edit-keyword').
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-in-the-media--2')) {
-    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
-    $suggestions[] = 'input__submit__media__search_button';
-  }
-
-  // Check if the input element belongs to a search field used in News searches (input ID contains 'edit-keyword').
-  if (isset($variables['element']['#id']) && substr_count($variables['element']['#id'], 'edit-submit-news--2')) {
-    // Provide a custom theme suggestion specifically for the Vacancy search keyword input.
-    $suggestions[] = 'input__submit__media__search_button';
+  if (strpos($element_id, 'edit-submit') !== false) {
+    $suggestions[] = 'input__submit__login';
   }
 }
 
@@ -223,30 +186,22 @@ function STARTERKIT_preprocess_block(&$variables)
 }
 
 /**
- * Implements hook_theme_suggestions_HOOK_alter() for views_view_fields
- * templates.
+ * Implements hook_theme_suggestions_HOOK_alter() for views_view_fields templates.
  */
-function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestions, array $variables)
-{
-  // Check the view ID and display ID to target this specific view and display.
-  if ($variables['view']->id() === 'our_publications_search' && $variables['view']->current_display === 'page_1') {
-    // Add a custom template suggestion - to display facet tags under the search bar in search results.
-    $suggestions[] = 'views_view_fields__our_publications_search_page_1';
-  }
+function STARTERKIT_theme_suggestions_views_view_fields_alter(array &$suggestions, array $variables) {
+  $view_id = $variables['view']->id();
+  $display_id = $variables['view']->current_display;
 
-  if ($variables['view']->id() === 'press_release_search' && $variables['view']->current_display === 'page_1') {
-    // Add a custom template suggestion - to display facet tags under the search bar in search results.
-    $suggestions[] = 'views_view_fields__press_release_search_page_1';
-  }
+  // Define targeted views and their displays
+  $target_views = [
+    'our_publications_search' => 'page_1',
+    'press_release_search'    => 'page_1',
+    'research_updates_search' => 'page_1',
+    'advanced_search'         => 'page_1',
+  ];
 
-  if ($variables['view']->id() === 'research_updates_search' && $variables['view']->current_display === 'page_1') {
-    // Add a custom template suggestion - to display facet tags under the search bar in search results.
-    $suggestions[] = 'views_view_fields__research_updates_search_page_1';
-  }
-
-  if ($variables['view']->id() === 'advanced_search' && $variables['view']->current_display === 'page_1') {
-    // Add a custom template suggestion - to display facet tags under the search bar in search results.
-    $suggestions[] = 'views_view_fields__advanced_search_page_1';
+  if (isset($target_views[$view_id]) && $target_views[$view_id] === $display_id) {
+    $suggestions[] = 'views_view_fields__' . $view_id . '_' . $display_id;
   }
 }
 
@@ -264,7 +219,6 @@ function STARTERKIT_theme_suggestions_views_view_alter(array &$suggestions, arra
 /**
  * Implements hook_preprocess_views_view__our_projects__fp_slider().
  */
-
 function STARTERKIT_preprocess_views_view__our_projects__fp_slider(&$variables)
 {
   // Attach the custom slider library defined in your libraries.yml file.
@@ -298,32 +252,6 @@ function STARTERKIT_theme_suggestions_block_alter(array &$suggestions, array $va
     }
   }
 }
-/***function STARTERKIT_form_search_block_form_alter(&$form, &$form_state, $form_id) {
- * $form['search_block_form']['#title'] = t('Search'); // Change the text on
- * the label element
- * $form['search_block_form']['#title_display'] = 'invisible'; // Toggle label
- * visibilty
- * $form['search_block_form']['#size'] = 40;  // define size of the textfield
- * $form['search_block_form']['#default_value'] = t('Search Text'); // Set a
- * default value for the textfield
- * $form['actions']['submit']['#value'] = t('GO!'); // Change the text on the
- * submit button
- * $form['actions']['submit'] = array('#type' => 'image_button', '#src' =>
- * base_path() . path_to_theme() . '/images/search-button.png');
- *
- * // Add extra attributes to the text box
- * $form['search_block_form']['#attributes']['onblur'] = "if (this.value == '')
- * {this.value = 'Search';}";
- * $form['search_block_form']['#attributes']['onfocus'] = "if (this.value ==
- * 'Search') {this.value = '';}";
- * // Prevent user from searching the default text
- * $form['#attributes']['onsubmit'] =
- * "if(this.search_block_form.value=='Search'){ alert('Please enter a search');
- * return false; }";
- *
- * // Alternative (HTML5) placeholder attribute instead of using the javascript
- * $form['search_block_form']['#attributes']['placeholder'] = t('Search');
- * }**/
 
 /**
  * Load STARTERKIT's include files for theme processing.

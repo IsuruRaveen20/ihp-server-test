@@ -329,7 +329,7 @@ function STARTERKIT_preprocess_node__media_content__full(&$variables) {
     }
 
     // Get body and clean it
-    $body_value = $node->hasField('body') ? $node->get('body')->value : '';
+    $body_value = $node->hasField('body') ? ($node->get('body')->value ?? '') : '';
     $clean_body = html_entity_decode(strip_tags($body_value));
     $variables['body'] = $clean_body;
 
@@ -567,6 +567,7 @@ function STARTERKIT_preprocess_node__news__full(&$variables) {
   //    }
   //  }
 }
+
 /**
  * Implements hook_theme_suggestions_node_alter().
  */
@@ -598,6 +599,9 @@ function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $var
   }
 }
 
+/**
+ * Implements node__people__finance_staff().
+ */
 function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
   if ($variables['node']->bundle() == 'people') {
     $node = $variables['node'];
@@ -742,6 +746,10 @@ function STARTERKIT_preprocess_node__people__research_staff(&$variables) {
     ];
   }
 }
+
+/**
+ * Implements template_preprocess_node__vacancy__full().
+ */
 function STARTERKIT_preprocess_node__vacancy__full(&$variables) {
   if ($variables['node']->bundle() == 'vacancy') {
     $node = $variables['node'];
