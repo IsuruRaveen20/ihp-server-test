@@ -81,13 +81,16 @@ But it seems like field items of the content (field_author, field_topics etc.) c
   </header>
 
   <div{{ page_attributes }}>
+    {# Header region goes here #}
+    {#include Breadcrumbs, Tabs, Status messages, messages#}
+    {% if page.header %}
+      <div class="header">
+        {{ page.header }}
+      </div>
+    {% endif %}
+    {#Header region end#}
     <div id="page--wrapper" class="uk-grid" uk-grid>
       <main{{ content_attributes }}>
-        {% if page.header %}
-          <div class="header">
-            {{ page.header }}
-          </div>
-        {% endif %}
         <a id="main-content" tabindex="-1"></a>
         {{ page.content }}
       </main>

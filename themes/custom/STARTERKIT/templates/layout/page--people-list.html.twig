@@ -68,12 +68,15 @@
     {% else %}
     <div{{ page_attributes.addClass('inner-page') }}>
       {% endif %}
+      {# Header region goes here #}
+      {#include Breadcrumbs, Tabs, Status messages, messages#}
+      {% if page.header %}
+        <div class="header">
+          {{ page.header }}
+        </div>
+      {% endif %}
+      {#Header region end#}
       <div id="page--wrapper" class="uk-grid" uk-grid>
-        {% if page.header %}
-          <div class="header">
-            {{ page.header }}
-          </div>
-        {% endif %}
         <div class="staff_custom_text_area">
           {{ page.content_top }}
         </div>

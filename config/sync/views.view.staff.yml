@@ -1230,6 +1230,7 @@ display:
     display_plugin: page
     position: 7
     display_options:
+      title: Interns
       fields:
         field_media:
           id: field_media
@@ -1689,6 +1690,7 @@ display:
           separator: ''
           hide_empty: false
       defaults:
+        title: false
         style: false
         row: false
         fields: false
