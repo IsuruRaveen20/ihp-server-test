@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.media_content.field_ihp_team
     - field.field.node.media_content.field_media
     - field.field.node.media_content.field_media_type
+    - field.field.node.media_content.field_projects
     - field.field.node.media_content.field_related
     - field.field.node.media_content.field_source
     - field.field.node.media_content.field_source_location
@@ -42,6 +43,7 @@ hidden:
   field_ihp_team: true
   field_media: true
   field_media_type: true
+  field_projects: true
   field_related: true
   field_source: true
   field_source_location: true
