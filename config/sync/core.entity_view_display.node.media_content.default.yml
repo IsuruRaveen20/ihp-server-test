@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.media_content.field_ihp_team
     - field.field.node.media_content.field_media
     - field.field.node.media_content.field_media_type
+    - field.field.node.media_content.field_projects
     - field.field.node.media_content.field_related
     - field.field.node.media_content.field_source
     - field.field.node.media_content.field_source_location
@@ -75,6 +76,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 103
+    region: content
+  field_projects:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 110
     region: content
   field_related:
     type: entity_reference_label
