@@ -466,9 +466,9 @@
     justify-content: flex-end;
   }
 
-  // .uk-navbar-toggle {
-  //   background: $menubar_color;
-  // }
+   .uk-navbar-toggle {
+     background: $menubar_color;
+   }
 
   .front-logo {
     width: 500px;
@@ -664,7 +664,7 @@
     padding: 7px;
     margin-bottom: 250px;
     position: relative;
-    bottom: -200px;
+    bottom: -70px;
   }
 
   .uk-position-bottom {
