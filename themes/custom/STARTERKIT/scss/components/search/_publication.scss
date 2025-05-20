@@ -162,7 +162,7 @@ body {
   margin: 0;
   padding: 0px;
   margin-bottom: 2.75em;
-  margin-top: 1em;
+  //margin-top: 1em;
 
   .breadcrumb {
     font-family: $main-titles;
@@ -796,4 +796,8 @@ span.results-count {
   .publication-content-header {
     flex-grow: 1 !important;
   }
+}
+.publication-search-form {
+  margin-top: -8px;
+  margin-bottom: 36px;
 }

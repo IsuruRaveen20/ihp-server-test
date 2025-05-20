@@ -339,6 +339,13 @@
 
 .project-second-wrapper {
   display: flex;
+  border-top: 1px solid $primary-color;
+}
+.project-second-wrapper main {
+  padding-top: 18px;
+}
+.project-second-wrapper aside {
+  padding-top: 24px;
 }
 
 .carousal_section {
@@ -574,9 +581,29 @@
 }
 
 .project-view-header {
-  margin-top: 34px;
+  margin-top: -37px;
 
   form {
     margin-right: 10px;
   }
+  h4 {
+    margin-top: -51px;
+    margin-bottom: 32px;
+  }
+  .views-exposed-form {
+    padding-bottom: 0;
+  }
+  .search-container {
+    width: 99%;
+  }
+}
+.views-view-grid .views-row {
+  width: 98% !important;
+}
+.result_width_adj {
+  width: 98%;
+}
+.projects_single_header {
+  margin-top: 2em;
+  margin-bottom: 0.5em;
 }

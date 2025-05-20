@@ -36,11 +36,10 @@
   ]
 %}
 {% if content %}
-  <div{{ attributes.addClass(classes, "remove-padding") }}>
+  <div{{ attributes.addClass(classes, "publication-search-form", "remove-padding") }}>
     {{ title_prefix }}
     {% if label %}
-    <div class="breadcrumb-container">
-      </div>
+   
 
       {# Conditional rendering of the title based on the current path #}
       {% if is_our_publications %}

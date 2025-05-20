@@ -231,7 +231,6 @@ ul.social-icons {
   }
 }
 
-
 /**
   New Scss for New News content type - Individual Page
  */
@@ -253,7 +252,10 @@ ul.social-icons {
       justify-content: center;
     }
   }
-
+  .results-filters {
+    text-align: center;
+    margin-top: -22px;
+  }
 }
 
 .news-post-row {
@@ -263,4 +265,7 @@ ul.social-icons {
 
 .news-post-video-row {
   padding: 1em 0;
+}
+.filter-area-spacing {
+  margin-left: 22px;
 }

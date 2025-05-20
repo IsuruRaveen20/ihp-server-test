@@ -196,8 +196,21 @@ a:hover {
   cursor: pointer;
 }
 
-@media(min-width:570px) and (max-width:1480px) {
-  main-search-icon{
+@media (min-width: 570px) and (max-width: 1480px) {
+  main-search-icon {
     right: -25px;
   }
+}
+.publication_header {
+  margin-top: 2em;
+  margin-bottom: 0.5em;
+}
+.remove_bottom_spacing .breadcrumb-container {
+  margin-bottom: 0;
+}
+.publication_item_header {
+  margin-top: 15px;
+}
+.publication_item_header .block-field-blocknodepublicationstitle {
+  margin-bottom: -8px;
 }

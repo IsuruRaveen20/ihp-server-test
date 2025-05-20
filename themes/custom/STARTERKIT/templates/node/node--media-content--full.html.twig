@@ -125,11 +125,7 @@
             {#<a href="{{ document.url }}" target="_blank" rel="noopener noreferrer">View Document</a>#}
             {% endif %}
           </div>
-          <div class="results-filters">
-            {% for tag in tags %}
-              <span class="filter-tag n_media_tags">{{ tag }}</span>
-            {% endfor %}
-          </div>
+       
           <p>{{ body }}</p>
         </main>
 
@@ -141,8 +137,8 @@
 
         {# {% if page.sidebar_second %} #}
         {# for Now just a dummy content #}
-        <aside{{ sidebar_second_attributes }}>
-          <div id="region--sidebar_second" class="region region-sidebar-second">
+        <aside id="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m research-updates-padding-adjustments">
+         <div id="region--sidebar_second" class="region region-sidebar-second project_aside_adjustment">
             <div class="facet-inactive block-facet--links uk-margin refine-box"
                  id="keywords">
               <div class="refine-title n_media_related_title">
@@ -158,6 +154,11 @@
                 </div>
               </div>
             </div>
+          </div>
+             <div class="results-filters filter-area-spacing">
+            {% for tag in tags %}
+              <span class="filter-tag n_media_tags">{{ tag }}</span>
+            {% endfor %}
           </div>
           {# {{ page.sidebar_second }} #}
         </aside>
