@@ -109,7 +109,7 @@
   }
 
   h3 {
-    float: left;
+    //float: left;
     clear: left;
 
     a {
@@ -268,4 +268,12 @@ ul.social-icons {
 }
 .filter-area-spacing {
   margin-left: 22px;
+}
+
+.media_social_media {
+  .social-sharing-block {
+    li {
+      padding-right: 10px;
+    }
+  }
 }

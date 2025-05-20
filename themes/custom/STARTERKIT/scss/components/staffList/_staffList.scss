@@ -583,3 +583,13 @@
 .intern-view-more {
   text-align: center;
 }
+
+/**
+  Staff inidividual media tab
+ */
+.staff_media {
+  h3 {
+    color: $secondary-color;
+    font-family: $font-family-base;
+  }
+}

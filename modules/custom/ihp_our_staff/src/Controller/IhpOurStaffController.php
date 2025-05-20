@@ -258,7 +258,7 @@ class IhpOurStaffController extends ControllerBase {
         'title' => $media->label(),
         'url' => $media->toUrl()->toString(),
         'date' => $media->get('field_date')->isEmpty() ? 'N/A' : $this->dateFormatter->format(strtotime($media->get('field_date')->value), 'custom', 'd F Y'),
-        'source' => $media->get('field_source_location')->value ?? 'N/A',
+        'source' => $media->get('field_source')->value ?? 'N/A',
       ];
     }
 
