@@ -48,7 +48,7 @@
 #}
 
 {#
-NOTE: 
+NOTE:
 Title of the post can be accessed with " {{ node.title }} "
 But it seems like field items of the content (field_author, field_topics etc.) cannot be accessed...
 #}
@@ -58,34 +58,37 @@ But it seems like field items of the content (field_author, field_topics etc.) c
     {% if page.navbar %}
         {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
         {% if is_front %}
-            <nav{{ navbar_attributes.addClass('front') }} style="height: 120vh; background-image: url('/sites/default/files/inline-images/homepagebanner.jpg'); background-repeat: no-repeat; background-size: cover; background-position: top;"> 
+            <nav{{ navbar_attributes.addClass('front') }} style="height: 120vh; background-image: url('/sites/default/files/inline-images/homepagebanner.jpg'); background-repeat: no-repeat; background-size: cover; background-position: top;">
         {% else %}
             <nav{{ navbar_attributes.addClass('inner') }}>
         {% endif %}
-        
+
         {% if page.offcanvas %}
           <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m uk-light" uk-toggle uk-navbar-toggle-icon style="height: 50%; position: absolute; right: 0;"></a>
         {% endif %}
 
         {{ page.navbar }}
-        
+
         {# Includes following text in the navbar ONLY on the frontpage. #}
         {% if is_front %}
             <p class="uk-hidden@s navbar-text navbar-text-small">We work towards improving the health systems and social policies in Sri Lanka and the wider region.</p>
             <p class=" uk-visible@s navbar-text navbar-text-large">We work towards improving the health systems and social policies in Sri Lanka and the wider region.</p>
         {% endif %}
       </nav>
-    {% endif %} 
+    {% endif %}
   </header>
 
   <div{{ page_attributes }}>
+    {# Header region goes here #}
+    {#include Breadcrumbs, Tabs, Status messages, messages#}
+    {% if page.header %}
+      <div class="header">
+        {{ page.header }}
+      </div>
+    {% endif %}
+    {#Header region end#}
     <div id="page--wrapper" class="publication-content uk-grid" uk-grid>
       <main{{ content_attributes }}>
-        {% if page.header %}
-          <div class="header">
-            {{ page.header }}
-          </div>
-        {% endif %}
         <a id="main-content" tabindex="-1"></a>
         {{ page.content }}
       </main>
@@ -103,7 +106,7 @@ But it seems like field items of the content (field_author, field_topics etc.) c
       {% endif %}
     </div>
   </div>
-  
+
   {% if page.footer %}
     <footer role="contentinfo">
       <div class="uk-container uk-margin-top">
