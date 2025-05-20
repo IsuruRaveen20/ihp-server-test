@@ -47,25 +47,26 @@
  */
 #}
 
-<div id="page-wrapper"{% if page.offcanvas %} class="uk-offcanvas-content"{% endif %}>
+<div
+  id="page-wrapper"{% if page.offcanvas %} class="uk-offcanvas-content"{% endif %}>
   <header{{ header_attributes }} >
     {% if page.navbar %}
-    {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
-    {% if is_front %}
-    <nav{{ navbar_attributes.addClass('front') }}>
+      {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}
+      {% if is_front %}
+        <nav{{ navbar_attributes.addClass('front') }}>
       {% else %}
-      <nav{{ navbar_attributes.addClass('inner') }}>
-        {% endif %}
+        <nav{{ navbar_attributes.addClass('inner') }}>
+      {% endif %}
 
-        {% if page.offcanvas %}
-          <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle
-             uk-navbar-toggle-icon></a>
-        {% endif %}
+      {% if page.offcanvas %}
+        <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle
+           uk-navbar-toggle-icon></a>
+      {% endif %}
 
-        <div class="main-menu">{{ page.navbar }}</div>
+      <div class="main-menu">{{ page.navbar }}</div>
 
       </nav>
-    </nav>
+      </nav>
     {% endif %}
   </header>
 
@@ -91,41 +92,52 @@
                 </p>{% endif %}
               {# <h3>View PDF: <a href="#">IHP website</a></h3> #}
             </div>
-            <h4>{{ source }}</h4>
+            {#<h4>{{ source }}</h4>#}
 
-            <p class="n_media_date"><span>{{ field_news_and_media_type }}</span> | <span>{{ authored_date }}</span></p>
+            <p class="n_media_date"><span>{{ field_media_type }}</span> |
+              <span>{{ authored_date }}</span></p>
+
+            {#Social Media block start#}
+            <div class="media_social_media">
             {% if social_sharing_block %}
               <div class="social-sharing-block">
                 {{ social_sharing_block|raw }}
               </div>
             {% endif %}
+            </div>
+            {#Social Media block end#}
+
+
           </div>
           <div class="media-space">
             {% if remote_video %}
               {{ remote_video }}
             {% elseif image %}
-              <img src="{{ image }}" alt="Media Image" />
+              <img src="{{ image }}" alt="Media Image"/>
 
             {% elseif video %}
               <video controls>
-                <source src="{{ video.url }}" type="video/mp4" />
+                <source src="{{ video.url }}" type="video/mp4"/>
                 Your browser does not support the video tag.
               </video>
 
             {% elseif document %}
-              {# {{ document }}#}
+              {# {{ document }} #}
               <div class="media-space">
                 {% if document.is_pdf %}
-                  <iframe src="{{ document.url }}" width="100%" height="600px" frameborder="0"></iframe>
-                  <a href="{{ document.url }}" target="_blank" rel="noopener noreferrer">Download PDF</a>
+                  <iframe src="{{ document.url }}" width="100%" height="600px"
+                          frameborder="0"></iframe>
+                  <a href="{{ document.url }}" target="_blank"
+                     rel="noopener noreferrer">Download PDF</a>
                 {% elseif document.url %}
-                  <a href="{{ document.url }}" target="_blank" rel="noopener noreferrer">View Document</a>
+                  <a href="{{ document.url }}" target="_blank"
+                     rel="noopener noreferrer">View Document</a>
                 {% endif %}
               </div>
-            {#<a href="{{ document.url }}" target="_blank" rel="noopener noreferrer">View Document</a>#}
+              {# <a href="{{ document.url }}" target="_blank" rel="noopener noreferrer">View Document</a> #}
             {% endif %}
           </div>
-       
+
           <p>{{ body }}</p>
         </main>
 
@@ -137,8 +149,10 @@
 
         {# {% if page.sidebar_second %} #}
         {# for Now just a dummy content #}
-        <aside id="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m research-updates-padding-adjustments">
-         <div id="region--sidebar_second" class="region region-sidebar-second project_aside_adjustment">
+        <aside id="page--sidebar-second"
+               class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m research-updates-padding-adjustments">
+          <div id="region--sidebar_second"
+               class="region region-sidebar-second project_aside_adjustment">
             <div class="facet-inactive block-facet--links uk-margin refine-box"
                  id="keywords">
               <div class="refine-title n_media_related_title">
@@ -148,14 +162,15 @@
                 <div class="filters"></div>
 
                 <div class="item-list">
-                  <ul class="facet-inactive js-facets-links n_media_related_body">
+                  <ul
+                    class="facet-inactive js-facets-links n_media_related_body">
                     <li>XXX XXXXXXX XXXXX</li>
                   </ul>
                 </div>
               </div>
             </div>
           </div>
-             <div class="results-filters filter-area-spacing">
+          <div class="results-filters filter-area-spacing">
             {% for tag in tags %}
               <span class="filter-tag n_media_tags">{{ tag }}</span>
             {% endfor %}
