@@ -1,9 +1,7 @@
-{%
-  set classes = [
+{% set classes = [
   dom_id ? 'js-view-dom-id-' ~ dom_id,
   'carousal_section',
-]
-%}
+] %}
 <header{{ header_attributes }} >
   {% if page.navbar %}
   {# If it is the frontpage, navbar will have custom image and styling. This styling is applied using theme generated ID of the element, so 'front' class allows us to apply different styling for front page and inner pages (using ".front #id{}" vs. just "#id{}" ) #}

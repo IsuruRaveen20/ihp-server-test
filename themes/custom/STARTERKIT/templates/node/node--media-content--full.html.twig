@@ -92,20 +92,20 @@
                 </p>{% endif %}
               {# <h3>View PDF: <a href="#">IHP website</a></h3> #}
             </div>
-            {#<h4>{{ source }}</h4>#}
+            {# <h4>{{ source }}</h4> #}
 
             <p class="n_media_date"><span>{{ field_media_type }}</span> |
               <span>{{ authored_date }}</span></p>
 
-            {#Social Media block start#}
+            {# Social Media block start #}
             <div class="media_social_media">
-            {% if social_sharing_block %}
-              <div class="social-sharing-block">
-                {{ social_sharing_block|raw }}
-              </div>
-            {% endif %}
+              {% if social_sharing_block %}
+                <div class="social-sharing-block">
+                  {{ social_sharing_block|raw }}
+                </div>
+              {% endif %}
             </div>
-            {#Social Media block end#}
+            {# Social Media block end #}
 
 
           </div>
