@@ -292,14 +292,32 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
     foreach ($entities as $entity) {
       // pull out short description if it exists.
       $short = '';
+      $description_text = '';
+      $body_text = '';
+
       if ($entity->hasField('field_short_description')
         && !$entity->get('field_short_description')->isEmpty()) {
-        $short = strip_tags($entity->get('field_short_description')->value);
+        $full_short = strip_tags($entity->get('field_short_description')->value);
+        $short = strlen($full_short) > 200 ? mb_substr($full_short, 0, 200) . '...' : $full_short;
       }
+      if ($entity->hasField('field_description')
+        && !$entity->get('field_description')->isEmpty()) {
+        $full_short = strip_tags($entity->get('field_description')->value);
+        $description_text = strlen($full_short) > 200 ? mb_substr($full_short, 0, 200) . '...' : $full_short;
+      }
+
+      if ($entity->hasField('body')
+        && !$entity->get('body')->isEmpty()) {
+        $full_short = strip_tags($entity->get('body')->value);
+        $body_text = strlen($full_short) > 200 ? mb_substr($full_short, 0, 200) . '...' : $full_short;
+      }
+
 
       $variables[$var_name][] = [
         'title' => $entity->getTitle(),
         'short_description' => $short,
+        'description' => $description_text,
+        'body' => $body_text,
         'url' => $entity->toUrl()->toString(),
       ];
     }
