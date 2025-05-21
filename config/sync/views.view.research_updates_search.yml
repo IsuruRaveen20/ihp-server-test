@@ -6,6 +6,7 @@ dependencies:
     - field.storage.node.field_date
     - field.storage.node.field_thumbnail
     - image.style.media_library
+    - image.style.research_updates_thumbnail
     - search_api.index.research_updates_index
   module:
     - datetime
@@ -701,7 +702,7 @@ display:
           type: media_thumbnail
           settings:
             image_link: ''
-            image_style: media_library
+            image_style: research_updates_thumbnail
             image_loading:
               attribute: lazy
           group_column: target_id

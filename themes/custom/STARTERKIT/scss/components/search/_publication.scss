@@ -57,7 +57,7 @@ body {
     max-height: 500px;
     overflow-y: auto;
     margin-right: 10px;
-    padding: 0 10px;
+    // padding: 0 10px;
     color: $highlights_links;
 
     ul {
@@ -124,7 +124,7 @@ body {
 // Title
 .refine-title {
   border-bottom: 1px solid $highlights-bg-color;
-  padding: 10px 15px;
+  padding: 10px 25px;
   font-size: $tag-text-size;
 }
 
@@ -173,6 +173,7 @@ body {
     margin: 0;
     font-size: 0.875rem;
     color: $menubar_color;
+    margin-left: -4px;
 
     li {
       display: flex;
@@ -309,7 +310,7 @@ body {
   margin-top: 24px !important;
   clear: left;
   color: $black;
-  margin-bottom: 10px;
+  margin-bottom: 3px;
 
   a {
     color: $primary-color;
@@ -446,6 +447,12 @@ body {
 
 #ourpublications .uk-list li a {
   color: $highlights_links;
+}
+#ourpublications .uk-list li {
+  margin-bottom: -6px;
+}
+.publication_results_adj {
+  margin-top: 37px;
 }
 
 .publications-title a {
@@ -798,6 +805,6 @@ span.results-count {
   }
 }
 .publication-search-form {
-  margin-top: -8px;
-  margin-bottom: 36px;
+  margin-top: -4px;
+  margin-bottom: 18px;
 }

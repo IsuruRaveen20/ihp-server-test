@@ -1,0 +1,14 @@
+uuid: 4ce7c568-038e-4622-b154-d5b39252c116
+langcode: en
+status: true
+dependencies: {  }
+name: research_updates_thumbnail
+label: 'Research Updates Thumbnail'
+effects:
+  b14eaebf-e835-4fbc-b937-ac26de5460a0:
+    uuid: b14eaebf-e835-4fbc-b937-ac26de5460a0
+    id: image_resize
+    weight: 1
+    data:
+      width: 228
+      height: 165

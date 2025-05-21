@@ -449,10 +449,10 @@ display:
           empty_zero: false
           hide_alter_empty: true
           click_sort_column: value
-          type: datetime_custom
+          type: datetime_default
           settings:
             timezone_override: ''
-            date_format: 'F, Y'
+            format_type: medium
           group_column: value
           group_columns: {  }
           group_rows: true

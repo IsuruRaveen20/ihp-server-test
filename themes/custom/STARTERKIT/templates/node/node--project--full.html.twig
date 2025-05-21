@@ -131,28 +131,20 @@
 
           {#Project Documents block start#}
           <div
-            class="our_projects publication-search-view-row views-row clearfix row-1">
+            class="our_projects sub_documents publication-search-view-row views-row clearfix">
             {% if project_documents %}
               {% for project_document in project_documents %}
                 <div
                   class="publication-search-view-col our_projects-padding-adjustment views-col col-1"
                   style="width: 98%">
-                  <div class="views-field views-field-field-date">
-                    <p class="publication-viewdate">
-                  <span class="field-content project-search-date">
-                    <time
-                      datetime="2021-04-01T12:00:00Z">{{ project_document.date }}</time>
-                  </span>
-                    </p>
-                  </div>
+                  
 
-                  <div
-                    class="views-field views-field-title publication-search-view-title-wrap">
+               
                     <h4>
                       {{ project_document.document_type }}
                     </h4>
                     <p>{{ project_document.description }}</p>
-                  </div>
+                
                 </div>
               {% endfor %}
             {% else %}
@@ -172,11 +164,10 @@
             class="our_projects publication-search-view-row views-row clearfix row-4">
             <div class=" our_projects-padding-adjustment views-col col-1"
                  style="width: 100%">
-              <div
-                class="views-field views-field-title publication-search-view-title-wrap">
+              
                 <p>{{ project_publication.title }}
                   , {{ project_publication.short_description }}</p>
-              </div>
+            
             </div>
             {% endfor %}
             {% else %}
@@ -196,11 +187,10 @@
             class="our_projects publication-search-view-row views-row clearfix row-5">
             <div class="our_projects-padding-adjustment views-col col-1"
                  style="width: 100%">
-              <div
-                class="views-field views-field-title publication-search-view-title-wrap">
+              
                 <p>{{ project_presentation.title }}
                   , {{ project_presentation.short_description }}</p>
-              </div>
+             
             </div>
             {% endfor %}
             {% else %}
@@ -218,10 +208,9 @@
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
             <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
-              <div
-                class="views-field views-field-title publication-search-view-title-wrap">
+              
                 <p>{{ project_event.title }}, {{ project_event.short_description }}</p>
-              </div>
+              
             </div>
             {% endfor %}
             {% else %}
@@ -239,10 +228,9 @@
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
             <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
-              <div
-                class="views-field views-field-title publication-search-view-title-wrap">
+            
                 <p>{{ project_media.title }}, {{ project_media.short_description }}</p>
-              </div>
+              
             </div>
             {% endfor %}
             {% else %}
@@ -260,10 +248,9 @@
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
             <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
-              <div
-                class="views-field views-field-title publication-search-view-title-wrap">
+              
                 <p>{{ project_press_release.title }}, {{ project_press_release.short_description }}</p>
-              </div>
+             
             </div>
             {% endfor %}
             {% else %}
@@ -282,10 +269,9 @@
           <div
             class="our_projects publication-search-view-row views-row clearfix row-4">
             <div class=" our_projects-padding-adjustment views-col col-1" style="width: 100%">
-              <div
-                class="views-field views-field-title publication-search-view-title-wrap">
+              
                 <p>{{ project_research_update.title }}, {{ project_research_update.short_description }}</p>
-              </div>
+              
             </div>
             {% endfor %}
             {% else %}
