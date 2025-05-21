@@ -81,7 +81,7 @@
     {% endif %}
     {#Header region end#}
     <div id="page--wrapper" class="uk-grid" uk-grid>
-      <main{{ content_attributes }}>
+      <main{{ content_attributes.addClass('publication_title') }}>
         <a id="main-content" tabindex="-1"></a>
         {{ page.content }}
       </main>
