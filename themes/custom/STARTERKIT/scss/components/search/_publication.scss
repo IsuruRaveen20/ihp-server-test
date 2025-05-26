@@ -529,8 +529,8 @@ body {
 /* CSS Search Publication Page */
 
 .publication-search-view-col {
-  border-bottom: 1px solid $highlights-links !important;
-  padding: 0.25% 0px;
+  border-bottom: 1px solid $separator-color !important;
+  padding: 1.5% 0px;
 }
 
 .publication-search-view-date {
@@ -562,6 +562,9 @@ body {
 
 span.results-count {
   font-size: $results-text-size;
+  margin-bottom: -22px;
+  display: block;
+  margin-top: 24px;
 }
 
 /* CSS Search Publication Page */
@@ -617,10 +620,17 @@ span.results-count {
   }
 
   .publication-viewdate {
-    margin-bottom: -4px;
+    // margin-bottom: -4px;
+    margin-bottom: 0.5em;
   }
 }
-
+.publication-content {
+  aside {
+    .refine-box {
+      border-top: 2px solid $primary-color;
+    }
+  }
+}
 .uk-grid {
   margin-right: -30px;
 }

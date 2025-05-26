@@ -356,7 +356,7 @@
   display: flex;
   gap: 1.5em;
   flex-direction: row;
-  border-bottom: 1px solid $highlights-links;
+  border-bottom: 1px solid $separator-color;
   padding-top: 12px;
   padding-bottom: 3px;
   img {
@@ -544,19 +544,19 @@
         line-height: 1.2rem;
       }
 
-      h4{
+      h4 {
         margin-top: 0 !important;
       }
       p,
       .title_row {
         @media (max-width: 575.98px),
-        (min-width: 576px) and (max-width: 767.98px) {
+          (min-width: 576px) and (max-width: 767.98px) {
           text-align: center;
         }
       }
 
       @media (max-width: 575.98px),
-      (min-width: 576px) and (max-width: 767.98px) {
+        (min-width: 576px) and (max-width: 767.98px) {
         margin-top: 2em;
       }
     }

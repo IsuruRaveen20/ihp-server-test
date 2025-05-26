@@ -111,6 +111,8 @@
   h3 {
     float: left;
     clear: left;
+    margin-top: 10px;
+    margin-bottom: 10px !important;
 
     a {
       color: $primary-color;
@@ -231,7 +233,6 @@ ul.social-icons {
   }
 }
 
-
 /**
   New Scss for New News content type - Individual Page
  */
@@ -253,7 +254,6 @@ ul.social-icons {
       justify-content: center;
     }
   }
-
 }
 
 .news-post-row {
