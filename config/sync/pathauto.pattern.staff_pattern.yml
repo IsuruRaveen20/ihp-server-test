@@ -1,0 +1,22 @@
+uuid: f2da16c6-e9a5-400f-91a9-40d4283b9c2c
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: staff_pattern
+label: 'Staff Pattern'
+type: 'canonical_entities:node'
+pattern: 'staff/[node:title]'
+selection_criteria:
+  7eeb348d-7cd7-4649-a536-61f577cbe96f:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 7eeb348d-7cd7-4649-a536-61f577cbe96f
+    context_mapping:
+      node: node
+    bundles:
+      people: people
+selection_logic: and
+weight: -5
+relationships: {  }
