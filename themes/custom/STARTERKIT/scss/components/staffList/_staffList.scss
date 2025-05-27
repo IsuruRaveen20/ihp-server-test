@@ -352,19 +352,6 @@
   text-align: center;
 }
 
-.all_projects_section {
-  display: flex;
-  gap: 1.5em;
-  flex-direction: row;
-  border-bottom: 1px solid $separator-color;
-  padding-top: 12px;
-  padding-bottom: 3px;
-  img {
-    height: 145px;
-    margin: 1em 0;
-  }
-}
-
 .full-width-grid-row {
   width: 100%;
 }
