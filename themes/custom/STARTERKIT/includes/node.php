@@ -214,7 +214,7 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
       // Extract date, formatted as "1 April, 2025"
       $date = $paragraph->hasField('field_date') && !$paragraph->get('field_date')
         ->isEmpty()
-        ? date('j F, Y', strtotime($paragraph->get('field_date')->value))
+        ? date('F, Y', strtotime($paragraph->get('field_date')->value))
         : 'N/A';
 
       // Extract description and remove HTML tags
@@ -292,14 +292,38 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
     foreach ($entities as $entity) {
       // pull out short description if it exists.
       $short = '';
+      $date = '';
+      $start_date = '';
       if ($entity->hasField('field_short_description')
         && !$entity->get('field_short_description')->isEmpty()) {
         $short = strip_tags($entity->get('field_short_description')->value);
       }
 
+      // Date from field_date field
+      if ($entity->hasField('field_date') && !$entity->get('field_date')->isEmpty()) {
+        $date_obj = $entity->get('field_date')->date;
+        if ($date_obj instanceof \Drupal\Core\Datetime\DrupalDateTime) {
+          $date = $date_obj->format('F, Y'); // 'January, 2025'
+        }
+      }
+
+      // Date from field_start_date_and_time field
+      if ($entity->hasField('field_start_date_and_time') && !$entity->get('field_start_date_and_time')->isEmpty()) {
+        $date_obj = $entity->get('field_start_date_and_time')->date;
+        if ($date_obj instanceof \Drupal\Core\Datetime\DrupalDateTime) {
+          $start_date = $date_obj->format('F, Y');
+        }
+        else {
+          // Fallback to raw parsing
+          $start_date = date('F, Y', strtotime($entity->get('field_start_date_and_time')->value));
+        }
+      }
+
       $variables[$var_name][] = [
         'title' => $entity->getTitle(),
         'short_description' => $short,
+        'date' => $date,
+        'start_date' => $start_date,
         'url' => $entity->toUrl()->toString(),
       ];
     }
