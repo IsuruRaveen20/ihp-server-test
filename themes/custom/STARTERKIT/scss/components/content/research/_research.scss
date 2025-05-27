@@ -450,3 +450,22 @@
   font-size: 1rem;
   color: $highlights_links;
 }
+.ru_results_adj {
+  margin-bottom: -26px;
+  margin-top: 0px;
+}
+@media (min-width: 766px) and (max-width: 1280px) {
+  .ru_results_adj {
+    margin-bottom: -6px;
+  }
+}
+@media (max-width: 767px) {
+  .ru_results_adj {
+    margin-bottom: -6px;
+  }
+}
+@media (max-width: 600px) {
+  .ru_results_adj {
+    margin-bottom: -6px;
+  }
+}

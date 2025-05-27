@@ -143,6 +143,7 @@ body {
     min-width: auto;
     width: 90%;
     margin: 0 auto;
+    margin-bottom: 8px;
   }
 }
 
@@ -151,6 +152,7 @@ body {
     width: 100%;
     max-height: none;
     overflow: visible;
+    margin-bottom: 8px;
   }
 }
 
@@ -310,7 +312,7 @@ body {
   margin-top: 24px !important;
   clear: left;
   color: $black;
-  margin-bottom: 3px;
+  margin-bottom: 6px;
 
   a {
     color: $primary-color;
@@ -452,7 +454,28 @@ body {
   margin-bottom: -6px;
 }
 .publication_results_adj {
-  margin-top: 37px;
+  margin-top: 20px;
+  margin-bottom: -3px;
+}
+
+.publication_results_adj {
+  margin-bottom: -24px;
+  margin-top: 0px;
+}
+@media (min-width: 766px) and (max-width: 1280px) {
+  .publication_results_adj {
+    margin-bottom: -6px;
+  }
+}
+@media (max-width: 767px) {
+  .publication_results_adj {
+    margin-bottom: -6px;
+  }
+}
+@media (max-width: 600px) {
+  .publication_results_adj {
+    margin-bottom: -6px;
+  }
 }
 
 .publications-title a {
@@ -570,9 +593,9 @@ body {
 
 span.results-count {
   font-size: $results-text-size;
-  margin-bottom: -22px;
-  display: block;
-  margin-top: 24px;
+  margin-bottom: -26px;
+  // display: block;
+  margin-top: 22px;
 }
 
 /* CSS Search Publication Page */
