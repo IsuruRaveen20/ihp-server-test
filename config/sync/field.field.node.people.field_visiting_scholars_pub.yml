@@ -1,0 +1,23 @@
+uuid: 5d08c9d3-64ca-48dd-94ea-770aa72c12bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_visiting_scholars_pub
+    - node.type.people
+id: node.people.field_visiting_scholars_pub
+field_name: field_visiting_scholars_pub
+entity_type: node
+bundle: people
+label: 'Visiting Scholars Publication'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

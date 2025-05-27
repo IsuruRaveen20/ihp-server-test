@@ -16,6 +16,7 @@ dependencies:
     - field.field.node.people.field_qualifications
     - field.field.node.people.field_social_media_blogs
     - field.field.node.people.field_title
+    - field.field.node.people.field_visiting_scholars_pub
     - node.type.people
   module:
     - options
@@ -123,6 +124,16 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 1
+    region: content
+  field_visiting_scholars_pub:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 14
     region: content
   links:
     settings: {  }

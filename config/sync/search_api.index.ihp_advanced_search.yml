@@ -5,17 +5,18 @@ dependencies:
   config:
     - field.storage.node.field_abstract
     - field.storage.node.field_authors_content
+    - field.storage.node.field_visiting_scholars_pub
     - field.storage.node.body
     - field.storage.node.field_date
+    - field.storage.node.field_keywords
     - field.storage.node.field_language
     - field.storage.node.field_ownership
-    - field.storage.node.field_short_name
-    - field.storage.node.field_subtitle
-    - field.storage.node.field_keywords
     - field.storage.node.field_category
     - field.storage.node.field_types
     - field.storage.node.field_publisher
     - field.storage.node.field_short_description
+    - field.storage.node.field_short_name
+    - field.storage.node.field_subtitle
     - field.storage.node.field_tags
     - field.storage.node.field_topics
     - search_api.server.ihp_server
@@ -104,6 +105,17 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_subtitle
+  field_visiting_scholars_pub:
+    label: 'Authors » Content » Visiting Scholars Publication'
+    datasource_id: 'entity:node'
+    property_path: 'field_authors_content:entity:field_visiting_scholars_pub'
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.node.field_authors_content
+        - field.storage.node.field_visiting_scholars_pub
+      module:
+        - node
   keyword:
     label: 'Keywords » Taxonomy term » Name'
     datasource_id: 'entity:node'
@@ -160,7 +172,7 @@ field_settings:
       config:
         - field.storage.node.field_short_description
   status:
-    label: null
+    label: status
     datasource_id: 'entity:node'
     property_path: status
     type: boolean
@@ -199,7 +211,7 @@ field_settings:
       module:
         - taxonomy
   uid:
-    label: null
+    label: uid
     datasource_id: 'entity:node'
     property_path: uid
     type: integer

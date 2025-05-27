@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.people.field_qualifications
     - field.field.node.people.field_social_media_blogs
     - field.field.node.people.field_title
+    - field.field.node.people.field_visiting_scholars_pub
     - node.type.people
   module:
     - blazy
@@ -125,4 +126,5 @@ hidden:
   field_organization: true
   field_social_media_blogs: true
   field_title: true
+  field_visiting_scholars_pub: true
   search_api_excerpt: true

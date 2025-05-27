@@ -6,6 +6,7 @@ dependencies:
     - field.storage.node.field_abstract
     - field.storage.node.field_areas
     - field.storage.node.field_authors_content
+    - field.storage.node.field_visiting_scholars_pub
     - field.storage.node.field_authors
     - field.storage.node.body
     - field.storage.node.field_country
@@ -214,6 +215,17 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_subtitle
+  field_visiting_scholars_pub:
+    label: 'Authors » Content » Visiting Scholars Publication'
+    datasource_id: 'entity:node'
+    property_path: 'field_authors_content:entity:field_visiting_scholars_pub'
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.node.field_authors_content
+        - field.storage.node.field_visiting_scholars_pub
+      module:
+        - node
   field_year_facet:
     label: 'Publication Year'
     datasource_id: 'entity:node'
