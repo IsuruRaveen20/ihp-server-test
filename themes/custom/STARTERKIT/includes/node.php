@@ -214,7 +214,7 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
       // Extract date, formatted as "1 April, 2025"
       $date = $paragraph->hasField('field_date') && !$paragraph->get('field_date')
         ->isEmpty()
-        ? date('j F, Y', strtotime($paragraph->get('field_date')->value))
+        ? date('F, Y', strtotime($paragraph->get('field_date')->value))
         : 'N/A';
 
       // Extract description and remove HTML tags
@@ -292,32 +292,38 @@ function STARTERKIT_preprocess_node__project__full(&$variables) {
     foreach ($entities as $entity) {
       // pull out short description if it exists.
       $short = '';
-      $description_text = '';
-      $body_text = '';
-
+      $date = '';
+      $start_date = '';
       if ($entity->hasField('field_short_description')
         && !$entity->get('field_short_description')->isEmpty()) {
-        $full_short = strip_tags($entity->get('field_short_description')->value);
-        $short = strlen($full_short) > 200 ? mb_substr($full_short, 0, 200) . '...' : $full_short;
-      }
-      if ($entity->hasField('field_description')
-        && !$entity->get('field_description')->isEmpty()) {
-        $full_short = strip_tags($entity->get('field_description')->value);
-        $description_text = strlen($full_short) > 200 ? mb_substr($full_short, 0, 200) . '...' : $full_short;
+        $short = strip_tags($entity->get('field_short_description')->value);
       }
 
-      if ($entity->hasField('body')
-        && !$entity->get('body')->isEmpty()) {
-        $full_short = strip_tags($entity->get('body')->value);
-        $body_text = strlen($full_short) > 200 ? mb_substr($full_short, 0, 200) . '...' : $full_short;
+      // Date from field_date field
+      if ($entity->hasField('field_date') && !$entity->get('field_date')->isEmpty()) {
+        $date_obj = $entity->get('field_date')->date;
+        if ($date_obj instanceof \Drupal\Core\Datetime\DrupalDateTime) {
+          $date = $date_obj->format('F, Y'); // 'January, 2025'
+        }
       }
 
+      // Date from field_start_date_and_time field
+      if ($entity->hasField('field_start_date_and_time') && !$entity->get('field_start_date_and_time')->isEmpty()) {
+        $date_obj = $entity->get('field_start_date_and_time')->date;
+        if ($date_obj instanceof \Drupal\Core\Datetime\DrupalDateTime) {
+          $start_date = $date_obj->format('F, Y');
+        }
+        else {
+          // Fallback to raw parsing
+          $start_date = date('F, Y', strtotime($entity->get('field_start_date_and_time')->value));
+        }
+      }
 
       $variables[$var_name][] = [
         'title' => $entity->getTitle(),
         'short_description' => $short,
-        'description' => $description_text,
-        'body' => $body_text,
+        'date' => $date,
+        'start_date' => $start_date,
         'url' => $entity->toUrl()->toString(),
       ];
     }
@@ -738,9 +744,9 @@ function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $var
 }
 
 /**
- * Implements node__people__finance_staff().
+ * Implements node__people__administration().
  */
-function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__administration(&$variables) {
   if ($variables['node']->bundle() == 'people') {
     $node = $variables['node'];
     $variables['title'] = $node->getTitle();
@@ -788,9 +794,9 @@ function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
 }
 
 /**
- * Implements template_preprocess_node__people__senior_staff().
+ * Implements template_preprocess_node__people__senior_fellows().
  */
-function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__senior_fellows(&$variables) {
   if ($variables['node']->bundle() === 'people') {
     //Profile Tab Data
     $node = $variables['node'];
@@ -837,9 +843,9 @@ function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
 }
 
 /**
- * Implements template_preprocess_node__people__research_staff().
+ * Implements template_preprocess_node__people__research_associates().
  */
-function STARTERKIT_preprocess_node__people__research_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__research_associates(&$variables) {
   if ($variables['node']->bundle() === 'people') {
     //Profile Tab Data
     $node = $variables['node'];

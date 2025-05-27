@@ -1,36 +1,43 @@
 ihp_our_staff.content:
-  path: '/people'
+  path: '/staff'
   defaults:
     _controller: '\Drupal\ihp_our_staff\Controller\IhpOurStaffController::content'
     _title: 'Our Staff'
   requirements:
     _permission: 'access content'
-    node: \d+
 
-#Route for senior member profile publications
 ihp_staff_publications:
-  path: '/people/{person}/publications'
+  path: '/staff/{person}/publications'
   defaults:
     _controller: '\Drupal\ihp_our_staff\Controller\IhpOurStaffController::publicationsPage'
     _title: 'Publications'
   requirements:
     _permission: 'access content'
+  options:
+    parameters:
+      person:
+        type: ihp_node_alias
 
-#Route for senior member profile projects
 ihp_staff_projects:
-  path: '/people/{person}/projects'
+  path: '/staff/{person}/projects'
   defaults:
     _controller: '\Drupal\ihp_our_staff\Controller\IhpOurStaffController::projectsPage'
     _title: 'Projects'
   requirements:
     _permission: 'access content'
+  options:
+    parameters:
+      person:
+        type: ihp_node_alias
 
-#Route for senior member profile Media
 ihp_staff_media:
-  path: '/people/{person}/media'
+  path: '/staff/{person}/media'
   defaults:
     _controller: '\Drupal\ihp_our_staff\Controller\IhpOurStaffController::mediaPage'
-    _title: 'Medias'
+    _title: 'Media'
   requirements:
     _permission: 'access content'
-    node: \d+
+  options:
+    parameters:
+      person:
+        type: ihp_node_alias

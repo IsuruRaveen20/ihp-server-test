@@ -49,7 +49,8 @@ header h1 {
   font-size: 0.8331rem;
   // font-family: $font-family-base;
   font-family: $main-titles;
-  text-transform: uppercase;
+  text-decoration: none;
+  text-transform: capitalize;
   transition: 0.1s ease-in-out;
   transition-property: color, background-color;
   display: flex;
@@ -58,7 +59,6 @@ header h1 {
   box-sizing: border-box;
   min-height: 80px;
   padding: 0 15px;
-  text-decoration: none;
 }
 
 .uk-navbar-nav > li:hover > a,
@@ -81,6 +81,8 @@ header h1 {
 
 .uk-nav > li > a {
   padding: 0px 0px !important;
+  text-decoration: none;
+  text-transform: capitalize;
 }
 
 .uk-input,
@@ -141,7 +143,8 @@ header h1 {
   font-size: 0.875rem;
   font-family: $font-family-base;
   min-height: 30px !important;
-  text-transform: uppercase;
+  text-decoration: none;
+  text-transform: capitalize;
 }
 
 .uk-breadcrumb > li > a,
@@ -149,7 +152,8 @@ header h1 {
   font-size: 0.875rem;
   font-family: $font-family-base;
   min-height: 30px !important;
-  text-transform: uppercase;
+  text-decoration: none;
+  text-transform: capitalize;
 }
 
 .uk-link-toggle:focus .uk-link,
@@ -167,7 +171,7 @@ a:hover {
   display: flex;
   align-items: center;
   background: white;
-  border-radius: 20px;
+  border-radius: 0px;
   font-size: 0.8331rem;
 }
 
@@ -175,7 +179,7 @@ a:hover {
   width: 95px;
   padding: 8px;
   border: none;
-  border-radius: 12px;
+  border-radius: 0px;
   transition: width 0.3s ease-in-out;
   outline: none;
   height: 29px;

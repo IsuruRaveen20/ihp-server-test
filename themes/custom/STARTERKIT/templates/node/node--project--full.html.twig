@@ -113,22 +113,39 @@
 
   </div>
 </div>
-<div id="page--wrapper" class="uk-grid project_wrapper_adjust" uk-grid>
+<div id="page--wrapper" class="uk-grid " uk-grid>
   <main id="page--content" class="uk-width-3-4@l rm_padding uk-push-pull-@l uk-width-3-4@m uk-push-pull-@m">
     <a id="main-content" tabindex="-1"></a>
     <div id="region--content" class="region region-content">
+      <div data-drupal-messages-fallback class="hidden"></div>
+      <div id="breadcrumbs-2" class="block block-system block-system-breadcrumb-block">
+      </div>
       <div id="mainpagecontent" class="block block-system block-system-main-block">
-        <div class="latest-news-view-row views-row clearfix">
+        <div class="latest-news-view-row views-row clearfix row-1">
 
           {#Project Documents block start#}
-          <div class="our_projects publication-search-view-row views-row clearfix">
+          <div class="our_projects publication-search-view-row views-row clearfix row-1">
             {% if project_documents %}
               {% for project_document in project_documents %}
-                <div class="publication-search-view-col our_projects-padding-adjustment views-col" style="width: 98%">
+                <div
+                  class="publication-search-view-col our_projects-padding-adjustment views-col col-1"
+                  style="width: 98%">
+                  <div class="views-field views-field-field-date">
+                    <p class="publication-viewdate">
+                  <span class="field-content project-search-date">
+                    <time
+                      datetime="2021-04-01T12:00:00Z">{{ project_document.date }}</time>
+                  </span>
+                    </p>
+                  </div>
+
+                  <div
+                    class="views-field views-field-title publication-search-view-title-wrap">
                     <h4>
                       {{ project_document.document_type }}
                     </h4>
                     <p>{{ project_document.description }}</p>
+                  </div>
                 </div>
               {% endfor %}
             {% else %}
@@ -143,17 +160,19 @@
             <h4>Publications</h4>
           </div>
           {% if project_publications %}
-          {% for project_publication in project_publications %}
-          <div
-            class="our_projects publication-search-view-row views-row clearfix">
-            <div class=" our_projects-padding-adjustment views-col" style="width: 100%">
-              <p>{{ project_publication.title }}, {{ project_publication.short_description }}</p>
-            </div>
+            {% for project_publication in project_publications %}
+              <p class="press-release-viewdate">
+                {{ project_publication.date }}
+              </p>
+              <h3 class="press-release-search-view-title">
+                <a href="{{ project_publication.url }}">
+                  {{ project_publication.title }}
+                </a>
+              </h3>
             {% endfor %}
-            {% else %}
-              <p>No Publications available.</p>
-            {% endif %}
-          </div>
+          {% else %}
+            <p>No Publications available.</p>
+          {% endif %}
           {#Publications block end#}
 
 
@@ -162,16 +181,19 @@
             <h4>Presentations</h4>
           </div>
           {% if project_presentations %}
-          {% for project_presentation in project_presentations %}
-          <div class="our_projects publication-search-view-row views-row clearfix">
-            <div class="our_projects-padding-adjustment views-col" style="width: 100%">
-                <p>{{ project_presentation.title }}, {{ project_presentation.short_description }}</p>
-            </div>
+            {% for project_presentation in project_presentations %}
+              <p class="press-release-viewdate">
+                {{ project_presentation.date }}
+              </p>
+              <h3 class="press-release-search-view-title">
+                <a href="{{ project_presentation.url }}">
+                  {{ project_presentation.title }}
+                </a>
+              </h3>
             {% endfor %}
-            {% else %}
-              <p>No Presentations available.</p>
-            {% endif %}
-          </div>
+          {% else %}
+            <p>No Presentations available.</p>
+          {% endif %}
           {#Presentations block end#}
 
           {#Events block start#}
@@ -179,17 +201,19 @@
             <h4>Events</h4>
           </div>
           {% if project_events %}
-          {% for project_event in project_events %}
-          <div
-            class="our_projects publication-search-view-row views-row clearfix">
-            <div class="our_projects-padding-adjustment views-col" style="width: 100%">
-                <p>{{ project_event.title }}, {{ project_event.description }}</p>
-            </div>
+            {% for project_event in project_events %}
+              <p class="press-release-viewdate">
+                {{ project_event.start_date }}
+              </p>
+              <h3 class="press-release-search-view-title">
+                <a href="{{ project_event.url }}">
+                  {{ project_event.title }}
+                </a>
+              </h3>
             {% endfor %}
-            {% else %}
-              <p>No Events available.</p>
-            {% endif %}
-          </div>
+          {% else %}
+            <p>No Events available.</p>
+          {% endif %}
           {#Events Updates block end#}
 
           {#Media block Start#}
@@ -197,16 +221,19 @@
             <h4>Medias</h4>
           </div>
           {% if project_medias %}
-          {% for project_media in project_medias %}
-          <div class="our_projects publication-search-view-row views-row clearfix">
-            <div class="our_projects-padding-adjustment views-col" style="width: 100%">
-                <p>{{ project_media.title }}, {{ project_media.body }}</p>
-            </div>
+            {% for project_media in project_medias %}
+              <p class="press-release-viewdate">
+                {{ project_media.date }}
+              </p>
+              <h3 class="press-release-search-view-title">
+                <a href="{{ project_media.url }}">
+                  {{ project_media.title }}
+                </a>
+              </h3>
             {% endfor %}
-            {% else %}
-              <p>No Medias available.</p>
-            {% endif %}
-          </div>
+          {% else %}
+            <p>No Medias available.</p>
+          {% endif %}
           {#Media block end#}
 
           {#Press Releases block start#}
@@ -214,41 +241,47 @@
             <h4>Press Releases</h4>
           </div>
           {% if project_press_releases %}
-          {% for project_press_release in project_press_releases %}
-          <div class="our_projects publication-search-view-row views-row clearfix">
-            <div class="our_projects-padding-adjustment views-col" style="width: 100%">
-                <p>{{ project_press_release.title }}, {{ project_press_release.short_description }}</p>
-            </div>
+            {% for project_press_release in project_press_releases %}
+              <p class="press-release-viewdate">
+                {{ project_press_release.date }}
+              </p>
+              <h3 class="press-release-search-view-title">
+                <a href="{{ project_press_release.url }}">
+                  {{ project_press_release.title }}
+                </a>
+              </h3>
             {% endfor %}
-            {% else %}
-              <p>No Press Releases available.</p>
-            {% endif %}
-          </div>
+          {% else %}
+            <p>No Press Releases available.</p>
+          {% endif %}
           {#Press Releases block end#}
-
 
           {#Research Updates block start#}
           <div class="project_details_sub">
             <h4>Research Updates</h4>
           </div>
           {% if project_research_updates %}
-          {% for project_research_update in project_research_updates %}
-          <div class="our_projects publication-search-view-row views-row clearfix">
-            <div class="our_projects-padding-adjustment views-col" style="width: 100%">
-                <p>{{ project_research_update.title }}, {{ project_research_update.short_description }}</p>
-            </div>
+            {% for project_research_update in project_research_updates %}
+              <p class="press-release-viewdate">
+                {{ project_research_update.date }}
+              </p>
+              <h3 class="press-release-search-view-title">
+                <a href="{{ project_research_update.url }}">
+                  {{ project_research_update.title }}
+                </a>
+              </h3>
             {% endfor %}
-            {% else %}
-              <p>No Research available.</p>
-            {% endif %}
-          </div>
+          {% else %}
+            <p>No Research Updates available.</p>
+          {% endif %}
           {#Research Updates block end#}
+
         </div>
       </div>
-    </div>
   </main>
 
-  <aside id="page--sidebar-second" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
+  <aside id="page--sidebar-second"
+         class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
     {{ funding_agency }}
     {{ clients }}
     {{ partners }}
