@@ -4,3 +4,9 @@ services:
     arguments: ['@entity_type.manager', '@file_url_generator','@path_alias.manager', '@date.formatter']
     tags:
       - { name: controller.service_arguments }
+
+
+  ihp_our_staff.staff_alias_param_converter:
+    class: Drupal\ihp_our_staff\ParamConverter\StaffAliasParamConverter
+    tags:
+      - { name: paramconverter }
