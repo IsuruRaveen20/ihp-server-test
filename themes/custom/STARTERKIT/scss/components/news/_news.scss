@@ -111,6 +111,8 @@
   h3 {
     //float: left;
     clear: left;
+    margin-top: 10px;
+    margin-bottom: 10px !important;
 
     a {
       color: $primary-color;
@@ -251,10 +253,6 @@ ul.social-icons {
       display: flex;
       justify-content: center;
     }
-  }
-  .results-filters {
-    text-align: center;
-    margin-top: -22px;
   }
 }
 

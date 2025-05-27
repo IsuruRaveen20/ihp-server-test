@@ -83,6 +83,9 @@ $table-head: $white-10;
 $table-th-hover: $white-20;
 $table-tr-hover: $white-30;
 
+/* results separator*/
+$separator-color: $ash-101;
+
 /*--------------------------------
   TYPOGRAPHY
 ---------------------------------*/
@@ -91,6 +94,7 @@ $table-tr-hover: $white-30;
 $font-family-base: "GTAmerica";
 $main-titles: "Montserrat";
 $font-family-sub-base: "Montserrat-bold";
+$main-titles-bold: "Montserrat-bold";
 
 /* Font Weights */
 $font-weight-normal: 400;
