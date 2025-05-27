@@ -600,9 +600,9 @@ function STARTERKIT_theme_suggestions_node_alter(array &$suggestions, array $var
 }
 
 /**
- * Implements node__people__finance_staff().
+ * Implements node__people__administration().
  */
-function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__administration(&$variables) {
   if ($variables['node']->bundle() == 'people') {
     $node = $variables['node'];
     $variables['title'] = $node->getTitle();
@@ -650,9 +650,9 @@ function STARTERKIT_preprocess_node__people__finance_staff(&$variables) {
 }
 
 /**
- * Implements template_preprocess_node__people__senior_staff().
+ * Implements template_preprocess_node__people__senior_fellows().
  */
-function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__senior_fellows(&$variables) {
   if ($variables['node']->bundle() === 'people') {
     //Profile Tab Data
     $node = $variables['node'];
@@ -699,9 +699,9 @@ function STARTERKIT_preprocess_node__people__senior_staff(&$variables) {
 }
 
 /**
- * Implements template_preprocess_node__people__research_staff().
+ * Implements template_preprocess_node__people__research_associates().
  */
-function STARTERKIT_preprocess_node__people__research_staff(&$variables) {
+function STARTERKIT_preprocess_node__people__research_associates(&$variables) {
   if ($variables['node']->bundle() === 'people') {
     //Profile Tab Data
     $node = $variables['node'];
