@@ -26,6 +26,7 @@ body {
   background-color: $inverse-color;
   transition: max-height 0.3s ease;
   margin-top: 0px !important;
+  border-top: 2px solid $primary-color;
 
   &.expanded {
     max-height: none; // Remove the height limit
@@ -655,13 +656,7 @@ span.results-count {
     margin-bottom: 0.5em;
   }
 }
-.publication-content {
-  aside {
-    .refine-box {
-      border-top: 2px solid $primary-color;
-    }
-  }
-}
+
 .uk-grid {
   margin-right: -30px;
 }
