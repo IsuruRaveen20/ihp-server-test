@@ -804,10 +804,26 @@ display:
           output_url_as_text: false
           absolute: false
       pager:
-        type: some
+        type: full
         options:
           offset: 0
           items_per_page: 3
+          total_pages: null
+          id: 0
+          tags:
+            next: 'Next ›'
+            previous: '‹ Previous'
+            first: '« First'
+            last: 'Last »'
+          expose:
+            items_per_page: false
+            items_per_page_label: 'Items per page'
+            items_per_page_options: '5, 10, 25, 50'
+            items_per_page_options_all: false
+            items_per_page_options_all_label: '- All -'
+            offset: false
+            offset_label: Offset
+          quantity: 9
       filters:
         status:
           id: status
@@ -907,6 +923,7 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
+        - url.query_args
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -1282,7 +1299,7 @@ display:
       use_more_always: true
       use_more_text: 'View More'
       link_display: custom_url
-      link_url: /people/interns
+      link_url: /staff/interns
       display_extenders: {  }
       block_description: Intern
     cache_metadata:
@@ -1771,7 +1788,7 @@ display:
         filter_groups: false
       display_description: ''
       display_extenders: {  }
-      path: people/interns
+      path: staff/interns
     cache_metadata:
       max-age: -1
       contexts:
