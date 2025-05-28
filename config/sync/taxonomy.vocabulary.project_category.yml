@@ -1,0 +1,8 @@
+uuid: f3f7449e-4cb4-4e2a-8e33-56df3b4b661d
+langcode: en
+status: true
+dependencies: {  }
+name: 'Project Category'
+vid: project_category
+description: 'Sample values: Research, Advisory etc'
+weight: 0

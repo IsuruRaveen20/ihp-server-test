@@ -21,7 +21,6 @@ dependencies:
     - field.field.node.project.field_project_id
     - field.field.node.project.field_project_lead
     - field.field.node.project.field_region_project
-    - field.field.node.project.field_related_id
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
@@ -194,7 +193,6 @@ hidden:
   field_date_range: true
   field_project_id: true
   field_project_lead: true
-  field_related_id: true
   field_short_description: true
   field_url: true
   search_api_excerpt: true
