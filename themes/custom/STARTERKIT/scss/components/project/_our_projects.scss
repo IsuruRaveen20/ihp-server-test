@@ -190,8 +190,8 @@
 .project_details_sub {
   margin-top: 1.5em;
   margin-bottom: 1em;
-  border-bottom: 1px solid $highlights-links; /*$primary-color*/
-  width: 100%;
+  border-bottom: 1px solid $separator-color; /*$primary-color*/
+  width: 98%;
 }
 .project_details_sub h4 {
   margin-bottom: 8px;
@@ -380,6 +380,9 @@
   #page--sidebar-second {
     border-left: 0px !important;
   }
+  #page--sidebar-second-project {
+    border-left: 0px !important;
+  }
 }
 
 @media (max-width: 959px) {
@@ -387,6 +390,9 @@
     flex-direction: column;
   }
   #page--sidebar-second {
+    border-left: 0px !important;
+  }
+  #page--sidebar-second-project {
     border-left: 0px !important;
   }
 }
