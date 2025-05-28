@@ -11,6 +11,11 @@ $sidebar-color: $primary-color;
   padding-left: 2px;
 }
 
+#page--sidebar-second-project {
+  border-left: 1px solid $separator-color !important;
+  padding-left: 2px;
+}
+
 .sidebar-width {
   width: 22%;
 }
