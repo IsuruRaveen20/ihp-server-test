@@ -113,7 +113,7 @@
 
   </div>
 </div>
-<div id="page--wrapper" class="uk-grid " uk-grid>
+<div id="page--wrapper" class="uk-grid project_wrapper_adjust" uk-grid>
   <main id="page--content" class="uk-width-3-4@l rm_padding uk-push-pull-@l uk-width-3-4@m uk-push-pull-@m">
     <a id="main-content" tabindex="-1"></a>
     <div id="region--content" class="region region-content">
@@ -161,14 +161,16 @@
           </div>
           {% if project_publications %}
             {% for project_publication in project_publications %}
-              <p class="press-release-viewdate">
-                {{ project_publication.date }}
-              </p>
-              <h3 class="press-release-search-view-title">
-                <a href="{{ project_publication.url }}">
-                  {{ project_publication.title }}
-                </a>
-              </h3>
+              <div class="project-row">
+                <p class="press-release-viewdate">
+                  {{ project_publication.date }}
+                </p>
+                <h3 class="press-release-search-view-title">
+                  <a href="{{ project_publication.url }}">
+                    {{ project_publication.title }}
+                  </a>
+                </h3>
+              </div>
             {% endfor %}
           {% else %}
             <p>No Publications available.</p>
@@ -182,6 +184,7 @@
           </div>
           {% if project_presentations %}
             {% for project_presentation in project_presentations %}
+            <div class="project-row">
               <p class="press-release-viewdate">
                 {{ project_presentation.date }}
               </p>
@@ -190,6 +193,7 @@
                   {{ project_presentation.title }}
                 </a>
               </h3>
+            </div>
             {% endfor %}
           {% else %}
             <p>No Presentations available.</p>
@@ -202,6 +206,7 @@
           </div>
           {% if project_events %}
             {% for project_event in project_events %}
+            <div class="project-row">
               <p class="press-release-viewdate">
                 {{ project_event.start_date }}
               </p>
@@ -211,6 +216,7 @@
                 </a>
               </h3>
             {% endfor %}
+            </div>
           {% else %}
             <p>No Events available.</p>
           {% endif %}
@@ -222,6 +228,7 @@
           </div>
           {% if project_medias %}
             {% for project_media in project_medias %}
+            <div class="project-row">
               <p class="press-release-viewdate">
                 {{ project_media.date }}
               </p>
@@ -231,6 +238,7 @@
                 </a>
               </h3>
             {% endfor %}
+            </div>
           {% else %}
             <p>No Medias available.</p>
           {% endif %}
@@ -242,6 +250,7 @@
           </div>
           {% if project_press_releases %}
             {% for project_press_release in project_press_releases %}
+            <div class="project-row">
               <p class="press-release-viewdate">
                 {{ project_press_release.date }}
               </p>
@@ -250,6 +259,7 @@
                   {{ project_press_release.title }}
                 </a>
               </h3>
+            </div>
             {% endfor %}
           {% else %}
             <p>No Press Releases available.</p>
@@ -262,6 +272,7 @@
           </div>
           {% if project_research_updates %}
             {% for project_research_update in project_research_updates %}
+            <div class="project-row">
               <p class="press-release-viewdate">
                 {{ project_research_update.date }}
               </p>
@@ -270,6 +281,7 @@
                   {{ project_research_update.title }}
                 </a>
               </h3>
+            </div>
             {% endfor %}
           {% else %}
             <p>No Research Updates available.</p>
@@ -280,8 +292,7 @@
       </div>
   </main>
 
-  <aside id="page--sidebar-second"
-         class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
+  <aside id="page--sidebar-second-project" class="uk-width-1-4@l uk-push-pull-@l uk-width-1-4@m">
     {{ funding_agency }}
     {{ clients }}
     {{ partners }}
