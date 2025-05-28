@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.storage.node.field_category
     - node.type.project
-    - taxonomy.vocabulary.people_category
+    - taxonomy.vocabulary.project_category
 id: node.project.field_category
 field_name: field_category
 entity_type: node
@@ -20,10 +20,10 @@ settings:
   handler: 'default:taxonomy_term'
   handler_settings:
     target_bundles:
-      people_category: people_category
+      project_category: project_category
     sort:
       field: name
       direction: asc
     auto_create: false
-    auto_create_bundle: ''
+    auto_create_bundle: people_category
 field_type: entity_reference

@@ -20,7 +20,6 @@ dependencies:
     - field.field.node.project.field_project_id
     - field.field.node.project.field_project_lead
     - field.field.node.project.field_region_project
-    - field.field.node.project.field_related_id
     - field.field.node.project.field_related_projects
     - field.field.node.project.field_research_areas
     - field.field.node.project.field_role
@@ -35,7 +34,6 @@ dependencies:
     - datetime_range
     - entity_reference_revisions
     - layout_builder
-    - link
     - text
     - user
 third_party_settings:
@@ -52,7 +50,7 @@ content:
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 27
+    weight: 22
     region: content
   field_budget_id:
     type: string
@@ -60,7 +58,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 26
+    weight: 21
     region: content
   field_category:
     type: entity_reference_label
@@ -68,14 +66,14 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 24
+    weight: 18
     region: content
   field_country_list:
     type: country_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 12
+    weight: 10
     region: content
   field_date_range:
     type: daterange_default
@@ -85,7 +83,7 @@ content:
       format_type: medium
       separator: '-'
     third_party_settings: {  }
-    weight: 24
+    weight: 19
     region: content
   field_description:
     type: basic_string
@@ -118,7 +116,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 16
+    weight: 13
     region: content
   field_media:
     type: entity_reference_label
@@ -126,7 +124,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 18
+    weight: 14
     region: content
   field_org_clients:
     type: entity_reference_label
@@ -134,7 +132,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 21
+    weight: 15
     region: content
   field_org_funding_agencies:
     type: entity_reference_label
@@ -142,7 +140,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 22
+    weight: 16
     region: content
   field_org_partners:
     type: entity_reference_label
@@ -150,7 +148,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 23
+    weight: 17
     region: content
   field_project_documents:
     type: entity_reference_revisions_entity_view
@@ -167,7 +165,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 25
+    weight: 20
     region: content
   field_project_lead:
     type: entity_reference_label
@@ -175,7 +173,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 30
+    weight: 24
     region: content
   field_region_project:
     type: entity_reference_label
@@ -183,15 +181,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 15
-    region: content
-  field_related_id:
-    type: string
-    label: above
-    settings:
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 31
+    weight: 12
     region: content
   field_related_projects:
     type: entity_reference_label
@@ -199,7 +189,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 13
+    weight: 11
     region: content
   field_research_areas:
     type: entity_reference_label
@@ -215,14 +205,14 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 11
+    weight: 9
     region: content
   field_short_description:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 28
+    weight: 23
     region: content
   field_status:
     type: entity_reference_label
@@ -248,22 +238,11 @@ content:
     third_party_settings: {  }
     weight: 4
     region: content
-  field_url:
-    type: link
-    label: above
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 29
-    region: content
   links:
     settings: {  }
     third_party_settings: {  }
     weight: 0
     region: content
 hidden:
+  field_url: true
   search_api_excerpt: true
