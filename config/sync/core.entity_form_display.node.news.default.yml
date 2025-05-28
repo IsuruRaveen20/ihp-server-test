@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.news.body
-    - field.field.node.news.field_additional_links
     - field.field.node.news.field_date
     - field.field.node.news.field_media
     - field.field.node.news.field_news_category
@@ -121,5 +120,4 @@ content:
     settings: {  }
     third_party_settings: {  }
 hidden:
-  field_additional_links: true
   field_media: true
