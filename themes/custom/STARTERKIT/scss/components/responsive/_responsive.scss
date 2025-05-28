@@ -941,10 +941,11 @@
   .project-search-view-col p {
     // margin-bottom: 0.4em;
     margin-bottom: 1.5em;
-    margin-top: 0.5em;
+    margin-top: 1.2em !important;
   }
   h3 {
     margin: 0px;
+    margin-bottom: -1px !important;
     a {
       color: $block-field-main-color;
       font-weight: bold;
