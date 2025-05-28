@@ -33,7 +33,7 @@ function STARTERKIT_theme_suggestions_page_alter(array &$suggestions, array $var
   }
 
   // Suggest template for /people listing
-  if ($current_path === '/people') {
+  if ($current_path === '/staff') {
     $suggestions[] = 'page__people_list';
   }
 }
