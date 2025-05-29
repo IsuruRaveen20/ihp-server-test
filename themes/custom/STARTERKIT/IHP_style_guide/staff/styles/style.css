@@ -258,7 +258,7 @@
 
 .new_profile .profile-content {
   display: flex;
-  margin-left: 1em;
+  margin-left: 1.5em;
   order: 1;
   flex-direction: column;
   justify-content: end;
