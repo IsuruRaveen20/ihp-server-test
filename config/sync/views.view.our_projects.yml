@@ -1,6 +1,6 @@
 uuid: c04a2b7a-5958-47e5-94e7-79f153abd9ea
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - field.storage.media.field_media_image
