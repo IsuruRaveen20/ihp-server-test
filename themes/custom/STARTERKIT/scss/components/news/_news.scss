@@ -99,7 +99,7 @@
 
 .news_media {
   h2 {
-    font-family: $main-titles;
+    font-family: $main-titles-bold;
     font-weight: 800;
     float: left;
     clear: left;
@@ -113,9 +113,11 @@
     clear: left;
     margin-top: 10px;
     margin-bottom: -9px !important;
+    color: $primary-color;
+    font-weight: $font-weight-bold;
 
     a {
-      color: $primary-color;
+      color: inherit;
 
       &:hover {
         color: $secondary-color;
@@ -129,6 +131,7 @@
     margin-bottom: 0.8em;
     margin-top: 0.4em;
     color: $secondary-color;
+    font-weight: $font-weight-normal;
   }
 
   h4 {

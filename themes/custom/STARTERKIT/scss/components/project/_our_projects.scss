@@ -204,7 +204,7 @@
 }
 
 .project_details_sub {
-  margin-top: 0.1em;
+  margin-top: 1em;
   margin-bottom: 1em;
   border-bottom: 1px solid $separator-color; /*$primary-color*/
   width: 98%;
@@ -215,6 +215,7 @@
 
 .project_details_sub h2 {
   color: $secondary-color; /*$secondary-color:$blue-50;*/
+  margin-bottom: 4px;
 }
 
 .project_detail_area h1 {
