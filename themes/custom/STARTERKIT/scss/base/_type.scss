@@ -147,10 +147,14 @@ p2 {
   color: $block-field-main-color;
 }
 
+.feature-heading {
+  color: $inverse-color;
+}
+
 .feature-text-head h2,
 .feature-heading a {
   margin: 0px;
-  color: $white;
+  color: inherit;
   font-size: 2.8vw;
   text-transform: uppercase;
   font-weight: bold;
