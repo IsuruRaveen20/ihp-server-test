@@ -318,7 +318,7 @@ body {
   margin-bottom: 6px;
 
   a {
-    color: $primary-color;
+    color: inherit;
 
     &:hover {
       color: $secondary-color;

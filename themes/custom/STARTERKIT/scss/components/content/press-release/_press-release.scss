@@ -25,7 +25,7 @@
 }
 
 .press-release-view-title a {
-  color: $primary-color;
+  color: inherit;
 }
 
 .press-release-search-view-col {
@@ -69,11 +69,11 @@
   font-weight: $font-weight-bold;
   margin-top: 0px !important;
   clear: left;
-  color: $black;
+  color: $primary-color;
   margin-bottom: 11px;
 
   a {
-    color: $primary-color;
+    color: inherit;
 
     &:hover {
       color: $secondary-color;

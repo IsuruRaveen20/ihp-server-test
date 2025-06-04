@@ -83,6 +83,7 @@ header h1 {
   padding: 0px 0px !important;
   text-decoration: none;
   text-transform: capitalize;
+  color: $primary-color;
 }
 
 .uk-input,
@@ -168,7 +169,7 @@ a:hover {
  */
 .main-search-container {
   position: relative;
-  display: flex;
+  display: none;
   align-items: center;
   background: white;
   border-radius: 0px;
