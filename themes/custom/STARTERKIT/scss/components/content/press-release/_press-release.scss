@@ -8,7 +8,7 @@
   background: $press-release-title-color;
 }
 .pr_header_adj {
-  margin-bottom: -12px;
+  margin-bottom: 2px;
 }
 
 /* Closing header */
@@ -31,20 +31,36 @@
 .press-release-search-view-col {
   border-bottom: 1px solid $separator-color !important;
   padding: 1.5% 0px;
+  padding-bottom: 1em;
 
   h3 {
     margin-top: 10px !important;
-    margin-bottom: 10px;
+    margin-bottom: 3px;
   }
 }
+
+.views-view-grid {
+  .row-10 {
+    .press-release-search-view-col {
+      border-bottom: none !important;
+    }
+    .publication-search-view-col {
+      border-bottom: none !important;
+    }
+  }
+}
+// .press-release-search-view-col p:last-of-type {
+//   margin-top: -4px;
+//   margin-bottom: 3px;
+// }
 
 .press-release-viewdate {
   float: left;
   color: $highlights_links !important;
   text-transform: uppercase;
   font-size: $date-font-size !important;
-  margin-top: 11px !important;
-  margin-bottom: 1.5em;
+  margin-top: 3px !important;
+  margin-bottom: 1.7em;
 }
 
 .press-release-search-view-title {
@@ -73,7 +89,7 @@
 
 .pr_adj {
   margin-bottom: -26px;
-  margin-top: 0px;
+  margin-top: -4px;
 }
 @media (min-width: 766px) and (max-width: 1280px) {
   .pr_adj {

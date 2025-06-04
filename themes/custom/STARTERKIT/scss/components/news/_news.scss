@@ -112,7 +112,7 @@
     //float: left;
     clear: left;
     margin-top: 10px;
-    margin-bottom: 10px !important;
+    margin-bottom: -9px !important;
 
     a {
       color: $primary-color;
@@ -126,7 +126,7 @@
   p {
     float: left;
     clear: left;
-    margin-bottom: 1.5em;
+    margin-bottom: 0.8em;
     margin-top: 0.4em;
     color: $secondary-color;
   }
@@ -273,5 +273,11 @@ ul.social-icons {
     li {
       padding-right: 10px;
     }
+  }
+}
+.news_media .publication-search-view-col {
+  .publication-viewdate {
+    margin-top: 11px;
+    margin-bottom: 11px;
   }
 }
