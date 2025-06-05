@@ -3,7 +3,7 @@
   <ul class="staff-list uk-list">
     {% for item in items %}
       <li class="top-level">
-        <a href="{{ item.url }}">{{ item.title }}</a>
+        <h4 class="side-menu-heading" href="{{ item.url }}">{{ item.title }}</h4>
         {% if item.children is not empty %}
           <ul class="uk-list">
             {% for child in item.children %}
