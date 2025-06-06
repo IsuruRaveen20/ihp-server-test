@@ -158,6 +158,13 @@
   padding-bottom: 6px;
 }
 
+/*
+  Will remove the border bottom inside the project landing page last search result
+ */
+.views-view-grid > div:last-child > div > .all_projects_section {
+  border-bottom: none !important;
+}
+
 .all_projects_section {
   img {
     height: 145px;

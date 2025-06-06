@@ -284,3 +284,8 @@ ul.social-icons {
     margin-bottom: 11px;
   }
 }
+
+/* Remove border from last item on in the media landing page*/
+.views-view-grid > div:last-child .latest-news-view-row .publication-search-view-col {
+  border-bottom: none !important;
+}

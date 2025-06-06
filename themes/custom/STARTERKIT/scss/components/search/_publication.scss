@@ -842,3 +842,8 @@ span.results-count {
   margin-top: -4px;
   margin-bottom: 18px;
 }
+
+/* Remove border from last publication item */
+.views-view-grid > div:last-child > .publication-search-view-col {
+  border-bottom: none !important;
+}
