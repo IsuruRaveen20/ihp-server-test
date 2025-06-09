@@ -107,6 +107,11 @@
   }
 }
 
+/* Remove border for the last result */
+.views-view-grid > div:last-child .press-release-search-view-col {
+  border-bottom: none !important;
+}
+
 //Commented codes
 
 //.press-release-search-view-col {

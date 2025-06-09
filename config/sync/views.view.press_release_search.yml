@@ -606,7 +606,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<p class=\"press-release-viewdate\">\r\n  {{ field_date }}\r\n</p>\r\n<h3 class=\"press-release-search-view-title\">\r\n  {{ title }}\r\n</h3>\r\n{{ short_description_processed }}"
+            text: "<p class=\"press-release-viewdate\">\r\n  {{ field_date }}\r\n</p>\r\n<h3 class=\"press-release-search-view-title\">\r\n  {{ title }}"
             make_link: false
             path: ''
             absolute: false
