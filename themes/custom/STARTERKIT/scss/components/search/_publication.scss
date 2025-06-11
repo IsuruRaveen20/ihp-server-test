@@ -55,8 +55,8 @@ body {
   }
 
   .item-list {
-    max-height: 500px;
-    overflow-y: auto;
+    // max-height: 500px;
+    // overflow-y: auto;
     margin-right: 10px;
     // padding: 0 10px;
     color: $highlights_links;
@@ -67,6 +67,8 @@ body {
       padding: 0;
       margin-top: 0px;
       margin-bottom: 0px;
+      max-height: 307px;
+      overflow: auto;
 
       li {
         padding: 0;

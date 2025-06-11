@@ -6,7 +6,7 @@
 
 /* header - Banner area*/
 .news_and_media_banner {
-  background: url(/sites/default/files/inline-images/news_media_header.jpg);
+  background: url(../images/news_media_header.jpg);
 }
 
 .news_and_media_highlight_color {
@@ -286,6 +286,9 @@ ul.social-icons {
 }
 
 /* Remove border from last item on in the media landing page*/
-.views-view-grid > div:last-child .latest-news-view-row .publication-search-view-col {
+.views-view-grid
+  > div:last-child
+  .latest-news-view-row
+  .publication-search-view-col {
   border-bottom: none !important;
 }
