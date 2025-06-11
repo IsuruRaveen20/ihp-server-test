@@ -153,7 +153,8 @@
 /*** Research Update Landing Page ***/
 /* header - Banner area*/
 .research_updates_banner {
-  background: url(/sites/default/files/inline-images/RU_header.jpg);
+  // background: url(/sites/default/files/inline-images/RU_header.jpg);
+  background: url(../images/RU_header.jpg);
 }
 .research_updates_highlight_color {
   background: $research-update-title-color;
