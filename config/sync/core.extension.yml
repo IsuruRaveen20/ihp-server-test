@@ -51,7 +51,6 @@ module:
   fullcalendar_view: 0
   help: 0
   history: 0
-  ihp_admin_hide: 0
   ihp_event: 0
   ihp_hide_end_date_when_ongoing: 0
   ihp_organization: 0
