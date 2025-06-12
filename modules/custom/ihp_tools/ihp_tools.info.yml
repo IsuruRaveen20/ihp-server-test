@@ -1,0 +1,5 @@
+name: IHP Tools
+type: module
+description: Provides additional functionality for the site - Add default image to people content type.
+package: Custom
+core_version_requirement: ^9 || ^10

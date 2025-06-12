@@ -1,0 +1,5 @@
+services:
+  ihp_tools.default_image_command:
+    class: Drupal\ihp_tools\Commands\DefaultImageCommand
+    tags:
+      - { name: drush.command }
