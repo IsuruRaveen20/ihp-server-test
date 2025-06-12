@@ -207,12 +207,12 @@ body {
       }
     }
   }
+}
 
-  /* Responsive font size for small screens */
-  @media (max-width: 480px) {
-    .breadcrumb {
-      font-size: 14px;
-    }
+/* Responsive font size for small screens */
+@media (max-width: 480px) {
+  .breadcrumb {
+    font-size: 14px;
   }
 }
 

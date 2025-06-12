@@ -207,7 +207,7 @@ a:hover {
   }
 }
 .publication_header {
-  margin-top: 1.9em;
+  // margin-top: 1.9em;
   margin-bottom: 0.5em;
 }
 .remove_bottom_spacing .breadcrumb-container {
@@ -225,4 +225,8 @@ a:hover {
 .publication-content h1 {
   margin-top: 16px;
   margin-bottom: 17px;
+}
+#page--header {
+  display: flex;
+  flex-direction: column;
 }
