@@ -467,7 +467,7 @@ display:
             operator: keys_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: keys
+            identifier: keyword
             required: false
             remember: false
             multiple: false
@@ -482,6 +482,9 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
+              engineer: '0'
           is_grouped: false
           group_info:
             label: ''
@@ -514,7 +517,7 @@ display:
             operator: field_areas_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: field_areas_target_id
+            identifier: area
             required: false
             remember: false
             multiple: false
@@ -529,6 +532,9 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
+              engineer: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -568,7 +574,7 @@ display:
             operator: field_topics_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: field_topics_target_id
+            identifier: topic
             required: false
             remember: false
             multiple: false
@@ -583,6 +589,9 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
+              engineer: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -622,7 +631,7 @@ display:
             operator: field_authors_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: field_authors_target_id
+            identifier: authors
             required: false
             remember: false
             multiple: false
@@ -637,6 +646,9 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
+              engineer: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -731,7 +743,7 @@ display:
     display_options:
       exposed_block: true
       display_extenders: {  }
-      path: search/publications
+      path: publications/search
     cache_metadata:
       max-age: -1
       contexts:
