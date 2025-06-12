@@ -144,7 +144,18 @@ a {
 
 div#home-services {
   padding-top: 5%;
-  margin-bottom: -82px;
+  margin-bottom: -77px;
+}
+@media (max-width: 575.98px) {
+  div#home-services {
+    margin-bottom: -35px;
+  }
+}
+@media (min-width: 576px) and (max-width: 640px) {
+  div#home-services {
+    margin-bottom: -35px;
+    margin-left: 8%;
+  }
 }
 
 /* The background of the site logo at the top on the frontpage. */
