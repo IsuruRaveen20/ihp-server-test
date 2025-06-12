@@ -312,7 +312,12 @@ display:
       cache:
         type: tag
         options: {  }
-      empty: {  }
+      empty:
+        result:
+          id: result
+          table: views
+          field: result
+          plugin_id: result
       sorts:
         created:
           id: created
@@ -824,6 +829,17 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
+      empty:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: 'No Administration Staff available at the moment.'
       filters:
         status:
           id: status
@@ -907,6 +923,7 @@ display:
       row:
         type: fields
       defaults:
+        empty: false
         title: false
         pager: false
         style: false
@@ -1199,6 +1216,17 @@ display:
         options:
           offset: 0
           items_per_page: 3
+      empty:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: 'No interns available at the moment.'
       filters:
         status:
           id: status
@@ -1282,6 +1310,7 @@ display:
       row:
         type: fields
       defaults:
+        empty: false
         title: false
         pager: false
         use_more: false
@@ -1320,7 +1349,6 @@ display:
     display_plugin: page
     position: 7
     display_options:
-      title: Interns
       fields:
         field_media:
           id: field_media
@@ -1780,7 +1808,6 @@ display:
           separator: ''
           hide_empty: false
       defaults:
-        title: false
         style: false
         row: false
         fields: false
@@ -2159,6 +2186,17 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
+      empty:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: 'No Research Assistants available at the moment.'
       filters:
         status:
           id: status
@@ -2242,6 +2280,7 @@ display:
       row:
         type: fields
       defaults:
+        empty: false
         title: false
         pager: false
         style: false
@@ -2603,6 +2642,17 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
+      empty:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: 'No Research Associates available at the moment.'
       filters:
         status:
           id: status
@@ -2686,6 +2736,7 @@ display:
       row:
         type: fields
       defaults:
+        empty: false
         title: false
         pager: false
         style: false
@@ -3047,6 +3098,17 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
+      empty:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: 'No Senior Fellows available at the moment.'
       filters:
         status:
           id: status
@@ -3130,6 +3192,7 @@ display:
       row:
         type: fields
       defaults:
+        empty: false
         title: false
         pager: false
         style: false
@@ -3491,6 +3554,17 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
+      empty:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: true
+          content: 'No Visiting Scholars available at the moment.'
       filters:
         status:
           id: status
@@ -3574,6 +3648,7 @@ display:
       row:
         type: fields
       defaults:
+        empty: false
         title: false
         pager: false
         style: false
