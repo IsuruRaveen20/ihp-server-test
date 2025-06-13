@@ -13,6 +13,11 @@ function ihp_search_preprocess_page(&$variables) {
  */
 function ihp_search_page_attachments(array &$attachments) {
   $attachments['#attached']['library'][] = 'ihp_search/ihp_search_navbar_submit';
+  // Attach on any path under /publications
+  if (\Drupal::service('path.matcher')->isFrontPage() === FALSE &&
+    strpos(\Drupal::request()->getPathInfo(), '/publications') === 0) {
+    $attachments['#attached']['library'][] = 'ihp_search/ihp_search_cleanup';
+  }
 }
 
 /**
