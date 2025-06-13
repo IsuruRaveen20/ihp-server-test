@@ -467,7 +467,7 @@ display:
             operator: keys_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: keyword
+            identifier: keys
             required: false
             remember: false
             multiple: false
@@ -517,7 +517,7 @@ display:
             operator: field_areas_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: area
+            identifier: field_areas_target_id
             required: false
             remember: false
             multiple: false
@@ -574,7 +574,7 @@ display:
             operator: field_topics_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: topic
+            identifier: field_topics_target_id
             required: false
             remember: false
             multiple: false
@@ -631,7 +631,7 @@ display:
             operator: field_authors_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: authors
+            identifier: field_authors_target_id
             required: false
             remember: false
             multiple: false

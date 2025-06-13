@@ -5,18 +5,18 @@ dependencies:
   config:
     - field.storage.node.field_abstract
     - field.storage.node.field_authors_content
-    - field.storage.node.field_visiting_scholars_pub
     - field.storage.node.body
     - field.storage.node.field_date
-    - field.storage.node.field_keywords
     - field.storage.node.field_language
     - field.storage.node.field_ownership
+    - field.storage.node.field_short_name
+    - field.storage.node.field_subtitle
+    - field.storage.node.field_visiting_scholars_pub
+    - field.storage.node.field_keywords
     - field.storage.node.field_category
     - field.storage.node.field_types
     - field.storage.node.field_publisher
     - field.storage.node.field_short_description
-    - field.storage.node.field_short_name
-    - field.storage.node.field_subtitle
     - field.storage.node.field_tags
     - field.storage.node.field_topics
     - search_api.server.ihp_server
@@ -248,30 +248,22 @@ processor_settings:
     all_fields: false
     fields:
       - abstract_processed
-      - author_name
       - body_processed
       - content_type
-      - field_language
       - field_short_name
       - field_subtitle
       - keyword
-      - publication_category
-      - publication_type
       - publisher_name
       - short_description
-      - tag_name
       - title
-      - topic_name
     title: true
     alt: true
     tags:
       b: 2
-      em: 1
       h1: 5
       h2: 3
       h3: 2
       strong: 2
-      u: 1
   ignorecase:
     weights:
       preprocess_index: -20

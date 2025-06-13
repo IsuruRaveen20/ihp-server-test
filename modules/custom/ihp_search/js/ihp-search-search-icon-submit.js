@@ -1,43 +1,57 @@
-//Click event for the search button.
-document.addEventListener("DOMContentLoaded", function () {
-  var searchButton = document.getElementById("custom-search-button");
-  var form = document.getElementById("views-exposed-form-publications-individual-page-search-sidebar-page-1");
+/*
+  Functionality related to Individual Publication Search bar (Exposed search form).
+ *  Attaches click handlers to both the sidebar’s magnifier icon and
+ *  the page’s Search button. By default Views exposed filters on this form
+ *  include parameters like `field_authors_target_id=All`, even when no filter
+ *  is explicitly set.
+ *
+ * This function will fix :
+      strip out any default (“All” or empty) fields and then fire the submit.
+ */
 
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault(); // Stop normal submission
+(function ($, Drupal) {
+  Drupal.behaviors.ihpSearchIconSubmit = {
+    attach: function (context) {
+      // 1) The magnifier <img> in the **sidebar block**.
+      $(context)
+        .find('img.search-icon')
+        .once('ihpSearchIcon')
+        .on('click', function (e) {
+          e.preventDefault();
+          var $form = $(this).closest('form');
+          cleanupDefaults($form);
+          $form.submit();
+        });
 
-      // Collect values
-      var keyword = form.querySelector('input[name="keyword"]')?.value.trim();
-      var area = form.querySelector('select[name="area"]')?.value;
-      var topic = form.querySelector('select[name="topic"]')?.value;
-      var authors = form.querySelector('select[name="authors"]')?.value;
+      // 2) The “Search” button in the **page display** (results page).
+      $(context)
+        .find('input.apply-button[type="submit"]')
+        .once('ihpSearchIcon')
+        .on('click', function () {
+          var $form = $(this).closest('form');
+          cleanupDefaults($form);
+          // no need to call .submit() here—the click will already do it.
+        });
 
-      // Build URL
-      var base = form.getAttribute('action') || window.location.pathname;
-      var params = new URLSearchParams();
-
-      if (keyword) params.set("keyword", keyword);
-      if (area && area !== "All") params.set("area", area);
-      if (topic && topic !== "All") params.set("topic", topic);
-      if (authors && authors !== "All") params.set("authors", authors);
-
-      var newUrl = base + (params.toString() ? "?" + params.toString() : "");
-      window.location.href = newUrl;
-    });
-  }
-
-  if (searchButton) {
-    searchButton.addEventListener("click", function () {
-      if (form) {
-        form.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
+      /**
+       * Remove any selects or text fields still at their default values.
+       * Exposed filters by default adds e.g. `field_authors_target_id=All` to the querystring,
+       * so we strip those out here to keep the URL clean.
+       */
+      function cleanupDefaults($form) {
+        ['field_areas_target_id','field_topics_target_id','field_authors_target_id','keys']
+          .forEach(function(name) {
+            var $el = $form.find('[name="' + name + '"]');
+            if ($el.length && ($el.val() === 'All' || $el.val().trim() === '')) {
+              $el.removeAttr('name');
+            }
+          });
       }
-    });
-  }
-});
+    }
+  };
+})(jQuery, Drupal);
 
-// Previous code
-
+// Previous Code.
 // document.addEventListener("DOMContentLoaded", function () {
 //   var searchButton = document.getElementById("custom-search-button");
 //   if (searchButton) {
