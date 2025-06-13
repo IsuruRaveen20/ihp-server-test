@@ -493,6 +493,7 @@ display:
           preserve_facet_query_args: false
           query_tags: {  }
       relationships: {  }
+      use_ajax: true
       header:
         result:
           id: result
@@ -525,7 +526,22 @@ display:
     display_plugin: block
     position: 2
     display_options:
+      enabled: false
       title: 'Our Publications Search new bloock'
+      sorts:
+        field_date:
+          id: field_date
+          table: search_api_index_publication_index
+          field: field_date
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
       filters:
         search_api_fulltext:
           id: search_api_fulltext
@@ -645,6 +661,7 @@ display:
           1: AND
       defaults:
         title: false
+        sorts: false
         filters: false
         filter_groups: false
       exposed_block: true
@@ -1059,6 +1076,20 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: false
+      sorts:
+        search_api_relevance:
+          id: search_api_relevance
+          table: search_api_index_publication_index
+          field: search_api_relevance
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: search_api
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
       filters:
         search_api_fulltext:
           id: search_api_fulltext
@@ -1179,6 +1210,7 @@ display:
       defaults:
         relationships: false
         fields: false
+        sorts: false
         filters: false
         filter_groups: false
       relationships: {  }
