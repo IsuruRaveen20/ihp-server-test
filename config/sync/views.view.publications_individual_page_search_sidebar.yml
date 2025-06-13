@@ -482,6 +482,9 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
+              assistant: '0'
+              secretary: '0'
+              engineer: '0'
           is_grouped: false
           group_info:
             label: ''
@@ -731,7 +734,7 @@ display:
     display_options:
       exposed_block: true
       display_extenders: {  }
-      path: search/publications
+      path: publications/search
     cache_metadata:
       max-age: -1
       contexts:

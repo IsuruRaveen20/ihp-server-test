@@ -49,3 +49,16 @@ ihp_search_navbar_submit:
   dependencies:
     - core/drupal
     - core/jquery
+
+# Defines the library that cleans up the Publications search form URL
+  # Loads the custom JS which:
+  # - Strips out any select fields still at their “All” default
+  # - Removes empty keyword inputs
+  # - Normalizes the search input name to “keyword”
+ihp_search_cleanup:
+  js:
+    js/ihp-search-cleanup.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+
