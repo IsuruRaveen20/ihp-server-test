@@ -19,7 +19,7 @@ class StaffAliasParamConverter implements ParamConverterInterface {
     if (str_starts_with($system_path, '/node/')) {
       $nid = str_replace('/node/', '', $system_path);
       $node = Node::load($nid);
-      if ($node && $node->bundle() === 'staff') {
+      if ($node && $node->bundle() === 'people') {
         return $node;
       }
     }

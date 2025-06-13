@@ -246,6 +246,50 @@
     border: 1px solid $primary-color;
   }
 
+  .profile-text {
+    h4 {
+      font-weight: bold;
+      color: $secondary-color !important;
+      display: inline;
+    }
+
+    span {
+      color: #2a2a2a;
+      font-size: 0.8331rem;
+    }
+
+    p {
+      margin: 0;
+
+      &.des {
+        color: #2a2a2a;
+        font-size: 1rem;
+        font-weight: bold;
+      }
+
+      &.comp {
+        color: #939598;
+        font-size: 1rem;
+        font-weight: normal;
+      }
+
+      &.comp2 {
+        color: #939598;
+        font-size: 1rem;
+        font-weight: bold;
+      }
+
+      &.orcid {
+        font-size: 0.8331rem;
+        margin-top: 1em;
+      }
+    }
+
+    .title_row {
+      margin-bottom: 0.25em;
+    }
+  }
+
   .profile-content {
     display: flex;
     margin-left: 2.2em;
@@ -595,3 +639,36 @@
 .staff-block h2 {
   font-size: $h2-staff-font-size;
 }
+
+/* new styles  */
+.single-profile {
+  width: 85%;
+  margin: 0 auto;
+}
+
+.new_profile_content {
+  h4 {
+    color: $new-body-text-color;
+    font-weight: bold;
+  }
+
+  a {
+    color: $new-body-text-color;
+    font-weight: bold;
+  }
+  .publication-search-view-col {
+    border-bottom: none !important;
+  }
+}
+
+.row-publication {
+  p {
+    color: $new-body-text-color;
+  }
+
+  a {
+    color: $new-body-text-color;
+    font-weight: normal;
+  }
+}
+
