@@ -21,7 +21,7 @@ div#views-block__home-highlights-block-1 {
 .block-views-blockhome-highlights-block-1 h1 {
   text-transform: uppercase;
   color: $secondary-color;
-  font-weight: bold;
+  // font-weight: bold;
   font-size: $h1-font-size;
   border: 0px;
 }
@@ -79,7 +79,8 @@ div#views-block__home-highlights-block-1 {
 }*/
 .highlights-subhead {
   a {
-    color: $block-field-main-color !important;
+    // color: $block-field-main-color !important;
+    color: inherit;
   }
 }
 @media (max-width: 575.98px) {
