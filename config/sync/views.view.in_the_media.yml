@@ -339,19 +339,6 @@ display:
             format: basic_html
           tokenize: false
       sorts:
-        search_api_relevance:
-          id: search_api_relevance
-          table: search_api_index_media_index
-          field: search_api_relevance
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: search_api
-          order: ASC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
         field_date:
           id: field_date
           table: search_api_index_media_index
