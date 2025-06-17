@@ -601,6 +601,7 @@ span.results-count {
   margin-bottom: -26px;
   // display: block;
   margin-top: 22px;
+  color: $block-field-main-color;
 }
 
 /* CSS Search Publication Page */
@@ -750,14 +751,14 @@ span.results-count {
 .our-publication-view-title {
   font-size: 1.15rem;
   font-weight: bold;
-  color: $black;
+  color: $black !important;
   display: block;
   clear: left;
   margin-top: 24px;
   margin-bottom: 10px;
 
   a {
-    color: $primary-color;
+    color: inherit;
 
     &:hover {
       color: $secondary-color;
