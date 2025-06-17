@@ -1,0 +1,29 @@
+uuid: aa7a5ed5-e7b8-408f-a2af-bbf6148c5f8e
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.content_type_publication_search
+  module:
+    - facets
+    - system
+  theme:
+    - STARTERKIT
+id: refinebycontenttype
+theme: STARTERKIT
+region: sidebar_second
+weight: -44
+provider: null
+plugin: 'facet_block:content_type_publication_search'
+settings:
+  id: 'facet_block:content_type_publication_search'
+  label: 'Refine by Content type'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: refinebycontenttype
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /publications/search

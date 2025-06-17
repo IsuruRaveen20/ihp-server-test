@@ -12,7 +12,7 @@ dependencies:
 id: publicationcategory
 theme: STARTERKIT
 region: sidebar_second
-weight: -18
+weight: -17
 provider: null
 plugin: 'facet_block:publication_category_'
 settings:

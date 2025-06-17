@@ -12,7 +12,7 @@ dependencies:
 id: refinebykeypublications
 theme: STARTERKIT
 region: sidebar_second
-weight: -10
+weight: -9
 provider: null
 plugin: 'facet_block:refine_by_key_publications'
 settings:
