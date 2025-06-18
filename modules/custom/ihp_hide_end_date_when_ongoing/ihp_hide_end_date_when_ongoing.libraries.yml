@@ -1,5 +1,9 @@
+# ihp_hide_end_date_when_ongoing.libraries.yml
 ihp_hide_end_date_when_ongoing:
   version: 1.x
+  css:
+    theme:
+      css/conditional-date-range.css: {}
   js:
     js/hide_end_date.js: {}
   dependencies:

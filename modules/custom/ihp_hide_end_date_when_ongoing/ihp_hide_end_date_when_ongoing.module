@@ -1,75 +1,129 @@
 <?php
 
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\taxonomy\Entity\Term;
 
 /**
- * Implements hook_form_alter() to modify project forms.
+ * Alter each node form that contains Status + Date range fields.
  */
-function ihp_hide_end_date_when_ongoing_form_alter(&$form, FormStateInterface $form_state, $form_id) {
-  if ($form_id == 'node_project_form' || $form_id == 'node_project_edit_form') { // Ensures this applies to the Project content type
-    $form['#attached']['library'][] = 'ihp_hide_end_date_when_ongoing/ihp_hide_end_date_when_ongoing';
+function ihp_hide_end_date_when_ongoing_form_node_form_alter(array &$form, FormStateInterface $form_state, $form_id) {
+  if (empty($form['field_status']) || empty($form['field_date_range'])) {
+    return;
+  }
 
-    // Retrieve the status field value
-    $status = $form_state->getValue('field_status');
+  // Attach JS/CSS library to hide End date dynamically.
+  $form['#attached']['library'][] =
+    'ihp_hide_end_date_when_ongoing/ihp_hide_end_date_when_ongoing';
 
-    if (isset($status) && is_array($status) && in_array('Ongoing', $status)) {
-      // Remove required validation from the full date range field
-      $form['field_date_range']['#required'] = FALSE;
+  // Add custom validator.
+  $form['#validate'][] = 'ihp_hide_end_date_when_ongoing_date_validate';
+}
 
-      // Set a default end date to prevent validation errors if missing
-      $start_date = $form_state->getValue(['field_date_range', 0, 'value']);
-      $form_state->setValue(['field_date_range', 0, 'end_value'], $start_date ?? '9999-12-31');
-    }
+/**
+ * Custom validation callback for Start/End logic.
+ */
+function ihp_hide_end_date_when_ongoing_date_validate(array &$form, FormStateInterface $form_state) {
+  /* ------------------------------------------------------------
+   * 1. Pull raw values
+   * ---------------------------------------------------------- */
+  // Status is a taxonomy term reference.
+  $status_tid = $form_state->getValue(['field_status', 0, 'target_id']) ?? NULL;
+  $status = '';
+  if ($status_tid && ($term = Term::load($status_tid))) {
+    $status = strtolower($term->getName()); // 'ongoing' / 'completed'
+  }
+
+  // Date Range field values.
+  $start_raw = $form_state->getValue([
+    'field_date_range',
+    0,
+    'start_value',
+  ]) ?? NULL;
+  $end_raw = $form_state->getValue([
+    'field_date_range',
+    0,
+    'end_value',
+  ]) ?? NULL;
+
+  // Convert to Y-m-d strings (site timezone) for easy day-level compares.
+  $tz = new \DateTimeZone(date_default_timezone_get());
+  $start_ymd = $start_raw ? (new \DateTime($start_raw, $tz))->format('Y-m-d') : NULL;
+  $end_ymd = $end_raw ? (new \DateTime($end_raw, $tz))->format('Y-m-d') : NULL;
+
+  // “Today” helpers.
+  $today_ts = \Drupal::time()->getCurrentTime();
+  $today_ymd = date('Y-m-d', $today_ts);
+  $today_low = strtotime("$today_ymd 00:00:00");
+  $today_high = strtotime("$today_ymd 23:59:59");
+
+  // Also useful as timestamps:
+  $start_ts = $start_ymd ? strtotime($start_ymd) : NULL;
+  $end_ts = $end_ymd ? strtotime($end_ymd) : NULL;
+
+  /* ------------------------------------------------------------
+   * 2. Common rules for everyone
+   * ---------------------------------------------------------- */
+  // Start ≤ today.
+  if ($start_ts && $start_ts > $today_high) {
+    $form_state->setErrorByName(
+      'field_date_range',
+      t('The Start date cannot be in the future.')
+    );
+  }
+
+  // End ≥ Start (only if both present).
+  if ($start_ts && $end_ts && $end_ts < $start_ts) {
+    $form_state->setErrorByName(
+      'field_date_range',
+      t('End date must be the same day as or later than the Start date.')
+    );
+  }
+
+  /* ------------------------------------------------------------
+   * 3. Status-specific rules
+   * ---------------------------------------------------------- */
+  switch ($status) {
+    /* ---------- Ongoing ------------------------------------- */
+    case 'ongoing':
+      // End date optional. If present, it must NOT be in the future.
+      if ($end_ts && $end_ts > $today_high) {
+        $form_state->setErrorByName(
+          'field_date_range',
+          t('For Ongoing status, the End date cannot be in the future.')
+        );
+      }
+      // (End ≥ Start already enforced by common rule.)
+      break;
+
+    /* ---------- Completed ----------------------------------- */
+    case 'completed':
+      // End date REQUIRED and must not be in the future.
+      if (!$end_ts) {
+        $form_state->setErrorByName(
+          'field_date_range',
+          t('Completed status requires an End date.')
+        );
+      }
+      elseif ($end_ts > $today_high) {
+        $form_state->setErrorByName(
+          'field_date_range',
+          t('For Completed status, the End date cannot be a Upcoming Date.')
+        );
+      }
+      // End ≥ Start already enforced by common rule.
+      break;
   }
 }
 
-//use Drupal\Core\Form\FormStateInterface;
-//
-///**
-// * Implements hook_form_alter() for the Project node form (Create & Edit).
-// */
-//function ihp_hide_end_date_when_ongoing_form_alter(&$form, FormStateInterface $form_state, $form_id)
-//{
-//  if ($form_id === 'node_project_form') { // Ensure it matches the Project content type form.
-//
-//    // Attach our custom JavaScript file.
-//    $form['#attached']['library'][] = 'ihp_hide_end_date_when_ongoing/ihp_hide_end_date_when_ongoing';
-//
-//    // Check if we're editing an existing node.
-//    $node = $form_state->getFormObject()->getEntity();
-//    $is_editing = (!empty($node) && !$node->isNew());
-//
-//    // Get the current status field value (handles both create & edit cases).
-//    $status = $form_state->getValue('field_status', $is_editing ? $node->get('field_status')->getValue() : []);
-//
-//    // Ensure $status is an array before using in_array()
-//    if (!empty($status) && is_array($status)) {
-//      $status_values = array_column($status, 'value'); // Extract status values for edit mode
-//
-//      if (in_array('Ongoing', $status_values)) {
-//
-//        // Remove validation from the date range field
-//        $form['field_date_range']['#required'] = FALSE;
-//
-//        // Get the start date value (Handles both create & edit forms)
-//        $start_date = $form_state->getValue(['field_date_range', 0, 'value']['date'])
-//          ?? ($is_editing ? $node->get('field_date_range')->get(0)->getValue()['value'] ?? '' : '');
-//
-//        // Set the end date only if it's currently empty
-//        if (empty($form_state->getValue(['field_date_range', 0, 'end_value']['date']))) {
-//          $form_state->setValue(['field_date_range', 0, 'end_value']['date'], $start_date ?: '9999-12-31');
-//        }
-//      }
-//    }
-//  }
-//}
-
-//use Drupal\Core\Form\FormStateInterface;
-///**
-// * Implements hook_preprocess_HOOK() for node forms.
-// */
-//function ihp_hide_end_date_when_ongoing_form_alter(&$form, &$form_state, $form_id) {
-//  if ($form_id == 'node_project_form') { // Make sure this is the correct form ID.
-//    $form['#attached']['library'][] = 'ihp_hide_end_date_when_ongoing/ihp_hide_end_date_when_ongoing';
-//  }
-//}
+/**
+ * Suppress End date display on node view when status = Ongoing.
+ */
+function ihp_hide_end_date_when_ongoing_preprocess_node(array &$vars) {
+  $node = $vars['node'];
+  if ($node->hasField('field_status') && $node->hasField('field_date_range')) {
+    $term = $node->get('field_status')->entity;
+    if ($term && strtolower($term->label()) === 'ongoing') {
+      unset($vars['content']['field_date_range']);
+    }
+  }
+}
