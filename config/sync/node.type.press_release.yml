@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 _core:
   default_config_hash: AeW1SEDgb1OTQACAWGhzvMknMYAJlcZu0jljfeU3oso
-name: press-releases
+name: 'press releases'
 type: press_release
 description: "This is a content type for 'Press Release' single posts.\t\r\n"
 help: ''

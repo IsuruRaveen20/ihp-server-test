@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 _core:
   default_config_hash: AeW1SEDgb1OTQACAWGhzvMknMYAJlcZu0jljfeU3oso
-name: research-updates
+name: 'research updates'
 type: research_updates
 description: "This is a content type for 'Research Update' single posts.\t\r\n"
 help: ''
