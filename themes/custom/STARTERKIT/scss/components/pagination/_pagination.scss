@@ -7,3 +7,10 @@
   margin-top: 57px;
   margin-bottom: -50px;
 }
+.uk-pagination > .uk-active > * {
+  color: $new-body-text-color !important;
+}
+.uk-pagination > * > :focus,
+.uk-pagination > * > :hover {
+  color: $new-body-text-color !important;
+}

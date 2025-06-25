@@ -79,6 +79,9 @@ div#edit-actions {
   /*color: black;*/
 }
 
+.uk-button-default:hover {
+  color: $primary-color !important;
+}
 /* CSS for search form on inner pages */
 .inner #searchform {
   position: absolute;

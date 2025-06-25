@@ -316,7 +316,7 @@ body {
   font-weight: $font-weight-bold;
   margin-top: 24px !important;
   clear: left;
-  color: $black;
+  color: $primary-color;
   margin-bottom: 6px;
 
   a {
@@ -601,7 +601,7 @@ span.results-count {
   margin-bottom: -26px;
   // display: block;
   margin-top: 22px;
-  color: $block-field-main-color;
+  color: $primary-color;
 }
 
 /* CSS Search Publication Page */
@@ -751,7 +751,7 @@ span.results-count {
 .our-publication-view-title {
   font-size: 1.15rem;
   font-weight: bold;
-  color: $black !important;
+  color: $primary-color !important;
   display: block;
   clear: left;
   margin-top: 24px;

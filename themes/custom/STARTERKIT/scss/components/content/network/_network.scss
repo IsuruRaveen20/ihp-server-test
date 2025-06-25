@@ -12,7 +12,6 @@
 
 /* Closting header */
 
-
 #networksmenu .uk-active a {
   color: $primary-color;
   font-family: $font-family-base;
@@ -23,7 +22,8 @@
   font-family: $font-family-base;
 }
 
-#networksmenu .uk-list > * > ul, #networksmenu .uk-list > :nth-child(n+2) {
+#networksmenu .uk-list > * > ul,
+#networksmenu .uk-list > :nth-child(n + 2) {
   margin-top: 5px;
 }
 
@@ -33,7 +33,7 @@
 
 /* Blurb text CSS */
 .blurb-style {
-  color: $block-fied-research-text;
+  color: $primary-color;
   border-top: 1px solid $highlights-bg-color;
   border-bottom: 1px solid $highlights-bg-color;
   margin: 26px 0px;

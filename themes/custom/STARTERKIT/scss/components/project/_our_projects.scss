@@ -243,15 +243,18 @@
   margin-top: 4px;
 }
 
+.info-list li strong {
+  min-width: 150px;
+  display: inline-block;
+  font-size: $body-text-size;
+  color: $primary-color;
+}
 .info-list li {
   display: flex;
   padding-bottom: 6px;
   padding-top: 8px;
-}
-
-.info-list li strong {
-  min-width: 150px;
-  display: inline-block;
+  color: $primary-color;
+  font-weight: $font-weight-normal;
 }
 
 .rm_padding {
