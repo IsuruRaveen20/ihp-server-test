@@ -1,0 +1,7 @@
+ihp_one_time_login_generator.settings:
+  type: config_object
+  label: 'One Time Login Generator settings'
+  mapping:
+    access_password:
+      type: string
+      label: 'Access password'

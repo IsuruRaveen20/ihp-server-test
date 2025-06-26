@@ -1007,7 +1007,7 @@ display:
             more_link: false
             more_link_text: ''
             more_link_path: ''
-            strip_tags: false
+            strip_tags: true
             trim: true
             preserve_tags: ''
             html: false
@@ -1039,7 +1039,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<p class=\"publication-viewdate\">\r\n  <span class=\"field-content publication-search-view-date\">{{ field_date }}</span>\r\n  <span class=\"field-content publication-search-view-ownership\">\r\n    {% if publication_name %}\r\n      {{ publication_name }}\r\n    {% elseif field_ownership %}\r\n      {{ field_ownership }}\r\n    {% endif %}\r\n  </span>\r\n</p>\r\n<h3 class=\"publication-view-title\">{{ title }}</h3>\r\n{{ short_description_processed }}\r\n"
+            text: "<p class=\"publication-viewdate\">\r\n  <span class=\"field-content publication-search-view-date\">{{ field_date }}</span>\r\n  <span class=\"field-content publication-search-view-ownership\">\r\n    {% if publication_name %}\r\n      {{ publication_name }}\r\n    {% elseif field_ownership %}\r\n      {{ field_ownership }}\r\n    {% endif %}\r\n  </span>\r\n</p>\r\n<h3 class=\"publication-view-title\">{{ title }}</h3>\r\n<p>{{ short_description_processed }}<p>\r\n"
             make_link: false
             path: ''
             absolute: false
@@ -1077,19 +1077,6 @@ display:
           empty_zero: false
           hide_alter_empty: false
       sorts:
-        search_api_relevance:
-          id: search_api_relevance
-          table: search_api_index_publication_index
-          field: search_api_relevance
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: search_api
-          order: DESC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
         field_date:
           id: field_date
           table: search_api_index_publication_index
