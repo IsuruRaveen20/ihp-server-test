@@ -1,7 +1,7 @@
 otl_generator.form:
   path: '/otl/{uid}'
   defaults:
-    _form: '\Drupal\one_time_login_generator\Form\OtlForm'
+    _form: '\Drupal\ihp_one_time_login_generator\Form\OtlForm'
     _title: 'Generate one-time-login link'
   requirements:
     _access: 'TRUE'       # everyone sees the form – password does the real protection
