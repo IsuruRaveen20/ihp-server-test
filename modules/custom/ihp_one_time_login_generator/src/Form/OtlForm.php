@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\ihp_Øone_time_login_generator\Form;
+namespace Drupal\ihp_one_time_login_generator\Form;
 
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
