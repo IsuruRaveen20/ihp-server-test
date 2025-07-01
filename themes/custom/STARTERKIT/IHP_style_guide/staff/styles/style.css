@@ -310,6 +310,9 @@ new_profile .profile-content .title_row {
 .profile_contact_details h3 {
   font-weight: 900;
 }
+.profile_contact_details h4 {
+  color: #2a2a2a;
+}
 
 .profile_contact_details .tel {
   margin-right: 1.2em;
@@ -424,7 +427,7 @@ new_profile .profile-content .title_row {
 
 .media p {
   /* $card-4-text-color  */
-  color: #939598;
+  color: #2a2a2a;
 }
 
 @media (max-width: 768px) {
@@ -497,7 +500,7 @@ new_profile .profile-content .title_row {
   padding-bottom: 3em;
 }
 .intern-profile .title_row span {
-  color: #939598; /*$highlights-links*/
+  color: #2a2a2a; /*$highlights-links*/
   font-size: 0.8331rem;
 }
 .remove-border-bottom {
@@ -562,7 +565,7 @@ new_profile .profile-content .title_row {
 }
 
 .new_profile .profile-text p.comp {
-  color: #939598;
+  color: #2a2a2a;
   font-size: 1rem;
   font-weight: normal;
 }
@@ -593,7 +596,7 @@ new_profile .profile-content .title_row {
   font-family: Montserrat-bold; /*$main-titles-bold: "Montserrat-bold"*/
 }
 .content .new_profile_content h4 a {
-  color: #2a2a2a;
+  color: inherit;
   font-weight: bold;
 }
 .content .new_profile_content .publication-search-view-col {
@@ -608,9 +611,15 @@ new_profile .profile-content .title_row {
 .news_media h2.media_titles a {
   color: #0079c1; /*$secondary-color*/
 }
+.news_media .publication-viewdate span {
+  color: #2a2a2a;
+}
+
 .all_projects_section h2.staff_projects {
   font-size: 1.1rem; /*  $media-titles-size */
+  color: #2a2a2a;
 }
-.all_projects_section h2.staff_projects a {
-  color: #939598 !important;
+
+.all_projects_section .publication-viewdate span {
+  color: #2a2a2a;
 }
