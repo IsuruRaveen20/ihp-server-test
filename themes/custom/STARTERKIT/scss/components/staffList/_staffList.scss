@@ -411,14 +411,28 @@
   border-bottom: 1px solid $separator-color;
   padding-top: 12px;
   padding-bottom: 3px;
+
   img {
     height: 145px;
     margin: 1em 0;
+  }
+
+  h2.staff_projects {
+    font-size: $media-titles-size;
+    color: #2a2a2a !important;
+
+    a {
+      color: #2a2a2a !important;
+    }
   }
 }
 
 .full-width-grid-row {
   width: 100%;
+
+  p{
+    padding-top: 12px;
+  }
 }
 
 .research_staff {
@@ -672,3 +686,11 @@
   }
 }
 
+.news_media h2.media_titles {
+  font-size: $media-titles-size;
+
+  font-family: $font-family-base !important;
+}
+.news_media h2.media_titles a {
+  color: $secondary-color;
+}

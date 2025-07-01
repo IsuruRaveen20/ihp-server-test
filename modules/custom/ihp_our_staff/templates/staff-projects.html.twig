@@ -6,7 +6,7 @@
 {#Display Profile Common Data#}
   {{ profile_data }}
 {#End of Display Profile Common Data#}
-<div class="uk-margin">
+<div class="uk-margin single-profile">
   <div class="tabs">
     <a href="{{ base_profile_url }}" class="tab{% if current_path == profile_path %} active{% endif %}" data-tab="#profile">Profile</a>
     <a href="{{ base_profile_url }}/publications" class="tab{% if current_path starts with profile_path ~ '/publications' %} active{% endif %}" data-tab="#publications">Publications</a>
@@ -14,27 +14,33 @@
     <a href="{{ base_profile_url }}/media" class="tab{% if current_path starts with profile_path ~ '/media' %} active{% endif %}" data-tab="#media">Media</a>
   </div>
 </div>
+
 {% if projects %}
-  <div class="latest-news-view-row views-row">
+  <div class="latest-news-view-row views-row single-profile">
     {% for project in projects %}
       <div class="all_projects_section">
         <img src="{{ project.media_url }}" alt="{{ project.label }}"/>
         <div class="add_padding views-col col-1" style="width: 100%">
           <div class="views-field views-field-field-date">
             <p class="publication-viewdate">
+              <span class="field-content publication-search-view-date">{{ project.field_project_id }}</span>
               <span class="field-content publication-search-view-date">
-                <time datetime="2021-04-01T12:00:00Z">{{ project.year }}</time>
+                <time>{{ project.year }}</time>
               </span>
                 <span class="field-content publication-search-view-ownership">{{ project.status }}</span>
             </p>
           </div>
           <div class="views-field views-field-title publication-search-view-title-wrap">
-            <h2><a href="{{ project.url }}" hreflang="en">{{ project.title }}</a></h2>
+            <h2 class="staff_projects"><a href="{{ project.url }}" hreflang="en">{{ project.title }}</a></h2>
           </div>
         </div>
       </div>
     {% endfor %}
   </div>
-{% else %}
-  <p>No projects available.</p>
+    {% else %}
+    <div class="latest-news-view-row views-row single-profile">
+      <div class="all_projects_section">
+        <p>No projects available for this staff member.</p>
+      </div>
+    </div>
 {% endif %}

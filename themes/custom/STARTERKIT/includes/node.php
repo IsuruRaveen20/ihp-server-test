@@ -712,7 +712,7 @@ function STARTERKIT_preprocess_node__people__senior_fellows(&$variables) {
         ->isEmpty() ? $node->get('field_position')->value : 'N/A',
       'orcid' => !$node->get('field_orcid')
         ->isEmpty() ? $node->get('field_orcid')->value : 'N/A',
-      'bio' => $node->hasField('field_bio') ? html_entity_decode(strip_tags($node->get('field_bio')->value)) : '',
+      'bio' => ($node->hasField('field_bio') && !$node->get('field_bio')->isEmpty()) ? html_entity_decode(strip_tags($node->get('field_bio')->value)) : '',
       'phone' => !$node->get('field_phone')
         ->isEmpty() ? $node->get('field_phone')->value : 'N/A',
       'email' => !$node->get('field_email')

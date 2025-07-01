@@ -15,17 +15,22 @@
     </div>
 </div>
 
-{% if publications %}
+{% if publications_by_year is not empty %}
     <div class="full-width-grid-row single-profile">
-        {% for publication in publications %}
+        {% for year, items in publications_by_year %}
             <div class="news_media new_profile_content">
                 <div class="publication-search-view-col row-publication" style="width: 100%">
                     <h4>
-                        <a href="#">2024</a>
+                        <a href="#">{{ year }}</a>
                     </h4>
-                    <p>
-                        <a href="{{ publication.url }}" hreflang="en">{{ publication.title }}</a> , {{ publication.short_description }}
-                    </p>
+                    {#Display the publications based one the year#}
+                    {% for publication in items %}
+                      <div class="staff-publication">
+                        <p>
+                          <a href="{{ publication.url }}" hreflang="en">{{ publication.title }}</a> , {{ publication.short_description }}
+                        </p>
+                      </div>
+                    {% endfor %}
                 </div>
             </div>
         {% endfor %}
