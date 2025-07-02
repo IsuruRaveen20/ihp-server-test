@@ -505,6 +505,7 @@ body {
   width: 100%;
   display: inline-block;
   border: 1px solid $border-color-main;
+  margin-top: 1.3em;
 }
 
 .publication-content .layout__region--second,
@@ -536,6 +537,7 @@ body {
   padding-top: 5px;
   padding-bottom: 0px;
   border: 0px !important;
+  margin-top: -11px;
 }
 
 .publication-content
@@ -849,4 +851,12 @@ span.results-count {
 /* Remove border from last publication item */
 .views-view-grid > div:last-child > .publication-search-view-col {
   border-bottom: none !important;
+}
+@media (max-width: 600px) {
+  .layout--twocol-section.layout--twocol-section--33-67
+    > .layout__region--second,
+  .layout--twocol-section.layout--twocol-section--67-33
+    > .layout__region--first {
+    flex-basis: 100%;
+  }
 }

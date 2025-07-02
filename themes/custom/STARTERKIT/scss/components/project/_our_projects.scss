@@ -12,7 +12,9 @@
 }
 
 .our_projects_maintitles h2 {
-  margin-top: 0.5em;
+  margin-top: 0.4em;
+  margin-bottom: -0.9em;
+  font-size: $h1-font-size;
 }
 .sub_documents {
   padding-top: 41px;
@@ -201,6 +203,9 @@
   margin: 0;
   border-top: 1px solid $primary-color; /*$primary-color*/
   //border-bottom: 1px solid $primary-color; /*$primary-color*/
+}
+.project_details ul.info-list {
+  margin-bottom: -11px;
 }
 .project_details h4 {
   margin-bottom: -4px !important;
