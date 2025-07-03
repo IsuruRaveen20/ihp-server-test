@@ -228,6 +228,7 @@
 .project_details_sub h2 {
   color: $secondary-color; /*$secondary-color:$blue-50;*/
   margin-bottom: 4px;
+  margin-top: 0.9em;
 }
 
 .project_detail_area h1 {
@@ -696,4 +697,20 @@
   .projects_adj {
     margin-bottom: -6px;
   }
+}
+
+/* special  classses */
+.our_projects_subhead_blk {
+  font-size: 1.7rem !important;
+  color: #231f20 !important;
+  margin-top: 1.5em !important;
+  margin-bottom: 0.4em !important;
+}
+.our_projects_subhead {
+  margin-bottom: 0.35em;
+  margin-top: 0.8em;
+}
+.project_details h2 {
+  margin-bottom: -0.35em;
+  margin-top: 0.9em;
 }

@@ -207,7 +207,7 @@
 .project_detail_area h2 {
   font-weight: 900;
   color: #0079c1; /*$secondary-color:$blue-50;*/
-  margin-top: 0.95em;
+  margin-top: -0.35em;
 }
 
 .featured_projects h2 {
