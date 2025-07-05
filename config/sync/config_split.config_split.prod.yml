@@ -1,0 +1,17 @@
+uuid: f5a84232-c4cc-4852-b18a-e8bc7470a357
+langcode: en
+status: true
+dependencies: {  }
+id: prod
+label: Prod
+description: ''
+weight: 0
+folder: config/prod
+module: {  }
+theme: {  }
+blacklist:
+  - block.block.featuredprojects
+  - block.block.ourstaff
+graylist: {  }
+graylist_dependents: true
+graylist_skip_equal: true

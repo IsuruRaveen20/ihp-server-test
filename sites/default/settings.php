@@ -856,3 +856,28 @@ if (file_exists(__DIR__ . '/settings.db.php')) {
 }
 
 $databases['default']['default']['prefix'] = 'drupal_';
+
+
+
+
+//Configuration split for the custom block for both production and staging environment
+$env = getenv('DRUPAL_ENVIRONMENT'); // returns 'staging'
+
+if ($env === 'production') {
+  $config['config_split.config_split.prod']['status'] = TRUE;
+  $config['config_split.config_split.staging']['status'] = FALSE;
+}
+elseif ($env === 'staging') {
+  $config['config_split.config_split.prod']['status'] = FALSE;
+  $config['config_split.config_split.staging']['status'] = TRUE;
+}
+//$env = getenv('DRUPAL_ENVIRONMENT');
+//switch ($env) {
+//  case 'production':
+//    $config['config_split.config_split.prod']['status'] = TRUE;
+//    break;
+//
+//  case 'staging':
+//    $config['config_split.config_split.staging']['status'] = TRUE;
+//    break;
+//}
