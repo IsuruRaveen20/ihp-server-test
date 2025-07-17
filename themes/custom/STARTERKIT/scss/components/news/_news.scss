@@ -287,8 +287,19 @@ ul.social-icons {
 
 /* Remove border from last item on in the media landing page*/
 .views-view-grid
-  > div:last-child
+  div:last-child
   .latest-news-view-row
   .publication-search-view-col {
   border-bottom: none !important;
+}
+/* In-the media styles*/
+.in-the-media {
+  h3 {
+    a:hover {
+      color: $secondary-color !important;
+    }
+  }
+  p {
+    color: $secondary-color;
+  }
 }
