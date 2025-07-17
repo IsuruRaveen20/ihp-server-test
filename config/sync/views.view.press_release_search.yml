@@ -340,7 +340,7 @@ display:
           alignment: horizontal
           row_class_custom: press-release-search-view-row
           row_class_default: true
-          col_class_custom: press-release-search-view-col
+          col_class_custom: ihp-results-block
           col_class_default: true
       row:
         type: fields
@@ -606,7 +606,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<p class=\"press-release-viewdate\">\r\n  {{ field_date }}\r\n</p>\r\n<h3 class=\"press-release-search-view-title\">\r\n  {{ title }}"
+            text: "<p class=\"viewdate-contenttype-area\">\r\n<span>{{ field_date }}</span>\r\n</p>\r\n<h3 class=\"results-block-title\">\r\n{{ title }}"
             make_link: false
             path: ''
             absolute: false

@@ -907,7 +907,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"all_projects_section publication-search-view-row views-row clearfix row-{{ counter }}\">\r\n  {{ field_media }}\r\n  <div class=\"project-search-view-col add_padding views-col\" style=\"width:100%\">\r\n      <div class=\"views-field views-field-field-date\">\r\n          <p class=\"publication-viewdate\">\r\n              <span class=\"field-content publication-search-view-date\">\r\n                  <time datetime=\"2021-04-01T12:00:00Z\">{{ field_date_range }}</time>\r\n              </span>\r\n              <span class=\"field-content publication-search-view-ownership\">{{ status }}</span>\r\n          </p>\r\n      </div>\r\n      <div class=\"views-field views-field-title publication-search-view-title-wrap\">\r\n          <h3>{{ title }}</h3>\r\n          <p>{{ description }}</p>\r\n      </div>\r\n  </div>\r\n</div>"
+            text: "<div class=\"ihp-results-block2 views-row clearfix row-{{ counter }}\">\r\n{{ field_media }}\r\n<div class=\"results-block2-content\" style=\"width:100%\">\r\n\r\n<p class=\"viewdate-contenttype-area \">\r\n<span class=\"field-content publication-search-view-date\">\r\n<time datetime=\"2021-04-01T12:00:00Z\">{{ field_date_range }}</time>\r\n</span>\r\n<span class=\"field-content publication-search-view-ownership\">{{ status }}</span>\r\n</p>\r\n\r\n\r\n<h3 class=\"results-block-title\">{{ title }}</h3>\r\n<p>{{ description }}</p>\r\n\r\n</div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false

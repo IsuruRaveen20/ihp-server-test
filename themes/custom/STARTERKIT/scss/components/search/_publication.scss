@@ -74,9 +74,9 @@ body {
         padding: 0;
         label {
           .text_deco {
-            text-decoration: none;
+            //text-decoration: none;
             color: $highlights_links;
-            text-transform: capitalize;
+            //text-transform: capitalize;
 
             &:hover {
               color: $secondary-color;
@@ -89,7 +89,7 @@ body {
         }
 
         a {
-          text-decoration: none;
+          //text-decoration: none;
           color: $highlights_links;
           font-weight: 500;
           display: block;

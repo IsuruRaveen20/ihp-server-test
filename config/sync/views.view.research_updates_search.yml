@@ -853,7 +853,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"all_projects_section ru_area publication-search-view-row views-row clearfix row-{{ counter }}\">\r\n    {{ field_thumbnail }}\r\n    <div class=\"project-search-view-col  views-col\" style=\"width:100%\">\r\n       \r\n            <p class=\"press-release-viewdate\">\r\n             <span class=\"field-content \">\r\n                  <time datetime=\"2021-04-01T12:00:00Z\">{{ field_date }} </time>\r\n                </span>   \r\n            </p>\r\n    \r\n        <div class=\"views-field views-field-title publication-search-view-title-wrap\">\r\n            <h3>\r\n                {{ title }}\r\n            </h3>\r\n       {{ short_description }}\r\n          </div>\r\n    </div>\r\n</div>"
+            text: "<div class=\"ihp-results-block2  views-row clearfix row-{{ counter }}\">\r\n{{ field_thumbnail }}\r\n<div class=\"results-block2-content\">\r\n\r\n<p class=\"viewdate-contenttype-area \">\r\n<span >\r\n<time datetime=\"2021-04-01T12:00:00Z\">{{ field_date }} </time>\r\n</span>\r\n</p>\r\n\r\n\r\n<h3 class=\"results-block-title\">\r\n{{ title }}\r\n</h3>\r\n{{ short_description }}\r\n\r\n</div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false
