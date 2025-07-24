@@ -465,7 +465,7 @@ body {
 
 .publication_results_adj {
   margin-bottom: 0px;
-  margin-top: -5px;
+  margin-top: 22px;
 }
 @media (min-width: 766px) and (max-width: 1280px) {
   .publication_results_adj {
@@ -519,6 +519,8 @@ body {
 
   h4 {
     color: $secondary-color;
+    text-transform: uppercase;
+    font-weight: $font-weight-bold;
   }
 }
 
@@ -775,6 +777,7 @@ span.results-count {
     color: $highlights_links;
     text-transform: uppercase;
     font-size: $date-font-size !important;
+    font-weight: $font-weight-normal;
   }
 }
 
@@ -802,6 +805,7 @@ span.results-count {
   time {
     font-size: $date-font-size;
     color: $highlights_links;
+    font-weight: $font-weight-normal;
   }
 }
 

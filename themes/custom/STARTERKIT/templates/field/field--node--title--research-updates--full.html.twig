@@ -28,7 +28,7 @@
 {% if not is_inline %}
   {% include "field.html.twig" %}
 {% else %}
-<h2{{ attributes }}>
+<h2 class="ru-title-adj"{{ attributes }}>
   {%- for item in items -%}
     {{ item.content }}
   {%- endfor -%}

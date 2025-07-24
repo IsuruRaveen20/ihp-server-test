@@ -2,12 +2,12 @@
 $sidebar-color: $primary-color;
 
 #page--sidebar-first {
-  border-right: 1px solid $highlights-links !important;
+  border-right: 1px solid $separator-color !important;
   width: 21%;
 }
 
 #page--sidebar-second {
-  border-left: 1px solid $highlights-links !important;
+  border-left: 1px solid $separator-color !important;
   padding-left: 2px;
 }
 
