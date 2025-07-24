@@ -142,6 +142,7 @@
   color: $primary-color;
   font-size: 0.875rem;
   margin-top: -6px;
+  font-weight: $font-weight-normal;
 }
 @media (max-width: 812px) {
   .uk-accordion-title,
@@ -251,7 +252,7 @@
   font-family: $font-family-base !important;
   font-weight: 400;
   font-size: $results-text-size;
-  margin-top: 4px;
+  // margin-top: 4px;
 }
 
 .block-field-blocknoderesearch-updatesfield-authors div div a {
@@ -296,7 +297,7 @@
     color: $primary-color;
 
     &:hover {
-      color: $secondary-color;
+      // color: $secondary-color;
     }
   }
 }
@@ -343,7 +344,7 @@
 }
 
 .block-field-blocknoderesearch-updatesfield-content div div a:hover {
-  font-weight: 600 !important;
+  // font-weight: 600 !important;
 }
 
 .block-field-blocknoderesearch-updatesfield-tags ul li:first-child {
