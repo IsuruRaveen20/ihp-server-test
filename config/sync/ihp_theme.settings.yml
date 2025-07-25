@@ -1,0 +1,37 @@
+favicon:
+  mimetype: image/vnd.microsoft.icon
+  path: 'public://favicon_0.ico'
+  use_default: false
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  node_user_picture: true
+logo:
+  path: sites/default/files/inline-images/IHP-logo-White.png
+  use_default: false
+logo_preview: ''
+favicon_preview: ''
+layout_advanced: 1
+standard_sidebar_positions: holy-grail
+tablet_sidebar_positions: holy-grail
+mobile_sidebar_positions: sidebars-stacked
+page_container: 1
+page_margin: uk-margin
+header_style: '0'
+header_card_style: '0'
+content_style: '0'
+content_card_style: '0'
+sidebar_first_style: '0'
+sidebar_first_card_style: '0'
+sidebar_second_style: '0'
+sidebar_second_card_style: '0'
+footer_style: '0'
+footer_card_style: '0'
+content_top_style: '0'
+content_top_card_style: '0'
+primary_tasks_style: '0'
+secondary_tasks_style: '0'
+display_breadcrumbs: 0
+breakcrumbs_home_link: 0
+breakcrumbs_current_page: 0

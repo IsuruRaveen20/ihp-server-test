@@ -1,0 +1,42 @@
+global-style:
+  version: VERSION
+  css:
+    theme:
+      css/ihp_theme.theme.css: {}
+      css/preloder.css: {}
+  js:
+    js/ihp_theme.theme.js: {}
+    js/uikit.min.js: {}
+    js/uikit-icons.min.js: {}
+    js/custom.js: {}
+
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings
+    - core/drupal.ajax
+    - core/jquery.once
+
+
+
+organization-slider:
+  version: 1.x
+  js:
+    js/organization-slider.js: {} # Local slider JS.
+  dependencies:
+    - core/jquery
+
+#Slider JS - Featured Slider on Our Projects
+project-featured-slider:
+  version: 1.x
+  js:
+    js/slideshow.js: {}
+
+#The library used on a single publication page search form.
+custom_search:
+  version: 1.x
+  js:
+    js/publication_search_individual.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery

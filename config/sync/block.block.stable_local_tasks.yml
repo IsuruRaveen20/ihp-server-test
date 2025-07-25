@@ -1,0 +1,22 @@
+uuid: 5d2537fb-1d7f-48f4-80bc-91e493c67d31
+langcode: en
+status: true
+dependencies:
+  theme:
+    - stable
+_core:
+  default_config_hash: laYiRYTTAQMKxwh-yCxZeaYOjO9OTIXrdiStVGSP-4I
+id: stable_local_tasks
+theme: stable
+region: header
+weight: -31
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

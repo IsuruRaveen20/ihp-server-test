@@ -8,9 +8,9 @@ dependencies:
     - block_content
     - node
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: publicationorder
-theme: STARTERKIT
+theme: ihp_theme
 region: sidebar_second
 weight: -8
 provider: null

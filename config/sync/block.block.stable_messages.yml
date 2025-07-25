@@ -1,0 +1,22 @@
+uuid: f3dd3a84-86c5-4d68-9948-50f2cd49b732
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - stable
+_core:
+  default_config_hash: xTavfpdw2vnRvDzoxdF4cZblUzdpdlnarnOOkEFF2KY
+id: stable_messages
+theme: stable
+region: header
+weight: -29
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

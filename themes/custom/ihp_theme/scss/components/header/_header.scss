@@ -1,0 +1,232 @@
+// Variables for colors
+/*$navbar-background-color: $primary-color;
+$navbar-link-color: $inverse-color;
+$navbar-hover-color: $secondary-color;
+$input-border-color: $taxonomy-text-color;
+$logo-background-color: #ffffffa3;
+$user-account-hover-color: $menubar_color;
+$navbar-active-color: black;*/
+
+.uk-heading-line,
+header h1 {
+  color: $secondary-color;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+.uk-heading-line-white {
+  color: $white;
+  border-top: 1px solid $inverse-color;
+  border-bottom: 1px solid $inverse-color;
+  text-transform: uppercase;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  text-align: center;
+}
+
+.uk-heading-line-blue,
+.uk-article-title {
+  color: $secondary-color;
+  font-weight: $font-weight-semibold;
+  text-transform: uppercase;
+  clear: both;
+  margin-top: -15px;
+}
+
+.uk-navbar-container:not(.uk-navbar-transparent) {
+  background-color: $primary-color !important;
+  z-index: 1;
+  display: block;
+  padding-top: 60px;
+}
+
+/* Colors of navbar links (Home, About us, etc.) */
+.uk-navbar-nav > li > a,
+.uk-navbar-nav > li > span {
+  color: $inverse-color;
+  font-size: 0.8331rem;
+  // font-family: $font-family-base;
+  font-family: $main-titles;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: 0.1s ease-in-out;
+  transition-property: color, background-color;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 80px;
+  padding: 0 15px;
+}
+
+.uk-navbar-nav > li:hover > a,
+.uk-navbar-nav > li > a.uk-open,
+.uk-navbar-nav > li > a:focus,
+.uk-navbar-nav > li:hover > span,
+.uk-navbar-nav > li > span.uk-open,
+.uk-navbar-nav > li > span:focus {
+  color: $inverse-color !important;
+}
+
+.uk-navbar-dropdown-nav > li > a:focus,
+.uk-navbar-dropdown-nav > li > a:hover {
+  color: $secondary-color;
+}
+
+.uk-navbar-dropdown {
+  width: 300px !important;
+}
+
+.uk-nav > li > a {
+  padding: 0px 0px !important;
+  text-decoration: none;
+  text-transform: capitalize;
+  color: $primary-color;
+}
+
+.uk-input,
+.uk-select,
+.uk-textarea {
+  border: 1px solid $taxonomy-text-color !important;
+}
+.front-logo {
+  z-index: 100000;
+  position: absolute;
+  background: #ffffffa3;
+  margin-top: 2%;
+  padding: 1% 2%;
+  width: 300px;
+}
+
+.logo-right-mobile {
+  width: 50%;
+  margin: -3em 0 0em 0em !important;
+}
+
+#ihp-theme-main-menu .uk-navbar-nav > li > a:hover,
+#ihp-theme-main-menu .uk-navbar-nav > li > span:hover {
+  color: $secondary-color !important;
+  // font-weight: bold;
+}
+
+#useraccountmenu .uk-navbar-nav {
+  float: right;
+}
+
+#useraccountmenu .uk-navbar-nav > li > a:hover,
+#useraccountmenu .uk-navbar-nav > li > span:hover {
+  color: $menubar_color !important;
+}
+
+/* Colours of navbar links (Home, About us, etc.) when active */
+.uk-navbar-nav > li .uk-active > a {
+  /*color: #2f933c; -- Previous color */
+  color: black;
+  /*New color*/
+}
+
+.header-breadcrumb {
+  background-color: $block-field-main-color;
+  padding: 0.01em 5.5em;
+}
+
+.header-breadcrumb .uk-breadcrumb {
+  padding: 0 2%;
+  list-style: none;
+  margin: 10px 0px;
+}
+
+.header-breadcrumb .uk-breadcrumb > li > a,
+.header-breadcrumb .uk-breadcrumb > li > span {
+  color: $inverse-color;
+  font-size: 0.875rem;
+  font-family: $font-family-base;
+  min-height: 30px !important;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+.uk-breadcrumb > li > a,
+.uk-breadcrumb > li > span {
+  font-size: 0.875rem;
+  font-family: $font-family-base;
+  min-height: 30px !important;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+.uk-link-toggle:focus .uk-link,
+.uk-link-toggle:hover .uk-link,
+.uk-link:hover,
+a:hover {
+  text-decoration: none !important;
+}
+
+/*
+  Navbar search bar related scss
+ */
+.main-search-container {
+  position: relative;
+  display: none;
+  align-items: center;
+  background: white;
+  border-radius: 0px;
+  font-size: 0.8331rem;
+}
+
+.main-search-input {
+  width: 95px;
+  padding: 8px;
+  border: none;
+  border-radius: 0px;
+  transition: width 0.3s ease-in-out;
+  outline: none;
+  height: 29px;
+  font-size: 0.7rem;
+}
+
+.main-search-container:focus-within .main-search-input {
+  width: 200px;
+  padding-left: 35px;
+  background-color: white;
+}
+
+.main-search-icon {
+  position: relative;
+  right: 10px;
+  pointer-events: none;
+  color: #333;
+  cursor: pointer;
+}
+
+@media (min-width: 570px) and (max-width: 1480px) {
+  main-search-icon {
+    right: -25px;
+  }
+}
+.publication_header {
+  // margin-top: 1.9em;
+  margin-bottom: 0.5em;
+}
+.remove_bottom_spacing .breadcrumb-container {
+  margin-bottom: 0;
+}
+.publication_item_header {
+  margin-top: 15px;
+}
+.publication_item_header .block-field-blocknodepublicationstitle {
+  margin-bottom: 0px;
+}
+.publication_title {
+  margin-top: -12px;
+}
+.publication-content h1 {
+  margin-top: 16px;
+  margin-bottom: 17px;
+}
+#page--header {
+  display: flex;
+  flex-direction: column;
+}

@@ -64,7 +64,6 @@
         "drupal/migrate_source_csv": "^3.6",
         "drupal/migrate_tools": "^6.0",
         "drupal/paragraphs": "^1.15",
-        "drupal/path_redirect_import": "^2.0",
         "drupal/pathauto": "^1.13",
         "drupal/redirect": "^1.10",
         "drupal/search_api": "^1.30",
@@ -73,10 +72,11 @@
         "drupal/slick": "^2.10",
         "drupal/slick_views": "^2.8",
         "drupal/social_media": "^2.0",
+        "drupal/stable": "^2.0",
         "drupal/table_of_contents": "^2.0",
         "drupal/token": "^1.15",
         "drupal/twig_tweak": "^3.3",
-        "drupal/uikit": "3.15",
+        "drupal/uikit": "3.16",
         "drupal/views_year_filter": "^2.1",
         "drupal/webform": "^6.1",
         "drupal/webform_views": "^5.2",
@@ -161,6 +161,11 @@
             },
             "drupal/file_field_replace": {
                 "Fix getThirdPartySettings() issue": "https://www.drupal.org/files/issues/2024-01-25/3416992-2.patch"
+            },
+            "drupal/uikit": {
+                "Navbar placement unreliable - fix": "https://www.drupal.org/files/issues/2023-01-30/uikit-3337583-4.patch",
+                "Class UIkit not loaded fix": "https://www.drupal.org/files/issues/2023-11-13/3200572_uikit-not-loaded_11.patch",
+                "Drupal 10 support currently brokwn" : "https://www.drupal.org/project/uikit/issues/3349464"
             }
         }
 

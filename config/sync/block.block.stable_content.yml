@@ -1,0 +1,22 @@
+uuid: 083bd500-2026-46bd-a765-5501226ca454
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - stable
+_core:
+  default_config_hash: QnHtllGa15V3wSNIQ2BSemx4vLj0p9-0txe5eDf9jJc
+id: stable_content
+theme: stable
+region: content
+weight: -20
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -6,9 +6,9 @@ dependencies:
     - image_slider
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: home_slider
-theme: STARTERKIT
+theme: ihp_theme
 region: content
 weight: -32
 provider: null

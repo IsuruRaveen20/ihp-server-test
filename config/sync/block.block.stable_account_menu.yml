@@ -1,0 +1,27 @@
+uuid: 5f7d573d-9ff1-467a-a145-618293abeb98
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.account
+  module:
+    - system
+  theme:
+    - stable
+_core:
+  default_config_hash: YD-aIXgXYi3VoELPzQiPR26avBIUmI4X1JsNmaWhjXg
+id: stable_account_menu
+theme: stable
+region: sidebar_first
+weight: -18
+provider: null
+plugin: 'system_menu_block:account'
+settings:
+  id: 'system_menu_block:account'
+  label: 'User account menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

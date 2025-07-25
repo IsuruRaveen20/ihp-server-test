@@ -1,0 +1,5 @@
+# Schema for the configuration files of the ihp_theme theme.
+
+ihp_theme.settings:
+  type: theme_settings
+  label: 'ihp_theme settings'

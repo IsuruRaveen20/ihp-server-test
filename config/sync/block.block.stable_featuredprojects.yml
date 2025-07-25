@@ -1,0 +1,30 @@
+uuid: 129ad15d-5691-40db-9f89-9388b1ca8a1e
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:8884f464-7e5c-4468-97a4-720b5927a3f1'
+  module:
+    - block_content
+    - system
+  theme:
+    - stable
+id: stable_featuredprojects
+theme: stable
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'block_content:8884f464-7e5c-4468-97a4-720b5927a3f1'
+settings:
+  id: 'block_content:8884f464-7e5c-4468-97a4-720b5927a3f1'
+  label: 'Featured projects'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-projects

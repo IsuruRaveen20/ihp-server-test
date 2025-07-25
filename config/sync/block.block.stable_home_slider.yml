@@ -1,0 +1,25 @@
+uuid: 6693f2ff-b7f5-4473-8ba2-47a6e30952b3
+langcode: en
+status: true
+dependencies:
+  module:
+    - image_slider
+    - system
+  theme:
+    - stable
+id: stable_home_slider
+theme: stable
+region: content
+weight: -32
+provider: null
+plugin: 'slider_block:1'
+settings:
+  id: 'slider_block:1'
+  label: Home_BannerSlider
+  label_display: '0'
+  provider: image_slider
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

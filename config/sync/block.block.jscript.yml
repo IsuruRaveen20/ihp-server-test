@@ -7,9 +7,9 @@ dependencies:
   module:
     - block_content
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: jscript
-theme: STARTERKIT
+theme: ihp_theme
 region: footer
 weight: -19
 provider: null

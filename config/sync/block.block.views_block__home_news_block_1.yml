@@ -8,9 +8,9 @@ dependencies:
     - system
     - views
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: views_block__home_news_block_1
-theme: STARTERKIT
+theme: ihp_theme
 region: content
 weight: -29
 provider: null

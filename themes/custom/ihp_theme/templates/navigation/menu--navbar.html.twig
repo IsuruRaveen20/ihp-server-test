@@ -1,0 +1,59 @@
+{#
+themes/custom/ihp_theme/templates/navigation/menu--navbar.html.twig
+— Override of the contrib/uikit menu--navbar.html.twig
+#}
+
+{% macro menu_links(items, attributes, menu_level) %}
+  {% import _self as macros %}
+  {% if items %}
+    {# Top-level vs. dropdown UL classes #}
+    {% if menu_level == 0 %}
+  <ul{{ attributes.addClass('uk-navbar-nav') }}>
+  {% else %}
+  <ul class="uk-nav uk-navbar-dropdown-nav">
+    {% endif %}
+    {% for item in items %}
+      <li{{ item.attributes }}>
+        {# Link or plain text #}
+        {% if item.url %}
+          <a href="{{ item.url }}">{{ item.title }}</a>
+        {% else %}
+          <span>{{ item.title }}</span>
+        {% endif %}
+
+        {# If there are children, wrap them in a UIkit dropdown #}
+        {% if item.below %}
+          <div class="uk-navbar-dropdown">
+            {{ macros.menu_links(item.below, attributes, menu_level + 1) }}
+          </div>
+        {% endif %}
+      </li>
+    {% endfor %}
+
+    {# Insert the search field only at the top level #}
+    {% if menu_level == 0 %}
+      <li>
+        <div class="main-search-container">
+{#          <span class="main-search-icon">🔍</span>#}
+{#          <form class="main-search-container"#}
+{#                action="{{ path('ihp_search.advanced_search') }}" method="get">#}
+{#            <input#}
+{#              type="text"#}
+{#              name="keyword"#}
+{#              class="main-search-input"#}
+{#              placeholder="SEARCH…"#}
+{#            />#}
+{#            <button type="submit" class="main-search-icon" aria-label="Search">#}
+{#              🔍#}
+{#            </button>#}
+{#          </form>#}
+        </div>
+      </li>
+    {% endif %}
+  </ul>
+  {% endif %}
+{% endmacro %}
+
+{# Import & render the macro #}
+{% import _self as macros %}
+{{ macros.menu_links(items, attributes, 0) }}

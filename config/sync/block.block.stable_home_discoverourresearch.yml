@@ -1,0 +1,30 @@
+uuid: ac20776c-792a-461b-a19a-f251a9038028
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:ea23f0dc-a837-47b3-830f-665e8a72f1ce'
+  module:
+    - block_content
+    - system
+  theme:
+    - stable
+id: stable_home_discoverourresearch
+theme: stable
+region: content
+weight: -28
+provider: null
+plugin: 'block_content:ea23f0dc-a837-47b3-830f-665e8a72f1ce'
+settings:
+  id: 'block_content:ea23f0dc-a837-47b3-830f-665e8a72f1ce'
+  label: Home_DiscoverOurResearch
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'
