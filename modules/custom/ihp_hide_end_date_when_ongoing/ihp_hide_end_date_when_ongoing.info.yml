@@ -1,5 +1,5 @@
 name: IHP Hide End Date on Ongoing Status
 type: module
-description: Hides the 'End Date' field in both the Date Range and Project Documents fields when the 'Ongoing' status is selected in the content form.
+description: Dynamically hides the 'End Date' field in Date Range fields when the 'Ongoing' status is selected in content forms.
 package: Custom
 core_version_requirement: ^9 || ^10
