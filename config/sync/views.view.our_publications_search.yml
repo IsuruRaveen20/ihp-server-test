@@ -481,7 +481,7 @@ display:
           alignment: horizontal
           row_class_custom: publication-search-view-row
           row_class_default: true
-          col_class_custom: publication-search-view-col
+          col_class_custom: ihp-results-block
           col_class_default: true
       row:
         type: fields
@@ -493,7 +493,6 @@ display:
           preserve_facet_query_args: false
           query_tags: {  }
       relationships: {  }
-      use_ajax: true
       header:
         result:
           id: result
@@ -526,22 +525,7 @@ display:
     display_plugin: block
     position: 2
     display_options:
-      enabled: false
       title: 'Our Publications Search new bloock'
-      sorts:
-        field_date:
-          id: field_date
-          table: search_api_index_publication_index
-          field: field_date
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: search_api
-          order: DESC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
       filters:
         search_api_fulltext:
           id: search_api_fulltext
@@ -661,7 +645,6 @@ display:
           1: AND
       defaults:
         title: false
-        sorts: false
         filters: false
         filter_groups: false
       exposed_block: true
@@ -1007,7 +990,7 @@ display:
             more_link: false
             more_link_text: ''
             more_link_path: ''
-            strip_tags: true
+            strip_tags: false
             trim: true
             preserve_tags: ''
             html: false
@@ -1039,7 +1022,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<p class=\"publication-viewdate\">\r\n  <span class=\"field-content publication-search-view-date\">{{ field_date }}</span>\r\n  <span class=\"field-content publication-search-view-ownership\">\r\n    {% if publication_name %}\r\n      {{ publication_name }}\r\n    {% elseif field_ownership %}\r\n      {{ field_ownership }}\r\n    {% endif %}\r\n  </span>\r\n</p>\r\n<h3 class=\"publication-view-title\">{{ title }}</h3>\r\n<p>{{ short_description_processed }}<p>\r\n"
+            text: "<p class=\"viewdate-contenttype-area\">\r\n  <span class=\"field-content publication-search-view-date\">{{ field_date }}</span>\r\n  <span class=\"field-content publication-search-view-ownership\">\r\n    {% if publication_name %}\r\n      {{ publication_name }}\r\n    {% elseif field_ownership %}\r\n      {{ field_ownership }}\r\n    {% endif %}\r\n  </span>\r\n</p>\r\n<h3 class=\"results-block-title\">{{ title }}</h3>\r\n{{ short_description_processed }}\r\n"
             make_link: false
             path: ''
             absolute: false
@@ -1076,20 +1059,6 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: false
-      sorts:
-        field_date:
-          id: field_date
-          table: search_api_index_publication_index
-          field: field_date
-          relationship: none
-          group_type: group
-          admin_label: ''
-          plugin_id: search_api
-          order: DESC
-          expose:
-            label: ''
-            field_identifier: ''
-          exposed: false
       filters:
         search_api_fulltext:
           id: search_api_fulltext
@@ -1210,7 +1179,6 @@ display:
       defaults:
         relationships: false
         fields: false
-        sorts: false
         filters: false
         filter_groups: false
       relationships: {  }

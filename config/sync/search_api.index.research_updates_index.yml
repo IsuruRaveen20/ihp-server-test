@@ -69,7 +69,7 @@ field_settings:
       config:
         - field.storage.node.field_short_description
   status:
-    label: status
+    label: null
     datasource_id: 'entity:node'
     property_path: status
     type: boolean
@@ -109,7 +109,7 @@ field_settings:
       module:
         - taxonomy
   uid:
-    label: uid
+    label: null
     datasource_id: 'entity:node'
     property_path: uid
     type: integer
@@ -146,7 +146,9 @@ processor_settings:
       - field_short_name
       - field_subtitle
       - short_description
+      - tag_name
       - title
+      - topic_name
   language_with_fallback: {  }
   rendered_item: {  }
   stopwords:

@@ -112,6 +112,7 @@ processor_settings:
     fields:
       - body_processed
       - field_source
+      - tag_name
       - title
   language_with_fallback: {  }
   rendered_item: {  }
