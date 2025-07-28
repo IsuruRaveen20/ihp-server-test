@@ -105,9 +105,16 @@
     clear: left;
     margin-bottom: 0.125em;
     margin-top: 0.125em;
-    float: left;
   }
 
+  h2.media_titles {
+    font-size: $media-titles-size;
+    font-family: $font-family-base !important;
+  }
+
+  h2.media_titles a {
+    color: $secondary-color;
+  }
   h3 {
     //float: left;
     clear: left;

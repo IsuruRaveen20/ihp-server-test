@@ -163,23 +163,40 @@ class IhpOurStaffController extends ControllerBase {
     $publications = $this->entityTypeManager->getStorage('node')->loadByProperties([
       'type' => 'publications',
       'field_authors_content' => $person->id(),
+      'status' => 1,
     ]);
 
-    $data = [];
+    $grouped_publications = [];
+
+    /** @var \Drupal\node\Entity\Node $publication */
     foreach ($publications as $publication) {
-      $data[] = [
+      // Get year safely
+      $date_field = $publication->get('field_date');
+      $year = ($date_field && !$date_field->isEmpty())
+        ? date('Y', strtotime($date_field->value))
+        : 'N/A';
+
+      // Initialize group if needed
+      if (!isset($grouped_publications[$year])) {
+        $grouped_publications[$year] = [];
+      }
+
+      // Add publication data
+      $grouped_publications[$year][] = [
         'title' => $publication->label(),
         'short_description' => strip_tags($publication->get('field_short_description')->value ?? ''),
         'url' => $publication->toUrl()->toString(),
-        'year' => $publication->get('field_date')->isEmpty()
-          ? 'N/A'
-          : $this->dateFormatter->format(strtotime($publication->get('field_date')->value), 'custom', 'd F Y'),
       ];
+    }
+
+    // Sort by year descending
+    if (!empty($grouped_publications)) {
+      krsort($grouped_publications);
     }
 
     return [
       '#theme' => 'staff_publications',
-      '#publications' => $data,
+      '#publications_by_year' => $grouped_publications,
       '#node' => $person,
       '#profile_data' => $this->getStaffProfileDetails($person),
       '#cache' => ['contexts' => ['url']],
@@ -199,6 +216,7 @@ class IhpOurStaffController extends ControllerBase {
     $projects = $this->entityTypeManager->getStorage('node')->loadByProperties([
       'type' => 'project',
       'field_ihp_team' => $person->id(),
+      'status' => 1,
     ]);
 
     $data = [];
@@ -219,6 +237,7 @@ class IhpOurStaffController extends ControllerBase {
           : $this->dateFormatter->format(strtotime($project->get('field_date_range')->value), 'custom', 'Y'),
         'status' => implode(', ', array_map(fn($t) => $t->label(), $project->get('field_status')->referencedEntities())) ?? 'N/A',
         'media_url' => $media_url,
+        'field_project_id' => $project->get('field_project_id')->value ?? 'N/A',
       ];
     }
 
@@ -244,6 +263,7 @@ class IhpOurStaffController extends ControllerBase {
     $media_nodes = $this->entityTypeManager->getStorage('node')->loadByProperties([
       'type' => 'media_content',
       'field_ihp_team' => $person->id(),
+      'status' => 1,
     ]);
 
     $data = [];
@@ -254,7 +274,7 @@ class IhpOurStaffController extends ControllerBase {
         'date' => $media->get('field_date')->isEmpty()
           ? 'N/A'
           : $this->dateFormatter->format(strtotime($media->get('field_date')->value), 'custom', 'd F Y'),
-        'source' => $media->get('field_source_location')->value ?? 'N/A',
+        'source' => $media->get('field_source')->value ?? 'N/A',
       ];
     }
 

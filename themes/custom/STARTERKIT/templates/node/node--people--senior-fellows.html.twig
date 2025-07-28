@@ -70,7 +70,7 @@
 #}
 {% set profile_path = path('<current>') %}
 
-<article{{ attributes.addClass('uk-article') }}>
+<article{{ attributes.addClass('uk-article','single-profile') }}>
 
   {{ title_prefix }}
   {% if not page %}
@@ -80,23 +80,14 @@
   {% endif %}
   {{ title_suffix }}
 
-{#  {% if display_submitted %}#}
-{#    <footer>#}
-{#      {{ author_picture }}#}
-{#      <div{{ author_attributes.addClass('uk-article-meta') }}>#}
-{#        {% trans %}Submitted by {{ author_name }} on {{ date }}{% endtrans %}#}
-{#        {{ metadata }}#}
-{#      </div>#}
-{#    </footer>#}
-{#  {% endif %}#}
   <div{{ content_attributes }}>
     <div class="layout layout--onecol">
       <div class="layout__region layout__region--content">
         <div class="block block-layout-builder block-field-blocknodepagebody">
           <div class="new_profile">
-            <div class="profile-content">
+            <div class="profile-content profile-text">
               <div class="title_row">
-                <h1>{{ senior_profile_data.title }}</h1>
+                <h4>{{ senior_profile_data.title }}</h4>
                 {% if senior_profile_data.qualifications %}
                   {% for qualification in senior_profile_data.qualifications %}
                     <span>{{ qualification }}</span>
@@ -106,8 +97,8 @@
                 {% endif %}
 
               </div>
-              <h3>{{ senior_profile_data.position }}</h3>
-              <h4>Institute for Health Policy</h4>
+              <p class="des">{{ senior_profile_data.position }}</p>
+              <p class="comp">Institute for Health Policy</p>
               <p class="orcid">
                 <span class="label">ORCID: </span>
                 <span class="value">{{ senior_profile_data.orcid }}</span>

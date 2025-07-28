@@ -21,9 +21,9 @@
 .grid-item {
   list-style: none;
   padding: 0;
-  border: 1px solid #ddd;
-  border-radius: 0px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  /* border: 1px solid #ddd;
+  border-radius: 0px; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);*/
   overflow: hidden;
   transition: transform 0.3s, box-shadow 0.3s;
   background: #fff;
@@ -34,13 +34,13 @@
 
 .grid-item:hover {
   transform: translateY(-5px);
-  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+  /* box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); */
 }
 
 .grid-item li {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  /* align-items: center; */
   padding: 16px;
 }
 
@@ -53,20 +53,26 @@
   margin: 12px 0 8px;
   font-size: 1.2rem;
   color: #333;
-  text-align: center;
+  text-align: left !important;
 }
 
 .grid-item p {
   font-size: 1rem;
-  color: #555;
-  text-align: center;
-  margin-top: 0.8em;
+  color: #666;
+  text-align: left !important;
+  margin: 0;
+}
+
+.grid-item p.qualifications {
+  font-size: 0.8331rem !important;
 }
 
 .view-profile {
   display: flex;
   align-items: center;
-  justify-content: center;
+  text-align: left !important;
+  justify-content: flex-start !important;
+  margin-top: 0.2em;
 }
 
 .view-profile a {
@@ -111,7 +117,7 @@
   display: flex;
   flex-direction: column-reverse;
   width: 100%;
-  background: url(../images/staff_banner.jpg);
+  background: url(../images/our_staff.png);
   margin-top: 0;
   background-size: cover;
   min-height: 480px;
@@ -169,7 +175,7 @@
 
 .profile-content p {
   text-align: left;
-  color: #333;
+  color: #2a2a2a;
 }
 
 .review-date {
@@ -250,15 +256,15 @@
 }
 
 .new_profile img {
-  width: 212px;
-  height: 212px;
+  width: 236px;
+  height: 236px;
   order: 0;
   border: 1px solid #232323; /*$primary-color*/
 }
 
 .new_profile .profile-content {
   display: flex;
-  margin-left: 1em;
+  margin-left: 1.5em;
   order: 1;
   flex-direction: column;
   justify-content: end;
@@ -280,11 +286,12 @@ new_profile .profile-content .title_row {
   font-weight: 900;
   font-family: Montserrat !important ; /*$font-family-base*/
   font-size: 1.4rem;
+  color: #666;
 }
 
 .new_profile .profile-content h4 {
   margin: 0;
-  font-family: Montserrat !important ; /*$font-family-base*/
+  font-family: Montserrat-bold !important ; /*$font-family-sub-base*/
   font-size: 1.2rem;
 }
 
@@ -303,6 +310,9 @@ new_profile .profile-content .title_row {
 .profile_contact_details h3 {
   font-weight: 900;
 }
+.profile_contact_details h4 {
+  color: #2a2a2a;
+}
 
 .profile_contact_details .tel {
   margin-right: 1.2em;
@@ -316,6 +326,14 @@ new_profile .profile-content .title_row {
   display: inline;
 }
 
+.new_profile .profile-content p.designation {
+  font-family: GTAmerica !important; /*$font-family-base*/
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 0.2em;
+  margin-bottom: 0;
+  color: #666;
+}
 .profile_contact_details .contacts {
   margin: 0;
 }
@@ -324,7 +342,8 @@ new_profile .profile-content .title_row {
 .tabs {
   display: flex;
   flex-direction: row;
-
+  gap: 9%;
+  width: 100%;
   justify-content: space-between;
 }
 
@@ -408,7 +427,7 @@ new_profile .profile-content .title_row {
 
 .media p {
   /* $card-4-text-color  */
-  color: #ea0306;
+  color: #2a2a2a;
 }
 
 @media (max-width: 768px) {
@@ -442,13 +461,15 @@ new_profile .profile-content .title_row {
 }
 
 .research_staff_list {
-  width: 90%;
-  gap: 8em;
+  width: 83%;
+  gap: 3em;
 }
 
 .research_staff_list .grid-item h4 {
-  font-size: 1.5em;
+  font-size: 1em;
   font-weight: 900;
+  color: #0079c1; /*$secondary-color*/
+  margin-bottom: 0.2em;
 }
 
 /* Interbs section */
@@ -463,6 +484,12 @@ new_profile .profile-content .title_row {
   justify-content: start;
   margin-top: 0;
 }
+.intern-profile .new_profile .profile-content h4 {
+  color: #0079c1;
+  font-weight: bold;
+  display: inline;
+  font-family: GTAmerica !important;
+}
 
 .intern-profile .new_profile .profile-content h1 {
   line-height: 1.2rem;
@@ -473,7 +500,8 @@ new_profile .profile-content .title_row {
   padding-bottom: 3em;
 }
 .intern-profile .title_row span {
-  color: #939598; /*$highlights-links*/
+  color: #2a2a2a; /*$highlights-links*/
+  font-size: 0.8331rem;
 }
 .remove-border-bottom {
   border-bottom: none !important;
@@ -506,4 +534,92 @@ new_profile .profile-content .title_row {
   .intern-profile .new_profile .profile-content {
     margin-top: 2em;
   }
+}
+/* new styles  */
+.single-profile {
+  width: 85%;
+  margin: 0 auto;
+}
+
+.new_profile .profile-text h4 {
+  font-weight: bold;
+
+  color: #0079c1; /*$secondary-color*/
+  display: inline;
+}
+.new_profile .profile-text span {
+  color: #2a2a2a;
+  font-size: 0.8331rem;
+}
+.new_profile .profile-text p {
+  margin: 0;
+}
+.new_profile .profile-text p.des {
+  color: #2a2a2a;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.new_profile .profile-text .title_row {
+  margin-bottom: 0.25em;
+}
+
+.new_profile .profile-text p.comp {
+  color: #2a2a2a;
+  font-size: 1rem;
+  font-weight: normal;
+}
+.new_profile .profile-text p.comp2 {
+  color: #939598;
+  font-size: 1rem;
+  font-weight: bold;
+}
+.new_profile .profile-text p.orcid {
+  font-size: 0.8331rem;
+  margin-top: 1em;
+}
+.profile_sub {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #2a2a2a;
+}
+.staff-block .grid-item h4.field-content {
+  color: #0079c1; /*$secondary-color*/
+}
+.staff-block .grid-item h4 a {
+  color: inherit;
+}
+
+/* Tabs */
+.tab {
+  font-size: 0.8331rem;
+  font-family: Montserrat-bold; /*$main-titles-bold: "Montserrat-bold"*/
+}
+.content .new_profile_content h4 a {
+  color: inherit;
+  font-weight: bold;
+}
+.content .new_profile_content .publication-search-view-col {
+  border-bottom: none !important;
+}
+
+.news_media h2.media_titles {
+  font-size: 1.1rem; /*  $media-titles-size */
+
+  font-family: GTAmerica !important; /*$font-family-base*/
+}
+.news_media h2.media_titles a {
+  color: #0079c1; /*$secondary-color*/
+}
+.news_media .publication-viewdate span {
+  color: #2a2a2a;
+}
+
+.all_projects_section h2.staff_projects {
+  font-size: 1.1rem; /*  $media-titles-size */
+  color: #2a2a2a;
+}
+
+.all_projects_section .publication-viewdate span {
+  color: #2a2a2a;
 }
