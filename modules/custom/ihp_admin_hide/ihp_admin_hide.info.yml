@@ -6,6 +6,6 @@ description: >
     - the Add Content page
     - the Content overview filter
   for all users except the 'engineer' role.
-core_version_requirement: ^9
+core_version_requirement: ^9 || ^10
 package: Custom
 version: 1.0

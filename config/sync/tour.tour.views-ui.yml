@@ -1,4 +1,4 @@
-uuid: 02572eb0-dcaf-4d1b-a56d-480f3149f4fe
+uuid: ca08aeec-449c-4833-b85f-21c98f7f99e1
 langcode: en
 status: true
 dependencies:
@@ -42,7 +42,7 @@ tips:
     label: 'Output format'
     weight: 4
     selector: .views-ui-display-tab-bucket.format
-    body: 'Choose how to output results. E.g., choose <em>Content</em> to output each item completely, using your configured display settings. Or choose <em>Fields</em>, which allows you to output only specific fields for each result. Additional formats can be added by installing modules to <em>extend</em> Drupal''s base functionality.'
+    body: "Choose how to output results. E.g., choose <em>Content</em> to output each item completely, using your configured display settings. Or choose <em>Fields</em>, which allows you to output only specific fields for each result. Additional formats can be added by installing modules to <em>extend</em> Drupal's base functionality."
   views-ui-fields:
     id: views-ui-fields
     plugin: text

@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: project
 type: project
-description: 'This is a content type for ''Project'' single posts.'
+description: "This is a content type for 'Project' single posts."
 help: ''
 new_revision: false
 preview_mode: 1

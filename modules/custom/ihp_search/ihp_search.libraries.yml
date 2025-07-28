@@ -16,6 +16,7 @@ ihp_search_search_icon_submit:
   dependencies:
     - core/drupal
     - core/jquery
+    - core/once
 
 # Global library for including the preloader functionality and styling.
 global:
@@ -39,6 +40,7 @@ ihp_search_reset_all_facets:
     - core/jquery
     - core/drupal
     - core/drupalSettings
+    - core/once
 
 #Advanced search - Submit keyword entered on search bar inside the navbar
 #and entered keyword will pass to the advanced search page
@@ -61,4 +63,5 @@ ihp_search_cleanup:
   dependencies:
     - core/jquery
     - core/drupal
+    - core/once
 

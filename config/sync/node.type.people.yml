@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: people
 type: people
-description: 'This is a content type for ''people'''
+description: "This is a content type for 'people'"
 help: ''
 new_revision: false
 preview_mode: 1

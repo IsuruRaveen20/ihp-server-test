@@ -15,7 +15,6 @@ dependencies:
     - path
     - system
     - toolbar
-    - tour
 id: media_content_editor
 label: 'Media Content editor'
 weight: 5
@@ -26,7 +25,6 @@ permissions:
   - 'access contextual links'
   - 'access files overview'
   - 'access toolbar'
-  - 'access tour'
   - 'administer url aliases'
   - 'create article content'
   - 'create press_release content'
