@@ -5,37 +5,55 @@
 div#home-discoverourresearch h1 {
   text-transform: uppercase;
   color: $inverse-color;
-  font-weight: bold;
+  // font-weight: $font-weight-bold;
   font-size: 2.0625rem;
   padding: 20px 0px;
+}
+.field-content {
+  color: inherit !important;
 }
 
 .slide--0 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $discover-bg-color;
+  color: inherit;
   font-weight: bold;
+}
+.slide--0 h1.discover-research-view-title {
+  color: $discover-bg-color !important;
 }
 
 .slide--1 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $discover-green;
+  color: inherit;
   font-weight: bold;
+}
+
+.slide--1 h1.discover-research-view-title {
+  color: $discover-green !important;
 }
 
 .slide--2 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $discover-yellow;
+  color: inherit;
   font-weight: bold;
+}
+
+.slide--2 h1.discover-research-view-title {
+  color: $discover-yellow !important;
 }
 
 .slide--3 .discover-research-view-title .field-content a {
   font-size: 1.8rem;
   text-transform: uppercase;
-  color: $secondary-color;
+  color: inherit;
   font-weight: bold;
+}
+
+.slide--3 h1.discover-research-view-title {
+  color: $secondary-color !important;
 }
 
 .slide--0 .discover-research-view-body .views-more-link {
@@ -114,7 +132,7 @@ div#home-discoverourresearch h1 {
 
 .discover-research-text {
   color: $inverse-color;
-  font-family: $main-titles !important;
+  font-family: $font-family-base;
   width: 82%;
   margin: auto;
 }
@@ -174,7 +192,7 @@ div#home-discoverourresearch h1 {
 #home-discoverourresearch h1 {
   margin: auto;
   width: 82%;
-  font-family: $font-family-base;
+  font-family: $main-titles-bold;
 }
 
 #views-block__home-discoverourresearch-block-1 .uk-margin {

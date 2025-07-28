@@ -4,7 +4,7 @@ body {
 
 .h1-color {
   color: $secondary-color;
-  font-weight: $font-weight-bold;
+  // font-weight: $font-weight-bold;
   font-family: $font-family-sub-base;
   text-transform: uppercase;
 }
@@ -346,7 +346,7 @@ body {
   font-weight: $font-weight-bold;
   margin-top: 24px !important;
   clear: left;
-  color: $black;
+  color: $primary-color;
   margin-bottom: 6px;
 
   a {
@@ -495,7 +495,7 @@ body {
 
 .publication_results_adj {
   margin-bottom: 0px;
-  margin-top: -5px;
+  margin-top: 22px;
 }
 @media (min-width: 766px) and (max-width: 1280px) {
   .publication_results_adj {
@@ -549,6 +549,8 @@ body {
 
   h4 {
     color: $secondary-color;
+    text-transform: uppercase;
+    font-weight: $font-weight-bold;
   }
 }
 
@@ -631,6 +633,7 @@ span.results-count {
   margin-bottom: -26px;
   // display: block;
   margin-top: 22px;
+  color: $primary-color;
 }
 
 /* CSS Search Publication Page */
@@ -780,14 +783,14 @@ span.results-count {
 .our-publication-view-title {
   font-size: 1.15rem;
   font-weight: bold;
-  color: $black;
+  color: $primary-color !important;
   display: block;
   clear: left;
   margin-top: 24px;
   margin-bottom: 10px;
 
   a {
-    color: $primary-color;
+    color: inherit;
 
     &:hover {
       color: $secondary-color;
@@ -804,6 +807,7 @@ span.results-count {
     color: $highlights_links;
     text-transform: uppercase;
     font-size: $date-font-size !important;
+    font-weight: $font-weight-normal;
   }
 }
 
@@ -831,6 +835,7 @@ span.results-count {
   time {
     font-size: $date-font-size;
     color: $highlights_links;
+    font-weight: $font-weight-normal;
   }
 }
 

@@ -29,10 +29,13 @@ header h1 {
 .uk-heading-line-blue,
 .uk-article-title {
   color: $secondary-color;
-  font-weight: $font-weight-semibold;
+  // font-weight: $font-weight-semibold;
   text-transform: uppercase;
   clear: both;
   margin-top: -15px;
+}
+.uk-article-title {
+  font-size: $h1-font-size;
 }
 
 .uk-navbar-container:not(.uk-navbar-transparent) {
@@ -217,7 +220,7 @@ a:hover {
   margin-top: 15px;
 }
 .publication_item_header .block-field-blocknodepublicationstitle {
-  margin-bottom: 0px;
+  margin-bottom: -8px;
 }
 .publication_title {
   margin-top: -12px;

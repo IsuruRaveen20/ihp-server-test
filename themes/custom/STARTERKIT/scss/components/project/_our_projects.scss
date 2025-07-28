@@ -12,7 +12,10 @@
 }
 
 .our_projects_maintitles h2 {
-  margin-top: 0.5em;
+  margin-top: 0.4em;
+  font-size: $h1-font-size;
+  font-weight: $font-weight-bold;
+  margin-bottom: -18px;
 }
 .sub_documents {
   padding-top: 41px;
@@ -120,7 +123,7 @@
 }
 
 .featured_projects h1 {
-  font-weight: 800;
+  // font-weight: 800;
 }
 
 .slider_control {
@@ -141,9 +144,9 @@
   padding-bottom: 1.5em;
   width: 100%; //Newly added to maintain the hr width to 100%
 
-  a {
-    color: $primary-color;
-  }
+  // a {
+  //   color: $primary-color;
+  // }
 }
 .all_projects {
   color: $secondary-color; /*$secondary-color:$blue-50;*/
@@ -208,6 +211,8 @@
 
 .project_detail_area.detail_section h4 {
   margin-bottom: 8px;
+  font-size: $h2-font-size !important;
+  font-weight: $font-weight-bold !important;
 }
 
 .project_details_sub {
@@ -223,17 +228,21 @@
 .project_details_sub h2 {
   color: $secondary-color; /*$secondary-color:$blue-50;*/
   margin-bottom: 4px;
+  margin-top: 25px;
+}
+
+.project_details p a {
+  color: $primary-color;
 }
 
 .project_detail_area h1 {
-  font-weight: 900;
+  // font-weight: 900;
   color: $secondary-color; /*$secondary-color:$blue-50;*/
   margin: 0;
   line-height: 0.8em;
 }
 
 .project_detail_area h2 {
-  font-weight: 900;
   color: $secondary-color; /*$secondary-color:$blue-50;*/
 }
 
@@ -244,15 +253,23 @@
   margin-top: 4px;
 }
 
+.info-list li strong {
+  min-width: 150px;
+  display: inline-block;
+  font-size: $body-text-size;
+  color: $new-body-text-color;
+}
 .info-list li {
   display: flex;
   padding-bottom: 6px;
   padding-top: 8px;
+  color: $new-body-text-color;
+  font-weight: $font-weight-normal;
 }
 
-.info-list li strong {
-  min-width: 150px;
-  display: inline-block;
+.title_space_adj {
+  margin-bottom: -11px;
+  margin-top: 26px;
 }
 
 .rm_padding {
@@ -363,7 +380,7 @@
 
 .project-second-wrapper {
   display: flex;
-  border-top: 1px solid $highlights-links;
+  border-top: 1px solid $separator-color;
 }
 .project-second-wrapper main {
   padding-top: 18px;
@@ -608,6 +625,9 @@
   h3 {
     margin-bottom: 6px;
     margin-top: 47px;
+    a {
+      color: inherit !important;
+    }
   }
   p {
     color: $primary-color;

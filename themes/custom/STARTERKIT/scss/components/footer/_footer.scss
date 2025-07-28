@@ -13,7 +13,7 @@ footer[role="contentinfo"] {
 }
 
 .footer-text {
-  font-family: $font-family-base;
+  font-family: $main-titles;
   font-size: 0.75rem;
   color: $footer-text-color;
 }
@@ -43,6 +43,7 @@ footer[role="contentinfo"] {
   font-family: $font-family-base;
   font-size: 0.5831rem;
   color: $inverse-color;
+  font-weight: $font-weight-normal;
 }
 
 .social-icons {

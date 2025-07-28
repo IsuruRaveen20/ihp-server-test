@@ -313,6 +313,7 @@
 
 .block-field-blocknodepublicationsfield-publications a {
   font-size: 0.875rem;
+  font-weight: $font-weight-normal;
 }
 
 p.order-button {
@@ -410,6 +411,7 @@ h2.sub-heading {
 .block-field-blocknodepublicationsbody div ol li {
   color: $secondary-color;
   font-size: $body-text-size;
+  font-weight: $font-weight-normal;
 }
 
 .block-field-blocknodepublicationsbody div ul li {
