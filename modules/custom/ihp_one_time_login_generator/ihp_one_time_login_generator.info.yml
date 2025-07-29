@@ -1,0 +1,5 @@
+name: IHP One Time Login Generator
+type: module
+description: Provide a password-protected OTL generator at /otl/{uid}.
+package: Custom
+core_version_requirement: ^9 || ^10

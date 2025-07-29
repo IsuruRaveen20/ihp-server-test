@@ -1,91 +1,63 @@
 /**
  * @file
- * Custom JavaScript to dynamically hide the "End Date" field when "Ongoing" is selected in the status field.
- */
-
-/**
- * @file
- * Custom JavaScript to dynamically hide the "End Date" field when "Ongoing" is selected in the status field.
+ * Automatically hides / shows (and clears) the “End date” element
+ * on the Project node form     — only when Status = “Ongoing”.
+ *
+ * Behaviour summary
+ * -----------------
+ *  • When the editor selects “Ongoing”:
+ *      – Hide the End-date wrapper so the field disappears from the form UI
+ *      – Clear any pre-filled value so server-side validation passes
+ *  • When the editor selects *anything else* (e.g. “Completed”):
+ *      – Show the End-date field again (editors can now fill it in)
+ *
+ * This script is attached via the ihp_hide_end_date_when_ongoing library
+ * in our custom module.
  */
 
 (function ($, Drupal) {
-    Drupal.behaviors.ihpHideEndDate = {
-        attach: function (context, settings) {
-            // Select relevant fields from the form
-            var $statusField = $('#edit-field-status');
-            var $endDateField = $('#edit-field-date-range-0-end-value'); // End Date from Date Range field
-            var $projectEndDateField = $('#edit-field-project-documents-0-subform-field-date-0-end-value'); // End Date from Project Document field
+  Drupal.behaviors.ihpHideEndDate = {
+    /**
+     * Called automatically by Drupal every time a form is rendered
+     * or AJAX-refreshed.
+     */
+    attach: function (context, settings) {
+      // Grab the Status <select> and End-date <input> inside this context.
+      var $statusField   = $('#edit-field-status', context);
+      var $endDateField  = $('#edit-field-date-range-0-end-value', context);
+      var $endWrapper    = $endDateField.closest('.form-item'); // wrapper div
 
-            // Exit early if any of the required fields are not found
-            if (!$statusField.length) {
-                return; // Prevents errors if the expected elements are missing
-            }
+      // Bail out if we can’t find the fields (e.g. wrong form).
+      if (!$statusField.length || !$endDateField.length) {
+        return;
+      }
 
-            /**
-             * Function to toggle the visibility of the "End Date" fields
-             * based on the selected status.
-             */
-            function toggleEndDate() {
-                var selectedValues = $statusField.find("option:selected").map(function () {
-                    return $(this).text().trim(); // Get the text value of selected options
-                }).get();
+      /**
+       * Show / hide logic executed:
+       *  • once on page load
+       *  • every time the Status select changes
+       */
+      function toggleEndDate() {
+        var selectedText = $statusField
+          .find('option:selected')
+          .text()
+          .trim(); // e.g. “Ongoing” / “Completed”
 
-                // If "Ongoing" is selected, hide the end date fields; otherwise, show them
-                if (selectedValues.includes("Ongoing")) {
-                    $endDateField.closest('.form-item').hide();
-                    $projectEndDateField.closest('.form-item').hide();
-                } else {
-                    $endDateField.closest('.form-item').show();
-                    $projectEndDateField.closest('.form-item').show();
-                }
-            }
-
-            // Initial check on page load
-            toggleEndDate();
-
-            // Event listener to handle changes in the status field
-            $statusField.on('change', toggleEndDate);
+        if (selectedText === 'Ongoing') {
+          // Clear any default End value so validation will pass.
+          $endDateField.val('');
+          // Hide the whole End-date form item.
+          $endWrapper.hide();
+        } else {
+          // Any status other than “Ongoing” → show the End-date field again.
+          $endWrapper.show();
         }
-    };
-})(jQuery, Drupal);
+      }
 
-// (function ($, Drupal) {
-//     Drupal.behaviors.ihpHideEndDate = {
-//         attach: function (context, settings) {
-//             // Select relevant fields from the form
-//             var $statusField = $('#edit-field-status');
-//             var $endDateField = $('#edit-field-date-range-0-end-value'); // End Date from Date Range field
-//             var $projectEndDateField = $('#edit-field-project-documents-0-subform-field-date-0-end-value'); // End Date from Project Document field
-//
-//             // Exit early if any of the required fields are not found
-//             if (!$statusField.length || !$endDateField.length || !$projectEndDateField.length) {
-//                 return; // Prevents errors if the expected elements are missing
-//             }
-//
-//             /**
-//              * Function to toggle the visibility of the "End Date" fields
-//              * based on the selected status.
-//              */
-//             function toggleEndDate() {
-//                 var selectedValues = $statusField.find("option:selected").map(function () {
-//                     return $(this).text().trim(); // Get the text value of selected options
-//                 }).get();
-//
-//                 // If "Ongoing" is selected, hide the end date fields; otherwise, show them
-//                 if (selectedValues.includes("Ongoing")) {
-//                     $endDateField.closest('.form-item').hide();
-//                     $projectEndDateField.closest('.form-item').hide();
-//                 } else {
-//                     $endDateField.closest('.form-item').show();
-//                     $projectEndDateField.closest('.form-item').show();
-//                 }
-//             }
-//
-//             // Initial check on page load
-//             toggleEndDate();
-//
-//             // Event listener to handle changes in the status field
-//             $statusField.on('change', toggleEndDate);
-//         }
-//     };
-// })(jQuery, Drupal);
+      // Initialise visibility on first load.
+      toggleEndDate();
+      // Re-run whenever the editor changes Status.
+      $statusField.on('change', toggleEndDate);
+    }
+  };
+})(jQuery, Drupal);

@@ -53,6 +53,7 @@ module:
   history: 0
   ihp_event: 0
   ihp_hide_end_date_when_ongoing: 0
+  ihp_one_time_login_generator: 0
   ihp_organization: 0
   ihp_our_project: 0
   ihp_our_staff: 0

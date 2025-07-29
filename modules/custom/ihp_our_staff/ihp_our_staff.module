@@ -22,7 +22,7 @@ function ihp_our_staff_theme() {
 
     'staff_publications' => [
       'variables' => [
-        'publications' => NULL,
+        'publications_by_year' => [],
         'node' => NULL,
         'profile_data' => NULL,
       ],

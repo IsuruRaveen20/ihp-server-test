@@ -118,6 +118,36 @@ body {
   }
 }
 
+#refinebycontenttype {
+  .facet-item__value {
+    white-space: nowrap;
+  }
+  .item-list {
+    .text_deco {
+      text-decoration: none;
+      text-transform: capitalize;
+      white-space: nowrap;          // Prevents line break
+      word-break: normal;           // Prevents breaking mid-word
+      overflow-wrap: normal;        // Ensures long words don't wrap
+    }
+
+    a {
+      text-decoration: none;
+      color: $highlights_links;
+      font-weight: 500;
+      display: block;
+      white-space: nowrap;          // Prevents line break
+      word-break: normal;           // Prevents breaking mid-word
+      overflow-wrap: normal;        // Ensures long words don't wrap
+
+      &:hover {
+        text-decoration: underline;
+        color: $secondary-color;
+      }
+    }
+  }
+}
+
 .facets-soft-limit-link {
   color: $highlights_links;
   font-weight: 700;
@@ -253,7 +283,7 @@ body {
 }
 
 .field-content {
-  color: $highlights_links;
+  color: $new-body-text-color;
 }
 
 .results-filters {

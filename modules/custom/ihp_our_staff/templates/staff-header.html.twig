@@ -1,9 +1,9 @@
 {#Responsible to Display the Common data of the staff member - Contents top of the buttons#}
-<div class="block block-layout-builder block-field-blocknodepagebody">
+<div class="block block-layout-builder block-field-blocknodepagebody single-profile">
   <div class="new_profile">
-    <div class="profile-content">
+    <div class="profile-content profile-text">
       <div class="title_row">
-        <h1>{{ profile_data.title }}</h1>
+        <h4>{{ profile_data.title }}</h4>
         {% if profile_data.qualifications %}
           {% for qualification in profile_data.qualifications %}
             <span>{{ qualification }}</span>
@@ -13,8 +13,8 @@
         {% endif %}
 
       </div>
-      <h3>{{ profile_data.position }}</h3>
-      <h4>Institute for Health Policy</h4>
+      <p class="des">{{ profile_data.position }}</p>
+      <p class="comp">Institute for Health Policy</p>
       <p class="orcid">
         <span class="label">ORCID: </span>
         <span class="value">{{ profile_data.orcid }}</span>

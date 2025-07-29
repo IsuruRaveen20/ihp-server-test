@@ -12,7 +12,7 @@ dependencies:
 id: tagstaxonomytermname
 theme: STARTERKIT
 region: sidebar_second
-weight: -35
+weight: -34
 provider: null
 plugin: 'facet_block:tags_taxonomy_term_name'
 settings:
