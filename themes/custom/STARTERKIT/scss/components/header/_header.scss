@@ -222,6 +222,10 @@ a:hover {
 .publication_item_header .block-field-blocknodepublicationstitle {
   margin-bottom: -8px;
 }
+// .publication-content .publication_item_header .block.block-layout-builder {
+//   margin-top: -17px;
+// }
+
 .publication_title {
   margin-top: -12px;
 }
@@ -232,4 +236,27 @@ a:hover {
 #page--header {
   display: flex;
   flex-direction: column;
+}
+.publication_item_header
+  .layout.layout--twocol-section.layout--twocol-section--67-33 {
+  margin-top: -8px;
+}
+
+.publication_item_header .block.block-layout-builder {
+  margin-bottom: 0;
+}
+
+.publication_item_header .block.block-layout-builder h3.pub_content_title {
+  margin-top: -8px;
+}
+.publication-content .block-field-blocknodepublicationsfield-abstract h3 {
+  margin-top: 2px;
+  margin-bottom: -9px;
+}
+
+.publication-content .block-field-blocknodepublicationsfield-abstract h4 {
+  margin-top: -51px;
+  margin-bottom: -6px;
+}
+#publication-content-rhs .block-block-content {
 }

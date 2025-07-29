@@ -107,6 +107,29 @@
   display: inline-block;
 }
 
+#press-release-section {
+  margin-top: 1px;
+}
+
+#press-release-section .block.block-layout-builder {
+  margin-bottom: 0 !important;
+}
+
+#press-release-section .block-social-sharing-block {
+  margin-top: 2px;
+  margin-bottom: -9px;
+}
+
+#press-release-section .block.block-layout-builder h4 {
+  margin-top: -27px;
+  margin-bottom: 12px;
+}
+
+#press-release-section .block.block-layout-builder h3 {
+  margin-top: -6px;
+  margin-bottom: -7px;
+}
+
 .block-field-blocknodepress-releasetype,
 #press-release-section .block-inline-blockbasic {
   float: left;
@@ -130,9 +153,9 @@
   max-width: 80% !important;
 }
 
-.block-field-blocknodepress-releasefield-additional-text {
-  margin-top: 80px;
-}
+// .block-field-blocknodepress-releasefield-additional-text {
+//   margin-top: 80px;
+// }
 
 .press-release-downloads {
   margin-left: 1rem;
@@ -158,5 +181,11 @@
     &:hover {
       color: $secondary-color;
     }
+  }
+}
+@media (max-width: 600px) {
+  #press-release-section .block-social-sharing-block {
+    float: left;
+    clear: left;
   }
 }
