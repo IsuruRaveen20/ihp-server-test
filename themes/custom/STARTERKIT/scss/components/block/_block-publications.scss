@@ -56,6 +56,10 @@
   width: 30%;
 }
 
+.block-field-blocknodepublicationsfield-authors-content div a {
+  color: inherit;
+}
+
 .block-field-blocknodepublicationsfield-authors-content .uk-margin:first-child {
   float: left;
   display: inline-block;
@@ -204,6 +208,10 @@
   color: $highlights_links;
 }
 
+.block-field-blocknodepublicationsfield-topics div a {
+  color: inherit;
+}
+
 .block-field-blocknodepublicationsfield-country {
   clear: both;
   border-bottom: 1px solid $border-color-main;
@@ -223,6 +231,10 @@
   margin-top: 5px !important;
 }
 
+.block-field-blocknodepublicationsfield-country div a {
+  color: inherit;
+}
+
 .block-field-blocknodepublicationsfield-dimensions {
   border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
@@ -234,6 +246,10 @@
   float: left;
   display: inline-block;
   width: 30%;
+}
+
+.block-field-blocknodepublicationsfield-dimensions div a {
+  color: inherit;
 }
 
 .block-field-blocknodepublicationsfield-dimensions div .uk-margin {
@@ -254,6 +270,10 @@
   margin-top: 5px !important;
 }
 
+.block-field-blocknodepublicationsfield-pages div a {
+  color: inherit;
+}
+
 .block-field-blocknodepublicationsfield-pages div div:first-child {
   float: left;
   display: inline-block;
@@ -270,6 +290,10 @@
 .block-field-blocknodepublicationsfield-isbn-no div .uk-margin {
   margin-bottom: 5px;
   margin-top: 5px !important;
+}
+
+.block-field-blocknodepublicationsfield-isbn-no div a {
+  color: inherit;
 }
 
 .block-field-blocknodepublicationsfield-isbn-no div div:first-child {
@@ -295,6 +319,10 @@
   margin-top: -5px !important;
 }
 
+.block-field-blocknodepublicationsfield-date div a {
+  color: inherit;
+}
+
 .block-field-blocknodepublicationsfield-date div div:first-child {
   float: left;
   display: inline-block;
@@ -311,6 +339,10 @@
 .block-field-blocknodepublicationsfield-isbn-no-e-version div .uk-margin {
   margin-bottom: 5px;
   margin-top: 5px !important;
+}
+
+.block-field-blocknodepublicationsfield-isbn-no-e-version div a {
+  color: inherit;
 }
 
 .block-field-blocknodepublicationsfield-isbn-no-e-version div div:first-child {
@@ -530,6 +562,9 @@ h2.sub-heading {
   width: 30%;
 }
 
+.block-field-blocknodepublicationsfield-keywords div a {
+  color: inherit;
+}
 .block-field-blocknodepublicationsfield-keywords .uk-margin:first-child {
   float: left;
   display: inline-block;
