@@ -48,7 +48,7 @@ function ihp_admin_hide_form_views_exposed_form_alter(&$form, FormStateInterface
   if ($form['#id'] === 'views-exposed-form-content-page-1') {
     $current_user = \Drupal::currentUser();
     if (!in_array('engineer', $current_user->getRoles(), TRUE)) {
-      foreach (['event', 'vacancy', 'webform'] as $type) {
+      foreach (['event', 'vacancy', 'webform', 'news','media_content','project'] as $type) {
         unset($form['type']['#options'][$type]);
       }
     }
@@ -79,6 +79,9 @@ function ihp_admin_hide_page_attachments(array &$attachments) {
         'event',
         'vacancy',
         'webform',
+        'news',
+        'media_content',
+        'project',
       ];
     }
   }

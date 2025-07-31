@@ -19,7 +19,7 @@ class NodeTypeListBuilderAlter extends NodeTypeListBuilder {
 
     if (!in_array('engineer', $current_user->getRoles(), TRUE)) {
       foreach ($entities as $id => $entity) {
-        if (in_array($id, ['event', 'vacancy', 'webform'])) {
+        if (in_array($id, ['event', 'vacancy', 'webform', 'news', 'media_content', 'project'])) {
           unset($entities[$id]);
         }
       }

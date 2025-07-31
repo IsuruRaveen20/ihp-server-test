@@ -1,0 +1,30 @@
+uuid: 76722d85-5a68-438c-b225-8ae57875dd1b
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:263d43c3-3860-4a47-95b8-67b5844de5d1'
+  module:
+    - block_content
+    - system
+  theme:
+    - STARTERKIT
+id: ourstaff
+theme: STARTERKIT
+region: content_top
+weight: 0
+provider: null
+plugin: 'block_content:263d43c3-3860-4a47-95b8-67b5844de5d1'
+settings:
+  id: 'block_content:263d43c3-3860-4a47-95b8-67b5844de5d1'
+  label: 'Our Staff'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /staff
