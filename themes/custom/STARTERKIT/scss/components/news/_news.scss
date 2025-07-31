@@ -97,7 +97,10 @@
   border-top: 1px solid $primary-color;
   margin-top: 1.8em;
 }
-
+.news-h3-adj {
+  margin-top: -8px;
+  margin-bottom: -6px;
+}
 .news_media {
   h2 {
     font-family: $font-family-base;
@@ -105,7 +108,7 @@
     float: left;
     clear: left;
     margin-bottom: 0.5em;
-    margin-top: -0.3em;
+    margin-top: -0.35em;
     float: left;
   }
 
