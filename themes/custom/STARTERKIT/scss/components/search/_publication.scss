@@ -126,9 +126,9 @@ body {
     .text_deco {
       text-decoration: none;
       text-transform: capitalize;
-      white-space: nowrap;          // Prevents line break
-      word-break: normal;           // Prevents breaking mid-word
-      overflow-wrap: normal;        // Ensures long words don't wrap
+      white-space: nowrap; // Prevents line break
+      word-break: normal; // Prevents breaking mid-word
+      overflow-wrap: normal; // Ensures long words don't wrap
     }
 
     a {
@@ -136,9 +136,9 @@ body {
       color: $highlights_links;
       font-weight: 500;
       display: block;
-      white-space: nowrap;          // Prevents line break
-      word-break: normal;           // Prevents breaking mid-word
-      overflow-wrap: normal;        // Ensures long words don't wrap
+      white-space: nowrap; // Prevents line break
+      word-break: normal; // Prevents breaking mid-word
+      overflow-wrap: normal; // Ensures long words don't wrap
 
       &:hover {
         text-decoration: underline;
@@ -220,7 +220,7 @@ body {
 
       a {
         text-decoration: none;
-        color: $secondary-color;
+        color: $primary-color;
         padding: 0 5px;
         transition: color 0.3s;
 

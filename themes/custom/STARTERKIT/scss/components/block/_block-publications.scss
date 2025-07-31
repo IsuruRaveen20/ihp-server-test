@@ -97,9 +97,16 @@
 .block-field-blocknodepublicationsfield-types div div:first-child {
   float: left;
   display: inline-block;
-  // width: 30%;
-  width: 200px;
+  width: 30%;
+  //width: 274px;
   clear: left;
+}
+.block-field-blocknodepublicationsfield-types a {
+  color: inherit;
+}
+
+.block-field-blocknodepublicationsfield-series div div a {
+  color: inherit;
 }
 
 .block-views-blockpublications-search-rhs-block-1 .uk-margin {
