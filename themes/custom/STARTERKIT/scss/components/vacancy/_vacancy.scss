@@ -111,8 +111,8 @@ form.webform-submission-job-application-form-form {
 
   // Submit button styling for vacancy form
   input[type='submit'] {
-    background-color: $secondary-color;
-    color: $inverse-color;
+    background-color: $secondary-color !important;
+    color: $inverse-color !important;
     padding: 1px 20px;
     border-radius: 4px;
     border: none;

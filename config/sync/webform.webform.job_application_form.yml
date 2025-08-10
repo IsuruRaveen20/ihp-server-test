@@ -1,7 +1,9 @@
 uuid: 32b002b1-6224-4168-850f-b2fa388a1893
 langcode: en
 status: open
-dependencies: {  }
+dependencies:
+  module:
+    - webform_workflows_element
 weight: 0
 open: null
 close: null
@@ -229,5 +231,338 @@ access:
     roles: {  }
     users: {  }
     permissions: {  }
-handlers: {  }
+handlers:
+  applicant_confirmation_email:
+    id: email
+    handler_id: applicant_confirmation_email
+    label: 'Notify to Applicant Confirmation_Email - Applicant'
+    notes: 'When an email is submitted to IHP, a confirmation email will be sent to the applicant to notify them that their submission has been received successfully.'
+    status: true
+    conditions: {  }
+    weight: -50
+    settings:
+      states:
+        - completed
+      to_mail: '[webform_submission:values:email:raw]'
+      to_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: 'New Application for [webform_submission:node:title]'
+      body: '<p>Dear <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:values:first_name]</a><a title="Insert this token into your form">,</a><br><br>Thank you <span class="s1">for</span> applying <span class="s1">for</span> the position of <span class="s2">"</span><a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a><span class="s2">"</span>.</p><p class="p1">We have received your application, and our team will review it shortly.</p><p class="p2">&nbsp;</p><p class="p1">Best regards,<br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br><a title="Insert this token into your form">Recruitment Team</a></p><p><br>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      theme_name: ''
+      parameters: {  }
+      debug: false
+  new_application_submitted:
+    id: email
+    handler_id: new_application_submitted
+    label: 'New Application Submitted - Internal'
+    notes: 'When an application is submitted to IHP, a notification email containing the applicant’s details will be sent to the recruitment team.'
+    status: true
+    conditions: {  }
+    weight: -49
+    settings:
+      states:
+        - completed
+      to_mail: careers@ihp.lk
+      to_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: 'New Application for [webform_submission:node:title]'
+      body: '<p>A new job application has been submitted.</p><p>[webform_submission:values]</p><p><br>View this submission in the admin panel.<br><br>Submitted on [webform_submission:created]<br>Submitted by: [webform_submission:user]</p><p>&nbsp;</p><p class="p1">Please log in to the system <span class="s1">if</span> further action is needed.<br><br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Notification</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      theme_name: ''
+      parameters: {  }
+      debug: false
+  e_mail_on_assistant_send_to_secretary:
+    id: workflows_transition_email
+    handler_id: e_mail_on_assistant_send_to_secretary
+    label: 'E-mail on Assistant – Send to Secretary - Internal'
+    notes: "Assistant – Start Review\r\nTrigger: New Submission → Under Review (Assistant)\r\nSend To: Internal team (assistant or admin)"
+    status: true
+    conditions: {  }
+    weight: -46
+    settings:
+      states:
+        - 'workflow:assistant_send_to_secretary'
+      to_mail: careers@ihp.lk
+      to_options: {  }
+      cc_mail: '[webform_submission:values:email:raw]'
+      cc_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      subject: '[Review Required] Application for [webform_submission:node:title]'
+      body: '<p>Dear Secretary,</p><p>An application for the position of <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a> has been <strong>shortlisted</strong> and forwarded to you for further review.</p><p><strong>Candidate Details:</strong><br>[webform_submission:values]</p><p>Please log in to the system to review and take further action.</p><p>Submitted on [webform_submission:created]<br>Submitted by: [webform_submission:user]</p><p><br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Notification</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: 0
+      exclude_empty: true
+      exclude_empty_checkbox: 0
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      debug: false
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      theme_name: ''
+      parameters: {  }
+  e_mail_secretary_approve:
+    id: workflows_transition_email
+    handler_id: e_mail_secretary_approve
+    label: 'E-mail on Secretary – Approve - Applicant'
+    notes: "Assistant – Send to Secretary  \r\nTrigger: Shortlisted (Sent to Secretary)  -> Approved\r\nSend To: Applicant"
+    status: true
+    conditions: {  }
+    weight: -45
+    settings:
+      states:
+        - 'workflow:secretary_approve'
+      to_mail: '[webform_submission:values:email:raw]'
+      to_options: {  }
+      cc_mail: '[webform_submission:values:email:raw]'
+      cc_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      subject: 'Your Application for [webform_submission:node:title] has been Approved'
+      body: '<p>Dear <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:values:first_name]</a>,</p><p class="p1"><strong>Congratulations!</strong><br>Your application <span class="s1">for</span> the <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a> position has been approved by our recruitment team.</p><p class="p1">We will be in touch with you shortly regarding the next steps.</p><p>Best regards, &nbsp;<br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Team</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: 0
+      exclude_empty: true
+      exclude_empty_checkbox: 0
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      debug: false
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      theme_name: ''
+      parameters: {  }
+  e_mail_secretary_reject:
+    id: workflows_transition_email
+    handler_id: e_mail_secretary_reject
+    label: 'E-mail on Assistant – Reject - Internal'
+    notes: "Assistant – Reject  \r\nTrigger: Under Review (Assistant) → Rejected by Assistant  \r\nSend To: Internal recruitment team"
+    status: true
+    conditions: {  }
+    weight: -47
+    settings:
+      states:
+        - 'workflow:assistant_reject'
+      to_mail: careers@ihp.lk
+      to_options: {  }
+      cc_mail: '[webform_submission:values:email:raw]'
+      cc_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      subject: '[Rejected] Application for [webform_submission:node:title] - Rejected by Assistant'
+      body: '<p>The application for the position <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a><span class="s2"> has been reviewed and <strong>Rejected</strong> by the assistant.</span><br><br><span class="s2"><strong>Candidate Details:</strong></span><br><a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:values]</a></p><p class="p1">Please log in to the system <span class="s1">if</span> further action is needed.<br><br>Submitted on [webform_submission:created]<br>Submitted by: [webform_submission:user]</p><p class="p1"><br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Notification</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: 0
+      exclude_empty: true
+      exclude_empty_checkbox: 0
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      debug: false
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      theme_name: ''
+      parameters: {  }
+  email_on_assistant_start_review_internal:
+    id: workflows_transition_email
+    handler_id: email_on_assistant_start_review_internal
+    label: 'Email on Assistant Start review - Internal'
+    notes: 'When an application is submitted to IHP, a notification email containing the applicant’s details will be sent to the recruitment team.'
+    status: true
+    conditions: {  }
+    weight: -48
+    settings:
+      states:
+        - 'workflow:assistant_start_review'
+      to_mail: careers@ihp.lk
+      to_options: {  }
+      cc_mail: '[webform_submission:values:email:raw]'
+      cc_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      subject: '[Review Started] Application for [webform_submission:node:title]'
+      body: '<p>A new job application has moved into review for the position <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a><span class="s2">.</span><br><br><span class="s2"><strong>Candidate Details:</strong></span><br><a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:values]</a></p><p class="p1"><br>Please log in to the system <span class="s1">if</span> further action is needed.<br>The Assistant may now begin evaluating this application.<br><br>Submitted on [webform_submission:created]<br>Submitted by: [webform_submission:user]<br>&nbsp;</p><p><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Notification</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: 0
+      exclude_empty: true
+      exclude_empty_checkbox: 0
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      debug: false
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      theme_name: ''
+      parameters: {  }
+  e_mail_on_secretary_approve_internal:
+    id: workflows_transition_email
+    handler_id: e_mail_on_secretary_approve_internal
+    label: 'E-mail on Secretary - Approve - Internal'
+    notes: "Secretary – Approved (Internal Notification)  \r\nTrigger: Shortlisted (Sent to Secretary) → Approved by Secretary  \r\nSend To: Internal recruitment team (careers@ihp.lk)"
+    status: true
+    conditions: {  }
+    weight: 6
+    settings:
+      states:
+        - 'workflow:secretary_approve'
+      to_mail: careers@ihp.lk
+      to_options: {  }
+      cc_mail: '[webform_submission:values:email:raw]'
+      cc_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      subject: '[Approved] Application for [webform_submission:node:title] – Approved by Secretary'
+      body: '<p>Dear Secretary,</p><p>An application for the position of <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a> has been <strong>approved</strong> by the <a href="javascript:void(0);" title="Insert this token into your form">[current-user:account-name]</a></p><p><strong>Candidate Details:</strong><br>[webform_submission:values]<br>&nbsp;</p><p class="p2">Please proceed with the next steps.<br>Please log in to the system to review and take further action.</p><p>Submitted on [webform_submission:created]<br>Submitted by: [webform_submission:user]</p><p><br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Notification</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: 0
+      exclude_empty: true
+      exclude_empty_checkbox: 0
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      debug: false
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      theme_name: ''
+      parameters: {  }
+  e_mail_secretary_rejected_internal:
+    id: workflows_transition_email
+    handler_id: e_mail_secretary_rejected_internal
+    label: 'E-mail on Secretary – Rejected - Applicant'
+    notes: "Secretary - Rejected - Applicant (External Notification)\r\nTrigger: Under Review (Secretary) → Rejected\r\nSend To: Applicant"
+    status: true
+    conditions: {  }
+    weight: 7
+    settings:
+      states:
+        - 'workflow:secretary_reject'
+      to_mail: '[webform_submission:values:email:raw]'
+      to_options: {  }
+      cc_mail: '[webform_submission:values:email:raw]'
+      cc_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      subject: 'Update on Your Application for [webform_submission:node:title]'
+      body: '<p>Dear <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:values:first_name]</a>,</p><p class="p1">Thank you for applying for the position of <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a><span class="s2">.</span><br><br>After a careful review of your application, we regret to inform you that you have not been selected to proceed further in the recruitment process.</p><p class="p1">We appreciate the time and effort you put into your application and encourage you to apply <span class="s1">for</span> future openings at <a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a>.</p><p class="p1">We will be in touch with you shortly regarding the next steps.</p><p>Best regards, &nbsp;<br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Team</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: 0
+      exclude_empty: true
+      exclude_empty_checkbox: 0
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      debug: false
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      theme_name: ''
+      parameters: {  }
+  e_mail_secretary_rejected_internal_1:
+    id: workflows_transition_email
+    handler_id: e_mail_secretary_rejected_internal_1
+    label: 'E-mail on Secretary – Rejected - Internal'
+    notes: "Secretary - Rejected (Internal Notification)\r\nTrigger: Secretary to Approve -> Rejected\r\nSend To: Internal recruitment team (careers@ihp.lk)"
+    status: true
+    conditions: {  }
+    weight: 8
+    settings:
+      states:
+        - 'workflow:secretary_reject'
+      to_mail: careers@ihp.lk
+      to_options: {  }
+      cc_mail: '[webform_submission:values:email:raw]'
+      cc_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      subject: '[Rejected}Your Application for [webform_submission:node:title] has been Rejected'
+      body: '<p class="p1">The application <span class="s1">for</span> the position <a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:node:title]</a> has been reviewed and <strong>rejected</strong> by the <a href="javascript:void(0);" title="Insert this token into your form">[current-user:account-name]</a></p><p class="p1"><strong>Candidate Details:</strong><br><a href="javascript:void(0);" title="Insert this token into your form">[webform_submission:values]</a></p><p>&nbsp;</p><p class="p2">Please log in to the system to review and take further action.</p><p>Submitted on [webform_submission:created]<br>Submitted by: [webform_submission:user]</p><p><br><a href="javascript:void(0);" title="Insert this token into your form">[site:name]</a><br>Recruitment Notification<br>&nbsp;</p><p>&nbsp;</p>'
+      excluded_elements: {  }
+      ignore_access: 0
+      exclude_empty: true
+      exclude_empty_checkbox: 0
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      debug: false
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      theme_name: ''
+      parameters: {  }
 variants: {  }
