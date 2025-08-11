@@ -794,51 +794,59 @@ function STARTERKIT_preprocess_node__people__administration(&$variables) {
 }
 
 /**
+ * Shared logic to build profile data array.
+ * 
+ * Senior fellow Profile Data
+ * Research Associates Profile Data
+ * Visiting Scholar Profile Data
+ */
+function build_profile_data($node) {
+  // Get Profile Picture (Media Field)
+  $profile_picture_url = NULL;
+  if (!$node->get('field_media')->isEmpty()) {
+    $media = $node->get('field_media')->entity;
+    if ($media && $media->hasField('field_media_image')) {
+      $file = $media->get('field_media_image')->entity;
+      if ($file instanceof File) {
+        $file_uri = $file->getFileUri();
+        $profile_picture_url = \Drupal::service('file_url_generator')
+          ->generateAbsoluteString($file_uri);
+      }
+    }
+  }
+
+  // Retrieve qualifications
+  $qualifications = [];
+  if ($node->hasField('field_qualifications') && !$node->get('field_qualifications')->isEmpty()) {
+    foreach ($node->get('field_qualifications')->getValue() as $item) {
+      $qualifications[] = $item['value'];
+    }
+  }
+
+  return [
+    'profile_picture_url' => $profile_picture_url,
+    'profile_data' => [
+      'title' => $node->getTitle(),
+      'position' => !$node->get('field_position')->isEmpty() ? $node->get('field_position')->value : 'N/A',
+      'orcid' => !$node->get('field_orcid')->isEmpty() ? $node->get('field_orcid')->value : 'N/A',
+      'bio' => $node->hasField('field_bio') && !$node->get('field_bio')->isEmpty()
+        ? html_entity_decode(strip_tags($node->get('field_bio')->value))
+        : '',
+      'phone' => !$node->get('field_phone')->isEmpty() ? $node->get('field_phone')->value : 'N/A',
+      'email' => !$node->get('field_email')->isEmpty() ? $node->get('field_email')->value : 'N/A',
+      'qualifications' => $qualifications,
+    ],
+  ];
+}
+
+/**
  * Implements template_preprocess_node__people__senior_fellows().
  */
 function STARTERKIT_preprocess_node__people__senior_fellows(&$variables) {
   if ($variables['node']->bundle() === 'people') {
-    //Profile Tab Data
-    $node = $variables['node'];
-
-    // Get Profile Picture (Media Field)
-    $variables['profile_picture_url'] = NULL; // Default to NULL
-
-    if (!$node->get('field_media')->isEmpty()) {
-      $media = $node->get('field_media')->entity; // Get media entity
-      if ($media && $media->hasField('field_media_image')) {
-        $file = $media->get('field_media_image')->entity; // Get file entity
-        if ($file instanceof File) {
-          $file_uri = $file->getFileUri();
-          $variables['profile_picture_url'] = \Drupal::service('file_url_generator')
-            ->generateAbsoluteString($file_uri);
-        }
-      }
-    }
-
-    // Retrieve multi-valued field 'field_qualifications'
-    $qualifications = [];
-    if ($node->hasField('field_qualifications') && !$node->get('field_qualifications')
-        ->isEmpty()) {
-      foreach ($node->get('field_qualifications')->getValue() as $item) {
-        $qualifications[] = $item['value'];
-      }
-    }
-
-    // Prepare profile data in a structured array
-    $variables['senior_profile_data'] = [
-      'title' => $node->getTitle(),
-      'position' => !$node->get('field_position')
-        ->isEmpty() ? $node->get('field_position')->value : 'N/A',
-      'orcid' => !$node->get('field_orcid')
-        ->isEmpty() ? $node->get('field_orcid')->value : 'N/A',
-      'bio' => ($node->hasField('field_bio') && !$node->get('field_bio')->isEmpty()) ? html_entity_decode(strip_tags($node->get('field_bio')->value)) : '',
-      'phone' => !$node->get('field_phone')
-        ->isEmpty() ? $node->get('field_phone')->value : 'N/A',
-      'email' => !$node->get('field_email')
-        ->isEmpty() ? $node->get('field_email')->value : 'N/A',
-      'qualifications' => $qualifications,
-    ];
+    $result = build_profile_data($variables['node']);
+    $variables['profile_picture_url'] = $result['profile_picture_url'];
+    $variables['senior_profile_data'] = $result['profile_data'];
   }
 }
 
@@ -847,47 +855,20 @@ function STARTERKIT_preprocess_node__people__senior_fellows(&$variables) {
  */
 function STARTERKIT_preprocess_node__people__research_associates(&$variables) {
   if ($variables['node']->bundle() === 'people') {
-    //Profile Tab Data
-    $node = $variables['node'];
+    $result = build_profile_data($variables['node']);
+    $variables['profile_picture_url'] = $result['profile_picture_url'];
+    $variables['research_profile_data'] = $result['profile_data'];
+  }
+}
 
-    // Get Profile Picture (Media Field)
-    $variables['profile_picture_url'] = NULL; // Default to NULL
-
-    if (!$node->get('field_media')->isEmpty()) {
-      $media = $node->get('field_media')->entity; // Get media entity
-      if ($media && $media->hasField('field_media_image')) {
-        $file = $media->get('field_media_image')->entity; // Get file entity
-        if ($file instanceof File) {
-          $file_uri = $file->getFileUri();
-          $variables['profile_picture_url'] = \Drupal::service('file_url_generator')
-            ->generateAbsoluteString($file_uri);
-        }
-      }
-    }
-
-    // Retrieve multi-valued field 'field_qualifications'
-    $qualifications = [];
-    if ($node->hasField('field_qualifications') && !$node->get('field_qualifications')
-        ->isEmpty()) {
-      foreach ($node->get('field_qualifications')->getValue() as $item) {
-        $qualifications[] = $item['value'];
-      }
-    }
-
-    // Prepare profile data in a structured array
-    $variables['research_profile_data'] = [
-      'title' => $node->getTitle(),
-      'position' => !$node->get('field_position')
-        ->isEmpty() ? $node->get('field_position')->value : 'N/A',
-      'orcid' => !$node->get('field_orcid')
-        ->isEmpty() ? $node->get('field_orcid')->value : 'N/A',
-      'bio' => $node->hasField('field_bio') ? html_entity_decode(strip_tags($node->get('field_bio')->value)) : '',
-      'phone' => !$node->get('field_phone')
-        ->isEmpty() ? $node->get('field_phone')->value : 'N/A',
-      'email' => !$node->get('field_email')
-        ->isEmpty() ? $node->get('field_email')->value : 'N/A',
-      'qualifications' => $qualifications,
-    ];
+/**
+ * Implements template_preprocess_node__people__visiting_scholars().
+ */
+function STARTERKIT_preprocess_node__people__visiting_scholars(&$variables) {
+  if ($variables['node']->bundle() === 'people') {
+    $result = build_profile_data($variables['node']);
+    $variables['profile_picture_url'] = $result['profile_picture_url'];
+    $variables['visiting_scholar_profile_data'] = $result['profile_data'];
   }
 }
 
