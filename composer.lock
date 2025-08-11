@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "183bbbc6db231e5bbea8e121af8fab2e",
+    "content-hash": "7913b15bb84f5ac529ae0d927b29e4eb",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -4980,72 +4980,6 @@
             }
         },
         {
-            "name": "drupal/path_redirect_import",
-            "version": "2.0.9",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/path_redirect_import.git",
-                "reference": "2.0.9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/path_redirect_import-2.0.9.zip",
-                "reference": "2.0.9",
-                "shasum": "c33d0f9cb1323bdf28432ba67af750f324a2d4c9"
-            },
-            "require": {
-                "drupal/core": ">=9.1",
-                "drupal/migrate_source_csv": "^3.5",
-                "drupal/migrate_tools": "^6.0.2",
-                "drupal/redirect": ">=1.7",
-                "php": ">=7.1"
-            },
-            "require-dev": {
-                "drupal/migrate_plus": ">=5.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.0.9",
-                    "datestamp": "1707311721",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                },
-                "drush": {
-                    "services": {
-                        "drush.services.yml": ">=9"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Pablo López",
-                    "homepage": "https://www.drupal.org/u/plopesc",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "paulocs",
-                    "homepage": "https://www.drupal.org/user/3640109"
-                },
-                {
-                    "name": "plopesc",
-                    "homepage": "https://www.drupal.org/user/282415"
-                }
-            ],
-            "description": "Migrate Drupal redirects from CSV.",
-            "homepage": "https://www.drupal.org/project/path_redirect_import",
-            "support": {
-                "source": "https://git.drupalcode.org/path_redirect_import",
-                "issues": "https://www.drupal.org/project/issues/path_redirect_import"
-            }
-        },
-        {
             "name": "drupal/pathauto",
             "version": "1.13.0",
             "source": {
@@ -5581,6 +5515,62 @@
             }
         },
         {
+            "name": "drupal/stable",
+            "version": "2.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/stable.git",
+                "reference": "2.0.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/stable-2.0.1.zip",
+                "reference": "2.0.1",
+                "shasum": "5da92926e7ce9e08795f62594d70ee7187a888a9"
+            },
+            "require": {
+                "drupal/core": "^9 || ^10"
+            },
+            "type": "drupal-theme",
+            "extra": {
+                "drupal": {
+                    "version": "2.0.1",
+                    "datestamp": "1721132952",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "bnjmnm",
+                    "homepage": "https://www.drupal.org/user/2369194"
+                },
+                {
+                    "name": "lauriii",
+                    "homepage": "https://www.drupal.org/user/1078742"
+                },
+                {
+                    "name": "Rajeshreeputra",
+                    "homepage": "https://www.drupal.org/user/3418561"
+                },
+                {
+                    "name": "star-szr",
+                    "homepage": "https://www.drupal.org/user/1167326"
+                }
+            ],
+            "description": "A base theme using Drupal 8.0.0's core markup and CSS.",
+            "homepage": "https://www.drupal.org/project/stable",
+            "support": {
+                "source": "https://git.drupalcode.org/project/stable"
+            }
+        },
+        {
             "name": "drupal/table_of_contents",
             "version": "2.0.1",
             "source": {
@@ -5772,33 +5762,45 @@
         },
         {
             "name": "drupal/uikit",
-            "version": "3.15.0",
+            "version": "3.16.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/uikit.git",
-                "reference": "8.x-3.15"
+                "reference": "8.x-3.16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/uikit-8.x-3.15.zip",
-                "reference": "8.x-3.15",
-                "shasum": "3c10270d51ba0e967ade5908967bee747ee2b050"
+                "url": "https://ftp.drupal.org/files/projects/uikit-8.x-3.16.zip",
+                "reference": "8.x-3.16",
+                "shasum": "353167e8b64e326338e584a7255a2978c6a24eaa"
             },
             "require": {
-                "drupal/core": "^8 || ^9"
+                "drupal/core": "^8 || ^9 || ^10",
+                "drupal/jquery_ui": "^1.6",
+                "drupal/jquery_ui_dialog": "^2.0"
             },
             "type": "drupal-theme",
             "extra": {
                 "drupal": {
-                    "version": "8.x-3.15",
-                    "datestamp": "1603416087",
+                    "version": "8.x-3.16",
+                    "datestamp": "1672493725",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
                     }
                 }
             },
+            "autoload": {
+                "classmap": [
+                    "src/ScriptHandler.php"
+                ]
+            },
             "notification-url": "https://packages.drupal.org/8/downloads",
+            "scripts": {
+                "subtheme": [
+                    "Drupal\\uikit\\ScriptHandler::subtheme"
+                ]
+            },
             "license": [
                 "GPL-2.0"
             ],
@@ -5809,12 +5811,14 @@
                     "role": "Maintainer"
                 },
                 {
-                    "name": "pfrilling",
-                    "homepage": "https://www.drupal.org/user/169695"
+                    "name": "Andy Blum (andy-blum)",
+                    "homepage": "https://www.drupal.org/u/andy-blum",
+                    "role": "Maintainer"
                 },
                 {
-                    "name": "Richard Buchanan",
-                    "homepage": "https://www.drupal.org/user/2638993"
+                    "name": "Philip Frilling (pfrilling)",
+                    "homepage": "https://www.drupal.org/u/pfrilling",
+                    "role": "Maintainer"
                 }
             ],
             "description": "A lightweight frontend framework with a comprehensive collection of HTML, CSS, and JS components.",

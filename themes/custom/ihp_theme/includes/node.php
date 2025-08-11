@@ -795,7 +795,7 @@ function ihp_theme_preprocess_node__people__administration(&$variables) {
 
 /**
  * Shared logic to build profile data array.
- * 
+ *
  * Senior fellow Profile Data
  * Research Associates Profile Data
  * Visiting Scholar Profile Data
@@ -864,7 +864,7 @@ function ihp_theme_preprocess_node__people__research_associates(&$variables) {
 /**
  * Implements template_preprocess_node__people__visiting_scholars().
  */
-function STARTERKIT_preprocess_node__people__visiting_scholars(&$variables) {
+function ihp_theme_preprocess_node__people__visiting_scholars(&$variables) {
   if ($variables['node']->bundle() === 'people') {
     $result = build_profile_data($variables['node']);
     $variables['profile_picture_url'] = $result['profile_picture_url'];
