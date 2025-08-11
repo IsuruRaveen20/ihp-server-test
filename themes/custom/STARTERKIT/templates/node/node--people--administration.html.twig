@@ -92,9 +92,9 @@
       <div class="layout__region layout__region--content">
         <div class="block block-layout-builder block-field-blocknodepagebody">
           <div class="new_profile">
-            <div class="profile-content">
+            <div class="profile-content profile-text">
               <div class="title_row">
-                <h1>{{ title }}</h1>
+                <h4>{{ title }}</h4>
                 {% if qualifications %}
                   {% for qualification in qualifications %}
                     <span>{{ qualification }}</span>
@@ -103,7 +103,7 @@
                   <p>No qualifications available.</p>
                 {% endif %}
               </div>
-              <h3>{{ position }}</h3>
+              <p class="des">{{ position }}</p>
             </div>
             <img
               src="{{ profile_picture_url }}"

@@ -70,7 +70,7 @@
 #}
 {% set profile_path = path('<current>') %}
 
-<article{{ attributes.addClass('uk-article') }}>
+<article{{ attributes.addClass('uk-article','single-profile') }}>
 
   {{ title_prefix }}
   {% if not page %}
@@ -94,9 +94,9 @@
       <div class="layout__region layout__region--content">
         <div class="block block-layout-builder block-field-blocknodepagebody">
           <div class="new_profile">
-            <div class="profile-content">
+            <div class="profile-content profile-text">
               <div class="title_row">
-                <h1>{{ research_profile_data.title }}</h1>
+                <h4>{{ research_profile_data.title }}</h4>
                 {% if research_profile_data.qualifications %}
                   {% for qualification in research_profile_data.qualifications %}
                     <span>{{ qualification }}</span>
@@ -106,8 +106,8 @@
                 {% endif %}
 
               </div>
-              <h3>{{ research_profile_data.position }}</h3>
-              <h4>Institute for Health Policy</h4>
+              <p class="des">{{ research_profile_data.position }}</p>
+              <p class="comp">Institute for Health Policy</p>
               <p class="orcid">
                 <span class="label">ORCID: </span>
                 <span class="value">{{ research_profile_data.orcid }}</span>
