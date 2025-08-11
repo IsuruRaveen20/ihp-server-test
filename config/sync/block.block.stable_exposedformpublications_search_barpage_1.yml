@@ -1,0 +1,28 @@
+uuid: 5df678a4-f287-4507-9996-8b5179b01bbe
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.publications_search_bar
+  module:
+    - system
+    - views
+  theme:
+    - stable
+id: stable_exposedformpublications_search_barpage_1
+theme: stable
+region: content
+weight: -41
+provider: null
+plugin: 'views_exposed_filter_block:publications_search_bar-page_1'
+settings:
+  id: 'views_exposed_filter_block:publications_search_bar-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search/publications

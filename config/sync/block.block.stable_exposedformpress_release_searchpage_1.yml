@@ -1,0 +1,28 @@
+uuid: 3bee0b4b-a432-4afc-ab93-69f80b446254
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.press_release_search
+  module:
+    - system
+    - views
+  theme:
+    - stable
+id: stable_exposedformpress_release_searchpage_1
+theme: stable
+region: content
+weight: -40
+provider: null
+plugin: 'views_exposed_filter_block:press_release_search-page_1'
+settings:
+  id: 'views_exposed_filter_block:press_release_search-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /press-releases

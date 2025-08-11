@@ -1,0 +1,22 @@
+uuid: adff01e2-e398-4fee-b449-510c550df3bb
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ihp_theme
+_core:
+  default_config_hash: xTavfpdw2vnRvDzoxdF4cZblUzdpdlnarnOOkEFF2KY
+id: ihp_theme_messages
+theme: ihp_theme
+region: header
+weight: -29
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

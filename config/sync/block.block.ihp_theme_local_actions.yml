@@ -1,0 +1,20 @@
+uuid: a53c3283-e1ce-4702-9c18-2f7a2b8f4a89
+langcode: en
+status: false
+dependencies:
+  theme:
+    - ihp_theme
+_core:
+  default_config_hash: EatIoBoQJUKfB3eBryKY5tlvjvLx_UkSNFTD2JAZtt0
+id: ihp_theme_local_actions
+theme: ihp_theme
+region: content
+weight: -19
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

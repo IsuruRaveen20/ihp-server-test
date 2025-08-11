@@ -8,9 +8,9 @@ dependencies:
     - block_content
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: home_discoverourresearch
-theme: STARTERKIT
+theme: ihp_theme
 region: content
 weight: -28
 provider: null

@@ -94,7 +94,6 @@ module:
   page_cache: 0
   path: 0
   path_alias: 0
-  path_redirect_import: 0
   redirect: 0
   redirect_404: 0
   redirect_domain: 0
@@ -136,8 +135,8 @@ module:
 theme:
   olivero: 0
   claro: 0
-  stable: 0
   uikit: 0
-  STARTERKIT: 0
+  ihp_theme: 0
   uikit_subtheme: 0
+  stable: 0
 profile: standard

@@ -1,0 +1,23 @@
+uuid: bbe8d875-d126-4b52-9545-0201a0b60487
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - ihp_theme
+_core:
+  default_config_hash: CQcpiLCTaENVGj5_sFfdJyMHUVRKIBxPxVmWHKVQwYw
+id: ihp_theme_search
+theme: ihp_theme
+region: sidebar_first
+weight: -11
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: Search
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

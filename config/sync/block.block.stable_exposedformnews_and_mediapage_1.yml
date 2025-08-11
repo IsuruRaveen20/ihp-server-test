@@ -1,0 +1,28 @@
+uuid: a2358d82-c0ef-40a3-ab1f-b374dd86d2ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.news_and_media
+  module:
+    - system
+    - views
+  theme:
+    - stable
+id: stable_exposedformnews_and_mediapage_1
+theme: stable
+region: content
+weight: -37
+provider: null
+plugin: 'views_exposed_filter_block:news_and_media-page_1'
+settings:
+  id: 'views_exposed_filter_block:news_and_media-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /news-and-media

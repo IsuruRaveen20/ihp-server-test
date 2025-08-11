@@ -1,0 +1,102 @@
+// ihp_theme.theme.scss
+
+@import "font";
+@import "layout";
+@import "siderbar";
+@import "variables";
+
+//Base
+@import "base/basis"; //Base Design
+@import "base/type"; //Text Sizes
+
+//Components/block
+@import "components/block/block-article";
+@import "components/block/block-block-topics";
+@import "components/block/block-discovery-research";
+@import "components/block/block-highlights";
+@import "components/block/block-layout-builder";
+@import "components/block/block-news";
+@import "components/block/block-presentation";
+@import "components/block/block-press-release";
+@import "components/block/block-project";
+@import "components/block/block-publications";
+@import "components/block/block-social-share";
+@import "components/block/block-staff";
+@import "components/block/blok-research";
+
+//Components/blog
+@import "components/blog/blog";
+
+//Components/buttons
+@import "components/buttons/buttons";
+
+//Components/content
+@import "components/content/about/about";
+@import "components/content/article/article";
+@import "components/content/dataset/dataset";
+@import "components/content/event/event";
+@import "components/content/file/file";
+@import "components/content/gallery/gallery";
+@import "components/content/network/network";
+@import "components/content/presentation/presentation-view";
+@import "components/content/press-release/press-release";
+@import "components/content/projects/projects";
+@import "components/content/publications/publications";
+@import "components/content/publications/publications-search";
+@import "components/content/reports/reports";
+@import "components/content/research/research";
+@import "components/content/service-card/service-card";
+@import "components/content/staff/staff";
+@import "components/content/taxonomy/taxonomy";
+@import "components/content/training/training";
+
+//Components/field
+@import "components/field/field";
+
+//Components/footer
+@import "components/footer/footer";
+
+//Components/form
+@import "components/form/form";
+@import "components/form/form-publications";
+@import "components/form/form-search";
+@import "components/form/form-user";
+
+//Components/header
+@import "components/header/header";
+
+//Components/navigation
+@import "components/navigation/navigation";
+
+//Components/pagination
+@import "components/pagination/pagination";
+
+//Components/responsive
+@import "components/responsive/responsive";
+
+//Components/slider
+@import "components/slider/slider";
+
+//Components/search
+@import "components/search/publication";
+
+@import "components/news/news";
+@import "components/search/common";
+
+//Components/stafflist
+@import "components/staffList/staffList";
+
+//Components/common
+@import "components/search/common";
+
+//Components/Project
+@import "components/project/our_projects";
+
+//Components/OrganizationSlider
+@import "components/organization_sliders/organization_slider";
+
+//Components/vacancy
+@import "components/vacancy/vacancy";
+
+//Components/Common
+@import "components/common/common";

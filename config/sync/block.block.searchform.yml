@@ -5,9 +5,9 @@ dependencies:
   module:
     - search
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: searchform
-theme: STARTERKIT
+theme: ihp_theme
 region: navbar
 weight: -19
 provider: null

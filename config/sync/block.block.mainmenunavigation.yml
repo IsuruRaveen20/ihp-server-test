@@ -7,9 +7,9 @@ dependencies:
   module:
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: mainmenunavigation
-theme: STARTERKIT
+theme: ihp_theme
 region: footer
 weight: -22
 provider: null

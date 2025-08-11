@@ -1,0 +1,30 @@
+uuid: c38053b9-9d40-4b69-85e1-301e27419b27
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:ef508dda-0d36-4a3f-8d52-703cb2b3ab3a'
+  module:
+    - block_content
+    - system
+  theme:
+    - stable
+id: stable_home_ihp
+theme: stable
+region: content
+weight: -31
+provider: null
+plugin: 'block_content:ef508dda-0d36-4a3f-8d52-703cb2b3ab3a'
+settings:
+  id: 'block_content:ef508dda-0d36-4a3f-8d52-703cb2b3ab3a'
+  label: Home_IHP
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

@@ -1,0 +1,25 @@
+uuid: 6e1b1816-9e14-416f-bcdb-1c48a0dd6dc3
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:55c2a1b8-30db-486e-b282-d5cc0ba8a075'
+  module:
+    - block_content
+  theme:
+    - stable
+id: stable_footerwidgets
+theme: stable
+region: footer
+weight: 0
+provider: null
+plugin: 'block_content:55c2a1b8-30db-486e-b282-d5cc0ba8a075'
+settings:
+  id: 'block_content:55c2a1b8-30db-486e-b282-d5cc0ba8a075'
+  label: 'Footer Widgets'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

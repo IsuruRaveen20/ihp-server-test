@@ -1,0 +1,27 @@
+uuid: f0c5447e-3fac-422c-aedf-9fddd5c9384e
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - stable
+_core:
+  default_config_hash: 4fVayExvgIhLBToDaBIqEWMdCjdQdKNWAlZ2-w8OoJ4
+id: stable_footer
+theme: stable
+region: footer
+weight: -6
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: 'Footer menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

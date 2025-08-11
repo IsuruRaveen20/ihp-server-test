@@ -1,0 +1,24 @@
+uuid: c250ddde-ca96-4a1c-8a95-f6b1546de6e4
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - stable
+id: stable_breadcrumbs
+theme: stable
+region: header
+weight: -30
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '<front>'

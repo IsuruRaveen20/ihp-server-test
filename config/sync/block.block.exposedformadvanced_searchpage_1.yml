@@ -8,9 +8,9 @@ dependencies:
     - system
     - views
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: exposedformadvanced_searchpage_1
-theme: STARTERKIT
+theme: ihp_theme
 region: content
 weight: -36
 provider: null

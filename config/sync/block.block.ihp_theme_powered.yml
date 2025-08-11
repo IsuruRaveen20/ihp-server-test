@@ -1,0 +1,22 @@
+uuid: 80c219a0-1f6e-49bf-a98a-fad97bc27834
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - ihp_theme
+_core:
+  default_config_hash: YlfqbYf2dNaDZpO5VYlelGj_GEZ2ZA99on8YJ_DZOp0
+id: ihp_theme_powered
+theme: ihp_theme
+region: footer
+weight: -5
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

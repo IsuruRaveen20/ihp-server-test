@@ -8,9 +8,9 @@ dependencies:
     - facets
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: publicationtypeadvancedsearch
-theme: STARTERKIT
+theme: ihp_theme
 region: sidebar_second
 weight: -24
 provider: null

@@ -1,0 +1,171 @@
+//Main Forms related SCSS
+
+.views-exposed-form {
+  // padding: 2% 0;
+  padding-top: 0;
+}
+
+.uk-form-controls .uk-input,
+.uk-form-controls .uk-select,
+.uk-form-controls .uk-textarea {
+  font-size: 0.875rem;
+}
+
+/* Gets applied to the overall form (block) */
+.front #searchform {
+  /* padding-top: 15px;  To leave no gap between useraccountmenu and this 5vh */
+  position: absolute;
+  right: 0px;
+  top: 1px;
+  padding-right: 0;
+  width: min-content;
+  /*NOTE: The "right" above creates a horizontal scroll-bar (since search is at far right corner). "Left" also does and is larger. */
+}
+
+/* Have to target only the first div within "#search-block-form". This CSS is applied to a container of the textfield */
+.front #search-block-form div:first-child {
+  position: relative;
+  top: 105px;
+  width: 200%;
+  right: 120%;
+  transition: all 0.3s ease;
+  visibility: hidden;
+  opacity: 0;
+  /* Opacity used to give a "fade-in/out" effect */
+  z-index: 99999;
+}
+
+/* NOTE this CSS is the same for both inner and front pages */
+/* Toggle visibility when hovering */
+#searchform:hover #search-block-form div:first-child {
+  visibility: visible;
+  opacity: 1;
+}
+
+div#edit-actions {
+  display: flex;
+  clear: both;
+  justify-content: space-between;
+  gap: 15px;
+}
+@media (max-width: 812px) {
+  div#edit-actions {
+    justify-content: flex-start;
+  }
+}
+
+/* "#edit-actions" is the ID of the parent element of the "SEARCH" button. */
+/* #edit-actions>input is the "SEARCH" button*/
+/* NOTE this CSS is the same for both inner and front pages */
+#search-block-form .form-actions .uk-button-default {
+  transition: all 0.3s ease;
+  background-color: $highlights-bg-color;
+  border: none;
+  color: $white;
+  font-family: $font-family-base;
+}
+
+#search-block-form #edit-actions > input:hover,
+.uk-button-default {
+  color: $secondary-color;
+}
+
+.user-login-form #edit-submit {
+  color: $secondary-color;
+}
+
+/* NOTE this and above CSS is same for both inner and front pages */
+#edit-actions > input:hover {
+  /*color: black;*/
+}
+
+.uk-button-default:hover {
+  color: $primary-color !important;
+}
+/* CSS for search form on inner pages */
+.inner #searchform {
+  position: absolute;
+  padding-top: 8.75%;
+  right: -60px;
+}
+
+/* Targeting first div child. Gets applied to a container of the textfield */
+.inner #search-block-form div:first-child {
+  position: relative;
+  top: 110px;
+  width: 150%;
+  right: 70%;
+  transition: all 0.3 ease;
+  visibility: hidden;
+  opacity: 0;
+  z-index: 99999;
+}
+
+/* are the following two styles used..? */
+#ihp-theme-search {
+  position: relative;
+  top: 18%;
+}
+
+/* "edit-keys" is the ID of the textfield. */
+#edit-keys {
+  transition: all 0.5s ease;
+  /**display: none;**/
+}
+
+#edit-comment-body-0-format {
+  display: none;
+}
+
+/* Textfield becomes visible when hovering over the block */
+#ihp-theme-search:hover #edit-keys {
+  display: block;
+}
+
+/* This is added to make it possible to trigger the search box on mobile too. */
+#ihp-theme-search:active #edit-keys {
+  display: block;
+}
+
+/* Styles to be applied to block when hovering. Position needs to be adjusted or else textfield appears above the level of the navbar items. */
+#ihp-theme-search:hover {
+  transition: all 0.5s ease-in-out;
+  position: relative;
+  top: 28%;
+}
+
+#edit-field-types-target-id-collapsible {
+  border: 1px solid $secondary-color;
+  margin-left: 4.75%;
+  margin-right: 4.75%;
+}
+
+div#edit-actions--2 {
+  display: block;
+  clear: both;
+}
+
+#edit-field-topics-target-id-collapsible--2 li a,
+#edit-field-types-target-id-collapsible--2 li a,
+#edit-field-authors-target-id-collapsible--2 li a {
+  padding: 0 10px;
+  background: $inverse-color;
+  color: #999;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+#edit-field-topics-target-id-collapsible--2,
+#edit-field-types-target-id-collapsible--2,
+#edit-field-authors-target-id-collapsible--2 {
+  width: 23%;
+  float: left;
+  background: $inverse-color;
+  border: 1px solid $border-color-main;
+}
+
+#edit-field-topics-target-id-collapsible--2,
+#edit-field-types-target-id-collapsible--2 {
+  border: 1px solid $border-color-main;
+  margin-right: 15.2%;
+}

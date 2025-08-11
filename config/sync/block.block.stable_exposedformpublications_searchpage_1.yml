@@ -1,0 +1,28 @@
+uuid: ddc97a2c-72af-457e-9779-810a98930653
+langcode: en
+status: false
+dependencies:
+  config:
+    - views.view.publications_search
+  module:
+    - system
+    - views
+  theme:
+    - stable
+id: stable_exposedformpublications_searchpage_1
+theme: stable
+region: content
+weight: -22
+provider: null
+plugin: 'views_exposed_filter_block:publications_search-page_1'
+settings:
+  id: 'views_exposed_filter_block:publications_search-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /publications/our-publications
