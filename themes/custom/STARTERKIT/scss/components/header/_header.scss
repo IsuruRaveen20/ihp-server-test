@@ -49,7 +49,7 @@ header h1 {
 .uk-navbar-nav > li > a,
 .uk-navbar-nav > li > span {
   color: $inverse-color;
-  font-size: 0.8331rem;
+  font-size: $menubar-font-size;
   // font-family: $font-family-base;
   font-family: $main-titles;
   text-decoration: none;
