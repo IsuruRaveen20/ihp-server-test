@@ -87,7 +87,7 @@
           <div class="new_profile">
             <div class="profile-content profile-text">
               <div class="title_row">
-                <h4>{{ senior_profile_data.title }}</h4>
+                <h3>{{ senior_profile_data.title }}</h3>
                 {% if senior_profile_data.qualifications %}
                   {% for qualification in senior_profile_data.qualifications %}
                     <span>{{ qualification }}</span>
@@ -118,7 +118,7 @@
             <div class="content active" id="profile">
               <p>{{ senior_profile_data.bio }}</p>
               <div class="profile_contact_details">
-                <h3>CONTACT INFORMATION</h3>
+                <p class="profile-sub">CONTACT INFORMATION</p>
                 <p class="contacts">
                   <span class="tel">{{ senior_profile_data.phone }}</span>
                 </p>

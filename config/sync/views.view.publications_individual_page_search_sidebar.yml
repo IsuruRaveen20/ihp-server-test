@@ -532,9 +532,6 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
-              assistant: '0'
-              secretary: '0'
-              engineer: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -589,9 +586,6 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
-              assistant: '0'
-              secretary: '0'
-              engineer: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -646,9 +640,6 @@ display:
               research_content_manager: '0'
               media_content_manager: '0'
               content_owner: '0'
-              assistant: '0'
-              secretary: '0'
-              engineer: '0'
             reduce: false
           is_grouped: false
           group_info:

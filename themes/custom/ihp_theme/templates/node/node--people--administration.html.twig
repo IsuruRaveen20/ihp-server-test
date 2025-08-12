@@ -68,7 +68,7 @@
  * @ingroup uikit_themeable
  */
 #}
-<article{{ attributes.addClass('uk-article') }}>
+<article{{ attributes.addClass('uk-article','single-profile') }}>
 
   {{ title_prefix }}
   {% if not page %}
@@ -94,7 +94,7 @@
           <div class="new_profile">
             <div class="profile-content profile-text">
               <div class="title_row">
-                <h4>{{ title }}</h4>
+                <h3>{{ title }}</h3>
                 {% if qualifications %}
                   {% for qualification in qualifications %}
                     <span>{{ qualification }}</span>
@@ -116,7 +116,7 @@
             </p>
 
             <div class="profile_contact_details">
-              <h3>CONTACT INFORMATION</h3>
+              <p class="profile-sub">CONTACT INFORMATION</p>
               <p class="contacts">
                 <span class="tel">{{ phone }}</span>
                 {# <span>Ext : 405</span>#}

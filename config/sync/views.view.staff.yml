@@ -724,7 +724,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
+          element_type: p
           element_class: ''
           element_label_type: ''
           element_label_class: ''
@@ -788,7 +788,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: div
+          element_type: p
           element_class: view-profile
           element_label_type: ''
           element_label_class: ''
@@ -1168,7 +1168,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
+          element_type: p
           element_class: ''
           element_label_type: ''
           element_label_class: ''
@@ -1652,7 +1652,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"layout layout--onecol\">\r\n  <div class=\"new_profile\">\r\n    <div class=\"profile-content\">\r\n       <div class=\"title_row\">\r\n         <h1>{{ title }}</h1>\r\n            <span>{{ field_qualifications }}</span>\r\n        </div>\r\n         <h3>{{ field_position }}</h3>\r\n            {{ field_bio }}\r\n    </div>\r\n    {{ field_media }} \r\n </div>\r\n</div>"
+            text: "<div class=\"layout layout--onecol\">\r\n  <div class=\"new_profile\">\r\n    <div class=\"profile-content profile-text\">\r\n       <div class=\"title_row\">\r\n         <h3>{{ title }}</h3>\r\n            <span>{{ field_qualifications }}</span>\r\n        </div>\r\n         <p class=\"des align-adj\">{{ field_position }}</p>\r\n            {{ field_bio }}\r\n    </div>\r\n    {{ field_media }} \r\n </div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false
@@ -2110,7 +2110,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
+          element_type: p
           element_class: ''
           element_label_type: ''
           element_label_class: ''
@@ -2494,7 +2494,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
+          element_type: p
           element_class: ''
           element_label_type: ''
           element_label_class: ''
@@ -2558,7 +2558,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: div
+          element_type: p
           element_class: view-profile
           element_label_type: ''
           element_label_class: ''
@@ -2938,14 +2938,14 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
-          element_class: ''
+          element_type: p
+          element_class: des
           element_label_type: ''
           element_label_class: ''
           element_label_colon: false
           element_wrapper_type: ''
           element_wrapper_class: ''
-          element_default_classes: true
+          element_default_classes: false
           empty: ''
           hide_empty: false
           empty_zero: false
@@ -3360,7 +3360,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: ''
+          element_type: p
           element_class: ''
           element_label_type: ''
           element_label_class: ''
@@ -3424,7 +3424,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: div
+          element_type: p
           element_class: view-profile
           element_label_type: ''
           element_label_class: ''
@@ -3868,7 +3868,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: div
+          element_type: p
           element_class: view-profile
           element_label_type: ''
           element_label_class: ''
