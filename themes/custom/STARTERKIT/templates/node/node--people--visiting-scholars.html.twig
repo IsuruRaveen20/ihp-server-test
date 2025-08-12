@@ -87,7 +87,7 @@
           <div class="new_profile">
             <div class="profile-content profile-text">
               <div class="title_row">
-                <h4>{{ visiting_scholar_profile_data.title }}</h4>
+                <h3>{{ visiting_scholar_profile_data.title }}</h3>
                 {% if visiting_scholar_profile_data.qualifications %}
                   {% for qualification in visiting_scholar_profile_data.qualifications %}
                     <span>{{ qualification }}</span>
@@ -118,7 +118,7 @@
             <div class="content active" id="profile">
               <p>{{ visiting_scholar_profile_data.bio }}</p>
               <div class="profile_contact_details">
-                <h3>CONTACT INFORMATION</h3>
+                <p class="profile-sub">CONTACT INFORMATION</p>
                 <p class="contacts">
                   <span class="tel">{{ visiting_scholar_profile_data.phone }}</span>
                 </p>
