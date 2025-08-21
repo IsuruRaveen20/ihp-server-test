@@ -222,13 +222,14 @@ ul.social-icons {
 
 .n_media_tags {
   font-size: $tag-text-size;
-  color: $black;
+  color: $primary-color;
 }
 
 .n_media_related_body {
   li {
     font-size: 1rem;
     color: $primary-color;
+    margin-left: 1.5em;
   }
 }
 
@@ -236,7 +237,7 @@ ul.social-icons {
   font-size: 1rem;
 
   p {
-    color: $black;
+    color: $primary-color;
   }
 }
 
