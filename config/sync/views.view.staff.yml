@@ -1652,7 +1652,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"layout layout--onecol\">\r\n  <div class=\"new_profile\">\r\n    <div class=\"profile-content profile-text\">\r\n       <div class=\"title_row\">\r\n         <h3>{{ title }}</h3>\r\n            <span>{{ field_qualifications }}</span>\r\n        </div>\r\n         <p class=\"des align-adj\">{{ field_position }}</p>\r\n            {{ field_bio }}\r\n    </div>\r\n    {{ field_media }} \r\n </div>\r\n</div>"
+            text: "<div class=\"layout layout--onecol\">\r\n  <div class=\"new_profile\">\r\n    <div class=\"profile-content profile-text\">\r\n       <div class=\"title_row\">\r\n         <h4>{{ title }}</h4>\r\n            <span>{{ field_qualifications }}</span>\r\n        </div>\r\n         <p class=\"des align-adj\">{{ field_position }}</p>\r\n            {{ field_bio }}\r\n    </div>\r\n    {{ field_media }} \r\n </div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false
