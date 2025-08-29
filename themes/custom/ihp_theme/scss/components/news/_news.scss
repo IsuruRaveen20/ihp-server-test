@@ -239,6 +239,7 @@ ul.social-icons {
 
   p {
     color: $primary-color;
+    font-weight: $font-weight-normal;
   }
 }
 
@@ -306,6 +307,6 @@ ul.social-icons {
     }
   }
   p {
-    color: $secondary-color;
+    //color: $secondary-color;
   }
 }

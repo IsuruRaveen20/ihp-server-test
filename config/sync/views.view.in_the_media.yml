@@ -250,7 +250,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"latest-news-view-row views-row clearfix row\">\r\n    <div class=\"in-the-media views-row clearfix row\">\r\n          <div class=\"ihp-results-block views-col\" style=\"width: 100%\">\r\n                \r\n                     <p class=\"viewdate-contenttype-area\">\r\n                            <span class=\"field-content news-search-view-date\">\r\n                                     <time datetime=\"2021-04-01T12:00:00Z\">{{ field_date }}</time>\r\n                            </span>\r\n                     </p>\r\n                 \r\n                  \r\n                      <h3 class=\"results-block-title\">{{ title }}</h3>\r\n                  \r\n                  \r\n                      <p> {{ field_source }}  </p>\r\n                  \r\n             </div>\r\n          </div>\r\n</div>"
+            text: "<div class=\"latest-news-view-row views-row clearfix row\">\r\n    <div class=\"in-the-media views-row clearfix row\">\r\n          <div class=\"ihp-results-block views-col\" style=\"width: 100%\">\r\n                     <p class=\"viewdate-contenttype-area\">\r\n                        <span class=\"field-content publication-search-view-date\">\r\n                          {{ field_source }}\r\n                        </span>\r\n                         <span class=\"field-content publication-search-view-ownership\">{{ field_date }}</span>\r\n                     </p>\r\n                      <h3 class=\"results-block-title\">{{ title }}</h3>\r\n             </div>\r\n          </div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false
