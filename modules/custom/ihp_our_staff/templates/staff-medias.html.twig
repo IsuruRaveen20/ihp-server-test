@@ -19,20 +19,21 @@
     <div class="uk-grid">
       <div class="full-width-grid-row single-profile">
         {% for media in medias %}
-          <div class="news_media">
-            <div class="publication-search-view-col media" style="width: 100%">
-              <div class="views-field views-field-field-date">
-                <p class="publication-viewdate">
-                  <span class="field-content news-search-view-date">
-                    <time datetime="{{ media.date }}"> {{ media.date }}</time>
-                  </span>
-                </p>
-              </div>
-              <h3 class="media_titles">
-                <a href="{{ media.url }}" hreflang="en">{{ media.title }}</a></h3>
-              <p>{{ media.source }}</p>
-            </div>
+        <div class="latest-news-view-row views-row clearfix row">
+        <div class="in-the-media views-row clearfix row">
+          <div class="ihp-results-block views-col" style="width: 100%">
+              <p class="viewdate-contenttype-area">
+                <span class="field-content publication-search-view-date">
+                  {{ media.source }}
+                </span>
+                <span class="field-content publication-search-view-ownership">
+                  {{ media.date }}
+                </span>
+              </p>
+                <h3 class="results-block-title">{{ media.title }}</h3>
+             </div>
           </div>
+       </div>
         {% endfor %}
       </div>
     </div>
