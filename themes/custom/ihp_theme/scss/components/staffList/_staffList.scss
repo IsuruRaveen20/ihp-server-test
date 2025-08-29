@@ -668,6 +668,7 @@
 
       h4 {
         margin-top: 0 !important;
+        font-size: $intern-name-size;
       }
       p,
       .title_row {
@@ -732,6 +733,11 @@
   }
   .publication-search-view-col {
     border-bottom: none !important;
+    h3 {
+      a {
+        font-weight: inherit !important;
+      }
+    }
   }
 }
 
