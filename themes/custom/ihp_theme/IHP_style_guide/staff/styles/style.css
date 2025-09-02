@@ -62,7 +62,6 @@
   text-align: left !important;
 }
 
-
 .grid-item h4.font-size-adj {
   font-size: 1.25rem !important;
 }
@@ -637,4 +636,23 @@ new_profile .profile-content .title_row {
 }
 #senior_fellows .grid-content h4 {
   font-size: 1.15rem !important;
+}
+/* publication-years styles*/
+.publication-years {
+  list-style: none;
+  padding-left: 0;
+}
+.publication-years ul {
+  float: left;
+  margin-bottom: 1em;
+}
+.publication-years li {
+  float: left;
+}
+.publication-years li ul {
+  list-style: none;
+}
+
+.publication-years li ul li .ihp-results-block {
+  float: left;
 }

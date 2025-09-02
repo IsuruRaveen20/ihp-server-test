@@ -166,7 +166,7 @@ class IhpOurStaffController extends ControllerBase {
       'status' => 1,
     ]);
 
-    $data = [];
+    $grouped_data = [];
 
     /** @var \Drupal\node\Entity\Node $publication */
     foreach ($publications as $publication) {
@@ -204,7 +204,7 @@ class IhpOurStaffController extends ControllerBase {
         }
       }
 
-      $data[] = [
+      $publication_data = [
         'title' => $publication->label(),
         'short_description' => strip_tags($publication->get('field_short_description')->value ?? ''),
         'url' => $publication->toUrl()->toString(),
@@ -214,11 +214,20 @@ class IhpOurStaffController extends ControllerBase {
         'publication_name' => !empty($publication_types) ? implode(', ', $publication_types) : 'N/A',
         'field_ownership' => !empty($ownership_terms) ? implode(', ', $ownership_terms) : 'N/A',
       ];
+
+      // Group by year
+      if (!isset($grouped_data[$year])) {
+        $grouped_data[$year] = [];
+      }
+      $grouped_data[$year][] = $publication_data;
     }
+
+    // Sort years in descending order (most recent first)
+    krsort($grouped_data);
 
     return [
       '#theme' => 'staff_publications',
-      '#publications' => $data,
+      '#publications' => $grouped_data,
       '#node' => $person,
       '#profile_data' => $this->getStaffProfileDetails($person),
       '#cache' => ['contexts' => ['url']],

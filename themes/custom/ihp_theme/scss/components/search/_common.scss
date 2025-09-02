@@ -74,6 +74,27 @@
   }
 }
 
+/* Staff Profile publications tab year grouping */
+.publication-years {
+  list-style: none;
+  padding-left: 0;
+}
+.publication-years ul {
+  float: left;
+  margin-bottom: 1em;
+}
+.publication-years li {
+  float: left;
+}
+.publication-years li ul {
+  list-style: none;
+}
+
+.publication-years li ul li .ihp-results-block {
+  float: left;
+}
+
+
 /*Research update and projects page*/
 
 .ihp-results-block2 {

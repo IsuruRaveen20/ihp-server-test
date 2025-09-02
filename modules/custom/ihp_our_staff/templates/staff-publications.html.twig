@@ -18,7 +18,13 @@
 {% if publications is not empty %}
   <div class="full-width-grid-row single-profile">
     <div class="news_media new_profile_content">
-        {% for publication in publications %}
+    <ul class="publication-years">
+    {% for year, year_publications in publications %}
+      <li>
+        <h3>{{ year }}</h3>
+        <ul>
+        <li>
+        {% for publication in year_publications %}
           <div class="ihp-results-block">
             <p class="viewdate-contenttype-area">
               <span class="field-content publication-search-view-date">
@@ -41,7 +47,12 @@
               </p>
             {% endif %}
           </div>
-        {% endfor %}
+        {% endfor %} 
+        </ul>
+        </li>
+      </li>
+    {% endfor %}
+    </ul>
     </div>
   </div>
 {% else %}
