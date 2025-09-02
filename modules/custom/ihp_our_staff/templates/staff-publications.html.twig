@@ -23,8 +23,8 @@
       <li>
         <h3>{{ year }}</h3>
         <ul>
-        <li>
         {% for publication in year_publications %}
+        <li>
           <div class="ihp-results-block">
             <p class="viewdate-contenttype-area">
               <span class="field-content publication-search-view-date">
@@ -47,9 +47,9 @@
               </p>
             {% endif %}
           </div>
+          </li>
         {% endfor %} 
         </ul>
-        </li>
       </li>
     {% endfor %}
     </ul>
