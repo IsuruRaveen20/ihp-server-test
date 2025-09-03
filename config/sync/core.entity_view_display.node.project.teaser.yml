@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.project.field_abstract
     - field.field.node.project.field_budget_id
     - field.field.node.project.field_category
+    - field.field.node.project.field_consultant
     - field.field.node.project.field_country_list
     - field.field.node.project.field_date_range
     - field.field.node.project.field_description
@@ -47,6 +48,7 @@ hidden:
   field_abstract: true
   field_budget_id: true
   field_category: true
+  field_consultant: true
   field_country_list: true
   field_date_range: true
   field_description: true
