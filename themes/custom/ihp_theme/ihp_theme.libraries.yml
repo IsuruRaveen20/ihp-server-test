@@ -4,6 +4,7 @@ global-style:
     theme:
       css/ihp_theme.theme.css: {}
       css/preloder.css: {}
+      css/reset-button-fixes.css: {}
   js:
     js/ihp_theme.theme.js: {}
     js/uikit.min.js: {}

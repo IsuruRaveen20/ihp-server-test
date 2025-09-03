@@ -1,8 +1,19 @@
 (function (Drupal, $) {
   Drupal.behaviors.ihpSearchResetAll = {
     attach: function (context, settings) {
-      const resetCard = $('#facet-reset-card'); // The card container.
-      const resetButton = $('#reset-all-facets'); // The Reset All button.
+      // Get all reset cards and buttons
+      const resetCards = $('.facet-reset-card');
+      const resetButtons = $('#reset-all-facets');
+      
+      // If multiple reset buttons exist, hide all but the first
+      if (resetButtons.length > 1) {
+        resetButtons.not(':first').hide();
+        resetCards.not(':first').hide();
+      }
+      
+      // Use only the first reset card and button
+      const resetCard = resetCards.first();
+      const resetButton = resetButtons.first();
       const cookieName = 'facetTags';
 
       // Show the preloader.
@@ -36,7 +47,7 @@
         }
       }
 
-      // Attach the Reset All functionality.
+      // Attach the Reset All functionality only to the first button
       resetButton.once('reset-facet').on('click', function () {
         showPreloader(); // Show preloader before resetting
         document.cookie = `${cookieName}=[]; path=/; max-age=0`; // Clear cookie.

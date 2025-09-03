@@ -1,0 +1,20 @@
+/* Reset All Filters Button - Hide Duplicates */
+/* Hide all but the first reset button */
+.facet-reset-card:not(:first-child) {
+  display: none !important;
+}
+
+/* Hide duplicate reset buttons */
+#reset-all-facets:not(:first-child) {
+  display: none !important;
+}
+
+/* Additional fallback for any duplicate cards */
+.facet-reset-card + .facet-reset-card {
+  display: none !important;
+}
+
+/* Ensure only one reset button is visible even when active */
+.facet-reset-card.active:not(:first-child) {
+  display: none !important;
+}
