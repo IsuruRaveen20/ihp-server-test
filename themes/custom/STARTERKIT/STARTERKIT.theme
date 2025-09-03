@@ -183,6 +183,11 @@ function STARTERKIT_preprocess_block(&$variables)
   // Set a custom variable to check if the current path is '/publications/our-publications'.
   $variables['is_our_publications'] = ($alias === '/publications/our-publications');
 
+  // Add cache context to prevent caching issues with reset button
+  if ($variables['plugin_id'] === 'sidebar_second') {
+    $variables['#cache']['contexts'][] = 'url.path';
+    $variables['#cache']['contexts'][] = 'url.query_args';
+  }
 }
 
 /**

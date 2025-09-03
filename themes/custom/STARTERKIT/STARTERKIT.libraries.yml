@@ -4,6 +4,7 @@ global-style:
     theme:
       css/STARTERKIT.theme.css: {}
       css/preloder.css: {}
+      css/reset-button-fixes.css: {}
   js:
     js/STARTERKIT.theme.js: {}
     js/uikit.min.js: {}
