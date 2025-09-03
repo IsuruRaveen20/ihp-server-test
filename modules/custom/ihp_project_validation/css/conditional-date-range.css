@@ -108,6 +108,181 @@
   margin-bottom: 8px;
 }
 
+/* Ensure consistent text color for date fields with future date prevention */
+.field--name-field-date-range .future-date-prevention-active input[type="date"],
+.field--name-field-date-range .future-date-prevention-active .form-date,
+.form-item.future-date-prevention-active input[type="date"],
+.form-item.future-date-prevention-active .form-date,
+.field-item.future-date-prevention-active input[type="date"],
+.field-item.future-date-prevention-active .form-date {
+  color: #333 !important;
+  background-color: #fff !important;
+}
+
+/* Ensure end date field has same styling as start date field */
+.field--name-field-date-range .field--name-end-value input[type="date"],
+.field--name-field-date-range .field--name-end-value .form-date,
+.field--name-field-date-range .end-value input[type="date"],
+.field--name-field-date-range .end-value .form-date {
+  color: #333 !important;
+  background-color: #fff !important;
+}
+
+/* Override any Drupal default styling that might affect end date field */
+.field--name-field-date-range .field--name-end-value input,
+.field--name-field-date-range .end-value input,
+.field--name-field-date-range .field--name-end-value .form-date,
+.field--name-field-date-range .end-value .form-date {
+  color: #333 !important;
+  background-color: #fff !important;
+  font-weight: normal !important;
+}
+
+/* Ensure no placeholder styling is applied to end date field */
+.field--name-field-date-range .field--name-end-value input::placeholder,
+.field--name-field-date-range .end-value input::placeholder {
+  color: transparent !important;
+}
+
+/* Override any disabled-like styling for end date field */
+.field--name-field-date-range .field--name-end-value input:not(:disabled),
+.field--name-field-date-range .end-value input:not(:disabled) {
+  color: #333 !important;
+  background-color: #fff !important;
+  opacity: 1 !important;
+}
+
+/* Force consistent styling between start and end date fields */
+.field--name-field-date-range .field--name-end-value,
+.field--name-field-date-range .end-value {
+  /* Ensure the container has the same styling as start date */
+}
+
+.field--name-field-date-range .field--name-end-value input,
+.field--name-field-date-range .end-value input {
+  /* Force the same styling as start date field */
+  color: #333 !important;
+  background-color: #fff !important;
+  font-weight: normal !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #333 !important;
+  -webkit-opacity: 1 !important;
+}
+
+/* Override any browser-specific styling for date inputs */
+.field--name-field-date-range .field--name-end-value input[type="date"]::-webkit-datetime-edit,
+.field--name-field-date-range .end-value input[type="date"]::-webkit-datetime-edit {
+  color: #333 !important;
+}
+
+.field--name-field-date-range .field--name-end-value input[type="date"]::-webkit-datetime-edit-fields-wrapper,
+.field--name-field-date-range .end-value input[type="date"]::-webkit-datetime-edit-fields-wrapper {
+  color: #333 !important;
+}
+
+.field--name-field-date-range .field--name-end-value input[type="date"]::-webkit-datetime-edit-text,
+.field--name-field-date-range .end-value input[type="date"]::-webkit-datetime-edit-text {
+  color: #333 !important;
+}
+
+.field--name-field-date-range .field--name-end-value input[type="date"]::-webkit-datetime-edit-month-field,
+.field--name-field-date-range .end-value input[type="date"]::-webkit-datetime-edit-month-field,
+.field--name-field-date-range .field--name-end-value input[type="date"]::-webkit-datetime-edit-day-field,
+.field--name-field-date-range .end-value input[type="date"]::-webkit-datetime-edit-day-field,
+.field--name-field-date-range .field--name-end-value input[type="date"]::-webkit-datetime-edit-year-field,
+.field--name-field-date-range .end-value input[type="date"]::-webkit-datetime-edit-year-field {
+  color: #333 !important;
+}
+
+/* Override any global input styles that might affect end date field */
+.field--name-field-date-range .field--name-end-value input,
+.field--name-field-date-range .end-value input {
+  color: #333 !important;
+  background-color: #fff !important;
+  font-weight: normal !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #333 !important;
+  -webkit-opacity: 1 !important;
+}
+
+/* Force override any global placeholder or disabled-like styling */
+.field--name-field-date-range .field--name-end-value input:not([disabled]):not([readonly]),
+.field--name-field-date-range .end-value input:not([disabled]):not([readonly]) {
+  color: #333 !important;
+  background-color: #fff !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #333 !important;
+  -webkit-opacity: 1 !important;
+}
+
+/* Override any global form input styles */
+.field--name-field-date-range .field--name-end-value .uk-input,
+.field--name-field-date-range .end-value .uk-input,
+.field--name-field-date-range .field--name-end-value input[type="date"],
+.field--name-field-date-range .end-value input[type="date"] {
+  color: #333 !important;
+  background-color: #fff !important;
+  font-weight: normal !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #333 !important;
+  -webkit-opacity: 1 !important;
+}
+
+/* Final override to ensure end date field matches start date field exactly */
+.field--name-field-date-range .field--name-end-value,
+.field--name-field-date-range .end-value {
+  /* Force the same styling as start date field */
+}
+
+.field--name-field-date-range .field--name-end-value *,
+.field--name-field-date-range .end-value * {
+  /* Override any inherited styles */
+}
+
+.field--name-field-date-range .field--name-end-value input,
+.field--name-field-date-range .end-value input,
+.field--name-field-date-range .field--name-end-value .form-date,
+.field--name-field-date-range .end-value .form-date {
+  /* Force exact same styling as start date field */
+  color: #333 !important;
+  background-color: #fff !important;
+  font-weight: normal !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #333 !important;
+  -webkit-opacity: 1 !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+
+/* Target the specific end date field by its ID and classes */
+#edit-field-date-range-0-end-value-date,
+input[name="field_date_range[0][end_value][date]"],
+.form-element--api-date[name*="end_value"] {
+  color: #333 !important;
+  background-color: #fff !important;
+  font-weight: normal !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #333 !important;
+  -webkit-opacity: 1 !important;
+}
+
+/* Override placeholder styling for the end date field */
+#edit-field-date-range-0-end-value-date::placeholder,
+input[name="field_date_range[0][end_value][date]"]::placeholder,
+.form-element--api-date[name*="end_value"]::placeholder {
+  color: transparent !important;
+  opacity: 0 !important;
+}
+
+/* Ensure the actual value text is visible */
+#edit-field-date-range-0-end-value-date:not([value=""]),
+input[name="field_date_range[0][end_value][date]"]:not([value=""]),
+.form-element--api-date[name*="end_value"]:not([value=""]) {
+  color: #333 !important;
+  -webkit-text-fill-color: #333 !important;
+}
+
 /* Date validation error styling */
 .field--name-field-date-range .date-validation-error {
   border-color: #dc3545 !important;
