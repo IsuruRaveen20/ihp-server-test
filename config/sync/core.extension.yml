@@ -54,11 +54,11 @@ module:
   help: 0
   history: 0
   ihp_event: 0
-  ihp_hide_end_date_when_ongoing: 0
   ihp_one_time_login_generator: 0
   ihp_organization: 0
   ihp_our_project: 0
   ihp_our_staff: 0
+  ihp_project_validation: 0
   ihp_search: 0
   image: 0
   image_slider: 0

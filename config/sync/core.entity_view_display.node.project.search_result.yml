@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
+    - field.field.node.project.field_legacy_id
     - field.field.node.project.field_media
     - field.field.node.project.field_org_clients
     - field.field.node.project.field_org_funding_agencies
@@ -191,6 +192,7 @@ hidden:
   field_budget_id: true
   field_category: true
   field_date_range: true
+  field_legacy_id: true
   field_project_id: true
   field_project_lead: true
   field_short_description: true

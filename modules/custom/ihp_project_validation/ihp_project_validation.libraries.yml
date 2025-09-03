@@ -1,5 +1,5 @@
-# ihp_hide_end_date_when_ongoing.libraries.yml
-ihp_hide_end_date_when_ongoing:
+# ihp_project_validation.libraries.yml
+ihp_project_validation:
   version: 1.x
   css:
     theme:

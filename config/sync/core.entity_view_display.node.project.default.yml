@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
+    - field.field.node.project.field_legacy_id
     - field.field.node.project.field_media
     - field.field.node.project.field_org_clients
     - field.field.node.project.field_org_funding_agencies
@@ -117,6 +118,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 13
+    region: content
+  field_legacy_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 25
     region: content
   field_media:
     type: entity_reference_label

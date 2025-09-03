@@ -1,0 +1,10 @@
+name: 'IHP Project Validation'
+type: module
+description: 'Enforces validation rules for Project content type including date validation based on status. Automatically hides End date field for Ongoing status and enforces date validation rules.'
+core_version_requirement: ^9 || ^10
+package: 'IHP Custom'
+dependencies:
+  - drupal:node
+  - drupal:taxonomy
+  - drupal:datetime_range
+version: 1.0.0
