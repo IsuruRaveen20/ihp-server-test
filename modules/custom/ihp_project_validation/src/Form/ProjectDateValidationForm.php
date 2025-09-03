@@ -121,6 +121,19 @@ class ProjectDateValidationForm {
       }
     }
 
+    // Validate end date is not in the future (same rule as start date)
+    if ($end_date) {
+      $today = new DrupalDateTime('today');
+      
+      if ($end_date > $today) {
+        $form_state->setErrorByName(
+          'field_date_range][0][end_value][date',
+          new TranslatableMarkup('End date cannot be in the future. Please select today or a previous date.')
+        );
+        return;
+      }
+    }
+
     // Only validate end date logic if both dates are provided
     if ($start_date && $end_date) {
       // Validate end date is not before start date

@@ -222,11 +222,31 @@
         const $startDateInput = $('#edit-field-date-range-0-value-date, input[name="field_date_range[0][value][date]"]');
         
         if ($endDateInput.length > 0 && $startDateInput.length > 0) {
+          // Set max attribute to today's date to prevent future dates
+          const today = new Date().toISOString().split('T')[0];
+          $endDateInput.attr('max', today);
+          
+          console.log('Set max date to:', today, 'on end date field:', $endDateInput.attr('name'));
+          
           // Add validation on end date change
           $endDateInput.off('change.endDateValidation').on('change.endDateValidation', function() {
             const endDate = $(this).val();
             const startDate = $startDateInput.val();
             
+            // Check for future date first
+            if (endDate && endDate > today) {
+              // Show error message for future date
+              showEndDateValidationError('For Completed status, the End date cannot be in the future. Please select today or a previous date.');
+              
+              // Reset to today's date
+              $(this).val(today);
+              
+              // Add error styling
+              $(this).addClass('date-validation-error');
+              return;
+            }
+            
+            // Then check if end date is before start date
             if (endDate && startDate && endDate < startDate) {
               // Show error message
               showEndDateValidationError('End date cannot be before start date. Please select a date on or after ' + startDate);
@@ -271,6 +291,14 @@
               $endDateInput.attr('min', newStartDate);
             }
           });
+          
+          // Add visual indicator to the end date input's container
+          const $container = $endDateInput.closest('.form-item, .field-item');
+          if ($container.length > 0) {
+            $container.addClass('future-date-prevention-active');
+          } else {
+            $endDateInput.addClass('future-date-prevention-active');
+          }
         }
       };
       
@@ -285,11 +313,20 @@
           // Remove validation
           $endDateInput.off('change.endDateValidation');
           
-          // Remove min attribute
+          // Remove min and max attributes
           $endDateInput.removeAttr('min');
+          $endDateInput.removeAttr('max');
           
           // Remove error styling
           $endDateInput.removeClass('date-validation-error');
+          
+          // Remove visual indicator from the end date input's container
+          const $container = $endDateInput.closest('.form-item, .field-item');
+          if ($container.length > 0) {
+            $container.removeClass('future-date-prevention-active');
+          } else {
+            $endDateInput.removeClass('future-date-prevention-active');
+          }
           
           // Hide error messages
           hideEndDateValidationError();
