@@ -92,6 +92,7 @@ datasource_settings:
     bundles:
       default: false
       selected:
+        - event
         - news
     languages:
       default: true
