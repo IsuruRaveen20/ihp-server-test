@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.project.field_abstract
     - field.field.node.project.field_budget_id
     - field.field.node.project.field_category
+    - field.field.node.project.field_consultant
     - field.field.node.project.field_country_list
     - field.field.node.project.field_date_range
     - field.field.node.project.field_description
@@ -68,6 +69,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 18
+    region: content
+  field_consultant:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 26
     region: content
   field_country_list:
     type: country_default
