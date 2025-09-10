@@ -2,6 +2,26 @@
 # Apache/PHP/Drupal settings:
 #
 
+# Allow access ONLY to IHP Style Guide directory and its contents
+# Block access to parent directories and other theme files
+RewriteCond %{REQUEST_URI} ^/themes/custom/ihp_theme/IHP_style_guide/
+RewriteRule ^themes/custom/ihp_theme/IHP_style_guide/ - [L]
+
+# Block access to other theme directories - more restrictive
+RewriteCond %{REQUEST_URI} ^/themes/
+RewriteCond %{REQUEST_URI} !^/themes/custom/ihp_theme/IHP_style_guide/
+RewriteRule ^themes/ - [F,L]
+
+# Additional security: Block access to parent directories
+RewriteCond %{REQUEST_URI} ^/themes/custom/ihp_theme/$
+RewriteRule ^themes/custom/ihp_theme/$ - [F,L]
+
+RewriteCond %{REQUEST_URI} ^/themes/custom/$
+RewriteRule ^themes/custom/$ - [F,L]
+
+RewriteCond %{REQUEST_URI} ^/themes/$
+RewriteRule ^themes/$ - [F,L]
+
 # Protect files and directories from prying eyes.
 <FilesMatch "\.(engine|inc|install|make|module|profile|po|sh|.*sql|theme|twig|tpl(\.php)?|xtmpl|yml)(~|\.sw[op]|\.bak|\.orig|\.save)?$|^(\.(?!well-known).*|Entries.*|Repository|Root|Tag|Template|composer\.(json|lock)|web\.config|yarn\.lock|package\.json)$|^#.*#$|\.php(~|\.sw[op]|\.bak|\.orig|\.save)$">
   <IfModule mod_authz_core.c>
