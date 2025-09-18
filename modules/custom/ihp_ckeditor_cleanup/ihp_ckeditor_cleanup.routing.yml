@@ -1,0 +1,7 @@
+ihp_ckeditor_cleanup.admin_form:
+  path: '/admin/config/content/ihp-ckeditor-cleanup'
+  defaults:
+    _form: '\Drupal\ihp_ckeditor_cleanup\Form\AdminConfigForm'
+    _title: 'IHP CKEditor Cleanup Settings'
+  requirements:
+    _permission: 'administer site configuration'

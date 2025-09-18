@@ -1,0 +1,12 @@
+name: 'IHP CKEditor Cleanup'
+type: module
+description: 'Provides immediate file cleanup for CKEditor image uploads to allow same filename reuse within 5 minutes.'
+core_version_requirement: ^9 || ^10
+package: IHP
+version: '1.0.0'
+dependencies:
+  - drupal:file
+  - drupal:media
+  - drupal:ckeditor
+  - drupal:ckeditor5
+configure: ihp_ckeditor_cleanup.admin_form

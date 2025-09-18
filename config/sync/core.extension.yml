@@ -23,6 +23,7 @@ module:
   content_moderation: 0
   content_type_clone: 0
   contextual: 0
+  core_event_dispatcher: 0
   country: 0
   crop: 0
   datetime: 0
@@ -53,6 +54,8 @@ module:
   fullcalendar_view: 0
   help: 0
   history: 0
+  hook_event_dispatcher: 0
+  ihp_ckeditor_cleanup: 0
   ihp_event: 0
   ihp_one_time_login_generator: 0
   ihp_organization: 0
