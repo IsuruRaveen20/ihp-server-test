@@ -36,12 +36,12 @@
   margin-top: 1.8em;
 }
 .news_media h2 {
-  font-family: Montserrat;
-  font-weight: 800;
+  font-family: GTAmerica;
+  font-weight: 700;
   float: left;
   clear: left;
   margin-bottom: 0.125em;
-  margin-top: 0.125em;
+  margin-top: -.35em;
   float: left;
 }
 .news_media h3 {
@@ -76,9 +76,15 @@ ul.social-icons li {
   text-align: center;
   margin-bottom: 1em;
 }
-.media-space iframe {
+.media-space-video {
+  margin-top: 1em;
   width: 100%;
-  height: 100vh;
+  text-align: center;
+  margin-bottom: 1em;
+}
+.media-space-video iframe {
+  width: 70% !important;
+  /* height: 100vh; */
 }
 .news-related-links {
   float: left;
@@ -121,3 +127,26 @@ ul.social-icons li {
   margin-bottom: 0;
   font-size: 1.4rem;
 }
+
+/* social media links */
+.social-media-sharing {
+  display: block;
+}
+.social-media-sharing ul {
+  padding-left: 0px;
+  display: inline-flex;
+  text-align: center;
+}
+.social-media-sharing li {
+  display: inline-block;
+  margin-right: 15px;
+  list-style: none;
+  list-style-type: none;
+}
+.social-media-sharing .share {
+  cursor: pointer;
+}
+.social-media-sharing .share img {
+  width: 40px;
+}
+
