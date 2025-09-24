@@ -175,8 +175,7 @@
             },
             "drupal/uikit": {
                 "Navbar placement unreliable - fix": "https://www.drupal.org/files/issues/2023-01-30/uikit-3337583-4.patch",
-                "Class UIkit not loaded fix": "https://www.drupal.org/files/issues/2023-11-13/3200572_uikit-not-loaded_11.patch",
-                "Drupal 10 support currently brokwn" : "https://www.drupal.org/project/uikit/issues/3349464"
+                "Class UIkit not loaded fix": "https://www.drupal.org/files/issues/2023-11-13/3200572_uikit-not-loaded_11.patch"
             }
         }
 
