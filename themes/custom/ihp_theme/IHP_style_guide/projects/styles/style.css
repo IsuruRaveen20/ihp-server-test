@@ -151,7 +151,9 @@
 .slider_control {
   margin-top: 1em;
   text-align: center;
+  margin-bottom: 2em;
 }
+
 .display_results {
   padding: 2em;
   padding-bottom: 0.8em;
@@ -163,6 +165,7 @@
 .add_padding {
   padding-bottom: 3em;
 }
+
 .all_projects_section {
   display: flex;
   gap: 1.5em;
@@ -371,7 +374,7 @@
   color: inherit !important;
 }
 .publication-search-view-col {
-  border-bottom: none !important;
+   border-bottom: none !important; 
 }
 .publication-search-view-date::after {
   display: none !important;
@@ -381,4 +384,10 @@
 }
 #page--sidebar-second {
   border-left: 1px solid #dadbdb !important; /*$ash-101*/
+}
+.result_width_adj{
+  border-bottom: 1px solid #dadbdb !important; /*$ash-101*/;
+}
+.project_details h2.our_projects_subhead  {
+  margin-bottom: 0.3em !important;
 }
