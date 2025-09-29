@@ -75,6 +75,8 @@ ul.social-icons li {
   width: 100%;
   text-align: center;
   margin-bottom: 1em;
+  display: flex;
+  justify-content: center;
 }
 .media-space-video {
   margin-top: 1em;
@@ -104,6 +106,9 @@ ul.social-icons li {
   text-decoration: none;
   margin-right: 10px;
 }
+.webinar-date h3{
+ font-weight: 400 !important; /*$font-weight-normal:*/
+}
 .filters {
   display: inline;
 }
@@ -122,14 +127,14 @@ ul.social-icons li {
   }
 
 }
-.media-source{
+/* .media-source{
   margin-top: 0;
   margin-bottom: 0;
   font-size: 1.4rem;
-}
+} */
 
 /* social media links */
-.social-media-sharing {
+/* .social-media-sharing {
   display: block;
 }
 .social-media-sharing ul {
@@ -148,5 +153,5 @@ ul.social-icons li {
 }
 .social-media-sharing .share img {
   width: 40px;
-}
+} */
 
