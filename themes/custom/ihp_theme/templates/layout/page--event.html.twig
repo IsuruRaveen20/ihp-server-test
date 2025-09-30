@@ -61,18 +61,22 @@
           <a href="#offcanvas" class="uk-navbar-toggle uk-hidden@m" uk-toggle uk-navbar-toggle-icon></a>
         {% endif %}
 
-        <div class="main-menu">{{ page.navbar }}</div>
+        {{ page.navbar }}
         
       </nav>
     {% endif %}
   </header>
 
-  {% if is_front %}
-  <div{{ page_attributes.addClass('front-page') }}>
-  {% else %}
-  <div{{ page_attributes.addClass('inner-page') }}>
-  {% endif %}
-    <div id="page--wrapper" class="uk-grid" uk-grid>
+  <div{{ page_attributes }}>
+    {# Header region goes here #}
+    {#include Breadcrumbs, Tabs, Status messages, messages#}
+    {% if page.header %}
+      <div class="header publication_header remove_bottom_spacing">
+        {{ page.header }}
+      </div>
+    {% endif %}
+    {#Header region end#}
+    <div id="page--wrapper" class="publication-content uk-grid" uk-grid>
       <main{{ content_attributes }}>
         <a id="main-content" tabindex="-1"></a>
         {{ page.content }}
@@ -93,11 +97,7 @@
   </div>
 
   {% if page.footer %}
-    {% if  is_front %} {# ADDED 2nd AUG - ensure no space between "Gallery" section of front page and footer. #}
-        <footer role="contentinfo" style="margin-top: -20px;">
-    {% else %}
-        <footer role="contentinfo">
-    {% endif %}
+    <footer role="contentinfo">
       <div class="uk-container uk-margin-top">
         {{ page.footer }}
       </div>

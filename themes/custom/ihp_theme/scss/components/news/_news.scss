@@ -319,6 +319,7 @@ ul.social-icons {
 .article-single-contenttype-date{
   border-bottom: none;
   margin-bottom: 10px !important;
+  margin-top: 6px !important;
   width: 95%;
   font-size: .7rem !important;
   color: #2a2a2a; /*$highlights-links*/
@@ -369,4 +370,21 @@ ul.social-icons {
       align-items: center;
     }
   }
+}
+
+.block-field-blocknodeeventtype div a:after {
+  content: "|";
+  margin: 0 10px
+}
+
+.block-field-blocknodeeventtype div a {
+  color: #2a2a2a;
+  font-size: .7rem !important;
+  text-transform: uppercase;
+}
+
+.block-field-blocknodeeventfield-start-date-and-time div {
+  color: #2a2a2a;
+  font-size: .7rem !important;
+  text-transform: uppercase;
 }
