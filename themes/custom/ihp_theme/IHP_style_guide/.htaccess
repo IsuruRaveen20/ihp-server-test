@@ -1,0 +1,22 @@
+# Enable directory listing just for this subtree
+<IfModule mod_autoindex.c>
+  Options +Indexes -MultiViews
+
+  # Make listings nicer (optional)
+  IndexOptions FancyIndexing HTMLTable FoldersFirst NameWidth=*
+  # Hide sensitive / noisy files
+  IndexIgnore .htaccess .git* .DS_Store *.yml *.yaml *.twig *.php *.md *.scss *.map node_modules vendor
+</IfModule>
+
+# If an index file exists, use it; otherwise show listing
+DirectoryIndex index.html index.htm
+
+# Ensure access is allowed
+<IfModule mod_authz_core.c>
+  Require all granted
+</IfModule>
+
+# (Optional) small cache for listing pages
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=300"
+</IfModule>
