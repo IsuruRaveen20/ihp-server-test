@@ -2,28 +2,13 @@
 # Apache/PHP/Drupal settings:
 #
 
-# Allow access ONLY to IHP Style Guide directory and its contents
-# Enable directory browsing for IHP_style_guide
-<Directory "/themes/custom/ihp_theme/IHP_style_guide">
-    Options +Indexes
-    AllowOverride None
-    Require all granted
-</Directory>
+# Allow access to IHP Style Guide directory and all subdirectories
+RewriteCond %{REQUEST_URI} ^/themes/custom/ihp_theme/IHP_style_guide
+RewriteRule ^themes/custom/ihp_theme/IHP_style_guide - [L]
 
-# Block access to other theme directories - more restrictive
-RewriteCond %{REQUEST_URI} ^/themes/
-RewriteCond %{REQUEST_URI} !^/themes/custom/ihp_theme/IHP_style_guide/
-RewriteRule ^themes/ - [F,L]
-
-# Additional security: Block access to parent directories
-RewriteCond %{REQUEST_URI} ^/themes/custom/ihp_theme/$
-RewriteRule ^themes/custom/ihp_theme/$ - [F,L]
-
-RewriteCond %{REQUEST_URI} ^/themes/custom/$
-RewriteRule ^themes/custom/$ - [F,L]
-
-RewriteCond %{REQUEST_URI} ^/themes/$
-RewriteRule ^themes/$ - [F,L]
+# Enable directory listing for IHP_style_guide subdirectories
+RewriteCond %{REQUEST_URI} ^/themes/custom/ihp_theme/IHP_style_guide/[^/]+/$
+RewriteRule ^themes/custom/ihp_theme/IHP_style_guide/([^/]+)/$ /themes/custom/ihp_theme/IHP_style_guide/$1/ [L]
 
 # Protect files and directories from prying eyes.
 <FilesMatch "\.(engine|inc|install|make|module|profile|po|sh|.*sql|theme|twig|tpl(\.php)?|xtmpl|yml)(~|\.sw[op]|\.bak|\.orig|\.save)?$|^(\.(?!well-known).*|Entries.*|Repository|Root|Tag|Template|composer\.(json|lock)|web\.config|yarn\.lock|package\.json)$|^#.*#$|\.php(~|\.sw[op]|\.bak|\.orig|\.save)$">
