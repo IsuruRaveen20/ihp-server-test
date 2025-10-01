@@ -326,13 +326,21 @@ ul.social-icons {
 
 }
 .article-single-content-title {
-  h2{
+  
   float: left;
+  
+  h2{
+    margin-bottom: 0px;
   }
 }
 .article-single-content-webinardate {
+  
+    float: left;
+    margin-bottom: 0 !important;
+    
   h3{
   font-weight: 400; /*$font-weight-normal*/
+  margin-right: 0.4em;
   }
 }
 .article-single-content-media-space {

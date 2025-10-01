@@ -28,13 +28,25 @@
   width: 95%;
   font-size: .7rem !important;
   color: #2a2a2a; /*$highlights-links*/
-
 }
-.article-single-content-title h2{
+.article-single-content-title {
   float: left;
 }
+.article-single-content-title h2{
+  margin-bottom: 0px;
+}
+.article-single-content-webinardate{
+  float: left;
+  margin-bottom: 0 !important;
+}
+
+
 .article-single-content-webinardate h3{
   font-weight: 400; /*$font-weight-normal*/
+  margin-right: 0.4em;
+}
+.article-single-contenttype-description{
+  float: left;
 }
 .article-single-content-media-space {
   margin-top: 1em;
