@@ -3,9 +3,12 @@
 #
 
 # Allow access ONLY to IHP Style Guide directory and its contents
-# Block access to parent directories and other theme files
-RewriteCond %{REQUEST_URI} ^/themes/custom/ihp_theme/IHP_style_guide/
-RewriteRule ^themes/custom/ihp_theme/IHP_style_guide/ - [L]
+# Enable directory browsing for IHP_style_guide
+<Directory "/themes/custom/ihp_theme/IHP_style_guide">
+    Options +Indexes
+    AllowOverride None
+    Require all granted
+</Directory>
 
 # Block access to other theme directories - more restrictive
 RewriteCond %{REQUEST_URI} ^/themes/
