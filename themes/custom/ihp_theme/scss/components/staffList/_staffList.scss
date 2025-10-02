@@ -281,8 +281,10 @@
   padding-left: 0;
 
   img {
-    width: 212px;
-    height: 212px;
+    // width: 212px;
+    // height: 212px;
+    width: 162px;
+    height: 162px;
     order: 0;
     border: 1px solid $primary-color;
   }
@@ -375,10 +377,12 @@
 
       .label {
         margin-right: 0.75em;
+        font-size:$orcid-size;
       }
 
       .value {
         color: $secondary-color;
+        font-size:$orcid-size;
       }
     }
 
@@ -390,6 +394,7 @@
 
 .profile_contact_details {
    margin-top: 68px;
+   margin-bottom: -52px;
   h3 {
     font-weight: 900;
   }
@@ -423,7 +428,7 @@
   width: 273px;
   text-align: center;
   text-transform: uppercase;
-  font-size: $menubar-font-size;
+  font-size: $staff-tab-font-size;
   font-family: $main-titles-bold;
 
   &.active {
