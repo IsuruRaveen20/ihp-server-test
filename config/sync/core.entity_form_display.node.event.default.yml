@@ -77,10 +77,12 @@ content:
       media_types: {  }
     third_party_settings: {  }
   field_event_type:
-    type: options_select
+    type: string_textfield
     weight: 8
     region: content
-    settings: {  }
+    settings:
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_projects:
     type: entity_reference_autocomplete
@@ -102,7 +104,7 @@ content:
     third_party_settings: {  }
   field_related:
     type: entity_reference_autocomplete
-    weight: 26
+    weight: 19
     region: content
     settings:
       match_operator: CONTAINS

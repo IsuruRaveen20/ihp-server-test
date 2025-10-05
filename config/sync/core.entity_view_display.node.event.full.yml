@@ -103,7 +103,7 @@ third_party_settings:
                   image_loading:
                     attribute: lazy
                 third_party_settings: {  }
-            weight: 6
+            weight: 7
             additional: {  }
           79028dd4-b996-46b0-b245-8c6b99bea076:
             uuid: 79028dd4-b996-46b0-b245-8c6b99bea076
@@ -122,47 +122,7 @@ third_party_settings:
                 settings:
                   link: false
                 third_party_settings: {  }
-            weight: 7
-            additional: {  }
-          03eb022f-19ed-440d-93ea-35564b5ecd59:
-            uuid: 03eb022f-19ed-440d-93ea-35564b5ecd59
-            region: content
-            configuration:
-              id: 'field_block:node:event:field_start_date_and_time'
-              label: 'Start Date and Time'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: timestamp
-                label: hidden
-                settings:
-                  date_format: html_yearless_date
-                  custom_date_format: ''
-                  timezone: ''
-                third_party_settings: {  }
-            weight: 4
-            additional: {  }
-          05f72b70-6fc2-408a-aa42-6210d21642bd:
-            uuid: 05f72b70-6fc2-408a-aa42-6210d21642bd
-            region: content
-            configuration:
-              id: 'field_block:node:event:field_event_type'
-              label: 'Event Type'
-              label_display: '0'
-              provider: layout_builder
-              context_mapping:
-                entity: layout_builder.entity
-                view_mode: view_mode
-              formatter:
-                type: entity_reference_label
-                label: hidden
-                settings:
-                  link: false
-                third_party_settings: {  }
-            weight: 3
+            weight: 8
             additional: {  }
           615a1096-bb97-4bb9-82fe-4dd025894ae8:
             uuid: 615a1096-bb97-4bb9-82fe-4dd025894ae8
@@ -203,6 +163,25 @@ third_party_settings:
                   timezone: ''
                 third_party_settings: {  }
             weight: 1
+            additional: {  }
+          13f5d167-8a62-4a2f-a493-840de0064827:
+            uuid: 13f5d167-8a62-4a2f-a493-840de0064827
+            region: content
+            configuration:
+              id: 'field_block:node:event:field_event_type'
+              label: 'Event Type'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 6
             additional: {  }
         third_party_settings: {  }
 id: node.event.full
@@ -264,14 +243,6 @@ content:
     third_party_settings: {  }
     weight: 6
     region: content
-  field_event_type:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 1
-    region: content
   field_projects:
     type: entity_reference_label
     label: above
@@ -324,4 +295,5 @@ content:
     weight: 0
     region: content
 hidden:
+  field_event_type: true
   search_api_excerpt: true

@@ -1,16 +1,17 @@
-uuid: d96e2818-7fdd-4458-a0d7-459911f653ef
+uuid: f5f092ea-10be-4199-afcb-3805b8f6957a
 langcode: en
 status: true
 dependencies:
   module:
     - node
-    - taxonomy
 id: node.field_event_type
 field_name: field_event_type
 entity_type: node
-type: entity_reference
+type: string
 settings:
-  target_type: taxonomy_term
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
 module: core
 locked: false
 cardinality: 1
