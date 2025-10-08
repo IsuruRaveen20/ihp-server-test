@@ -80,12 +80,12 @@ content:
     weight: 6
     region: content
   field_event_type:
-    type: entity_reference_label
+    type: string
     label: above
     settings:
-      link: true
+      link_to_entity: false
     third_party_settings: {  }
-    weight: 1
+    weight: 12
     region: content
   field_projects:
     type: entity_reference_label
