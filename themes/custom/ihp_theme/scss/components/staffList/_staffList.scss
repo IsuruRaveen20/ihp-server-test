@@ -7,7 +7,7 @@
   padding: 20px;
   justify-content: start;
   padding-left: 0;
-  margin-left: 45px;
+  margin-left: 53px;
   padding-bottom: 0px;
 }
 .grid-item {
@@ -44,8 +44,8 @@
     font-size: 1rem;
     color: $new-body-text-color;
     text-align: center;
-    margin-top: 0;
-    margin-bottom: 0;
+    margin-top: -1px;
+    margin-bottom: -3px;
   }
 
   li {
@@ -272,10 +272,10 @@
 }
 
 /* New Research staff single IHP-92 */
-.new_profile {
+.new-profile {
   max-width: 1500px;
   margin: 0;
-  padding: 1em;
+  
   display: flex;
   flex-direction: row;
   padding-left: 0;
@@ -283,8 +283,8 @@
   img {
     // width: 212px;
     // height: 212px;
-    width: 162px;
-    height: 162px;
+    width: 163px;
+    height: 163px;
     order: 0;
     border: 1px solid $primary-color;
   }
@@ -514,7 +514,7 @@
 
 /* Responsive */
 @media (max-width: 768px) {
-  .new_profile {
+  .new-profile {
     flex-direction: column;
 
     img {
@@ -662,11 +662,12 @@
 .intern-profile {
   width: 75%;
 
-  .new_profile {
+  .new-profile {
     border-bottom: 1px solid $highlights-links;
     padding-top: 3em;
     padding-bottom: 3em;
     align-items: flex-start;
+    margin-bottom: 0em;
 
     .profile-content {
       justify-content: start;
@@ -727,7 +728,7 @@
 }
 /* font changes*/
 .staff-block h2 {
-  font-size: $h2-staff-font-size;
+  font-size: $h2-font-size;
 }
 
 /* new styles  */
@@ -736,7 +737,7 @@
   margin: 0 auto;
 }
 
-.new_profile_content {
+.new-profile_content {
   h4 {
     color: $new-body-text-color;
     font-weight: bold;
@@ -821,3 +822,12 @@
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   }
 }
+.int-footer-adj{
+  margin-bottom: 15px;
+}
+.publication-footer-adj{
+margin-bottom: -43px;
+}
+.project-footer-adj{
+  margin-bottom: -22px;
+  }
