@@ -7,6 +7,5 @@ version: '1.0.0'
 dependencies:
   - drupal:file
   - drupal:media
-  - drupal:ckeditor
   - drupal:ckeditor5
 configure: ihp_ckeditor_cleanup.admin_form
