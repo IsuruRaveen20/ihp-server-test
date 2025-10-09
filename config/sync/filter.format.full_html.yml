@@ -17,30 +17,6 @@ name: 'Full HTML'
 format: full_html
 weight: 2
 filters:
-  filter_align:
-    id: filter_align
-    provider: filter
-    status: true
-    weight: 8
-    settings: {  }
-  filter_caption:
-    id: filter_caption
-    provider: filter
-    status: false
-    weight: 9
-    settings: {  }
-  filter_htmlcorrector:
-    id: filter_htmlcorrector
-    provider: filter
-    status: true
-    weight: 10
-    settings: {  }
-  editor_file_reference:
-    id: editor_file_reference
-    provider: editor
-    status: true
-    weight: 11
-    settings: {  }
   blazy_filter:
     id: blazy_filter
     provider: blazy
@@ -56,6 +32,30 @@ filters:
         img: img
         iframe: iframe
       use_data_uri: '0'
+  editor_file_reference:
+    id: editor_file_reference
+    provider: editor
+    status: true
+    weight: 11
+    settings: {  }
+  filter_align:
+    id: filter_align
+    provider: filter
+    status: true
+    weight: 8
+    settings: {  }
+  filter_autop:
+    id: filter_autop
+    provider: filter
+    status: true
+    weight: 0
+    settings: {  }
+  filter_caption:
+    id: filter_caption
+    provider: filter
+    status: false
+    weight: 9
+    settings: {  }
   filter_html:
     id: filter_html
     provider: filter
@@ -65,6 +65,29 @@ filters:
       allowed_html: '<a class="additional-heading">'
       filter_html_help: true
       filter_html_nofollow: false
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: true
+    weight: 10
+    settings: {  }
+  media_embed:
+    id: media_embed
+    provider: media
+    status: true
+    weight: 100
+    settings:
+      default_view_mode: media_library
+      allowed_view_modes:
+        default: default
+        full: full
+        media_library: media_library
+        slick: slick
+      allowed_media_types:
+        audio: audio
+        image: image
+        remote_video: remote_video
+        video: video
   slick_filter:
     id: slick_filter
     provider: slick
@@ -109,26 +132,3 @@ filters:
       override: false
       preserve_keys: false
       visible_items: null
-  media_embed:
-    id: media_embed
-    provider: media
-    status: true
-    weight: 100
-    settings:
-      default_view_mode: media_library
-      allowed_view_modes:
-        default: default
-        full: full
-        media_library: media_library
-        slick: slick
-      allowed_media_types:
-        audio: audio
-        image: image
-        remote_video: remote_video
-        video: video
-  filter_autop:
-    id: filter_autop
-    provider: filter
-    status: true
-    weight: 0
-    settings: {  }

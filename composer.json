@@ -23,6 +23,8 @@
         "drupal/better_exposed_filters": "^6.0",
         "drupal/blazy": "^3.0",
         "drupal/ckeditor_accordion": "^2.2",
+        "drupal/config_filter": "^1.13",
+        "drupal/config_split": "^1.10",
         "drupal/content_type_clone": "1.x-dev@dev",
         "drupal/core-composer-scaffold": "^10.0",
         "drupal/core-project-message": "^10.0",
@@ -44,6 +46,7 @@
         "drupal/filefield_paths": "^1.0@beta",
         "drupal/focal_point": "^2.1",
         "drupal/fullcalendar_view": "^5.1",
+        "drupal/hook_event_dispatcher": "^4.0@beta",
         "drupal/image_slider": "^6.0",
         "drupal/inline_entity_form": "^3.0@RC",
         "drupal/jquery_ui": "^1.7",
@@ -83,7 +86,8 @@
         "drupal/webform": "^6.1",
         "drupal/webform_views": "^5.2",
         "drupal/webform_workflows_element": "^1.0@alpha",
-        "drush/drush": "^12.5"
+        "drush/drush": "^12.5",
+        "vlucas/phpdotenv": "^5.6"
     },
     "conflict": {
         "drupal/drupal": "*"
