@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: publications
 type: publications
-description: 'This is a content type for ''Publications'' single posts.'
+description: "This is a content type for 'Publications' single posts."
 help: ''
 new_revision: false
 preview_mode: 1

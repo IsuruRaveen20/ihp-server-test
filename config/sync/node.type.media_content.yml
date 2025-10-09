@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: media
 type: media_content
-description: 'This is a content type for ''Media'''
+description: "This is a content type for 'Media'"
 help: ''
 new_revision: true
 preview_mode: 1

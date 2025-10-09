@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: vacancy
 type: vacancy
-description: 'This is a content type for ''Vacancy'' single posts.'
+description: "This is a content type for 'Vacancy' single posts."
 help: ''
 new_revision: true
 preview_mode: 1

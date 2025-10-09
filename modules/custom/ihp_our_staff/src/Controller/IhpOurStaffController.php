@@ -256,7 +256,7 @@ class IhpOurStaffController extends ControllerBase {
       if ($project->hasField('field_media') && !$project->get('field_media')->isEmpty()) {
         $file = $project->get('field_media')->entity?->get('field_media_image')->entity;
         if ($file instanceof File) {
-          $media_url = file_create_url($file->getFileUri());
+          $media_url = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
         }
       }
 

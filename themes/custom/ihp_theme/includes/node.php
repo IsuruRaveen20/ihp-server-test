@@ -281,6 +281,7 @@ function ihp_theme_preprocess_node__project__full(&$variables) {
       ->condition('type', $type)
       ->condition('status', 1)
       ->condition('field_projects.target_id', $nid)
+      ->accessCheck(TRUE)
       ->execute();
 
     if (empty($ids)) {

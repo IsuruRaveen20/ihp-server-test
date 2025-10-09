@@ -13,10 +13,10 @@
 # changes.
 name: Bartik Subtheme Dropdown
 type: theme
-base theme: bartik 
+base theme: bartik
 description: 'Subtheme of bartik theme to try and included dropdowns.'
 package: Core
-core_version_requirement: ^8 || ^9 
+core_version_requirement: ^8 || ^9 || ^10
 # version: VERSION
 
 regions:
@@ -39,7 +39,7 @@ regions:
   footer_third: 'Footer third'
   footer_fourth: 'Footer fourth'
   footer_fifth: 'Footer fifth'
-  
+
 # Information added by Drupal.org packaging script on 2022-03-21
 version: '9.3.9'
 project: 'drupal'

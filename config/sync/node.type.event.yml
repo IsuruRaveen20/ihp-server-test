@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: event
 type: event
-description: 'This is a content type for ''Event'' single posts.'
+description: "This is a content type for 'Event' single posts."
 help: ''
 new_revision: true
 preview_mode: 1

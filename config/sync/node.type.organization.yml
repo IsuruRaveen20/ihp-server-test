@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: organization
 type: organization
-description: 'This is a content type for ''Organization'' single posts.'
+description: "This is a content type for 'Organization' single posts."
 help: ''
 new_revision: true
 preview_mode: 1

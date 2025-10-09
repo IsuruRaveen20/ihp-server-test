@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: IHP-news
 type: news
-description: 'This is a content type for ''News'' single posts.'
+description: "This is a content type for 'News' single posts."
 help: ''
 new_revision: true
 preview_mode: 1
