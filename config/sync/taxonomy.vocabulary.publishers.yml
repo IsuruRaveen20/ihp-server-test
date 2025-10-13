@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: Publisher(s)
 vid: publishers
-description: ''
+description: null
 weight: -1
+new_revision: false

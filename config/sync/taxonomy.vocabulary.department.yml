@@ -6,3 +6,4 @@ name: Department
 vid: department
 description: 'Staff department or category'
 weight: 0
+new_revision: false

@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Research content type'
 vid: research_types
-description: ''
+description: null
 weight: 0
+new_revision: false

@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'News type'
 vid: news_types
-description: ''
+description: null
 weight: -10
+new_revision: false

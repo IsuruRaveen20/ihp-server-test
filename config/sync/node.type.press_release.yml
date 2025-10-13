@@ -14,7 +14,7 @@ _core:
 name: 'press releases'
 type: press_release
 description: "This is a content type for 'Press Release' single posts.\t\r\n"
-help: ''
+help: null
 new_revision: false
 preview_mode: 1
 display_submitted: false

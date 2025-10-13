@@ -6,5 +6,6 @@ dependencies:
     - image_slider
 id: image_slider.token
 label: Token
+description: ''
 targetEntityType: image_slider
 cache: true
