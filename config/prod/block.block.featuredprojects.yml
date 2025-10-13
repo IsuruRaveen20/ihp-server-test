@@ -1,22 +1,22 @@
-uuid: 8a3b61bf-43e6-466f-bfb7-c4f14aea8131
+uuid: fffe520a-a695-4603-8cb4-c84bcc2d8255
 langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:basic:8884f464-7e5c-4468-97a4-720b5927a3f1'
+    - 'block_content:basic:a126a55e-6110-452e-a6ce-4f5111a6eea6'
   module:
     - block_content
     - system
   theme:
-    - ihp_theme
+    - ihp_theme   
 id: featuredprojects
 theme: ihp_theme
 region: content_top
 weight: 0
 provider: null
-plugin: 'block_content:8884f464-7e5c-4468-97a4-720b5927a3f1'
+plugin: 'block_content:a126a55e-6110-452e-a6ce-4f5111a6eea6'
 settings:
-  id: 'block_content:8884f464-7e5c-4468-97a4-720b5927a3f1'
+  id: 'block_content:a126a55e-6110-452e-a6ce-4f5111a6eea6'
   label: 'Featured projects'
   label_display: visible
   provider: block_content
