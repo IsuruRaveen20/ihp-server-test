@@ -8,9 +8,9 @@ dependencies:
     - block_content
     - system
   theme:
-    - ihp_theme
+    - STARTERKIT
 id: featuredprojects
-theme: ihp_theme
+theme: STARTERKIT
 region: content_top
 weight: 0
 provider: null
