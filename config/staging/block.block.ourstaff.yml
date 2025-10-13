@@ -1,0 +1,30 @@
+uuid: c52aad97-fd29-4f43-9fd6-0fdcf6eaee12
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:263d43c3-3860-4a47-95b8-67b5844de5d1'
+  module:
+    - block_content
+    - system
+  theme:
+    - ihp_theme
+id: ourstaff
+theme: ihp_theme
+region: content_top
+weight: 0
+provider: null
+plugin: 'block_content:263d43c3-3860-4a47-95b8-67b5844de5d1'
+settings:
+  id: 'block_content:263d43c3-3860-4a47-95b8-67b5844de5d1'
+  label: 'Our Staff'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /staff

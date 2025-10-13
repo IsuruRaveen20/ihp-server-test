@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Research content category'
 vid: research_category
-description: ''
+description: null
 weight: 0
+new_revision: false
