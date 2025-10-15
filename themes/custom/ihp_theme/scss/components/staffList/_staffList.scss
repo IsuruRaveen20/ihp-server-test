@@ -42,10 +42,10 @@
   }
   p {
     font-size: 1rem;
-    color: $new-body-text-color;
+    color: $new-body-text-color !important;
     text-align: center;
     margin-top: -1px;
-    margin-bottom: -3px;
+    margin-bottom: -4px;
   }
 
   li {
@@ -60,7 +60,7 @@
     font-size: $qualification-font-size !important;
     margin-top: -3px;
     margin-bottom: 3px;
-    color: $menubar-color;
+    color: $menubar-color !important;
   }
 
   p.des{
@@ -126,7 +126,7 @@
 
 .staff-rhs-head {
   color: $secondary-color;
-  margin-top: -25px;
+  margin-top: -27px;
 }
 
 .staff-list li {
@@ -297,9 +297,13 @@
     }
 
     span {
-      color: #2a2a2a;
+      color: $highlights-links;
       font-size: $content-type-size;
       font-weight: $font-weight-normal;
+      &.qual {
+        color: $designation-color;
+        font-size: $orcid-size;
+      }
     }
 
     p {
@@ -516,11 +520,20 @@
 @media (max-width: 768px) {
   .new-profile {
     flex-direction: column;
+    align-items: center;
 
     img {
-      width: 100%;
-      height: 100%;
+      width: 50%;
+      height: 50%;
     }
+    .profile-content{
+        margin-left: 0;
+        text-align: center;
+    }
+
+
+
+
   }
 
   .title_row span {
@@ -663,7 +676,7 @@
   width: 75%;
 
   .new-profile {
-    border-bottom: 1px solid $highlights-links;
+    border-bottom: 1px solid $separator-color;
     padding-top: 3em;
     padding-bottom: 3em;
     align-items: flex-start;
@@ -804,6 +817,9 @@
 
 }
 @media (max-width: 890px) {
+  #page--sidebar-first{
+    width: 100%;
+  }
   .project-second-wrapper{
 
     width: 100%;
@@ -817,6 +833,23 @@
   }
 }
 @media (max-width: 680px) {
+#research_assistants{
+
+  .grid-item{
+    p{
+      margin-bottom: 8px;
+    }
+  }
+}
+ #interns{
+  .grid-item{
+    p{
+      margin-bottom: 8px;
+    }
+  }
+}
+
+
   .grid-content {
     font-size: 0.9rem;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));

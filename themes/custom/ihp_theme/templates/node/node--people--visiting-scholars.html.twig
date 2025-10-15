@@ -90,7 +90,7 @@
                 <h3>{{ visiting_scholar_profile_data.title }}</h3>
                 {% if visiting_scholar_profile_data.qualifications %}
                   {% for qualification in visiting_scholar_profile_data.qualifications %}
-                    <span>{{ qualification }}</span>
+                    <span class="qual">{{ qualification }}</span>
                   {% endfor %}
                 {% else %}
                   <p>No qualifications available.</p>
