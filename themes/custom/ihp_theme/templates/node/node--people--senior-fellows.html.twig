@@ -84,13 +84,13 @@
     <div class="layout layout--onecol">
       <div class="layout__region layout__region--content">
         <div class="block block-layout-builder block-field-blocknodepagebody">
-          <div class="new_profile">
+          <div class="new-profile">
             <div class="profile-content profile-text">
               <div class="title_row">
                 <h3>{{ senior_profile_data.title }}</h3>
                 {% if senior_profile_data.qualifications %}
                   {% for qualification in senior_profile_data.qualifications %}
-                    <span>{{ qualification }}</span>
+                    <span class="qual">{{ qualification }}</span>
                   {% endfor %}
                 {% else %}
                   <p>No qualifications available.</p>

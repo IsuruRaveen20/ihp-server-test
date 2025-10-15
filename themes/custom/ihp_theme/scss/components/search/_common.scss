@@ -57,12 +57,13 @@
     margin-top: -0.2em;
   }
   p:last-of-type {
-    margin-bottom: 16px;
+    margin-bottom: 13px;
   }
   p.viewdate-contenttype-area {
     margin-bottom: 0.4em;
-    margin-top: 0.7em;
+    margin-top: 0.5em;
     float: left;
+    padding: 0px;
 
     span {
       float: left;
@@ -81,7 +82,7 @@
 }
 .publication-years ul {
   float: left;
-  margin-bottom: 1em;
+  // margin-bottom: 1em;
 }
 .publication-years li {
   float: left;
