@@ -1,0 +1,167 @@
+.block.block-layout-builder {
+  margin-bottom: 1.25em;
+}
+
+.block.block-layout-builder.block-field-blocknodepublicationsfield-media {
+  float: left;
+  margin-right: 5%;
+  margin-bottom: 0%;
+  width: 25%;
+}
+
+.block.block-layout-builder.block-field-blocknodepublicationsfield-media .uk-margin{
+  margin-bottom: 0%;
+}
+
+// Layout Builder specific fixes for Event content type
+// These styles ONLY apply in the admin Layout Builder interface
+
+// General layout builder block overflow handling
+.layout-builder-block {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+  
+  // Ensure nested content respects boundaries
+  * {
+    max-width: 100%;
+  }
+}
+
+// Event content type - Article single content blocks
+// Make Layout Builder preview match public page exactly
+.layout-builder-block.article-single-contenttype,
+.layout-builder-block.article-single-contenttype-date {
+  width: 100%;
+  float: left; // Keep float to match public page
+  clear: both;
+  margin-bottom: 0 !important; // Match public page spacing
+  
+  // Ensure text wraps properly but maintain public page layout
+  h1, h2, h3, h4, h5, h6, p, div, span {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: break-word;
+    max-width: 100%;
+  }
+}
+
+.layout-builder-block.article-single-content-title {
+  width: 100%;
+  float: left; // Keep float to match public page
+  clear: both; // Match public page clearing
+  margin-bottom: 0; // Match public page spacing
+  
+  h2 {
+    margin-bottom: 0px; // Match public page
+  }
+}
+
+.layout-builder-block.article-single-content-webinardate {
+  width: 100%;
+  float: left; // Keep float to match public page
+  clear: both; // Match public page clearing
+  margin-bottom: 0 !important; // Match public page spacing
+  
+  h3 {
+    font-weight: 400; // Match public page
+    margin-right: 0.4em; // Match public page
+  }
+}
+
+.layout-builder-block.article-single-content-media-space {
+  width: 100%;
+  text-align: center;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  display: flex;
+  justify-content: center;
+}
+
+// Specific event field blocks in Layout Builder
+// Make them match public page layout exactly
+.layout-builder-block.block-field-blocknodeeventfield-description {
+  width: 100%;
+  float: left; // Keep float to match public page
+  clear: both;
+  margin-bottom: 1em !important;
+  
+  .uk-margin {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+.layout-builder-block.block-field-blocknodeeventfield-event-type {
+  width: 100%;
+  float: left; // Keep float to match public page
+  clear: both;
+  margin-bottom: 0 !important; // Match public page spacing
+  
+  h3 {
+    font-weight: 400; // Match public page
+    margin-right: 0.4em; // Match public page
+  }
+}
+
+.layout-builder-block.block-field-blocknodeeventtitle {
+  width: 100%;
+  float: left; // Keep float to match public page
+  clear: both; // Match public page clearing
+  
+  h2 {
+    margin-bottom: 0px; // Match public page
+  }
+}
+
+// Special handling for content type and date to appear on same line
+.layout-builder-block.block-field-blocknodeeventtype {
+  width: 100%;
+  float: left;
+  clear: both;
+  margin-bottom: 0 !important;
+  
+  div a:after {
+    content: "|";
+    margin: 0 10px;
+  }
+  
+  div a {
+    color: #2a2a2a;
+    font-size: .7rem !important;
+    text-transform: uppercase;
+  }
+}
+
+.layout-builder-block.block-field-blocknodeeventfield-start-date-and-time {
+  width: 100%;
+  float: left;
+  clear: both;
+  margin-bottom: 10px !important;
+  margin-top: 6px !important;
+  width: 95%;
+  font-size: .7rem !important;
+  color: #2a2a2a;
+  text-transform: uppercase;
+}
+
+// Image blocks in Layout Builder
+.layout-builder-block.block-field-blocknodeeventfield-event-media {
+  width: 100%;
+  text-align: center;
+  
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+// Tags list in Layout Builder
+.layout-builder-block.block-field-blocknodeeventfield-tags {
+  width: 100%;
+  
+  ul.uk-subnav {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+}

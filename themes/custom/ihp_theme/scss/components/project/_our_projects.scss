@@ -646,6 +646,7 @@
   .our_projects_maintitles h2 {
     margin-top: 2.5em;
   }
+
 }
 
 @media (max-width: 600px) {
@@ -682,7 +683,14 @@
   .projects_adj {
     margin-bottom: -6px;
   }
+
+  
 }
+
+
+
+
+
 
 @media (max-width: 768px) {
   .all_projects_section {
@@ -701,6 +709,9 @@
   #page--sidebar-second,
   #page--sidebar-second-project {
     border-left: 0px !important;
+  }
+  .project_aside_adjustment {
+    margin-left: 0em;
   }
 }
 
@@ -743,11 +754,21 @@
   }
 
   .carousal_section {
-    flex-direction: column;
+   
     margin-bottom: 82px;
   }
 
   .mySlides {
     width: 100%;
+  }
+}
+
+@media (max-width: 960px){
+  .carousal_section {
+    flex-direction: column;
+}}
+@media(max-width:680px){
+  .project_aside_adjustment {
+    margin-left: 1.25em;
   }
 }

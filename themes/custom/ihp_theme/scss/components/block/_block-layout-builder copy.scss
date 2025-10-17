@@ -1,0 +1,52 @@
+.block.block-layout-builder {
+  margin-bottom: 1.25em;
+  
+  // Enhanced text overflow fix to override theme conflicts
+  word-break: break-word !important;
+  overflow-wrap: break-word !important;
+  
+  // Fix for links and text content within layout builder blocks
+  a, span, div, p, h1, h2, h3, h4, h5, h6 {
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+    white-space: normal !important;
+  }
+  
+  // Specific fix for publication search results that were preventing wrapping
+  .text_deco, .facet-item__value {
+    white-space: normal !important;
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+  }
+}
+
+.block.block-layout-builder.block-field-blocknodepublicationsfield-media {
+  float: left;
+  margin-right: 5%;
+  margin-bottom: 0%;
+  width: 25%;
+}
+
+.block.block-layout-builder.block-field-blocknodepublicationsfield-media .uk-margin{
+  margin-bottom: 0%;
+}
+
+// Core layout builder block override - highest specificity
+.layout-builder-block {
+  word-break: break-word !important;
+  overflow-wrap: break-word !important;
+  
+  // Override any conflicting styles from theme
+  * {
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+    white-space: normal !important;
+  }
+  
+  // Specific overrides for problematic elements
+  .field ul.links li {
+    overflow-wrap: break-word !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+  }
+}
