@@ -339,7 +339,7 @@ display:
           relationship: none
           group_type: group
           admin_label: ''
-          plugin_id: numeric
+          plugin_id: entity_target_id
           default_action: ignore
           exception:
             value: all
@@ -366,6 +366,7 @@ display:
           validate_options: {  }
           break_phrase: false
           not: false
+          target_entity_type_id: taxonomy_term
       filters:
         status:
           id: status
@@ -1653,7 +1654,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: "<div class=\"layout layout--onecol\">\r\n  <div class=\"new_profile\">\r\n    <div class=\"profile-content profile-text\">\r\n       <div class=\"title_row\">\r\n         <h4>{{ title }}</h4>\r\n            <span>{{ field_qualifications }}</span>\r\n        </div>\r\n         <p class=\"des align-adj\">{{ field_position }}</p>\r\n            {{ field_bio }}\r\n    </div>\r\n    {{ field_media }} \r\n </div>\r\n</div>"
+            text: "<div class=\"layout layout--onecol\">\r\n  <div class=\"new-profile\">\r\n    <div class=\"profile-content profile-text\">\r\n       <div class=\"title_row\">\r\n         <h4>{{ title }}</h4>\r\n            <span>{{ field_qualifications }}</span>\r\n        </div>\r\n         <p class=\"des align-adj\">{{ field_position }}</p>\r\n            {{ field_bio }}\r\n    </div>\r\n    {{ field_media }} \r\n </div>\r\n</div>"
             make_link: false
             path: ''
             absolute: false
@@ -2747,7 +2748,7 @@ display:
             preserve_tags: ''
             html: false
           element_type: div
-          element_class: staff-media
+          element_class: new-profile
           element_label_type: ''
           element_label_class: ''
           element_label_colon: false

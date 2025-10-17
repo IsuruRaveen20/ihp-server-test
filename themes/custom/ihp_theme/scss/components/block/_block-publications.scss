@@ -156,7 +156,7 @@
 }
 
 .block-field-blocknodepublicationsfield-series {
-  border-bottom: 1px solid $border-color-main;
+  // border-bottom: 1px solid $border-color-main;
   margin-bottom: 10px !important;
   width: 95%;
   color: $highlights_links;
@@ -796,4 +796,136 @@ div#edit-actions--2 {
 }
 .block-field-blocknodepublicationsbody ol {
   padding-left: 19px;
+}
+
+//publicarion item page CSS
+@media(max-width:600px){
+  
+  .layout--twocol-section {
+    &.layout--twocol-section--67-33 {
+      > .layout__region--second {
+        flex: 0 1 100%;
+      }
+    }
+  }
+  
+
+  .block-field-blocknodepublicationsfield-publications {
+    width: 100%;
+}
+.block-field-blocknodepublicationsfield-isbn-no-e-version {
+  div {
+    div:first-child {
+       width: 40%;
+    }
+  }
+}
+.block-field-blocknodepublicationsfield-date {
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-dimensions{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-isbn-no{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-country{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-topics{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-series{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-keywords{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-tags{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-citations{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-authors{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-authors-content{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-types{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+
+.block-field-blocknodepublicationsfield-abstract{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-series{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-keywords{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+.block-field-blocknodepublicationsfield-pages{
+  div{
+    div:first-child { width: 40%;}
+  }
+}
+
+}
+
+@media(max-width:768px){
+  .layout--twocol-section {
+  &.layout--twocol-section--67-33 {
+    > .layout__region--second {
+      flex-basis: 100% !important;
+    }
+  }
+}
+}
+
+
+
+
+
+@media(max-width:990px){
+.layout--twocol-section{
+  &.layout--twocol-section--67-33{
+    > .layout__region--first{
+      flex-basis: 100% !important;
+    }
+  }
+
+}
+
 }

@@ -286,7 +286,7 @@
     width: 163px;
     height: 163px;
     order: 0;
-    border: 1px solid $primary-color;
+     border: 1px solid $presentation-bg-color;
   }
 
   .profile-text {
@@ -535,6 +535,19 @@
 
 
   }
+.research-staff-list {
+
+  .new-profile{
+    img{
+      width: 95%;
+      height: 95%;
+    }
+  }
+}
+
+
+
+
 
   .title_row span {
     display: block;
