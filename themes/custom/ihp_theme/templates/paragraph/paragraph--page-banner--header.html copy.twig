@@ -1,0 +1,14 @@
+{# Paragraph: page_banner (Header view mode) -> include reusable banner component. #}
+{% block paragraph %}
+  {# Resolve Media (image) → File and build a background URL #}
+  {% set media = paragraph.field_banner_image.entity is defined ? paragraph.field_banner_image.entity : null %}
+  {% set file = media and media.field_media_image is defined and media.field_media_image.entity is defined ? media.field_media_image.entity : null %}
+  {% set image_url = file ? file_url(file.getFileUri()) : null %}
+
+  {% include '@ihp_theme/components/banner/banner.twig' with {
+    title:  paragraph.field_title.value ?? null,
+    backgroundImageUrl: image_url
+  } only %}
+{% endblock paragraph %}
+
+

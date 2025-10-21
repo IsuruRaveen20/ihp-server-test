@@ -23,6 +23,7 @@
         "drupal/better_exposed_filters": "^6.0",
         "drupal/blazy": "^3.0",
         "drupal/ckeditor_accordion": "^2.2",
+        "drupal/color_pickr": "^1.1",
         "drupal/config_filter": "^1.13",
         "drupal/config_split": "^1.10",
         "drupal/content_type_clone": "1.x-dev@dev",

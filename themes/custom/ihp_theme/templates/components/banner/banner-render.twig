@@ -1,0 +1,6 @@
+{# Reusable banner render snippet for any page template.
+   Usage: {% include '@ihp_theme/components/banner/banner-render.twig' with { banner_field: 'field_banner' } %}
+#}
+{% if node is defined and node[banner_field] is defined and node[banner_field].entity %}
+  {{ drupal_entity('paragraph', node[banner_field].entity.id(), 'header') }}
+{% endif %}
