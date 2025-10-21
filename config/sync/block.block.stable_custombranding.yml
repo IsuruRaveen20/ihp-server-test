@@ -1,0 +1,25 @@
+uuid: 087bb09a-87d5-40bc-90e4-7e396fee047c
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:88f9b14f-61fa-4568-a043-08448e9d702f'
+  module:
+    - block_content
+  theme:
+    - stable
+id: stable_custombranding
+theme: stable
+region: sidebar_first
+weight: -15
+provider: null
+plugin: 'block_content:88f9b14f-61fa-4568-a043-08448e9d702f'
+settings:
+  id: 'block_content:88f9b14f-61fa-4568-a043-08448e9d702f'
+  label: 'Custom branding'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

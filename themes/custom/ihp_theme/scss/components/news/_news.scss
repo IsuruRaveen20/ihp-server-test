@@ -1,0 +1,426 @@
+/** News Landing Page**/
+.recent-news-view-row {
+  padding: 5% 0;
+  border-bottom: 2px solid $taxonomy-text-color;
+}
+
+/* header - Banner area*/
+.news_and_media_banner {
+  background: url(../images/news_media_header.jpg);
+}
+
+.news_and_media_highlight_color {
+  background: $secondary-color;
+}
+
+/* Closing header */
+
+#news-title {
+  background: $secondary-color;
+  position: absolute;
+  padding: 0 2%;
+  margin-top: 20%;
+  font-size: 2.5rem;
+  color: $white;
+  font-family: $main-titles;
+  font-weight: 600;
+}
+
+.latest-news-view-row .views-field-title {
+  margin-bottom: 15px;
+}
+
+.news-search-view-date {
+  float: left;
+  text-transform: uppercase;
+  font-size: $date-font-size !important;
+  color: $highlights-links !important;
+}
+
+.latest-news-view-col {
+  border-bottom: 2px solid;
+  padding: 1% 0;
+}
+
+.latest-news-view-title a {
+  color: $primary-color !important;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.latest-news-view-date {
+  margin-bottom: 20px;
+}
+
+.latest-news-view-date time {
+  color: $taxonomy-text-color;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.latest-news-view-category {
+  float: left;
+}
+
+.latest-news-view-category:after {
+  content: "|";
+  margin: 0 10px !important;
+}
+
+.latest-news-view-category a {
+  color: $taxonomy-text-color !important;
+  text-transform: uppercase;
+  font-size: 0.875rem !important;
+}
+
+.recent-news-view-title span a {
+  font-size: 1rem;
+}
+
+.recent-news-view-row {
+  padding: 5% 0;
+  border-bottom: 2px solid $taxonomy-text-color;
+}
+
+#views-block__recent-news-block-news h2 {
+  font-size: 1.375rem;
+}
+
+/* news media styles */
+.news_media {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.first_row {
+  border-top: 1px solid $primary-color;
+  margin-top: 1.8em;
+}
+.news-h3-adj {
+  margin-top: -8px;
+  margin-bottom: -6px;
+}
+.news_media {
+  h2 {
+    font-family: $font-family-base;
+    font-weight: $font-weight-bold;
+    float: left;
+    clear: left;
+    margin-bottom: 0.5em;
+    margin-top: -0.35em;
+    float: left;
+  }
+
+  h3 {
+    //float: left;
+    clear: left;
+    margin-top: 16px;
+    margin-bottom: -9px !important;
+    color: $primary-color;
+    font-weight: $font-weight-bold;
+
+    a {
+      color: inherit;
+
+      &:hover {
+        color: $secondary-color;
+      }
+    }
+  }
+
+  p {
+    float: left;
+    clear: left;
+    margin-bottom: 0.8em;
+    margin-top: 0.4em;
+    color: $highlights_links;
+    font-weight: $font-weight-normal;
+  }
+
+  h4 {
+    color: $black;
+    margin-top: 0;
+  }
+}
+
+.h2-color {
+  color: $secondary-color;
+}
+
+ul.social-icons {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  flex-direction: row;
+  gap: 5px;
+
+  li {
+    list-style: none;
+    padding: 0;
+  }
+}
+
+.media-space {
+  margin-top: 1em;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1em;
+
+  iframe {
+    width: 70%;
+    height: 100vh;
+  }
+}
+
+.news-related-links {
+  float: left;
+
+  p {
+    margin-bottom: 0.5em;
+    color: $highlights_links;
+    font-size: 1rem;
+  }
+
+  h3 {
+    margin-top: 0em;
+    margin-bottom: 0.3em;
+  }
+
+  a {
+    color: $secondary-color;
+    text-decoration: none;
+    margin-right: 10px;
+  }
+
+  h4 {
+    font-size: 1.15rem;
+  }
+}
+
+.filters {
+  display: inline;
+}
+
+@media (max-width: 1280px) {
+  .news_media_header h1 {
+    width: 100%;
+    padding-left: 1.5em;
+  }
+}
+
+.media-source {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 1.15rem;
+}
+
+.n_media_date {
+  color: $highlights_links !important;
+  font-size: $date-font-size;
+  text-transform: uppercase;
+}
+
+.n_media_tags {
+  font-size: $tag-text-size;
+  color: $primary-color;
+}
+
+.n_media_related_body {
+  li {
+    font-size: 1rem;
+    color: $primary-color;
+    margin-left: 1.5em;
+  }
+}
+
+.n_media_related_title {
+  font-size: 1rem;
+
+  p {
+    color: $primary-color;
+    font-weight: $font-weight-normal;
+  }
+}
+
+/**
+  New Scss for New News content type - Individual Page
+ */
+.all-news {
+  width: 80%;
+  justify-content: center;
+  margin: 0 auto;
+
+  h1 {
+    clear: left;
+  }
+
+  .media-post {
+    display: flex;
+    justify-content: center;
+
+    img {
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+
+.news-post-row {
+  border-bottom: 1px solid $highlights-links; /* $highlights-links*/
+  padding: 1em 0;
+}
+
+.news-post-video-row {
+  padding: 1em 0;
+}
+.filter-area-spacing {
+  margin-left: 22px;
+}
+
+.media_social_media {
+  .social-sharing-block {
+    li {
+      margin-top: 16px;
+    }
+  }
+}
+.news_media .publication-search-view-col {
+  .publication-viewdate {
+    margin-top: 11px;
+    margin-bottom: 11px;
+  }
+}
+
+/* Remove border from last item on in the media landing page*/
+.views-view-grid
+  div:last-child
+  .latest-news-view-row
+  .publication-search-view-col {
+  border-bottom: none !important;
+}
+/* In-the media styles*/
+.in-the-media {
+  h3 {
+    a:hover {
+      color: $secondary-color !important;
+    }
+  }
+  // p {
+  //   //color: $secondary-color;
+  // }
+}
+
+/*article content page styles in common*/
+.article-single-contenttype{
+  float: left;
+  margin-bottom: 0 !important;
+}
+
+// Description field block - ensure it doesn't wrap other elements
+.block-field-blocknodeeventfield-description {
+  float: left;
+  clear: both;
+  width: 100%;
+  margin-bottom: 1em !important;
+  
+  .uk-margin {
+    width: 100%;
+  }
+}
+
+.event-page-description {
+  margin-top: 1em !important;
+}
+
+// Event type field block - ensure proper layout
+.block-field-blocknodeeventfield-event-type {
+  float: left;
+  clear: both;
+  width: 100%;
+  margin-bottom: 1em !important;
+}
+.article-single-contenttype-date{
+  border-bottom: none;
+  margin-bottom: 10px !important;
+  margin-top: 6px !important;
+  width: 95%;
+  font-size: .7rem !important;
+  color: #2a2a2a; /*$highlights-links*/
+
+}
+.article-single-content-title {
+  
+  float: left;
+  clear: both; // Add this line
+  width: 100%; // Add this line for consistency
+  
+  h2{
+    margin-bottom: 0px;
+  }
+}
+.article-single-content-webinardate {
+  
+    float: left;
+    clear: both; // Add this line for proper clearing
+    width: 100%; // Add this line for full width
+    margin-bottom: 0 !important;
+    
+  h3{
+  font-weight: 400; /*$font-weight-normal*/
+  margin-right: 0.4em;
+  }
+}
+.article-single-content-media-space {
+  margin-top: 1em;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1em;
+  display: flex;
+  justify-content: center;
+}
+.article-single-content-tag-list {
+  ul.uk-subnav{
+
+  display: inline-flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  }
+}
+.article-single-content-tag-list {
+  ul.uk-subnav {
+    display: inline-flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      background-color: #ddd;
+      padding: 5px 10px;
+      border-radius: 5px;
+      margin-top: 10px;
+      margin-bottom: 5px;
+      margin-right: 5px;
+      display: inline-flex;
+      align-items: center;
+    }
+  }
+}
+
+.block-field-blocknodeeventtype div a:after {
+  content: "|";
+  margin: 0 10px
+}
+
+.block-field-blocknodeeventtype div a {
+  color: #2a2a2a;
+  font-size: .7rem !important;
+  text-transform: uppercase;
+}
+
+.block-field-blocknodeeventfield-start-date-and-time div {
+  color: #2a2a2a;
+  font-size: .7rem !important;
+  text-transform: uppercase;
+}

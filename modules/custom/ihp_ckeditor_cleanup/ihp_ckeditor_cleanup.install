@@ -1,0 +1,40 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the ihp_ckeditor_cleanup module.
+ */
+
+use Drupal\Core\Config\FileStorage;
+
+/**
+ * Implements hook_install().
+ */
+function ihp_ckeditor_cleanup_install() {
+  // Set default configuration
+  \Drupal::configFactory()->getEditable('ihp_ckeditor_cleanup.settings')
+    ->set('enable_auto_cleanup', TRUE)
+    ->set('cleanup_threshold', 300)
+    ->set('enable_ckeditor_plugin', TRUE)
+    ->set('show_notifications', TRUE)
+    ->set('enable_logging', TRUE)
+    ->save();
+
+  // Clear cache
+  drupal_flush_all_caches();
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function ihp_ckeditor_cleanup_uninstall() {
+  // Clean up any remaining temporary files
+  $cleanup_service = \Drupal::service('ihp_ckeditor_cleanup.cleanup');
+  $cleanup_service->cleanupTemporaryFiles();
+
+  // Remove configuration
+  \Drupal::configFactory()->getEditable('ihp_ckeditor_cleanup.settings')->delete();
+
+  // Clear cache
+  drupal_flush_all_caches();
+}

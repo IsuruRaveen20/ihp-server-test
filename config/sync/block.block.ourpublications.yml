@@ -7,9 +7,9 @@ dependencies:
   module:
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: ourpublications
-theme: STARTERKIT
+theme: ihp_theme
 region: sidebar_first
 weight: -21
 provider: null

@@ -1,0 +1,25 @@
+uuid: 188a5ab2-6c90-449d-8e83-e355df1d6781
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:aca13144-b654-4d5a-b23c-f8d20c33b1a5'
+  module:
+    - block_content
+  theme:
+    - stable
+id: stable_jscript
+theme: stable
+region: footer
+weight: -19
+provider: null
+plugin: 'block_content:aca13144-b654-4d5a-b23c-f8d20c33b1a5'
+settings:
+  id: 'block_content:aca13144-b654-4d5a-b23c-f8d20c33b1a5'
+  label: JScript
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,24 @@
+uuid: 41dff15c-68fd-4f8d-908c-e5817efc869f
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - stable
+id: stable_mainpagecontent
+theme: stable
+region: content
+weight: -33
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '<front>'

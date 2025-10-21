@@ -5,9 +5,9 @@ dependencies:
   module:
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: messages
-theme: STARTERKIT
+theme: ihp_theme
 region: header
 weight: -28
 provider: null

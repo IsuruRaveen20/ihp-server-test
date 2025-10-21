@@ -1,0 +1,20 @@
+uuid: f42a21b6-a8c3-4a42-b0e1-fbca9a864cb0
+langcode: en
+status: false
+dependencies:
+  theme:
+    - stable
+_core:
+  default_config_hash: EatIoBoQJUKfB3eBryKY5tlvjvLx_UkSNFTD2JAZtt0
+id: stable_local_actions
+theme: stable
+region: content
+weight: -19
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

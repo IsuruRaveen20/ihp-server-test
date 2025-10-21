@@ -1,0 +1,28 @@
+uuid: 9969a982-6ccf-4119-8e06-9bd2c522efce
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.in_the_media
+  module:
+    - system
+    - views
+  theme:
+    - stable
+id: stable_exposedformin_the_mediapage_1
+theme: stable
+region: content
+weight: -35
+provider: null
+plugin: 'views_exposed_filter_block:in_the_media-page_1'
+settings:
+  id: 'views_exposed_filter_block:in_the_media-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /in-the-media

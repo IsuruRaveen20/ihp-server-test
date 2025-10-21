@@ -8,9 +8,9 @@ dependencies:
     - system
     - views
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: exposedformpublications_searchpage_1
-theme: STARTERKIT
+theme: ihp_theme
 region: content
 weight: -22
 provider: null

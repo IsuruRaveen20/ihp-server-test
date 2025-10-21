@@ -1,0 +1,5 @@
+enable_auto_cleanup: 1
+cleanup_threshold: '300'
+enable_ckeditor_plugin: 1
+show_notifications: 1
+enable_logging: 1

@@ -6,12 +6,14 @@ dependencies:
     - field.field.node.project.field_abstract
     - field.field.node.project.field_budget_id
     - field.field.node.project.field_category
+    - field.field.node.project.field_consultant
     - field.field.node.project.field_country_list
     - field.field.node.project.field_date_range
     - field.field.node.project.field_description
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
+    - field.field.node.project.field_legacy_id
     - field.field.node.project.field_media
     - field.field.node.project.field_org_clients
     - field.field.node.project.field_org_funding_agencies
@@ -68,6 +70,14 @@ content:
     third_party_settings: {  }
     weight: 18
     region: content
+  field_consultant:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 26
+    region: content
   field_country_list:
     type: country_default
     label: above
@@ -81,6 +91,7 @@ content:
     settings:
       timezone_override: ''
       format_type: medium
+      from_to: both
       separator: '-'
     third_party_settings: {  }
     weight: 19
@@ -117,6 +128,14 @@ content:
       link: true
     third_party_settings: {  }
     weight: 13
+    region: content
+  field_legacy_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 25
     region: content
   field_media:
     type: entity_reference_label

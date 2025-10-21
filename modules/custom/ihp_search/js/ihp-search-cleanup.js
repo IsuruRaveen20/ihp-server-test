@@ -1,7 +1,8 @@
 /**
  * @file
  * Remove empty/“All” filters and unify the
- * search‐field name to `keyword` on both click & submit.
+ * Search‐field name to `keyword` on both click & submit.
+ * Cleans exposed filters and search keyword.
  *
  * Cleans up both the Publications search sidebar form and search button:
  * By default, Drupal Exposed Filters will include default filters like
@@ -17,66 +18,56 @@
  *      produce `?keyword=…` instead of `?keys=…`,
  *   5. Lets the cleaned form submit normally with only actual selections.
  */
-(function ($, Drupal) {
+(function ($, Drupal, once) {
   Drupal.behaviors.ihpSearchCleanup = {
     attach: function (context) {
-      // Target the Publications sidebar form by its ID prefix
-      var formSelector = 'form[id^="views-exposed-form-publications-individual-page-search-sidebar-page-1"]';
+      const formSelector = 'form[id^="views-exposed-form-publications-individual-page-search-sidebar-page-1"]';
 
-      // 1) On actual form submit (enter‐key etc):
-      $(context).find(formSelector)
-        .once('ihpSearchCleanup')
-        .on('submit', function () {
-          var $form = $(this);
-          cleanup($form);
-          // Let the browser submit the form after cleanup
-          // allow submit to proceed
+      // 1) Handle form submission (Enter key)
+      once('ihpSearchCleanup', formSelector, context).forEach(function (el) {
+        $(el).on('submit', function () {
+          cleanup($(this));
         });
+      });
 
-      // 2) On magnifier button click – clean up then submit
-      $(context).find('#custom-search-button')
-        .once('ihpSearchButton')
-        .on('click', function (e) {
+      // 2) Handle search icon (magnifier) click
+      once('ihpSearchButton', '#custom-search-button', context).forEach(function (el) {
+        $(el).on('click', function (e) {
           e.preventDefault();
-          var $form = $(this).closest('form');
+          const $form = $(this).closest('form');
           cleanup($form);
           $form.submit();
         });
+      });
 
-      // shared cleanup function
       /**
-       * Remove default filters and normalize keyword field.
+       * Cleanup default filters and keyword input.
        * @param {jQuery} $form
        */
       function cleanup($form) {
-        // -- keyword field: if blank, remove it; else force name to "keyword"
+        // Normalize or remove the keyword field
         $form.find('input[type="text"]').each(function () {
-          var $in = $(this);
-          var val = $in.val().trim();
+          const $input = $(this);
+          const val = $input.val().trim();
 
-          // Only process the exposed search field (keys or keyword)
-          if ($in.attr('name') === 'keys' || $in.attr('name') === 'keyword') {
+          if ($input.attr('name') === 'keys' || $input.attr('name') === 'keyword') {
             if (val === '') {
-              // No value: remove the name so no parameter is sent
-              $in.removeAttr('name');
-            }
-            else {
-              // Has value: ensure it is sent as `keyword`
-              $in.attr('name', 'keyword');
+              $input.removeAttr('name');
+            } else {
+              $input.attr('name', 'keyword');
             }
           }
         });
 
-        // Remove any selects still at the default "All"
+        // Remove filters that are still "All"
         ['field_areas_target_id','field_topics_target_id','field_authors_target_id']
           .forEach(function (nm) {
-            var $sel = $form.find('[name="' + nm + '"]');
-            if ($sel.length && $sel.val() === 'All') {
-              $sel.removeAttr('name');
+            const $select = $form.find('[name="' + nm + '"]');
+            if ($select.length && $select.val() === 'All') {
+              $select.removeAttr('name');
             }
           });
       }
     }
   };
-})(jQuery, Drupal);
-
+})(jQuery, Drupal, once);

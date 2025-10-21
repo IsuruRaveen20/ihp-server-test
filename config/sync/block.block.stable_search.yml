@@ -1,0 +1,23 @@
+uuid: 6f3ff8f3-1967-4a8c-a1a7-f414e093c5e3
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - stable
+_core:
+  default_config_hash: CQcpiLCTaENVGj5_sFfdJyMHUVRKIBxPxVmWHKVQwYw
+id: stable_search
+theme: stable
+region: sidebar_first
+weight: -11
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: Search
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

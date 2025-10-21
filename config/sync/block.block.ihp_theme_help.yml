@@ -1,0 +1,22 @@
+uuid: 9f0cb951-4fdf-4b4d-9cb4-e61090a78128
+langcode: en
+status: false
+dependencies:
+  module:
+    - help
+  theme:
+    - ihp_theme
+_core:
+  default_config_hash: ZP7Nj72qwVOavOBdRtFRgF7TUS36yfPr9k5x2psvX88
+id: ihp_theme_help
+theme: ihp_theme
+region: content
+weight: -18
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

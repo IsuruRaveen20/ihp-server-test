@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Organization Role'
 vid: organization_role
-description: 'Role for Organization - eg : ''Funding Agency, Client'''
+description: "Role for Organization - eg : 'Funding Agency, Client'"
 weight: 0
+new_revision: false

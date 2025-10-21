@@ -1,0 +1,12 @@
+# ihp_project_validation.libraries.yml
+ihp_project_validation:
+  version: 1.x
+  css:
+    theme:
+      css/conditional-date-range.css: {}
+  js:
+    js/hide_end_date.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings

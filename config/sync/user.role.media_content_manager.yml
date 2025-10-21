@@ -36,7 +36,6 @@ dependencies:
     - system
     - taxonomy
     - toolbar
-    - tour
 id: media_content_manager
 label: 'Media Content manager'
 weight: 8
@@ -49,7 +48,6 @@ permissions:
   - 'access media overview'
   - 'access taxonomy overview'
   - 'access toolbar'
-  - 'access tour'
   - 'access user contact forms'
   - 'access user profiles'
   - 'administer block_content display'

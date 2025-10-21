@@ -7,12 +7,14 @@ dependencies:
     - field.field.node.project.field_abstract
     - field.field.node.project.field_budget_id
     - field.field.node.project.field_category
+    - field.field.node.project.field_consultant
     - field.field.node.project.field_country_list
     - field.field.node.project.field_date_range
     - field.field.node.project.field_description
     - field.field.node.project.field_featured_project
     - field.field.node.project.field_ihp_team
     - field.field.node.project.field_language_list
+    - field.field.node.project.field_legacy_id
     - field.field.node.project.field_media
     - field.field.node.project.field_org_clients
     - field.field.node.project.field_org_funding_agencies
@@ -190,7 +192,9 @@ hidden:
   field_abstract: true
   field_budget_id: true
   field_category: true
+  field_consultant: true
   field_date_range: true
+  field_legacy_id: true
   field_project_id: true
   field_project_lead: true
   field_short_description: true

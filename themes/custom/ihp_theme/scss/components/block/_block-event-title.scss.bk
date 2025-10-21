@@ -1,0 +1,280 @@
+@import "../../variables";
+
+/** Event Page Layout Builder Blocks Styling **/
+/** Complete styling to match the style guide design **/
+
+// Main container for event layout
+.block.block-layout-builder {
+  margin-bottom: 1.5rem;
+  
+  // Enhanced styling for event page
+  &.event-page-enhanced {
+    
+    // Metadata/Category section styling (Paper Article | May 2025)
+    &.block-field-blocknodeeventfield-category,
+    &.block-field-blocknodeeventfield-date {
+      margin-bottom: 0.5rem;
+      
+      p, div, span {
+        color: $taxonomy-text-color;
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        margin-bottom: 0;
+        
+        &:after {
+          content: " |";
+          margin: 0 5px;
+        }
+        
+        &:last-child:after {
+          content: "";
+        }
+      }
+    }
+    
+    // Main title section styling
+    &.block-field-blocknodeeventtitle {
+      margin-bottom: 1rem;
+      
+      h1, h2, h3, span {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: $blue-50;
+        line-height: 1.2;
+        font-family: $font-family-base;
+        display: block;
+        clear: both;
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+      }
+    }
+    
+    // Webinar/Event date section styling
+    &.block-field-blocknodeeventfield-event-date {
+      margin-bottom: 1.5rem;
+      
+      h3, h4, div, span {
+        font-weight: 400;
+        color: $black-150;
+        font-size: 1rem;
+        margin-bottom: 0;
+      }
+    }
+    
+    // Body content section styling
+    &.block-field-blocknodeeventbody {
+      margin-bottom: 2rem;
+      
+      p {
+        color: $black-150;
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+        text-align: left;
+      }
+    }
+    
+    // Media/Image section styling
+    &.block-field-blocknodeeventfield-event-media {
+      margin-bottom: 2rem;
+      text-align: center;
+      
+      img {
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+      }
+      
+      // Optional button styling
+      .optional-btn {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background-color: $bright-yellow;
+        color: $black;
+        padding: 5px 10px;
+        border-radius: 4px;
+        font-size: 0.75rem;
+        font-weight: 600;
+      }
+    }
+    
+    // Tags section styling
+    &.block-field-blocknodeeventfield-tags {
+      margin-top: 2rem;
+      
+      .filter-tag {
+        display: inline-block;
+        background-color: $off-white-150;
+        color: $black-150;
+        padding: 5px 10px;
+        margin-right: 10px;
+        border-radius: 4px;
+        font-size: 0.875rem;
+        margin-bottom: 5px;
+        
+        .close-btn {
+          margin-left: 8px;
+          cursor: pointer;
+          font-weight: bold;
+          
+          &:hover {
+            color: $red;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Alternative comprehensive styling approach
+.event-layout-builder {
+  
+  // Metadata section
+  .block-field-blocknodeeventfield-category,
+  .block-field-blocknodeeventfield-date {
+    .n-media-date {
+      color: $taxonomy-text-color;
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      
+      span {
+        &:after {
+          content: " |";
+          margin: 0 5px;
+        }
+        
+        &:last-child:after {
+          content: "";
+        }
+      }
+    }
+  }
+  
+  // Title section
+  .block-field-blocknodeeventtitle {
+    .h1-color {
+      color: $blue-50;
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    
+    .margin-20 {
+      margin-bottom: 1.25rem;
+    }
+  }
+  
+  // Date section
+  .block-field-blocknodeeventfield-event-date {
+    .webinar-date {
+      h3 {
+        font-weight: 400;
+        color: $black-150;
+        font-size: 1rem;
+        margin-bottom: 1rem;
+      }
+    }
+  }
+  
+  // Content section
+  .block-field-blocknodeeventbody {
+    p {
+      color: $black-150;
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+  }
+  
+  // Media section
+  .block-field-blocknodeeventfield-event-media {
+    .media-space {
+      margin-top: 1rem;
+      width: 100%;
+      text-align: center;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: center;
+      
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+    }
+  }
+  
+  // Tags section
+  .block-field-blocknodeeventfield-tags {
+    .results-filters {
+      margin-top: 1rem;
+      
+      .filter-tag {
+        display: inline-block;
+        background-color: $off-white-150;
+        color: $black-150;
+        padding: 5px 10px;
+        margin-right: 10px;
+        border-radius: 4px;
+        font-size: 0.875rem;
+        margin-bottom: 5px;
+        
+        .close-btn {
+          margin-left: 8px;
+          cursor: pointer;
+          font-weight: bold;
+          
+          &:hover {
+            color: $red;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .block.block-layout-builder.event-page-enhanced {
+    
+    &.block-field-blocknodeeventtitle {
+      h1, h2, h3, span {
+        font-size: 1.8rem;
+        line-height: 1.3;
+      }
+    }
+  }
+  
+  .event-layout-builder {
+    .block-field-blocknodeeventtitle {
+      .h1-color {
+        font-size: 1.8rem;
+        line-height: 1.3;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .block.block-layout-builder.event-page-enhanced {
+    
+    &.block-field-blocknodeeventtitle {
+      h1, h2, h3, span {
+        font-size: 1.5rem;
+        line-height: 1.4;
+      }
+    }
+  }
+  
+  .event-layout-builder {
+    .block-field-blocknodeeventtitle {
+      .h1-color {
+        font-size: 1.5rem;
+        line-height: 1.4;
+      }
+    }
+  }
+}

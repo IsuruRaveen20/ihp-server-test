@@ -1,0 +1,27 @@
+uuid: 8eb5a3be-0553-4233-906e-cd6614c88e00
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.account
+  module:
+    - system
+  theme:
+    - ihp_theme
+_core:
+  default_config_hash: YD-aIXgXYi3VoELPzQiPR26avBIUmI4X1JsNmaWhjXg
+id: ihp_theme_account_menu
+theme: ihp_theme
+region: navbar
+weight: -18
+provider: null
+plugin: 'system_menu_block:account'
+settings:
+  id: 'system_menu_block:account'
+  label: 'User account menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

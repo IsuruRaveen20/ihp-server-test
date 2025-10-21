@@ -1,0 +1,29 @@
+uuid: 110ca16c-b131-439f-9ea1-e9409c67de63
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.authors
+  module:
+    - facets
+    - system
+  theme:
+    - stable
+id: stable_authors
+theme: stable
+region: sidebar_second
+weight: -41
+provider: null
+plugin: 'facet_block:authors'
+settings:
+  id: 'facet_block:authors'
+  label: 'Refine by Authors'
+  label_display: visible
+  provider: facets
+  context_mapping: {  }
+  block_id: authors
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /publications/search

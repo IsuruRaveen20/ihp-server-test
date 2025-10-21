@@ -7,9 +7,9 @@ dependencies:
   module:
     - block_content
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: footerwidgets
-theme: STARTERKIT
+theme: ihp_theme
 region: footer
 weight: 0
 provider: null

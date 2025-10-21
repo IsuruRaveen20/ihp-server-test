@@ -4,5 +4,6 @@ status: true
 dependencies: {  }
 name: 'Publication Type'
 vid: publication_types
-description: ''
+description: null
 weight: -8
+new_revision: false

@@ -1,0 +1,20 @@
+services:
+  ihp_ckeditor_cleanup.cleanup:
+    class: Drupal\ihp_ckeditor_cleanup\Service\FileCleanupService
+    arguments: ['@event_dispatcher', '@logger.factory', '@entity_type.manager', '@file_system']
+  
+  ihp_ckeditor_cleanup.event_subscriber:
+    class: Drupal\ihp_ckeditor_cleanup\EventSubscriber\FileDeletionEventSubscriber
+    arguments: ['@ihp_ckeditor_cleanup.cleanup', '@logger.factory', '@state']
+    tags:
+      - { name: event_subscriber }
+
+  ihp_ckeditor_cleanup.performance_monitor:
+    class: Drupal\ihp_ckeditor_cleanup\Service\CleanupPerformanceMonitor
+    arguments: ['@logger.factory', '@state']
+
+  ihp_ckeditor_cleanup.commands:
+    class: Drupal\ihp_ckeditor_cleanup\Commands\CleanupCommands
+    arguments: ['@ihp_ckeditor_cleanup.cleanup', '@logger.factory']
+    tags:
+      - { name: drush.command }

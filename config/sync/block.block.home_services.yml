@@ -8,9 +8,9 @@ dependencies:
     - block_content
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: home_services
-theme: STARTERKIT
+theme: ihp_theme
 region: content
 weight: -26
 provider: null

@@ -2,12 +2,15 @@ uuid: c52aad97-fd29-4f43-9fd6-0fdcf6eaee12
 langcode: en
 status: true
 dependencies:
+  content:
+    - 'block_content:basic:263d43c3-3860-4a47-95b8-67b5844de5d1'
   module:
+    - block_content
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: ourstaff
-theme: STARTERKIT
+theme: ihp_theme
 region: content_top
 weight: 0
 provider: null

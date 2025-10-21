@@ -166,7 +166,7 @@ class IhpOurStaffController extends ControllerBase {
       'status' => 1,
     ]);
 
-    $grouped_publications = [];
+    $grouped_data = [];
 
     /** @var \Drupal\node\Entity\Node $publication */
     foreach ($publications as $publication) {
@@ -176,27 +176,58 @@ class IhpOurStaffController extends ControllerBase {
         ? date('Y', strtotime($date_field->value))
         : 'N/A';
 
-      // Initialize group if needed
-      if (!isset($grouped_publications[$year])) {
-        $grouped_publications[$year] = [];
+      // Get publication types (taxonomy terms) safely
+      $publication_types = [];
+      if (!$publication->get('field_types')->isEmpty()) {
+        $types_values = $publication->get('field_types')->getValue();
+        foreach ($types_values as $type_item) {
+          if (isset($type_item['target_id'])) {
+            $term = $this->entityTypeManager->getStorage('taxonomy_term')->load($type_item['target_id']);
+            if ($term) {
+              $publication_types[] = $term->label();
+            }
+          }
+        }
       }
 
-      // Add publication data
-      $grouped_publications[$year][] = [
+      // Get ownership (taxonomy terms) safely
+      $ownership_terms = [];
+      if (!$publication->get('field_ownership')->isEmpty()) {
+        $ownership_values = $publication->get('field_ownership')->getValue();
+        foreach ($ownership_values as $ownership_item) {
+          if (isset($ownership_item['target_id'])) {
+            $term = $this->entityTypeManager->getStorage('taxonomy_term')->load($ownership_item['target_id']);
+            if ($term) {
+              $ownership_terms[] = $term->label();
+            }
+          }
+        }
+      }
+
+      $publication_data = [
         'title' => $publication->label(),
         'short_description' => strip_tags($publication->get('field_short_description')->value ?? ''),
         'url' => $publication->toUrl()->toString(),
+        'date' => $publication->get('field_date')->isEmpty()
+          ? 'N/A'
+          : $this->dateFormatter->format(strtotime($publication->get('field_date')->value), 'custom', 'F Y'),
+        'publication_name' => !empty($publication_types) ? implode(', ', $publication_types) : 'N/A',
+        'field_ownership' => !empty($ownership_terms) ? implode(', ', $ownership_terms) : 'N/A',
       ];
+
+      // Group by year
+      if (!isset($grouped_data[$year])) {
+        $grouped_data[$year] = [];
+      }
+      $grouped_data[$year][] = $publication_data;
     }
 
-    // Sort by year descending
-    if (!empty($grouped_publications)) {
-      krsort($grouped_publications);
-    }
+    // Sort years in descending order (most recent first)
+    krsort($grouped_data);
 
     return [
       '#theme' => 'staff_publications',
-      '#publications_by_year' => $grouped_publications,
+      '#publications' => $grouped_data,
       '#node' => $person,
       '#profile_data' => $this->getStaffProfileDetails($person),
       '#cache' => ['contexts' => ['url']],
@@ -225,7 +256,7 @@ class IhpOurStaffController extends ControllerBase {
       if ($project->hasField('field_media') && !$project->get('field_media')->isEmpty()) {
         $file = $project->get('field_media')->entity?->get('field_media_image')->entity;
         if ($file instanceof File) {
-          $media_url = file_create_url($file->getFileUri());
+          $media_url = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
         }
       }
 

@@ -12,7 +12,6 @@ module:
   block: 0
   block_content: 0
   breakpoint: 0
-  ckeditor: 0
   ckeditor5: 0
   ckeditor_accordion: 0
   comment: 0
@@ -23,6 +22,7 @@ module:
   content_moderation: 0
   content_type_clone: 0
   contextual: 0
+  core_event_dispatcher: 0
   country: 0
   crop: 0
   datetime: 0
@@ -53,12 +53,14 @@ module:
   fullcalendar_view: 0
   help: 0
   history: 0
+  hook_event_dispatcher: 0
+  ihp_ckeditor_cleanup: 0
   ihp_event: 0
-  ihp_hide_end_date_when_ongoing: 0
   ihp_one_time_login_generator: 0
   ihp_organization: 0
   ihp_our_project: 0
   ihp_our_staff: 0
+  ihp_project_validation: 0
   ihp_search: 0
   image: 0
   image_slider: 0
@@ -136,8 +138,8 @@ module:
 theme:
   olivero: 0
   claro: 0
-  stable: 0
   uikit: 0
-  STARTERKIT: 0
+  ihp_theme: 0
   uikit_subtheme: 0
+  stable: 0
 profile: standard

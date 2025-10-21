@@ -1,0 +1,28 @@
+uuid: 728f39ca-53a8-4006-807c-a9f71235022f
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.advanced_search
+  module:
+    - system
+    - views
+  theme:
+    - stable
+id: stable_exposedformadvanced_searchpage_1
+theme: stable
+region: content
+weight: -36
+provider: null
+plugin: 'views_exposed_filter_block:advanced_search-page_1'
+settings:
+  id: 'views_exposed_filter_block:advanced_search-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search

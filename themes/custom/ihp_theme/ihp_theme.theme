@@ -1,0 +1,268 @@
+<?php
+
+use Drupal\Core\Path\PathAliasManagerInterface;
+use Drupal\Core\Url;
+use Drupal\node\NodeInterface;
+
+/**
+ * @file
+ * Conditional logic and data processing for ihp_theme.
+ */
+
+include "includes/node.php";
+
+function ihp_theme_theme_suggestions_page_alter(array &$suggestions, array $variables) {
+  $route_match = \Drupal::routeMatch();
+  $node = $route_match->getParameter('node');
+  $route_name = $route_match->getRouteName();
+  $current_path = \Drupal::service('path.current')->getPath();
+
+  // If on a node page, suggest a template by content type
+  if ($node instanceof \Drupal\node\NodeInterface) {
+    $suggestions[] = 'page__' . $node->bundle();
+  }
+
+  // Suggest template for News view page
+  if ($route_name === 'view.news.page_1') {
+    $suggestions[] = 'page__news__full';
+  }
+
+  // Suggest template for News and Media view page
+  if ($route_name === 'view.news_and_media.page_1') {
+    $suggestions[] = 'page__news_and_media__full';
+  }
+
+  // Suggest template for /people listing
+  if ($current_path === '/staff') {
+    $suggestions[] = 'page__people_list';
+  }
+}
+
+/**
+ * Implements hook_theme_suggestions_breadcrumb_alter().
+ */
+function ihp_theme_theme_suggestions_breadcrumb_alter(array &$suggestions, array $variables)
+{
+  // Add a global breadcrumb template suggestion for every page.
+  $suggestions[] = 'breadcrumb__global';
+  $suggestions[] = 'breadcrumb__publications';
+}
+
+/**
+ * Implements hook_preprocess_breadcrumb().
+ *
+ * Customizes the breadcrumb for node pages to ensure a consistent navigation hierarchy.
+ * Adds parent links for specific content types (e.g., "OUR PROJECTS" for Project nodes),
+ * makes the current page non-clickable, and styles it grey for consistency.
+ *
+ * Truncate the last item's text if it's longer than 40 characters.
+ *
+ * Why: Default Drupal breadcrumb lacks custom parent pages (e.g., /our-projects for Project nodes).
+ * This improves navigation and aligns with site design (e.g., matching "Research Updates").
+ */
+function ihp_theme_preprocess_breadcrumb(&$variables) {
+  // Get the current breadcrumb.
+  $breadcrumb = isset($variables['breadcrumb']) ? $variables['breadcrumb'] : [];
+
+  // Initialize a new breadcrumb array.
+  $new_breadcrumb = [];
+
+  // Add the "Home" link if available.
+  if (!empty($breadcrumb)) {
+    $new_breadcrumb[] = $breadcrumb[0]; // Assuming the first item is "Home".
+  }
+
+  // Check if the current page is a node view page.
+  $node = \Drupal::routeMatch()->getParameter('node');
+  if ($node && $node instanceof \Drupal\node\NodeInterface) {
+    // For 'project' nodes, add "OUR PROJECTS" as a parent link.
+    if ($node->getType() === 'project') {
+      $parent_url = \Drupal\Core\Url::fromUri('internal:/our-projects');
+      $parent_link = [
+        'text' => t('OUR PROJECTS'),
+        'url' => $parent_url,
+        'attributes' => [],
+      ];
+      $new_breadcrumb[] = $parent_link;
+
+      // Append the current node title as a non-clickable item.
+      $new_breadcrumb[] = [
+        'text' => $node->getTitle(),
+        'attributes' => ['class' => ['breadcrumb-current']],
+      ];
+    }
+    else {
+      // If needed, you can add additional node-based breadcrumb logic here.
+      $new_breadcrumb = $breadcrumb;
+    }
+  }
+  else {
+    // If not a node, simply work with the existing breadcrumb.
+    $new_breadcrumb = $breadcrumb;
+  }
+
+  // Additional logic: Filter out any breadcrumb with text 'Publications'.
+  $new_breadcrumb = array_filter($new_breadcrumb, function ($item) {
+    return isset($item['text']) && $item['text'] !== 'Publications';
+  });
+  $new_breadcrumb = array_values($new_breadcrumb); // Reindex array.
+
+  // Truncate the last item's text if it's longer than 40 characters.
+  if (!empty($new_breadcrumb)) {
+    $last_key = array_key_last($new_breadcrumb);
+    $last_item = $new_breadcrumb[$last_key] ?? [];
+
+    if (isset($last_item['text']) && is_string($last_item['text']) && mb_strlen($last_item['text']) > 40) {
+      $new_breadcrumb[$last_key]['text'] = mb_substr($last_item['text'], 0, 40) . '...';
+    }
+  }
+
+  // Set the modified breadcrumb array back to the variables.
+  $variables['breadcrumb'] = $new_breadcrumb;
+}
+
+
+/**
+ * Implements hook_theme_suggestions_form_element().
+ */
+function ihp_theme_theme_suggestions_form_element(array &$suggestions, array $variables)
+{
+  // Add a input field only for the  publication search
+  $suggestions[] = 'form_element_search_publications';
+}
+
+/**
+ * Implements hook_theme_suggestions_input_alter().
+ */
+function ihp_theme_theme_suggestions_input_alter(array &$suggestions, array $variables) {
+  $element_id = $variables['element']['#id'] ?? '';
+  $common_suggestion = 'input__submit__publication__search_button';
+
+  // Specific button ID checks that share the same template
+  $publication_related_ids = [
+    'edit-submit-our-publications-search',
+    'edit-submit-press-release-search',
+    'edit-submit-research-updates-search',
+    'edit-submit-our-projects',
+    'edit-submit-vacancy',
+    'edit-submit-news-and-media--2',
+    'edit-submit-advanced-search',
+    'edit-submit-in-the-media--2',
+    'edit-submit-news--2',
+  ];
+
+  foreach ($publication_related_ids as $match) {
+    if (strpos($element_id, $match) !== false) {
+      $suggestions[] = $common_suggestion;
+      return;
+    }
+  }
+
+  // Generic fallback suggestions
+  if (strpos($element_id, 'edit-keyword') !== false) {
+    $suggestions[] = 'input__submit__publication__search';
+  }
+
+  if (strpos($element_id, 'edit-submit') !== false) {
+    $suggestions[] = 'input__submit__login';
+  }
+}
+
+/**
+ * Implements hook_preprocess_block().
+ */
+function ihp_theme_preprocess_block(&$variables)
+{
+  // Get the current system path.
+  $current_path = \Drupal::service('path.current')->getPath();
+
+  // Resolve the alias (in case the current path is an alias).
+  $alias = \Drupal::service('path_alias.manager')
+    ->getAliasByPath($current_path);
+
+  // Set a custom variable to check if the current path is '/publications/our-publications'.
+  $variables['is_our_publications'] = ($alias === '/publications/our-publications');
+
+  // Add cache context to prevent caching issues with reset button
+  if ($variables['plugin_id'] === 'sidebar_second') {
+    $variables['#cache']['contexts'][] = 'url.path';
+    $variables['#cache']['contexts'][] = 'url.query_args';
+  }
+}
+
+/**
+ * Implements hook_theme_suggestions_HOOK_alter() for views_view_fields templates.
+ */
+function ihp_theme_theme_suggestions_views_view_fields_alter(array &$suggestions, array $variables) {
+  $view_id = $variables['view']->id();
+  $display_id = $variables['view']->current_display;
+
+  // Define targeted views and their displays
+  $target_views = [
+    'our_publications_search' => 'page_1',
+    'press_release_search'    => 'page_1',
+    'research_updates_search' => 'page_1',
+    'advanced_search'         => 'page_1',
+  ];
+
+  if (isset($target_views[$view_id]) && $target_views[$view_id] === $display_id) {
+    $suggestions[] = 'views_view_fields__' . $view_id . '_' . $display_id;
+  }
+}
+
+/**
+ * Implements hook_theme_suggestions_views_view_alter().
+ */
+function ihp_theme_theme_suggestions_views_view_alter(array &$suggestions, array $variables)
+{
+  // Target the 'events' View and the 'page_1' display.
+  if ($variables['view']->id() === 'events' && $variables['display_id'] === 'page_1') {
+    $suggestions[] = 'views_view_fields__events__page_1';
+  }
+}
+
+/**
+ * Implements hook_preprocess_views_view__our_projects__fp_slider().
+ */
+function ihp_theme_preprocess_views_view__our_projects__fp_slider(&$variables)
+{
+  // Attach the custom slider library defined in your libraries.yml file.
+  if ($variables['view']->id() === 'our_projects' && $variables['display_id'] === 'fp_slider') {
+    // Attach the custom slider library defined in your libraries.yml file.
+    $variables['#attached']['library'][] = 'ihp_theme/project-featured-slider';
+  }
+}
+
+/**
+ * Implements hook_theme_suggestions_block_alter().
+ */
+function ihp_theme_theme_suggestions_block_alter(array &$suggestions, array $variables) {
+  // The Staff→Interns page is rendered as a system_main_block.
+  // Suggest a template for the Staff → Interns view block.
+  if (!empty($variables['elements']['#base_plugin_id']) && $variables['elements']['#base_plugin_id'] === 'system_main_block') {
+
+    // Grab the current route name: view.staff.interns_list
+    $route = \Drupal::routeMatch()->getRouteName();
+
+    if ($route === 'view.staff.interns_list') {
+      // Suggest our custom template.
+      $suggestions[] = 'block__views_block__staff__interns';
+    }
+    // Suggest a template for any block on full news node pages
+    if ($route === 'entity.node.canonical') {
+      $node = \Drupal::routeMatch()->getParameter('node');
+      if ($node instanceof \Drupal\node\NodeInterface && $node->bundle() == 'news') {
+        $suggestions[] = 'block__mainpagecontent__news';
+      }
+    }
+  }
+}
+
+/**
+ * Load ihp_theme's include files for theme processing.
+ */
+include_once 'includes/preprocess.inc';
+include_once 'includes/process.inc';
+include_once 'includes/theme.inc';
+include_once 'includes/alter.inc';
+

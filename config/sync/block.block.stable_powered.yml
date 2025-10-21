@@ -1,0 +1,22 @@
+uuid: 48458695-e576-419a-afe4-001156c8dbf9
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - stable
+_core:
+  default_config_hash: YlfqbYf2dNaDZpO5VYlelGj_GEZ2ZA99on8YJ_DZOp0
+id: stable_powered
+theme: stable
+region: footer
+weight: -5
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

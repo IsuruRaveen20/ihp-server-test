@@ -5,9 +5,9 @@ dependencies:
   module:
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: sitebranding
-theme: STARTERKIT
+theme: ihp_theme
 region: offcanvas
 weight: -15
 provider: null

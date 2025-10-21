@@ -15,28 +15,54 @@
     </div>
 </div>
 
-{% if publications_by_year is not empty %}
-    <div class="full-width-grid-row single-profile">
-        {% for year, items in publications_by_year %}
-            <div class="news_media new_profile_content">
-                <div class="publication-search-view-col row-publication" style="width: 100%">
-                    <h4>
-                        <a href="#">{{ year }}</a>
-                    </h4>
-                    {#Display the publications based one the year#}
-                    {% for publication in items %}
-                      <div class="staff-publication">
-                        <p>
-                          <a href="{{ publication.url }}" hreflang="en">{{ publication.title }}</a> , {{ publication.short_description }}
-                        </p>
-                      </div>
-                    {% endfor %}
-                </div>
-            </div>
-        {% endfor %}
+{% if publications is not empty %}
+  <div class="full-width-grid-row single-profile ">
+    <div class="news_media new_profile_content publication-footer-adj">
+    <ul class="publication-years">
+    {% for year, year_publications in publications %}
+      <li>
+        <h3>{{ year }}</h3>
+        <ul>
+        {% for publication in year_publications %}
+        <li>
+          <div class="ihp-results-block">
+            <p class="viewdate-contenttype-area">
+              <span class="field-content publication-search-view-date">
+                {{publication.date }}
+              </span>
+              <span class="field-content publication-search-view-ownership">
+                {% if publication.publication_name %}
+                  {{ publication.publication_name }}
+                {% elseif publication.field_ownership %}
+                  {{ publication.field_ownership }}
+                {% endif %}
+              </span>
+            </p>
+            <h3 class="results-block-title">
+              <a href="{{ publication.url }}" hreflang="en">{{ publication.title }}</a>
+            </h3>
+            {% if publication.short_description %}
+              <p>
+                {{ publication.short_description }}
+              </p>
+            {% endif %}
+          </div>
+          </li>
+        {% endfor %} 
+        </ul>
+      </li>
+    {% endfor %}
+    </ul>
     </div>
+  </div>
 {% else %}
-    <p>No publications available for this staff member.</p>
+  <div class="full-width-grid-row single-profile ">
+    <div class="news_media new_profile_content">
+      <div class="publication-search-view-col row-publication" style="width: 100%">
+        <p>No publications available for this staff member.</p>
+      </div>
+    </div>
+  </div>
 {% endif %}
 
 

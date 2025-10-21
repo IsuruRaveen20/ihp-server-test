@@ -2,12 +2,15 @@ uuid: 8a3b61bf-43e6-466f-bfb7-c4f14aea8131
 langcode: en
 status: true
 dependencies:
+  content:
+    - 'block_content:basic:8884f464-7e5c-4468-97a4-720b5927a3f1'
   module:
+    - block_content
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: featuredprojects
-theme: STARTERKIT
+theme: ihp_theme
 region: content_top
 weight: 0
 provider: null

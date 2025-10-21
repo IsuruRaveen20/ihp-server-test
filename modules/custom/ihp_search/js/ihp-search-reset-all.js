@@ -1,19 +1,8 @@
-(function (Drupal, $) {
+(function (Drupal, $, once) {
   Drupal.behaviors.ihpSearchResetAll = {
-    attach: function (context, settings) {
-      // Get all reset cards and buttons
-      const resetCards = $('.facet-reset-card');
-      const resetButtons = $('#reset-all-facets');
-      
-      // If multiple reset buttons exist, hide all but the first
-      if (resetButtons.length > 1) {
-        resetButtons.not(':first').hide();
-        resetCards.not(':first').hide();
-      }
-      
-      // Use only the first reset card and button
-      const resetCard = resetCards.first();
-      const resetButton = resetButtons.first();
+    attach(context, settings) {
+      const resetCard = $('#facet-reset-card', context);
+      const resetButton = $('#reset-all-facets', context);
       const cookieName = 'facetTags';
 
       // Show the preloader.
@@ -24,15 +13,17 @@
         $('.preloader-mask').addClass('active');
       }
 
-      // Hide the preloader.
-      function hidePreloader() {
-        $('.preloader-mask').removeClass('active');
-      }
-
-      // Helper to get facets from cookies.
+      // Helper to get facets from URL parameters (Drupal 10 compatible).
       function getFacets() {
-        const match = document.cookie.match(new RegExp(`(^| )${cookieName}=([^;]+)`));
-        return JSON.parse(match ? decodeURIComponent(match[2]) : '[]');
+        const urlParams = new URLSearchParams(window.location.search);
+        const activeFacets = [];
+        urlParams.forEach((value, key) => {
+          // Check for facet parameters (f[0], f[1], etc.)
+          if (key.startsWith('f[') && key.endsWith(']')) {
+            activeFacets.push({ id: key, name: value });
+          }
+        });
+        return activeFacets;
       }
 
       // Show or hide the card and button based on selected facets.
@@ -47,22 +38,35 @@
         }
       }
 
-      // Attach the Reset All functionality only to the first button
-      resetButton.once('reset-facet').on('click', function () {
-        showPreloader(); // Show preloader before resetting
-        document.cookie = `${cookieName}=[]; path=/; max-age=0`; // Clear cookie.
-        const url = new URL(window.location.href);
-        url.search = ''; // Remove URL params
-        history.pushState({}, '', url); // Update the browser URL.
+      // Attach the Reset All functionality.
+      // Convert jQuery object to native DOM element for Drupal 10's once API
+      const resetButtonElement = context.querySelector('#reset-all-facets');
+      if (resetButtonElement) {
+        const elements = once('reset-facet', resetButtonElement);
+        elements.forEach(function(element) {
+          $(element).on('click', function () {
+            showPreloader();
+            // Clear all facet parameters from URL
+            const url = new URL(window.location.href);
+            const urlParams = new URLSearchParams(url.search);
+            
+            // Remove all facet parameters (f[0], f[1], etc.)
+            for (const key of urlParams.keys()) {
+              if (key.startsWith('f[') && key.endsWith(']')) {
+                urlParams.delete(key);
+              }
+            }
+            
+            url.search = urlParams.toString();
+            history.pushState({}, '', url);
+            setTimeout(() => {
+              window.location.reload();
+            }, 500);
+          });
+        });
+      }
 
-        // Simulate a slight delay for better UX before reloading.
-        setTimeout(() => {
-          window.location.reload(); // Reload the page.
-        }, 500); // Adjust delay as needed.
-      });
-
-      // Initial toggle check.
       toggleResetCard();
     }
   };
-})(Drupal, jQuery);
+})(Drupal, jQuery, once);

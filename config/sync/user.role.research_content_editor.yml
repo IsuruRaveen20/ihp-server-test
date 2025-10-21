@@ -8,7 +8,6 @@ dependencies:
     - file
     - node
     - toolbar
-    - tour
 id: research_content_editor
 label: 'Research Content editor'
 weight: 4
@@ -16,7 +15,6 @@ is_admin: null
 permissions:
   - 'access files overview'
   - 'access toolbar'
-  - 'access tour'
   - 'create presentations content'
   - 'edit any presentations content'
   - 'edit own presentations content'

@@ -5,9 +5,9 @@ dependencies:
   module:
     - system
   theme:
-    - STARTERKIT
+    - ihp_theme
 id: pagetitle
-theme: STARTERKIT
+theme: ihp_theme
 region: content
 weight: -43
 provider: null

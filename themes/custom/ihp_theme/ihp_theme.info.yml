@@ -1,0 +1,21 @@
+name: IHP Theme
+type: theme
+description: 'UIkit Sub-theme'
+core: 8.x
+base theme: uikit
+core_version_requirement: ^8 || ^9 || ^10
+
+regions:
+  navbar: 'Navigation Bar'
+  header: 'Header'
+  offcanvas: 'Offcanvas Navigation'
+  content: Content
+  sidebar_first: 'Left Sidebar'
+  sidebar_second: 'Right Sidebar'
+  footer: 'Footer'
+  content_top: 'Content top'
+
+libraries:
+  - ihp_theme/global-style
+  - ihp_theme/custom_search  #js for the publication individual page form integration to main publication search
+
