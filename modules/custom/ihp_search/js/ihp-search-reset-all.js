@@ -23,8 +23,13 @@
             activeFacets.push({ id: key, name: value });
           }
           // Also check for other search parameters that should trigger reset
-          else if (key === 'keyword' || key === 'keys' || 
-                   key.startsWith('field_') || 
+          else if (key === 'keyword' || key === 'keys') {
+            // Only include keyword parameters if they have actual values
+            if (value && value.trim() !== '') {
+              activeFacets.push({ id: key, name: value });
+            }
+          }
+          else if (key.startsWith('field_') || 
                    key === 'sort_by' || key === 'sort_order') {
             activeFacets.push({ id: key, name: value });
           }
