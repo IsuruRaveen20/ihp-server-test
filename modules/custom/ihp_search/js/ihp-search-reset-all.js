@@ -22,6 +22,12 @@
           if (key.startsWith('f[') && key.endsWith(']')) {
             activeFacets.push({ id: key, name: value });
           }
+          // Also check for other search parameters that should trigger reset
+          else if (key === 'keyword' || key === 'keys' || 
+                   key.startsWith('field_') || 
+                   key === 'sort_by' || key === 'sort_order') {
+            activeFacets.push({ id: key, name: value });
+          }
         });
         return activeFacets;
       }
@@ -46,21 +52,16 @@
         elements.forEach(function(element) {
           $(element).on('click', function () {
             showPreloader();
-            // Clear all facet parameters from URL
-            const url = new URL(window.location.href);
-            const urlParams = new URLSearchParams(url.search);
             
-            // Remove all facet parameters (f[0], f[1], etc.)
-            for (const key of urlParams.keys()) {
-              if (key.startsWith('f[') && key.endsWith(']')) {
-                urlParams.delete(key);
-              }
-            }
+            // Clear any facet-related cookies
+            document.cookie = `${cookieName}=[]; path=/; max-age=0`;
             
-            url.search = urlParams.toString();
-            history.pushState({}, '', url);
+            // Get the base URL without any parameters
+            const baseUrl = window.location.protocol + '//' + window.location.host + window.location.pathname;
+            
+            // Redirect to the clean base URL
             setTimeout(() => {
-              window.location.reload();
+              window.location.href = baseUrl;
             }, 500);
           });
         });
