@@ -1,0 +1,19 @@
+--- a/modules/contrib/layout_custom_section_classes/layout_custom_section_classes.module
++++ b/modules/contrib/layout_custom_section_classes/layout_custom_section_classes.module
+@@ -374,7 +374,7 @@ function _layout_custom_section_classes_submit_form(array &$form, FormStateInte
+   $regionsToCheck = $form_state->getValue(['layout_settings', 'regions']) ?? [];
+   foreach ($regionsToCheck as $region => $regionOptions) {
+     $config['regions'][$region]['region_id'] = _layout_custom_section_classes_sanitize_class_string($regionOptions['region_id']);
+-    $config['regions'][$region]['region_class_choose'] = $regionOptions['region_class_choose'];
++    $config['regions'][$region]['region_class_choose'] = $regionOptions['region_class_choose'] ?? [];
+     $config['regions'][$region]['region_classes'] = _layout_custom_section_classes_sanitize_class_string($regionOptions['region_classes']);
+ 
+     $config['regions'][$region]['region_styles'] = $regionOptions['region_styles'] ?? NULL;
+@@ -384,7 +384,7 @@ function _layout_custom_section_classes_submit_form(array &$form, FormStateInte
+     }
+ 
+-    $config['regions'][$region]['region_data'] = $regionOptions['region_data'];
++    $config['regions'][$region]['region_data'] = $regionOptions['region_data'] ?? NULL;
+     if (isset($config['regions'][$region]['region_data'])) {
+       $config['regions'][$region]['region_data'] = Xss::filter($config['regions'][$region]['region_data']);
+     }

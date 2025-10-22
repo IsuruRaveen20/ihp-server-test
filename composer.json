@@ -181,9 +181,13 @@
             "drupal/rate": {
                 "Entity queries must explicitly set whether the query should be access checked or not - Fix" : "https://www.drupal.org/files/issues/2023-10-25/3331890-rate-entity-query-access-list-3.0.x-31.patch.patch"
             },
+            "drupal/layout_custom_section_classes": {
+                "Fix undefined array key warnings in submit form": "./patches/layout-custom-section-classes-undefined-array-key-fix.patch"
+            },
             "drupal/core" : {
                 "Uncaught TypeError: Cannot read property 'replace' of undefined" : "https://www.drupal.org/files/issues/2024-07-24/2922677-44.patch"
             }
+
         }
 
     }
