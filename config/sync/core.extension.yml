@@ -142,4 +142,5 @@ theme:
   ihp_theme: 0
   uikit_subtheme: 0
   stable: 0
+  gin: 0
 profile: standard

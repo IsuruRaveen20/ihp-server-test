@@ -46,6 +46,7 @@
         "drupal/filefield_paths": "^1.0@beta",
         "drupal/focal_point": "^2.1",
         "drupal/fullcalendar_view": "^5.1",
+        "drupal/gin": "^4.1",
         "drupal/hook_event_dispatcher": "^4.0@beta",
         "drupal/image_slider": "^6.0",
         "drupal/inline_entity_form": "^3.0@RC",
