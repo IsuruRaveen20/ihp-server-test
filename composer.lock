@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4b2c78e9d592cfa7866a12649be60127",
+    "content-hash": "449f94bdc145d42e96a8f0280e4f3ed9",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1784,6 +1784,56 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/better_exposed_filters",
                 "issues": "https://www.drupal.org/project/issues/better_exposed_filters"
+            }
+        },
+        {
+            "name": "drupal/better_permissions_page",
+            "version": "1.0.5",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/better_permissions_page.git",
+                "reference": "1.0.5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/better_permissions_page-1.0.5.zip",
+                "reference": "1.0.5",
+                "shasum": "07ccdef4a67d1f9d27bc90093d1595bfe6b925b5"
+            },
+            "require": {
+                "drupal/core": "^9.5 || ^10 || ^11"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.5",
+                    "datestamp": "1743238946",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Andrei Vesterli (andrei.vesterli)",
+                    "homepage": "https://www.drupal.org/u/andreivesterli",
+                    "role": "Maintainer"
+                },
+                {
+                    "name": "dmitri.daranuta",
+                    "homepage": "https://www.drupal.org/user/2788949"
+                }
+            ],
+            "description": "Provides a simplified, elegant, easy-to-use admin permissions page.",
+            "homepage": "https://drupal.org/project/better_permissions_page",
+            "support": {
+                "source": "https://git.drupalcode.org/project/better_permissions_page",
+                "issues": "https://drupal.org/project/issues/better_permissions_page"
             }
         },
         {
