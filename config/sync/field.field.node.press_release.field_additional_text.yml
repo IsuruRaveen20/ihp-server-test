@@ -6,12 +6,7 @@ dependencies:
     - field.storage.node.field_additional_text
     - node.type.press_release
   module:
-    - table_of_contents
     - text
-third_party_settings:
-  table_of_contents:
-    toc_block: 0
-    toc_selector: h2
 id: node.press_release.field_additional_text
 field_name: field_additional_text
 entity_type: node
@@ -25,5 +20,6 @@ default_value:
     value: "<h3>EMBARGOED UNTIL</h3>\r\n\r\n<p>Date:<br />\r\nTime:</p>\r\n\r\n<h3>FOR FURTHER INFORMATION CONTACT</h3>\r\n\r\n<p class=\"western\" lang=\"en-GB\" style=\"text-align: justify;\"><span style=\"line-height:0.19in\"><span style=\"font-size:10pt\"><span lang=\"it-IT\">Secretary/Administrator<br />\r\nEmail: info ‘at’ ihp.lk</span></span></span></p>\r\n\r\n<h3>TO CONTACT LEAD INVESTIGATOR</h3>\r\n\r\n<p>Dr. Ravi Rannan-Eliya<br />\r\nEmail: ravi ‘at’ ihp.lk&nbsp; Twitter: @ravirannaneliya</p>\r\n"
     format: full_html
 default_value_callback: ''
-settings: {  }
+settings:
+  allowed_formats: {  }
 field_type: text_long

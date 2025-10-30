@@ -1,0 +1,12 @@
+name: Table of contents
+type: module
+description: Auto generate a TOC block based on a text field.
+core_version_requirement: ^8 || ^9 || ^10 || ^11
+dependencies:
+  - drupal:text
+  - drupal:block
+
+# Information added by Drupal.org packaging script on 2025-01-13
+version: '2.0.2'
+project: 'table_of_contents'
+datestamp: 1736789350

@@ -6,12 +6,7 @@ dependencies:
     - field.storage.node.field_short_description
     - node.type.presentations
   module:
-    - table_of_contents
     - text
-third_party_settings:
-  table_of_contents:
-    toc_block: 0
-    toc_selector: h2
 id: node.presentations.field_short_description
 field_name: field_short_description
 entity_type: node
@@ -22,5 +17,6 @@ required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''
-settings: {  }
+settings:
+  allowed_formats: {  }
 field_type: text_long

@@ -3,7 +3,7 @@ type: theme
 description: 'UIkit Sub-theme'
 core: 8.x
 base theme: uikit
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^8 || ^9 || ^10 || ^11
 
 regions:
   navbar: 'Navigation Bar'

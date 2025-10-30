@@ -1,0 +1,46 @@
+{
+  "name": "drupal/uikit",
+  "description": "A lightweight frontend framework with a comprehensive collection of HTML, CSS, and JS components.",
+  "type": "drupal-theme",
+  "license": "GPL-2.0",
+  "homepage": "https://www.drupal.org/project/uikit",
+  "authors": [
+    {
+      "name": "Richard Buchanan (richard-buchanan)",
+      "homepage": "https://www.drupal.org/u/richard-buchanan",
+      "role": "Maintainer"
+    },
+    {
+      "name": "Andy Blum (andy-blum)",
+      "homepage": "https://www.drupal.org/u/andy-blum",
+      "role": "Maintainer"
+    },
+    {
+      "name": "Philip Frilling (pfrilling)",
+      "homepage": "https://www.drupal.org/u/pfrilling",
+      "role": "Maintainer"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Drupal\\uikit\\": "src/"
+    },
+    "classmap": [
+      "src/ScriptHandler.php"
+    ]
+  },
+  "scripts": {
+    "subtheme": [
+      "Drupal\\uikit\\ScriptHandler::subtheme"
+    ]
+  },
+  "support": {
+    "docs": "http://uikit-drupal.com",
+    "issues": "https://www.drupal.org/project/issues/uikit",
+    "source": "http://cgit.drupalcode.org/uikit"
+  },
+  "require": {
+    "drupal/jquery_ui": "^1.6",
+    "drupal/jquery_ui_dialog": "^2.0"
+  }
+}

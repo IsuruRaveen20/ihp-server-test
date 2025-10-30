@@ -1,0 +1,25 @@
+<?php
+
+/**
+ * @file
+ * Conditional logic and data processing for the UIkit theme.
+ */
+
+/**
+ * Load UIkit class file before including theme files.
+ * Use vendor autoloader if available, otherwise load directly.
+ */
+if (!class_exists('Drupal\uikit\UIkit', FALSE)) {
+  $class_file = __DIR__ . '/src/UIkit.php';
+  if (file_exists($class_file)) {
+    require_once $class_file;
+  }
+}
+
+/**
+ * Load UIkit's include files for theme processing.
+ */
+include_once 'includes/preprocess.inc';
+include_once 'includes/process.inc';
+include_once 'includes/theme.inc';
+include_once 'includes/alter.inc';

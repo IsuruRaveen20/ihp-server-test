@@ -16,12 +16,12 @@ module:
   ckeditor5: 0
   ckeditor_accordion: 0
   comment: 0
+  composer_deploy: 0
   config: 0
   config_filter: 0
   config_split: 0
   contact: 0
   content_moderation: 0
-  content_type_clone: 0
   contextual: 0
   core_event_dispatcher: 0
   country: 0
@@ -39,7 +39,6 @@ module:
   entity_browser_entity_form: 0
   entity_reference_revisions: 0
   facets: 0
-  facets_range_dropdowns: 0
   facets_searchbox_widget: 0
   fakeobjects: 0
   field: 0
@@ -121,6 +120,7 @@ module:
   tour: 0
   twig_tweak: 0
   update: 0
+  upgrade_status: 0
   user: 0
   views_ui: 0
   views_year_filter: 0
@@ -139,9 +139,8 @@ module:
 theme:
   olivero: 0
   claro: 0
-  uikit: 0
   ihp_theme: 0
-  uikit_subtheme: 0
   stable: 0
   gin: 0
+  uikit: 0
 profile: standard

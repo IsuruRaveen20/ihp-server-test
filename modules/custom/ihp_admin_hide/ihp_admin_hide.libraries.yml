@@ -1,6 +1,0 @@
-hide_content_types:
-  js:
-    js/hide-content-types.js: {}
-  dependencies:
-    - core/jquery
-    - core/drupalSettings

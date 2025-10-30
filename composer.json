@@ -20,17 +20,17 @@
         "drupal/admin_toolbar": "^3.4",
         "drupal/anchor_link": "^3.0",
         "drupal/backup_migrate": "^5.1",
-        "drupal/better_exposed_filters": "^6.0",
+        "drupal/better_exposed_filters": "^7.0",
         "drupal/better_permissions_page": "^1.0",
         "drupal/blazy": "^3.0",
         "drupal/ckeditor_accordion": "^2.2",
+        "drupal/composer_deploy": "^1.10",
         "drupal/config_filter": "^1.13",
-        "drupal/config_split": "^1.10",
-        "drupal/content_type_clone": "1.x-dev@dev",
-        "drupal/core-composer-scaffold": "^10.0",
-        "drupal/core-project-message": "^10.0",
-        "drupal/core-recommended": "^10.0",
-        "drupal/core-vendor-hardening": "^10.0",
+        "drupal/config_split": "^2.0",
+        "drupal/core-composer-scaffold": "^11.0",
+        "drupal/core-project-message": "^11.0",
+        "drupal/core-recommended": "^11.0",
+        "drupal/core-vendor-hardening": "^11.0",
         "drupal/country": "^2.0",
         "drupal/crop": "^2.4",
         "drupal/devel": "^5.1",
@@ -39,11 +39,9 @@
         "drupal/entity_browser_enhanced": "^2.0",
         "drupal/entity_reference_revisions": "^1.12",
         "drupal/facets": "^3.0@beta",
-        "drupal/facets_range_dropdowns": "^2.0",
         "drupal/fakeobjects": "^2.0",
         "drupal/field_tools": "^1.0@alpha",
-        "drupal/file_delete": "^2.0",
-        "drupal/file_field_replace": "^3.0",
+        "drupal/file_delete": "^3.0",
         "drupal/filefield_paths": "^1.0@beta",
         "drupal/focal_point": "^2.1",
         "drupal/fullcalendar_view": "^5.1",
@@ -73,22 +71,21 @@
         "drupal/pathauto": "^1.13",
         "drupal/redirect": "^1.11",
         "drupal/search_api": "^1.30",
-        "drupal/select2": "^1.15",
+        "drupal/select2": "^2.0",
         "drupal/serial": "^2.0@beta",
         "drupal/slick": "^3.0",
         "drupal/slick_views": "^3.0",
         "drupal/social_media": "^2.0",
         "drupal/stable": "^2.0",
-        "drupal/table_of_contents": "^2.0",
         "drupal/token": "^1.15",
         "drupal/tour": "^1.0",
         "drupal/twig_tweak": "^3.3",
-        "drupal/uikit": "3.16",
+        "drupal/upgrade_status": "^4.3",
         "drupal/views_year_filter": "^2.1",
-        "drupal/webform": "^6.1",
+        "drupal/webform": "^6.3@beta",
         "drupal/webform_views": "^5.2",
-        "drupal/webform_workflows_element": "^1.0@alpha",
-        "drush/drush": "^12.5",
+        "drupal/webform_workflows_element": "^2.0",
+        "drush/drush": "^13",
         "vlucas/phpdotenv": "^5.6"
     },
     "conflict": {
@@ -111,7 +108,12 @@
         "classmap": [
             "scripts/composer/ScriptHandler.php"
         ],
-        "files": ["load.environment.php"]
+        "files": ["load.environment.php"],
+        "psr-4": {
+            "Drupal\\uikit\\": "themes/custom/uikit/src/",
+            "Drupal\\table_of_contents\\": "modules/custom/table_of_contents/src/",
+            "Drupal\\file_field_replace\\": "modules/custom/file_field_replace/src/"
+        }
     },
     "extra": {
         "drupal-scaffold": {
@@ -174,7 +176,7 @@
                 "Slider and the text displayign fix": "./patches/image_slider-Slider-and-text-displaying-issue-fix.patch"
             },
             "drupal/file_field_replace": {
-                "Fix getThirdPartySettings() issue": "https://www.drupal.org/files/issues/2024-01-25/3416992-2.patch"
+                "Fix getThirdPartySettings() issue": "./patches/file_field_replace-3416992-2.patch"
             },
             "drupal/uikit": {
                 "Navbar placement unreliable - fix": "https://www.drupal.org/files/issues/2023-01-30/uikit-3337583-4.patch",

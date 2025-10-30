@@ -2,7 +2,7 @@ name: UIkit Subtheme
 type: theme
 description: 'Subtheme of UIkit theme'
 core: 8.x
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^8 || ^9 || ^10 || ^11
 base theme: uikit
 package: UIkit
 

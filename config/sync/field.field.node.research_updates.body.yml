@@ -6,12 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.research_updates
   module:
-    - table_of_contents
     - text
-third_party_settings:
-  table_of_contents:
-    toc_block: 1
-    toc_selector: h2
 _core:
   default_config_hash: IjZnOLWk1Pjq3WRg2pLSA1ERh7Po7izCq_p6UztZr2c
 id: node.research_updates.body
@@ -27,4 +22,5 @@ default_value_callback: ''
 settings:
   display_summary: true
   required_summary: false
+  allowed_formats: {  }
 field_type: text_with_summary

@@ -1,0 +1,16 @@
+diff --git a/file_field_replace.module b/file_field_replace.module
+index 8105169..bf1ef2a 100644
+--- a/file_field_replace.module
++++ b/file_field_replace.module
+@@ -130,6 +130,10 @@ function file_field_replace_form_field_config_edit_form_alter(array &$form, Form
+ function file_field_replace_field_widget_single_element_form_alter(&$element, FormStateInterface $form_state, $context) {
+   // All file-based fields use the managed_file element type
+   if (isset($element['#type']) && $element['#type'] == 'managed_file') {
++    // Check if the field definition has the third party settings function.
++    if (!method_exists($context['items']->getFieldDefinition(), 'getThirdPartySettings')) {
++      return;
++    }
+     $settings = $context['items']->getFieldDefinition()
+       ->getThirdPartySettings('file_field_replace');
+     if (isset($settings['replace']) && $settings['replace'] !== FileSystemInterface::EXISTS_RENAME) {
+

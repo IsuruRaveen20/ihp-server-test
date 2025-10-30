@@ -1,7 +1,7 @@
 name: 'IHP CKEditor Cleanup'
 type: module
 description: 'Provides immediate file cleanup for CKEditor image uploads to allow same filename reuse within 5 minutes.'
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 package: IHP
 version: '1.0.0'
 dependencies:
