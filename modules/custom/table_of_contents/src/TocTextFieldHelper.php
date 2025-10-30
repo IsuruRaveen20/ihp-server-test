@@ -89,7 +89,7 @@ final class TocTextFieldHelper {
     }
 
     if ($needs_rebuild) {
-      block_rebuild();
+      \Drupal::service('plugin.manager.block')->clearCachedDefinitions();
       $message = $this->t('Blocks were rebuilt to reflect the new configuration for the <em>Table of Contents</em>.');
       $this->messenger->addMessage($message);
     }
@@ -115,7 +115,7 @@ final class TocTextFieldHelper {
       '#collapsible' => TRUE,
       '#collapsed' => FALSE,
       '#weight' => -10,
-      '#submit' => ['block_rebuild'],
+      '#submit' => [[static::class, 'rebuildBlocksSubmit']],
       'toc_block' => [
         '#title' => $this->t('Enable the TOC block for this field'),
         '#description' => $this->t('Enable a block that will contain the table of contents for this field. Activating this will make it available in the @link page.', ['@link' => $link]),
@@ -129,6 +129,13 @@ final class TocTextFieldHelper {
         '#default_value' => $plugin->getThirdPartySetting('table_of_contents', 'toc_selector', 'h2'),
       ],
     ];
+  }
+
+  /**
+   * Form submit callback to clear cached block plugin definitions.
+   */
+  public static function rebuildBlocksSubmit(array &$form, FormStateInterface $form_state): void {
+    \Drupal::service('plugin.manager.block')->clearCachedDefinitions();
   }
 
 }
