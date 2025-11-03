@@ -1,0 +1,10 @@
+uuid: 6f57aa51-520b-46ce-9f2f-0e730a176bb6
+langcode: en
+status: true
+dependencies: {  }
+id: page_banner
+label: 'Page Banner'
+icon_uuid: null
+icon_default: null
+description: 'This is paragraph to store header component of Landing pages'
+behavior_plugins: {  }

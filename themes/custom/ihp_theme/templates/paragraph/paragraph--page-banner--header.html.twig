@@ -5,11 +5,12 @@
   {% set file = media and media.field_media_image is defined and media.field_media_image.entity is defined ? media.field_media_image.entity : null %}
   {% set image_url = file ? file_url(file.getFileUri()) : null %}
 
-  {# Get highlight color from paragraph color field #}
-  {% set highlight_color = paragraph.field_highlight_color.value is defined and paragraph.field_highlight_color.value ? paragraph.field_highlight_color.value : null %}
+  {# Get highlight/overlay color from Color Pickr field - MUST use preprocess function to avoid render errors #}
+  {# DO NOT access paragraph.field_banner_overlay_color directly - it triggers Color Pickr render array error #}
+  {% set highlight_color = banner_overlay_color ?? null %}
 
   {% include '@ihp_theme/components/banner/banner.twig' with {
-    title:  paragraph.field_title.value ?? null,
+    title:  paragraph.field_banner_title.value ?? null,
     backgroundImageUrl: image_url,
     highlightColor: highlight_color
   } only %}

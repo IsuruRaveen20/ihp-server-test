@@ -1,6 +1,11 @@
 {# Reusable banner render snippet for any page template.
    Usage: {% include '@ihp_theme/components/banner/banner-render.twig' with { banner_field: 'field_banner' } %}
+   banner_field should be the machine name of the paragraph reference field on the node.
 #}
-{% if node is defined and node[banner_field] is defined and node[banner_field].entity %}
-  {{ drupal_entity('paragraph', node[banner_field].entity.id(), 'header') }}
+{% if node is defined and banner_field is defined %}
+  {% set ref_field = attribute(node, banner_field) %}
+  {% if ref_field is defined and ref_field.entity %}
+    {# Render the paragraph in header view mode to ensure preprocess runs #}
+    {{ drupal_entity('paragraph', ref_field.entity.id(), 'header') }}
+  {% endif %}
 {% endif %}

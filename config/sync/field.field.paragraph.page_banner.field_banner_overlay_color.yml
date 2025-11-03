@@ -1,0 +1,21 @@
+uuid: 5e1680b0-4df1-42de-9263-7bb42727ace5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_banner_overlay_color
+    - paragraphs.paragraphs_type.page_banner
+  module:
+    - color_pickr
+id: paragraph.page_banner.field_banner_overlay_color
+field_name: field_banner_overlay_color
+entity_type: paragraph
+bundle: page_banner
+label: 'Banner Overlay Color'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: color_pickr_code

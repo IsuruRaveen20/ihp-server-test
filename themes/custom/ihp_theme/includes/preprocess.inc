@@ -11,6 +11,61 @@
  * @see process.inc
  */
 
+ /**
+ * Implements template_preprocess_paragraph().
+ *
+ * Extract Color Pickr field value safely to avoid render array issues.
+ * Processes page_banner paragraphs (works for any view mode or direct includes).
+ */
+function ihp_theme_preprocess_paragraph(array &$variables) {
+    $paragraph = $variables['paragraph'] ?? NULL;
+    
+    // Process page_banner paragraphs
+    if ($paragraph && $paragraph->bundle() === 'page_banner') {
+      if ($paragraph->hasField('field_banner_overlay_color')) {
+        $field = $paragraph->get('field_banner_overlay_color');
+        
+        if (!$field->isEmpty()) {
+          // Get the first field item
+          $field_item = $field->first();
+          
+          if ($field_item) {
+            // Color Pickr stores the value - get the raw value
+            $color_value = $field_item->getValue();
+            
+            // Extract the color value - Color Pickr typically stores it in 'value' key
+            $color = NULL;
+            if (is_array($color_value) && isset($color_value['value'])) {
+              $color = $color_value['value'];
+            }
+            elseif (is_array($color_value) && isset($color_value['color'])) {
+              $color = $color_value['color'];
+            }
+            elseif (is_string($color_value)) {
+              $color = $color_value;
+            }
+            else {
+              // Fallback: try to get it as a string representation
+              $color = $field_item->getString();
+            }
+            
+            // Ensure the color has # prefix if it's a hex color without it
+            if ($color && !empty($color) && strpos($color, '#') !== 0 && preg_match('/^[0-9A-Fa-f]{6}$/', $color)) {
+              $color = '#' . $color;
+            }
+            
+            $variables['banner_overlay_color'] = $color;
+          }
+        }
+        
+        // CRITICAL: Remove the Color Pickr field from content array to prevent render errors
+        // This field cannot be rendered through Drupal's formatter - it causes render array errors
+        if (isset($variables['content']['field_banner_overlay_color'])) {
+          unset($variables['content']['field_banner_overlay_color']);
+        }
+      }
+    }
+  }
 /**
  * Implements template_preprocess_page().
  */

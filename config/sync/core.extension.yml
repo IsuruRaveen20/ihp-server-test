@@ -14,6 +14,7 @@ module:
   breakpoint: 0
   ckeditor5: 0
   ckeditor_accordion: 0
+  color_pickr: 0
   comment: 0
   config: 0
   config_filter: 0

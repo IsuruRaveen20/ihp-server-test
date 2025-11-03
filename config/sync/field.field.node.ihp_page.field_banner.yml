@@ -1,0 +1,32 @@
+uuid: 17229945-0674-420e-aaee-108445d832c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_banner
+    - node.type.ihp_page
+    - paragraphs.paragraphs_type.page_banner
+id: node.ihp_page.field_banner
+field_name: field_banner
+entity_type: node
+bundle: ihp_page
+label: Banner
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      page_banner: page_banner
+    negate: 0
+    target_bundles_drag_drop:
+      page_banner:
+        weight: 3
+        enabled: true
+      project_documents:
+        weight: 4
+        enabled: false
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: 4102c149-d023-4aca-9213-f2bd78d25232
+langcode: en
+status: true
+dependencies:
+  module:
+    - color_pickr
+    - paragraphs
+id: paragraph.field_banner_overlay_color
+field_name: field_banner_overlay_color
+entity_type: paragraph
+type: color_pickr_code
+settings: {  }
+module: color_pickr
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

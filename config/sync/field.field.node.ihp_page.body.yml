@@ -1,0 +1,24 @@
+uuid: 02976763-d4fd-40ea-b405-1a2da3447a5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.ihp_page
+  module:
+    - text
+id: node.ihp_page.body
+field_name: body
+entity_type: node
+bundle: ihp_page
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary
