@@ -173,7 +173,8 @@
         },
         "patches": {
             "drupal/image_slider": {
-                "Slider and the text displayign fix": "./patches/image_slider-Slider-and-text-displaying-issue-fix.patch"
+                "Slider and the text displayign fix": "./patches/image_slider-Slider-and-text-displaying-issue-fix.patch",
+                "jQuery 4 compatibility - Remove jQuery Migrate": "./patches/image_slider-jquery4-compatibility.patch"
             },
             "drupal/file_field_replace": {
                 "Fix getThirdPartySettings() issue": "./patches/file_field_replace-3416992-2.patch"

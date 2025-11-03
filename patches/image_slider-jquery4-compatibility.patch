@@ -1,0 +1,12 @@
+diff --git a/image_slider.libraries.yml b/image_slider.libraries.yml
+index 1234567..abcdefg 100644
+--- a/image_slider.libraries.yml
++++ b/image_slider.libraries.yml
+@@ -8,7 +8,6 @@ image_slider_data:
+     https://fonts.googleapis.com/css?family=Roboto+Condensed:300,300italic,regular,italic,700,700italic&subset=latin-ext,greek-ext,cyrillic-ext,greek,vietnamese,latin,cyrillic: { type: external }
+ 
+   js:
+-    https://code.jquery.com/jquery-migrate-3.0.0.min.js: { type: external }
+     js/jssor.slider-28.0.0.min.js: {}
+     js/image_slider.js: {}
+   dependencies:
