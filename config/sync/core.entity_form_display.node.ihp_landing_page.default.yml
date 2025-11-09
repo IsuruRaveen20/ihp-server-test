@@ -1,18 +1,18 @@
-uuid: 95238256-d46f-4876-b13a-cb3ff9568e8a
+uuid: d3a158e4-8e7e-4862-8a89-7eb5eb7b5687
 langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.ihp_page.body
-    - field.field.node.ihp_page.field_banner
-    - node.type.ihp_page
+    - field.field.node.ihp_landing_page.body
+    - field.field.node.ihp_landing_page.field_banner
+    - node.type.ihp_landing_page
   module:
     - inline_entity_form
     - path
     - text
-id: node.ihp_page.default
+id: node.ihp_landing_page.default
 targetEntityType: node
-bundle: ihp_page
+bundle: ihp_landing_page
 mode: default
 content:
   body:

@@ -1,4 +1,4 @@
-uuid: f6e9b69a-7749-480f-bc67-c15ba3d61d8e
+uuid: 61727815-3a7d-4e03-8dcd-4c69b663b369
 langcode: en
 status: true
 dependencies:
@@ -9,8 +9,8 @@ third_party_settings:
     available_menus:
       - main
     parent: 'main:'
-name: 'IHP Page'
-type: ihp_page
+name: 'IHP-Landing Page'
+type: ihp_landing_page
 description: 'For building component-based landing pages (like listings).'
 help: null
 new_revision: true

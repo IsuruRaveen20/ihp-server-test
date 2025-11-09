@@ -1,16 +1,16 @@
-uuid: 02976763-d4fd-40ea-b405-1a2da3447a5e
+uuid: cbf817ad-6443-443e-8070-09fcab59d92f
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.body
-    - node.type.ihp_page
+    - node.type.ihp_landing_page
   module:
     - text
-id: node.ihp_page.body
+id: node.ihp_landing_page.body
 field_name: body
 entity_type: node
-bundle: ihp_page
+bundle: ihp_landing_page
 label: Body
 description: ''
 required: false

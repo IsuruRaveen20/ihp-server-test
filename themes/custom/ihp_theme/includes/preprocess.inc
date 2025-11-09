@@ -35,26 +35,62 @@ function ihp_theme_preprocess_paragraph(array &$variables) {
             
             // Extract the color value - Color Pickr typically stores it in 'value' key
             $color = NULL;
-            if (is_array($color_value) && isset($color_value['value'])) {
-              $color = $color_value['value'];
+            if (is_array($color_value)) {
+              // Try multiple possible keys that Color Pickr might use
+              if (isset($color_value['value']) && !empty($color_value['value'])) {
+                $color = $color_value['value'];
+              }
+              elseif (isset($color_value['color']) && !empty($color_value['color'])) {
+                $color = $color_value['color'];
+              }
+              elseif (isset($color_value['code']) && !empty($color_value['code'])) {
+                $color = $color_value['code'];
+              }
+              else {
+                // Get first non-empty string value from array
+                foreach ($color_value as $key => $val) {
+                  if (!empty($val) && is_string($val)) {
+                    $color = $val;
+                    break;
+                  }
+                }
+              }
             }
-            elseif (is_array($color_value) && isset($color_value['color'])) {
-              $color = $color_value['color'];
-            }
-            elseif (is_string($color_value)) {
+            elseif (is_string($color_value) && !empty($color_value)) {
               $color = $color_value;
             }
-            else {
-              // Fallback: try to get it as a string representation
-              $color = $field_item->getString();
+            
+            // If still no color, try getString() as last resort
+            if (empty($color)) {
+              $color_string = $field_item->getString();
+              if (!empty($color_string)) {
+                $color = $color_string;
+              }
+            }
+            
+            // Clean up the color value - remove whitespace
+            if ($color) {
+              $color = trim($color);
             }
             
             // Ensure the color has # prefix if it's a hex color without it
-            if ($color && !empty($color) && strpos($color, '#') !== 0 && preg_match('/^[0-9A-Fa-f]{6}$/', $color)) {
-              $color = '#' . $color;
+            if ($color && !empty($color)) {
+              // Check if it's already a valid hex color with # (3, 4, 6, or 8 characters for RGBA)
+              if (strpos($color, '#') === 0 && preg_match('/^#[0-9A-Fa-f]{3,8}$/i', $color)) {
+                // Already has # and is valid hex, keep as is
+                $color = $color;
+              }
+              // Check if it's a hex color without # (3, 4, 6, or 8 characters)
+              elseif (preg_match('/^[0-9A-Fa-f]{3,8}$/i', $color)) {
+                $color = '#' . $color;
+              }
+              // Otherwise assume it's a CSS color name or rgba/rgb, keep as is
             }
             
-            $variables['banner_overlay_color'] = $color;
+            // Only set if we have a valid color
+            if ($color && !empty($color)) {
+              $variables['banner_overlay_color'] = $color;
+            }
           }
         }
         

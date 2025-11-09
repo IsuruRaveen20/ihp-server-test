@@ -1,0 +1,26 @@
+uuid: 6abdcf2b-ea81-4e19-b6ee-90471cdb89bb
+langcode: en
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.paragraph.preview
+    - field.field.paragraph.page_banner.field_banner_image
+    - field.field.paragraph.page_banner.field_banner_overlay_color
+    - field.field.paragraph.page_banner.field_banner_title
+    - paragraphs.paragraphs_type.page_banner
+  module:
+    - layout_builder
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: paragraph.page_banner.preview
+targetEntityType: paragraph
+bundle: page_banner
+mode: preview
+content: {  }
+hidden:
+  field_banner_image: true
+  field_banner_overlay_color: true
+  field_banner_title: true
+  search_api_excerpt: true

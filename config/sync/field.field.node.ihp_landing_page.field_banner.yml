@@ -1,15 +1,15 @@
-uuid: 17229945-0674-420e-aaee-108445d832c0
+uuid: 3bc0cad3-d5de-4464-b5f2-e848bac8b3b4
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_banner
-    - node.type.ihp_page
+    - node.type.ihp_landing_page
     - paragraphs.paragraphs_type.page_banner
-id: node.ihp_page.field_banner
+id: node.ihp_landing_page.field_banner
 field_name: field_banner
 entity_type: node
-bundle: ihp_page
+bundle: ihp_landing_page
 label: Banner
 description: ''
 required: false

@@ -1,18 +1,18 @@
-uuid: 20aaa33d-02d2-4741-9b54-1a0c9491bacc
+uuid: 52e32b37-ff5f-4a14-bfcd-ac5b3a57eeeb
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
-    - field.field.node.ihp_page.body
-    - field.field.node.ihp_page.field_banner
-    - node.type.ihp_page
+    - field.field.node.ihp_landing_page.body
+    - field.field.node.ihp_landing_page.field_banner
+    - node.type.ihp_landing_page
   module:
     - text
     - user
-id: node.ihp_page.teaser
+id: node.ihp_landing_page.teaser
 targetEntityType: node
-bundle: ihp_page
+bundle: ihp_landing_page
 mode: teaser
 content:
   body:

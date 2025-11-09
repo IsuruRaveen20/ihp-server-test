@@ -1,0 +1,116 @@
+uuid: 9b6661d6-dc33-4b48-b18e-342b73783169
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.full
+    - field.field.node.ihp_landing_page.body
+    - field.field.node.ihp_landing_page.field_banner
+    - node.type.ihp_landing_page
+  module:
+    - layout_builder
+    - layout_discovery
+    - text
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: 'Page Banner section'
+          context_mapping: {  }
+          custom_id: banner-section
+          custom_classes: ''
+          custom_class_choose: null
+          custom_styles: null
+          custom_data_attributes: null
+          regions:
+            content:
+              region_id: ''
+              region_class_choose: null
+              region_classes: ''
+              region_styles: null
+              region_data: null
+        components:
+          2ff0a68e-7c0c-45b0-a1d9-b6bf649a9139:
+            uuid: 2ff0a68e-7c0c-45b0-a1d9-b6bf649a9139
+            region: content
+            configuration:
+              id: 'field_block:node:ihp_landing_page:field_banner'
+              label: Banner
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          8bc36397-9e14-4ca0-ae24-bcf64239ee2a:
+            uuid: 8bc36397-9e14-4ca0-ae24-bcf64239ee2a
+            region: content
+            configuration:
+              id: 'extra_field_block:node:ihp_landing_page:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 0
+            additional: {  }
+          089cfc5a-cf1c-4331-bad3-ab95ec25ea65:
+            uuid: 089cfc5a-cf1c-4331-bad3-ab95ec25ea65
+            region: content
+            configuration:
+              id: 'field_block:node:ihp_landing_page:body'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+        third_party_settings: {  }
+id: node.ihp_landing_page.full
+targetEntityType: node
+bundle: ihp_landing_page
+mode: full
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_banner:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  search_api_excerpt: true

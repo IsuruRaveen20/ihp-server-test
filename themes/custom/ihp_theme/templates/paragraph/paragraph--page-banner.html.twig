@@ -1,0 +1,61 @@
+{#
+/**
+ * @file
+ * Template for page_banner paragraph type.
+ *
+ * This template contains ALL design logic for the banner component.
+ * The field template only references this paragraph - no design logic there.
+ *
+ * Available variables:
+ * - paragraph: The paragraph entity.
+ * - content: Render array of field content (fields are hidden in view mode).
+ * - banner_overlay_color: Preprocessed color value from preprocess.inc (safe to use).
+ *
+ * @ingroup ihp_theme
+ */
+#}
+
+{# Ensure paragraph variable exists - try multiple fallbacks #}
+{% if paragraph is not defined %}
+  {# Fallback: try to get paragraph from content if available #}
+  {% set paragraph = content['#paragraph']|default(null) %}
+{% endif %}
+
+{% if paragraph %}
+  {# Extract field values safely with null checks #}
+  {% set banner_image_uri = null %}
+  {% if paragraph.field_banner_image is defined and not paragraph.field_banner_image.isEmpty() %}
+    {% set media_entity = paragraph.field_banner_image.entity %}
+    {% if media_entity and media_entity.field_media_image is defined and not media_entity.field_media_image.isEmpty() %}
+      {% set image_file = media_entity.field_media_image.entity %}
+      {% if image_file and image_file.uri.value %}
+        {% set banner_image_uri = image_file.uri.value %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+
+  {% set banner_title = null %}
+  {% if paragraph.field_banner_title is defined and not paragraph.field_banner_title.isEmpty() %}
+    {% set banner_title = paragraph.field_banner_title.value %}
+  {% endif %}
+
+  {# Build absolute URL for background image if image exists #}
+  {% set backgroundImageUrl = null %}
+  {% if banner_image_uri %}
+    {% set backgroundImageUrl = file_url(banner_image_uri) %}
+  {% endif %}
+
+  {# Get overlay color from preprocessed variable (set by preprocess.inc) #}
+  {% set overlay_color = banner_overlay_color|default(null) %}
+
+  {# Reusable banner component template using the common title_header class #}
+  <div class="title_header"{% if backgroundImageUrl %} style="background-image: url('{{ backgroundImageUrl|e('html_attr') }}')"{% endif %}>
+    <div class="title_header_highlight"{% if overlay_color %} style="background: {{ overlay_color|e('html_attr') }}"{% endif %}>
+      {% if banner_title %}
+        <p>{{ banner_title }}</p>
+      {% endif %}
+    </div>
+  </div>
+{% endif %}
+
+
